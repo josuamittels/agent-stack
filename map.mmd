@@ -205,6 +205,7 @@ flowchart LR
           composition@{ shape: doc, label: "Composition" }
           design_system_guide@{ shape: doc, label: "Design System" }
           wireframes@{ shape: doc, label: "Wireframes" }
+          gamification@{ shape: doc, label: "Gamification and Game Design" }
           typography@{ shape: doc, label: "Typography" }
           colour@{ shape: doc, label: "Colour" }
           infographics@{ shape: doc, label: "Infographics" }
@@ -326,6 +327,9 @@ flowchart LR
     design --> write
     design --> translate
     design --> audit_design
+    design -.- gamification
+    build -.- gamification
+    class gamification document
     design -.- design_handoff
     class design skill
     class design_handoff document

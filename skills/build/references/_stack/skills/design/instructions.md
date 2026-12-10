@@ -1,9 +1,9 @@
 ---
 name: "design"
 description: "Plan visual UI/UX for a new feature, product, or redesign in its repository and design system. Resolve structure, aesthetics, interactions, content, and states into an implementable handoff before Build changes the interface."
-version: "0.2.0"
+version: "0.3.0"
 created: "2026-11-15"
-updated: "2026-11-17"
+updated: "2026-12-10"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -21,6 +21,8 @@ Turn a feature or product idea into a coherent interface that serves its users a
 ## Scope
 
 Use for visual UI/UX planning of a new feature, a complete product, or a scoped redesign. Work from the audience, purpose, existing functionality, repository conventions, component library, market evidence, brand, and corporate identity supplied or recoverable from context. Treat the requested solution as a hypothesis about the user's need while preserving explicit requirements.
+
+For games and gamified applications, include the play-system decisions that shape the interface and player experience. Keep game rules and motivational conventions in the shared gamification reference.
 
 When Build calls this skill, own design planning and return the handoff before interface implementation. For a design-only request, deliver the plan and stop. Assessment of an existing artifact belongs to [Audit Design](../audit-design/instructions.md); code and runtime verification belong to Build.
 
@@ -79,6 +81,8 @@ Read the [aesthetics framework](../../guidelines/aesthetics/reference.md) before
 
 Apply Interaction, Accessibility, and Composition to every interface plan. Read each selected guide's use instructions, relevant decision sections, and handoff/verification sections. Load the relevant platform references through the framework for native work. Consult Sound or Haptics through that framework only when those channels serve the task. Verify changing platform or component specifications against current primary documentation when needed.
 
+For games and gamified applications, read the [gamification and game design reference](../../guidelines/gamification/reference.md) before choosing play systems. Start with its use instructions and experience, motivation, dynamics, and loop sections; then read the sections relevant to the affected choices, such as rewards, progression, economies, randomness, narrative, social play, or balancing. Use its handoff and validation guidance to turn those choices into an implementable play contract. Decorative game imagery alone does not require adding play systems. Preserve settled mechanics for a scoped presentation change.
+
 State the desired experience as observable choices: visual hierarchy, content density, spatial rhythm, text roles, colour roles, surfaces, icon treatment, and interaction emphasis. Identify which existing choices to preserve. For a new identity, choose a few coordinated mechanisms tied to audience and purpose. Avoid imposing a universal minimal, playful, editorial, or maximal style. Record the selected guidance and how it changes consequential decisions.
 
 ### 3. Question the screen and explore useful alternatives
@@ -102,6 +106,8 @@ Pair the visual representation with implementable decisions:
 - Specify layout rules, text hierarchy, spacing roles, widths, alignment, colour and surface roles, and asset behavior. Resolve existing token names and values where available. Give new values or bounded behavior when needed; do not leave instructions such as “make it elegant” for Build to interpret.
 - Define responsive changes from content and existing breakpoints: ordering, wrapping, stacking, overflow, navigation, and action placement. Cover relevant themes, languages, text expansion, and platform input modes. Do not assume a desktop screenshot determines mobile behavior.
 - Define each important control's trigger, resulting state, feedback, persistence, focus lifecycle, dismissal or back behavior, and recovery. Include loading, empty, partial, validation, error, disabled, permission, success, and destructive states when relevant; identify omissions by applicability rather than fabricating states.
+
+For affected game or gamification systems, include the player promise, core loop, operative rules and state transitions, relevant rewards and progression, resource flows, chance rules, narrative or social consequences, and failure/quit/return behavior. Use the reference's implementation contract and omit inapplicable systems. Separate settled rules, tunable values, and hypotheses. Map significant play decisions to prototype or playtest questions and implementation checks; a complete specification does not establish fun, fairness, learning, or retention.
 
 For repeated tasks across related pages, resolve one coherent composition where the content and interaction contracts align. Map shared field structure, headers/actions, toolbars, form sections, containers, list/detail layouts, and feedback states to real primitives and domain compositions. Document stable slots and legitimate contextual differences rather than page-name flags or a universal configurable page. Use existing typography, spacing, and container contracts through the selected aesthetics guidance. Return affected consumers and visual acceptance criteria to the implementation owner.
 

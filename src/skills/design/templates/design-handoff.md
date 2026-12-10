@@ -23,6 +23,16 @@ Use only sections relevant to the task. Replace prompts with decisions and evide
 - Material alternatives considered, selection reason, and tradeoffs.
 - Suggested mechanisms changed to better serve the intended outcome; explicit requirements awaiting a decision remain unchanged.
 
+## Play systems, when applicable
+
+For games and gamified applications, use the gamification reference's implementation contract for the affected systems. Omit this section for other tasks or link the current play contract for an unchanged system.
+
+- Player promise, core loop, intended dynamics, and useful outcome beyond engagement when applicable.
+- Operative rules, state transitions, action costs, timing, resolution, failure, quitting, and return.
+- Relevant reward eligibility, progression, economy, randomness, narrative, and social decisions; mark inapplicable systems.
+- Settled rules, tunable values with units, existing contracts to preserve, and unresolved hypotheses.
+- Prototype/playtest questions, balance risks, and acceptance checks; separate implementation evidence from claims requiring players.
+
 ## Journey and layout
 
 - Entry, actions, navigation, success, exit/back, and recovery sequence.

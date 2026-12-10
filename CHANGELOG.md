@@ -6,11 +6,15 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
+- Apply the experimental gamification and game design guide in Design and Build for games and gamified applications. Design hands off the affected play systems; Build verifies their rules, progression, rewards, and connected runtime behavior while keeping player-validation claims separate.
+
 - Keep Refactor focused on code ownership, duplication, resource organization, consistent implementation, and legacy migration without triggering product audits. Place contextual language review and UI family review in Audit UX and Audit Design, direction planning in Design, and interface writing/localization in Write and Translate. Build skips new design planning for structural refactors without new interface decisions.
 
 - Extend experimental Refactor with translation and naming audits, complete reference migrations, inferred design direction, component-family outlier detection, and consistent typography, spacing, containers, and reusable page compositions.
 
 ### Added
+
+- Add the experimental [Gamification and Game Design guide](src/guidelines/gamification/reference.md), covering motivation, mechanics, dynamics, rewards, economies, progression, narrative, social play, component integration, balancing, and playtesting, with three connected design examples.
 
 - Add experimental [Design](src/skills/design/SKILL.md.tmpl) to turn feature and product ideas into repository-aware interface plans, using aesthetics guidance, creative exploration, exact copy, component/state mappings, and a pre-mortem before implementation.
 

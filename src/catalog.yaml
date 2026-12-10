@@ -192,6 +192,7 @@ skills:
       - guidelines/coding/python.md
       - guidelines/coding/sql.md
       - guidelines/coding/typescript.md
+      - guidelines/gamification/reference.md
       - guidelines/languages/english.md
     evaluations:
       - build
@@ -588,6 +589,7 @@ skills:
       - guidelines/docs/reference.md
       - guidelines/git/reference.md
       - guidelines/languages/dutch.md
+      - guidelines/gamification/reference.md
       - guidelines/languages/english.md
       - guidelines/languages/french.md
       - guidelines/languages/german.md
@@ -792,6 +794,7 @@ skills:
       - guidelines/aesthetics/references/iconography/construction.svg
       - guidelines/aesthetics/sound.md
       - guidelines/aesthetics/typography.md
+      - guidelines/gamification/reference.md
       - guidelines/languages/english.md
     evaluations: []
     hosts:

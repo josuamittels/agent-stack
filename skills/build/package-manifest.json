@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "a6276f2c27b489bba2f91ac5f4892a6320923981f0252df1d6a7d53d711dbce7",
+  "catalog_sha256": "46c7c398aff821898a4abf396f1f16f66b8c09047a9145736630ac416067d09b",
   "name": "build",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.56.0",
+  "stack_version": "0.57.0",
   "channel": "release",
   "dependencies": [
     {
@@ -34,7 +34,7 @@
     },
     {
       "name": "build",
-      "version": "0.2.1",
+      "version": "0.3.0",
       "status": "experimental"
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "name": "design",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "status": "experimental"
     },
     {
@@ -84,7 +84,7 @@
     },
     {
       "name": "skill-issue",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "status": "stable"
     },
     {
@@ -157,6 +157,7 @@
     "src/guidelines/coding/typescript.md": "067272889115db56f7eb066d1ef8034e24e250445fbedb8135cd5211761c0c61",
     "src/guidelines/data/visualisation.md": "e2104967191bf8895e5ab5a5c90828523ec8a9e71878d0cfa5e61245a7318cbf",
     "src/guidelines/docs/reference.md": "ea6490707d335770a28f2f5fe9db140096c9e80dfd68e884ee5021fa1fc400f0",
+    "src/guidelines/gamification/reference.md": "9a3c5c1a6eb7462e368522ab40a4d230e8494446ae19fc50668036ee3b3ca130",
     "src/guidelines/git/reference.md": "21e842c8d30793d0f7d444d73563e572f779fd62d6cb45f27c1660dfbd0d16d5",
     "src/guidelines/languages/dutch.md": "db52bdd4d06a81f971a4d9f898d68261321b7480a2d154b50c7348b8020de589",
     "src/guidelines/languages/english.md": "ffe8f29098a69941108139fa49d8eccff52cc2adc1c903167b19c2731c3260cd",
@@ -174,7 +175,7 @@
     "src/skills/audit-ux/references/review-lenses.md": "111c0d3cf11049eb8cba7850d6514f1e8b839516105c3df83f736493d6b910c5",
     "src/skills/audit-ux/templates/report.md": "3685034a45ffacf7e8005b03b4d311437c6a638a4b2aed3226b8db3882e32e88",
     "src/skills/browse-skills/SKILL.md.tmpl": "b309faed29740c25e8e21b61c799f9b7a93749965544e85e88311ff96a164d7b",
-    "src/skills/build/SKILL.md.tmpl": "bb673d6302ce72254e325df00b740db5f1b4301b627be4ca50b92292b445841b",
+    "src/skills/build/SKILL.md.tmpl": "9ca884e74b88b1938cff0981b09e377e0c1f3d92c37c5d78331abffca78fd767",
     "src/skills/build/references/verification.md": "a3a3e5816bba51cca863adca25cf0e1c78beef0c79998902c9cc127398481693",
     "src/skills/check-colour-contrast/SKILL.md.tmpl": "be0c848279a150205075641c8661cf7d75a280d69c8b7f065f366a19317e5529",
     "src/skills/check-colour-contrast/scripts/check-colour-contrast.mjs": "5c6e7a443cd1fa3625bdc2020f1123279a6adec016ccdf68ffa18c26d190fc3c",
@@ -196,8 +197,8 @@
     "src/skills/create-skill/SKILL.md.tmpl": "02b1dd7174f2746771a01fabf48cefa7d76d9d3a95eec24fcbf8c84d71ee1269",
     "src/skills/create-skill/references/authoring.md": "5d1f5029c740f20f583e64fbcdb7853f596b916f78635ed1511c2f5e0479555f",
     "src/skills/create-skill/templates/SKILL.md.tmpl": "d05822adb21a27579af3c4680c47c8ab9afb597cb94051ce6163b28d34c77216",
-    "src/skills/design/SKILL.md.tmpl": "beedab62fc69e783b6809e82b3d231cdce274fc0a513044ee6ffecbfc3abe5f6",
-    "src/skills/design/templates/design-handoff.md": "74483c80e4a335327badf6ab674044cb5be032ba9b52793f0cdf6f31882db0b7",
+    "src/skills/design/SKILL.md.tmpl": "abb63e709dcfbe4c20ddda2681d3314ca1784f79dd56fcf13153fefdadc8410b",
+    "src/skills/design/templates/design-handoff.md": "8c403674b2a7aa321c7972d928365b301185e91c4292ad9953be9ec6fda83919",
     "src/skills/mind-wandering/SKILL.md.tmpl": "481648bbb118eaa0641996b09988d8820e20a58d0def00676a36f239b9155aa0",
     "src/skills/mind-wandering/references/agent-translation-human-creativity-techniques.md": "2f52476f9a6f0564a88cc01b3917d5248650b70ac0d3f51205dc8d23566203bc",
     "src/skills/mind-wandering/references/analogies-and-prompts.md": "19abb3a1557268a3a48638813fdc9600f0aab6a198e0ad2398436600230a271f",
@@ -210,7 +211,7 @@
     "src/skills/pre-mortem/SKILL.md.tmpl": "8d9b42b2417c1f00f361443d03a4b7765ba59cf59bd0262db8a5901e2e42eb24",
     "src/skills/release-agent-stack/SKILL.md.tmpl": "78593390cb23b98a280fdf34a98239a8b86c9a97901d2b22e3bec53c89886570",
     "src/skills/ship/SKILL.md.tmpl": "f31b7d4de19974edd46d2ffcff6c9b51170d352ec58e37a30df66431e37172d8",
-    "src/skills/skill-issue/SKILL.md.tmpl": "a86d9c47f0c5d073801f4efc9d1aa525443ec516e2cc3e42c7a9c65cbb7b47bb",
+    "src/skills/skill-issue/SKILL.md.tmpl": "3d20f114bcb404b1620f9cf81871710a179b45c73c0937cf4394c9918db43461",
     "src/skills/spawn-evals/SKILL.md.tmpl": "d360322beec5ced85098ea3cff5a1a7edc6e36aa64fa5aca96f22575cfdf7753",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
     "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
@@ -344,6 +345,10 @@
       "sha256": "ea6490707d335770a28f2f5fe9db140096c9e80dfd68e884ee5021fa1fc400f0",
       "mode": 420
     },
+    "references/_stack/guidelines/gamification/reference.md": {
+      "sha256": "9a3c5c1a6eb7462e368522ab40a4d230e8494446ae19fc50668036ee3b3ca130",
+      "mode": 420
+    },
     "references/_stack/guidelines/git/reference.md": {
       "sha256": "21e842c8d30793d0f7d444d73563e572f779fd62d6cb45f27c1660dfbd0d16d5",
       "mode": 420
@@ -413,7 +418,7 @@
       "mode": 420
     },
     "references/_stack/skills/build/instructions.md": {
-      "sha256": "6fd2440fb876052d1744a057bda948cca6f5d92aa6269b447c0e15cd7da96f24",
+      "sha256": "b8ce64336cd2d613ba06e17120abca726e519445fab763deba70d601b500b7bc",
       "mode": 420
     },
     "references/_stack/skills/build/references/verification.md": {
@@ -501,11 +506,11 @@
       "mode": 420
     },
     "references/_stack/skills/design/instructions.md": {
-      "sha256": "4ca6f70317f4ce8abb54168ca73d5735bd781c3d95e1ac39281c8fb8a7a10811",
+      "sha256": "5e2a1905de08a84c2237e39af8f309fc02d4debf6a8532c3f4149debcf50fa63",
       "mode": 420
     },
     "references/_stack/skills/design/templates/design-handoff.md": {
-      "sha256": "74483c80e4a335327badf6ab674044cb5be032ba9b52793f0cdf6f31882db0b7",
+      "sha256": "8c403674b2a7aa321c7972d928365b301185e91c4292ad9953be9ec6fda83919",
       "mode": 420
     },
     "references/_stack/skills/mind-wandering/instructions.md": {
@@ -621,7 +626,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "f0dab48c101d114424649e316f9a19cdb11b17ba0d9701aff3dfd5a125145877",
+      "sha256": "cd9a07fdf8eec6fa2a19347804edacf4d92db73b9bafd1ec6d819a3f23b314f1",
       "mode": 420
     }
   }

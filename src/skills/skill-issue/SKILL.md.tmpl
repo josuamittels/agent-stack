@@ -1,9 +1,9 @@
 ---
 name: skill-issue
 description: "Route an agent-stack request to an available skill, or a discipline for a small task or capability gap. Use at the start of a new task, when the requested outcome changes, or when deciding which stack capability fits."
-version: "1.0.0"
+version: "1.0.1"
 created: "2026-10-25"
-updated: "2026-11-08"
+updated: "2026-12-10"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -90,9 +90,9 @@ Use these through a matching skill first; select them directly for a scoped main
 
 ### Availability
 
-Design is experimental and available for visual UI/UX planning of new features, products, and scoped redesigns. It resolves design decisions into a concrete handoff and stops before application implementation.
+Design is experimental and available for visual UI/UX planning of new features, products, and scoped redesigns. It resolves design decisions into a concrete handoff and stops before application implementation. For games and gamified applications, it also settles the affected play systems using the gamification and game design reference.
 
-Build is experimental and available for software implementation, repair, refactoring, and frontend work. It invokes Design for unsettled interface decisions and reuses an existing complete handoff; structural refactors without new interface decisions use a preservation baseline. It loads applicable coding and aesthetics references and verifies changed behavior in its actual runtime.
+Build is experimental and available for software implementation, repair, refactoring, and frontend work. It invokes Design for unsettled interface decisions and reuses an existing complete handoff; structural refactors without new interface decisions use a preservation baseline. It loads applicable coding and aesthetics references and verifies changed behavior in its actual runtime. For games and gamified applications, it also applies the gamification reference, reuses the play contract, and returns unsettled play decisions to Design.
 
 Audit Accessibility, Audit UX, and Audit Design are experimental and available. Use the narrowest requested audit: Audit Design invokes Audit UX, which invokes Audit Accessibility. Their reports preserve evidence limits; the aesthetic layer has a flexible critique rather than a numerical beauty score.
 
