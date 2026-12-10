@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "46c7c398aff821898a4abf396f1f16f66b8c09047a9145736630ac416067d09b",
+  "catalog_sha256": "f8b36889f1d4b53127ebce4c63074a08fbee1e2bbcfd960550d86473f7bf4196",
   "name": "answer-interview",
   "version": "2.0.1",
   "status": "stable",
-  "stack_version": "0.57.0",
+  "stack_version": "0.58.0",
   "channel": "release",
   "dependencies": [
     {
@@ -536,7 +536,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "5e00db721e2d2a89024c8f2c26495b59896e5c8db513a4efb62b0cd570a80c3f",
+      "sha256": "1118fdf915ea9bbf5825293785679d7cea279a732801d11d8a396f28c0c663c8",
       "mode": 420
     }
   }

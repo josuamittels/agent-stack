@@ -593,6 +593,12 @@ skills:
       - guidelines/languages/english.md
       - guidelines/languages/french.md
       - guidelines/languages/german.md
+      - guidelines/product/impact-scoring.md
+      - guidelines/product/jobs-to-be-done.md
+      - guidelines/product/pitch.md
+      - guidelines/product/stakeholder-management.md
+      - guidelines/product/user-story.md
+      - guidelines/product/vision.md
       - guidelines/versioning/reference.md
       - guidelines/wireframes/reference.md
     evaluations: []

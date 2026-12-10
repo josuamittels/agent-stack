@@ -7,6 +7,7 @@ export default {
 	"gamification": "Gamification & game design",
 	"git": "Git",
 	"languages": "Languages",
+	"product": "Product management",
 	"versioning": "Versioning",
 	"wireframes": "Wireframes"
 }

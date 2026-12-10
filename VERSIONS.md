@@ -6,7 +6,7 @@ This file records the coordinated version of the Agent Stack and snapshots the v
 
 | Field | Value |
 | --- | --- |
-| Version | `0.57.0` |
+| Version | `0.58.0` |
 | Status | `experimental` |
 | Recorded | `2026-12-10` |
 | Release date | Not released |
@@ -45,6 +45,12 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Reference | `src/guidelines/languages/english.md` | `1.0.0` | `stable` |
 | Reference | `src/guidelines/languages/french.md` | `1.0.0` | `stable` |
 | Reference | `src/guidelines/languages/german.md` | `1.0.0` | `stable` |
+| Reference | `src/guidelines/product/impact-scoring.md` | `0.1.0` | `experimental` |
+| Reference | `src/guidelines/product/jobs-to-be-done.md` | `0.1.0` | `experimental` |
+| Reference | `src/guidelines/product/pitch.md` | `0.1.0` | `experimental` |
+| Reference | `src/guidelines/product/stakeholder-management.md` | `0.1.0` | `experimental` |
+| Reference | `src/guidelines/product/user-story.md` | `0.1.0` | `experimental` |
+| Reference | `src/guidelines/product/vision.md` | `0.1.0` | `experimental` |
 | Reference | `src/guidelines/versioning/reference.md` | `0.1.0` | `experimental` |
 | Reference | `src/guidelines/wireframes/reference.md` | `0.1.0` | `experimental` |
 | Skill | `src/skills/answer-interview/SKILL.md.tmpl` | `2.0.1` | `stable` |

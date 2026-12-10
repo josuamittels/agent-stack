@@ -9,7 +9,7 @@ license: MIT
 metadata:
   version: 0.2.0
   status: experimental
-  stack-version: 0.57.0
+  stack-version: 0.58.0
   distribution: release
 ---
 

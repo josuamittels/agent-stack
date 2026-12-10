@@ -14,6 +14,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Added
 
+- Add six experimental [Product Management guides](docs/app/guidelines-and-references/guidelines/product/page.mdx) for stakeholder management, user stories and mapping, impact scoring, product vision, pitches and feature briefs, and Jobs to Be Done, with practical decision methods, examples, and linked documentation.
+
 - Add the experimental [Gamification and Game Design guide](src/guidelines/gamification/reference.md), covering motivation, mechanics, dynamics, rewards, economies, progression, narrative, social play, component integration, balancing, and playtesting, with three connected design examples.
 
 - Add experimental [Design](src/skills/design/SKILL.md.tmpl) to turn feature and product ideas into repository-aware interface plans, using aesthetics guidance, creative exploration, exact copy, component/state mappings, and a pre-mortem before implementation.

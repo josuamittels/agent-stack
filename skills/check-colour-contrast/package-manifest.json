@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "46c7c398aff821898a4abf396f1f16f66b8c09047a9145736630ac416067d09b",
+  "catalog_sha256": "f8b36889f1d4b53127ebce4c63074a08fbee1e2bbcfd960550d86473f7bf4196",
   "name": "check-colour-contrast",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.57.0",
+  "stack_version": "0.58.0",
   "channel": "release",
   "dependencies": [
     {
@@ -56,7 +56,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "b10497b19e1885ed7f850e2beaf8d9d5e9a88575d901ae3954156b2b134bed85",
+      "sha256": "c54efefe25f80763dc1a9af5efc68dafe79a59ad3415f0a7583123cc7826b5d3",
       "mode": 420
     }
   }
