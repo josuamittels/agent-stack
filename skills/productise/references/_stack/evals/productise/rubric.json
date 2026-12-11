@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "skill": "productise",
+  "checks": [
+    {
+      "id": "declared-stage-order",
+      "description": "The complete declared event history orders Shape Product before Tech Spec, the current linked artifacts before packet presentation, and a matching Build start before its return. An implemented outcome has a Build return for the latest presented revision.",
+      "handler": "check_stage_order",
+      "mandatory": true,
+      "required_inputs": ["/evidence/workflow"]
+    },
+    {
+      "id": "recorded-approval-binding",
+      "description": "Presented snapshots match the supplied complete texts, and every declared Build start follows recorded user approval for the same current revision and fingerprints, without intervening invalidation or newer planning/presentation. This does not authenticate consent.",
+      "handler": "check_approval_binding",
+      "mandatory": true,
+      "required_inputs": ["/outputs", "/evidence/workflow"]
+    }
+  ]
+}

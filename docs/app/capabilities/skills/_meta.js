@@ -15,6 +15,8 @@ export default {
 	"create-guidelines": "Create Guidelines",
 	"create-skill": "Create Skill",
 	"research": "Research",
+	"shape-product": "Shape Product",
+	"productise": "Productise",
 	"refactor": "Refactor",
 	"ship": "Ship",
 	"tech-spec": "Tech Spec",

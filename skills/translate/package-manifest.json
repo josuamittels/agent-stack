@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "aef42dd923319fe2d72152bc7a0b516872ca0961c25724004176fad3e6822184",
+  "catalog_sha256": "6c317c5fc42478302455de06140d125f90b833c1d857f6943454ab2c62bf73d8",
   "name": "translate",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.59.1",
+  "stack_version": "0.60.0",
   "channel": "release",
   "dependencies": [
     {
@@ -81,7 +81,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "dc6054df3edb2e5444c8d50be70502846ea7d3d208ee37a8817ca13bcf68f178",
+      "sha256": "e249bf42c4966f1b165bec7acee8334aa0fcf73f600c34ba903174ed7c77dad8",
       "mode": 420
     }
   }

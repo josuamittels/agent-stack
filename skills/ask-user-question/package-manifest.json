@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "aef42dd923319fe2d72152bc7a0b516872ca0961c25724004176fad3e6822184",
+  "catalog_sha256": "6c317c5fc42478302455de06140d125f90b833c1d857f6943454ab2c62bf73d8",
   "name": "ask-user-question",
   "version": "1.0.0",
   "status": "stable",
-  "stack_version": "0.59.1",
+  "stack_version": "0.60.0",
   "channel": "release",
   "dependencies": [
     {
@@ -41,7 +41,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "fb2e18f8580d82eefa9e7fa695226416ab5d77f58610cd0547795ad863ed871b",
+      "sha256": "7f8133fc1d8e8b69f59702ab03f6ccea59eee71b74d77ad776817e658e04de4d",
       "mode": 420
     }
   }

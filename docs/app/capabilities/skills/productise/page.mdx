@@ -1,0 +1,47 @@
+---
+title: Productise
+---
+
+# Productise
+
+> **Skill** · **experimental** · **v0.1.0** · updated 2026-12-11
+
+## Purpose
+
+Use Productise to coordinate a product from initial idea through shaping, technical specification, a concrete approval checkpoint, and verified implementation. It invokes Shape Product first, then Tech Spec, presents the executive decisions and final implementation plan, waits for your explicit approval, and only then invokes Build.
+
+## Inputs
+
+Provide the product idea or desired outcome, target product or repository, and available context. Existing briefs, research, strategy, technical contracts, designs, constraints, and prior decisions help the children reuse settled work. Productise retains the artifacts and decisions across the handoffs rather than asking you to manage each stage separately.
+
+## Workflow
+
+1. **Establish the context.** Identify the requested outcome, project instructions, existing work, current stage, and permissions. On continuation, recover the actual stage record and approval evidence rather than assuming a previous turn authorized the current plan.
+2. **Invoke Shape Product.** Use [Shape Product](/capabilities/skills/shape-product) to investigate evidence, jobs, value, stakeholders, and alternatives. Preserve a discovery, deferral, or no-build recommendation instead of forcing implementation.
+3. **Invoke Tech Spec.** Pass the selected product direction to [Tech Spec](/capabilities/skills/tech-spec). Receive the engineering contract and dependency-ordered implementation plan. Reconcile product, technical, quality, operating, and consequential design decisions before proposing implementation.
+4. **Present the concrete review.** Fill in the [approval-packet template](https://github.com/josuamittels/agent-stack/blob/main/src/skills/productise/templates/approval-packet.md). Lead with the most impactful choices, reasons, alternatives, compromises, and risks. Follow with the actual final plan, including task IDs, dependencies, acceptance and verification, boundaries, and completion conditions. A plan link alone is insufficient.
+5. **Ask and wait.** Ask whether you approve implementing that exact packet revision, want changes, or wish to defer. Record a clear response against the presented brief, specification, and packet. Silence, initial intent, or earlier product agreement does not authorize Build.
+6. **Invoke Build after approval.** Pass the approved scope and plan to [Build](/capabilities/skills/build), which owns implementation, relevant tests, runtime inspection, cleanup, and independent engineering review. Material departures return to planning and approval; routine work inside the approved boundary continues.
+7. **Reconcile the result.** Compare delivered behavior and verification with the approved scope. Return the actual implementation state and remaining gaps. Implementation approval does not automatically authorize shipping or deployment.
+
+## Approval and continuity
+
+The approval concerns one presented packet revision. The [workflow-record contract](https://github.com/josuamittels/agent-stack/blob/main/src/skills/productise/references/workflow-record.md) keeps the actual child returns, review presentation, user response, and frozen artifact identities connected. A matching fingerprint establishes unchanged text; it cannot authenticate consent or prove that a plan is sound.
+
+If material scope, behavior, architecture, data handling, quality, risk, or operating commitments change, Productise revises the relevant artifacts and reopens the checkpoint for changed work. It reuses still-current approval across ordinary task progress and continuations. Missing approval evidence or an unresolved blocking decision stops dependent implementation.
+
+## Result and limits
+
+Before approval, receive the executive summary and complete final plan with an explicit approval question. After approval, receive implemented behavior and actual verification from Build. For a shaped stop or missing prerequisite, receive the recommendation, retained artifacts, and precise next decision.
+
+The objective package checks declared stage ordering and whether recorded approval matches the exact supplied snapshots. It does not authenticate consent, establish that a history is complete, grade the product or technical decisions, or verify software correctness. Build's engineering checks remain separate.
+
+## Version and changes
+
+Version **0.1.0**, experimental. Introduces the product-to-build coordinator with an explicit pre-Build review and approval boundary. See the [stack changelog](https://github.com/josuamittels/agent-stack/blob/main/CHANGELOG.md) for recorded changes.
+
+## References
+
+- [Canonical instructions](https://github.com/josuamittels/agent-stack/blob/main/src/skills/productise/SKILL.md.tmpl)
+- [Approval-packet template](https://github.com/josuamittels/agent-stack/blob/main/src/skills/productise/templates/approval-packet.md)
+- [Workflow-record contract](https://github.com/josuamittels/agent-stack/blob/main/src/skills/productise/references/workflow-record.md)

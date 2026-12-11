@@ -5,9 +5,9 @@ description: Route an agent-stack request to an available skill, or a discipline
   requested outcome changes, or when deciding which stack capability fits.
 license: MIT
 metadata:
-  version: 1.0.1
+  version: 1.1.0
   status: stable
-  stack-version: 0.59.1
+  stack-version: 0.60.0
   distribution: release
 ---
 

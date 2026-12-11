@@ -237,6 +237,18 @@ Bundled dependencies: ask-user-question, think-harder.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present.
 
+## productise
+
+Status: eligible experimental candidate.
+
+Coordinate an idea through Shape Product and Tech Spec, present an executive decision summary and final implementation plan, obtain explicit user approval, then use Build to implement and verify the approved scope.
+
+`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-design audit-ux browse-skills build check-colour-contrast create-docs create-guidelines create-skill design mind-wandering pre-mortem productise shape-product ship skill-issue spawn-evals tech-spec think-deeper think-harder translate update-changelog write -a codex`
+
+Bundled dependencies: ask-user-question, audit-accessibility, audit-design, audit-ux, browse-skills, build, check-colour-contrast, create-docs, create-guidelines, create-skill, design, mind-wandering, pre-mortem, release-agent-stack, shape-product, ship, skill-issue, spawn-evals, tech-spec, think-deeper, think-harder, translate, update-changelog, update-map, update-router, write.
+
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Python >=3.10 for objective Python source checks; Project language toolchain and declared checks; Browser or platform runtime for interface verification; Subagent support for independent review when permitted; Repository and design artifact inspection tools; Browser or platform viewer for rendered evidence when available; Explicit user approval of the concrete final plan before Build; Python >=3.10 for declared coordination checks; Read-only access to relevant product evidence when available; Python >=3.10 for structural plan checks; Read-only access to the relevant project and technical sources when available.
+
 ## quit-the-yap
 
 Status: eligible experimental candidate.
@@ -308,6 +320,18 @@ Initialize a project workspace for managing job applications, career context, re
 Bundled dependencies: answer-interview, ask-user-question, compose-career-profile, compose-voice-profile, create-cv, draft-cover-letter, research, research-literature, spawn-evals, think-deeper, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; python-docx, Pillow, pypdf, and pypdfium2; LibreOffice or soffice for PDF export; ReportLab, pypdf and pypdfium2 for PDF generation and QA; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF objective verification; web/API access for retrieval; optional OPENALEX_API_KEY; Python >=3.10 for CV generation and PDF export; CV-generation tools and dependencies documented by Create CV.
+
+## shape-product
+
+Status: eligible experimental candidate.
+
+Turn an idea, feature request, business case, or unclear problem into an evidence-backed product direction and one actionable product brief. Challenge the framing, compare alternatives, and recommend investment, discovery, reframing, deferral, or no build.
+
+`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-ux check-colour-contrast mind-wandering pre-mortem shape-product spawn-evals think-deeper think-harder write -a codex`
+
+Bundled dependencies: ask-user-question, audit-accessibility, audit-ux, check-colour-contrast, mind-wandering, pre-mortem, spawn-evals, think-deeper, think-harder, write.
+
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Read-only access to relevant product evidence when available.
 
 ## ship
 

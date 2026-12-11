@@ -63,6 +63,11 @@ flowchart LR
       end
 
       subgraph product_skills [PRODUCT & BUSINESS]
+          productise["Productise"]
+          productise_packet@{ shape: tag-doc, label: "Productise Approval Packet" }
+          productise_record@{ shape: doc, label: "Productise Workflow Record" }
+          shape_product["Shape Product"]
+          product_brief_template@{ shape: tag-doc, label: "Product Brief Template" }
 		  market_research["Market Research"]
           business_plan["Business Plan"]
           investor_deck["Investor Deck"]
@@ -118,7 +123,7 @@ flowchart LR
     think_harder --> ask_user_question
     writing_skills --> has_objective_criteria
     academics_data_skills --> has_objective_criteria
-    product_skills --> has_objective_criteria
+    productise --> has_objective_criteria
     engineering_skills --> has_objective_criteria
     marketing_skills --> has_objective_criteria
     has_objective_criteria --> spawn_evals
@@ -269,6 +274,19 @@ flowchart LR
       end
     end
 
+    productise --> shape_product
+    productise --> tech_spec_skill
+    productise --> build
+    productise --> write
+    productise -.- productise_packet
+    productise -.- productise_record
+    shape_product --> write
+    shape_product --> think_deeper
+    shape_product --> mind_wandering
+    shape_product --> pre_mortem
+    shape_product --> audit_ux
+    shape_product -.- product_guides
+    shape_product -.- product_brief_template
     create_skill -.- skill_template
     create_guidelines -.- product_guides
     create_guidelines -.- data_visualisation
@@ -390,7 +408,7 @@ flowchart LR
     class skill_issue,missing_information decision
     class has_objective_criteria decision
     class stack entry
-    class tech_spec_skill,build,audit_design,audit_ux,audit_accessibility,setup_agent_stack,create_guidelines,research,translate,compose_voice_profile,compose_career_profile,answer_interview,create_cv,draft_cover_letter,setup_career_stack,create_skill,create_docs,ship skill
+    class productise,shape_product,tech_spec_skill,build,audit_design,audit_ux,audit_accessibility,setup_agent_stack,create_guidelines,research,translate,compose_voice_profile,compose_career_profile,answer_interview,create_cv,draft_cover_letter,setup_career_stack,create_skill,create_docs,ship skill
     class write method
     class analyse_ads,analyse_data,brand_discovery,business_plan,cleanse_data,create_image_ads,design_shotgun,design_system,investor_deck,launch_ads,market_research,polish_video,product_video,prototype,steal,research_web,scrape_web,manage_ads,image_tools,video_tools,visualise_data,brainstorm,fresh_eyes planned
     class data_visualisation,accessibility_report,ux_report,global_routing_template,host_targets,english,german,dutch,french,cv_layout,typography,composition,colour,infographics,iconography,accessibility,sound,haptics,wireframes,motion,python,ts,sql,mermaid,changelog,git,versioning,openalex_docs,research_resources,literature_qualification,journal_selection,aesthetics,erim_journals,skill_template,reference_template,router_template,agents_template,voice_profile_template,career_profile_template,career_workspace_agents,professional_voice_profile,decision_log_template,interaction document;
@@ -418,3 +436,5 @@ flowchart LR
     class refactor_plan,refactor_decisions,refactor_verification document
     refactor -.- ts
     refactor -.- python
+
+    class productise_packet,productise_record,product_brief_template document

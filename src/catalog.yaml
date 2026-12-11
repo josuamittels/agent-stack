@@ -719,6 +719,36 @@ skills:
       - Python >=3.10 for Python helpers when present
     fallback: Read bundled instructions in the current context when native
       invocation is unavailable; report unavailable required tools.
+  productise:
+    visibility: public
+    required:
+      - shape-product
+      - tech-spec
+      - build
+      - write
+      - ask-user-question
+    conditional:
+      - think-harder
+      - spawn-evals
+    optional: []
+    routes: []
+    files:
+      - skills/productise/SKILL.md.tmpl
+      - skills/productise/templates/approval-packet.md
+      - skills/productise/references/workflow-record.md
+    resources: []
+    evaluations:
+      - productise
+    hosts:
+      - codex
+      - claude-code
+      - chatgpt-work
+    requirements:
+      - Explicit user approval of the concrete final plan before Build
+      - Python >=3.10 for declared coordination checks
+    fallback: Read bundled workflows in context when native invocation is
+      unavailable; preserve stage ownership, evidence limits, and required user
+      approval.
   quit-the-yap:
     visibility: public
     required:
@@ -950,6 +980,40 @@ skills:
       - optional OPENALEX_API_KEY
     fallback: Read bundled instructions in the current context when native
       invocation is unavailable; report unavailable required tools.
+  shape-product:
+    visibility: public
+    required:
+      - write
+    conditional:
+      - ask-user-question
+      - think-harder
+      - think-deeper
+      - mind-wandering
+      - audit-ux
+      - pre-mortem
+    optional: []
+    routes: []
+    files:
+      - skills/shape-product/SKILL.md.tmpl
+      - skills/shape-product/templates/product-brief.md
+      - skills/shape-product/references/examples.md
+    resources:
+      - guidelines/product/vision.md
+      - guidelines/product/jobs-to-be-done.md
+      - guidelines/product/user-story.md
+      - guidelines/product/pitch.md
+      - guidelines/product/impact-scoring.md
+      - guidelines/product/stakeholder-management.md
+    evaluations: []
+    hosts:
+      - codex
+      - claude-code
+      - chatgpt-work
+    requirements:
+      - Read-only access to relevant product evidence when available
+    fallback: Read bundled workflows in context when native invocation is
+      unavailable; preserve stage ownership, evidence limits, and required user
+      approval.
   ship:
     visibility: public
     required:

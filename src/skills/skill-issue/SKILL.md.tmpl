@@ -1,9 +1,9 @@
 ---
 name: skill-issue
 description: "Route an agent-stack request to an available skill, or a discipline for a small task or capability gap. Use at the start of a new task, when the requested outcome changes, or when deciding which stack capability fits."
-version: "1.0.1"
+version: "1.1.0"
 created: "2026-10-25"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -52,6 +52,8 @@ If any discipline is unavailable, perform it directly and report the fallback. C
 | Create or revise reusable standards: "write our accessibility guidelines", "document conventions", "repair the Mermaid reference", "define best practices". | [create-guidelines](../create-guidelines/SKILL.md.tmpl) | Applying existing standards to one artifact. This routes to the authoring skill, never to a guideline file. |
 | Audit and refactor codebases and component libraries: "clean up this repo", "standardize components", "consolidate UI implementations", "organize translation resources", "remove legacy code". | [refactor](../refactor/SKILL.md.tmpl) | Produces an evidence-backed audit and master plan; coordinates domain agents, existing-contract consistency, resource organization and reference migration, component decisions, safe removal, refactor branches, Build implementation, and themed commits through Ship. Bounded features and defects use Build. |
 | Plan the interface for a feature, product, or redesign: "design this feature", "plan the UI/UX", "design this product before building". | [design](../design/SKILL.md.tmpl) | Produces a repository-aware visual and interaction plan, exact copy, component mapping, and implementation handoff. Assessment uses Audit Design; application code uses Build, which calls Design before UI implementation. |
+| Coordinate a product from idea to approved implementation: "productise this idea", "shape, specify, then build", "take this product through planning and approval". | [productise](../productise/SKILL.md.tmpl) | Invokes Shape Product, then Tech Spec, presents executive decisions and the final implementation plan, waits for explicit user approval, and only then invokes Build. Product direction alone uses Shape Product; a technical plan alone uses Tech Spec. |
+| Shape a product decision: "challenge this feature request", "which problem should we solve?", "turn this idea into a product brief". | [shape-product](../shape-product/SKILL.md.tmpl) | Investigates evidence, jobs, strategy, stakeholders, alternatives, and investment choices using the product guidelines. Returns one product brief and can recommend discovery, deferral, or no build. Stops before technical specification and implementation. |
 | Translate a shaped idea into an engineering plan: "write a tech spec", "turn this pitch into an implementation plan", "specify the architecture and delivery". | [tech-spec](../tech-spec/SKILL.md.tmpl) | Requires a pitch and shaped scope, inspects technical context, and returns a technical specification with dependent tasks, verification, operations, and release planning. Product framing precedes this skill; interface design uses Design and application implementation uses Build. |
 | Implement, repair, or refactor software: "build this app", "implement this feature", "fix this bug", "build this interface". | [build](../build/SKILL.md.tmpl) | Produces working code with project standards, comment-free authored code, cleanup, risk-based tests, real runtime inspection, and independent review. Assessment alone uses the requested audit; shipping uses Ship. |
 | Compose reusable career context from documents and a staged interview: "create a career profile", "build my application context", "help with career applications". | [compose-career-profile](../compose-career-profile/SKILL.md.tmpl) | Builds a reusable, evidence-grounded career profile. For a brand or author voice guide, use Compose Voice Profile. |
@@ -91,6 +93,8 @@ Use these through a matching skill first; select them directly for a scoped main
 
 ### Availability
 
+Shape Product and Productise are experimental and available. Shape Product owns evidence-backed product direction and one coherent brief using the six product guidelines. Productise coordinates Shape Product, Tech Spec, a concrete executive-summary and final-plan approval checkpoint, and Build after explicit user approval. Discovery, no-build outcomes, and blocking decisions stop dependent implementation.
+
 Tech Spec is experimental and available for translating a product pitch and shaped idea into a repository-aware technical specification and dependency-ordered implementation plan. It reads the technical-specification guideline and adaptable template, records consequential unknowns, and stops before application implementation.
 
 Design is experimental and available for visual UI/UX planning of new features, products, and scoped redesigns. It resolves design decisions into a concrete handoff and stops before application implementation. For games and gamified applications, it also settles the affected play systems using the gamification and game design reference.
@@ -104,6 +108,8 @@ Setup Agent Stack is stable and configures automatic routing in global Codex or 
 Write, Ask User Question, Browse Skills, Check Colour Contrast, Convert Colour, Mind Wandering, Pre-Mortem, Show Me Your Work, Think Deeper, Think Harder, and Update Changelog have usable instructions. Research Web remains a planned method without usable instructions; use the caller's documented fallback when needed. Other planned map entries without substantive instruction files remain unavailable. Maintainer discovery reads canonical `src/skills/`, never generated root `skills/` or `dist/`. Recheck the files if a requested capability may have been implemented since this catalog was refreshed.
 
 ### Resolve neighboring intents
+
+- Product framing and investment judgment use Shape Product. End-to-end coordination through product shaping, technical specification, explicit plan approval, and implementation uses Productise. A request only for a technical plan uses Tech Spec; a settled implementation request uses Build.
 
 - Technical specification and delivery planning from a shaped scope selects Tech Spec. It links product intent, design behavior, technical choices, verification, operations, and dependent tasks. It does not automatically implement the plan.
 - Creating a new interface plan selects Design. Implementing an interface selects Build, which calls Design for planning; reviewing an existing design selects the relevant audit.

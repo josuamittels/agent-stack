@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stack_version": "0.59.1",
+  "stack_version": "0.60.0",
   "channel": "release",
   "skills": [
     "answer-interview",
@@ -22,12 +22,14 @@
     "draft-cover-letter",
     "mind-wandering",
     "pre-mortem",
+    "productise",
     "quit-the-yap",
     "refactor",
     "research",
     "research-literature",
     "setup-agent-stack",
     "setup-career-stack",
+    "shape-product",
     "ship",
     "show-me-your-work",
     "skill-issue",
