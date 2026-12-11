@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "f8b36889f1d4b53127ebce4c63074a08fbee1e2bbcfd960550d86473f7bf4196",
+  "catalog_sha256": "aef42dd923319fe2d72152bc7a0b516872ca0961c25724004176fad3e6822184",
   "name": "create-docs",
   "version": "0.6.0",
   "status": "experimental",
-  "stack_version": "0.58.0",
+  "stack_version": "0.59.0",
   "channel": "release",
   "dependencies": [
     {
@@ -83,6 +83,7 @@
     "src/guidelines/coding/typescript.md": "067272889115db56f7eb066d1ef8034e24e250445fbedb8135cd5211761c0c61",
     "src/guidelines/data/visualisation.md": "e2104967191bf8895e5ab5a5c90828523ec8a9e71878d0cfa5e61245a7318cbf",
     "src/guidelines/docs/reference.md": "ea6490707d335770a28f2f5fe9db140096c9e80dfd68e884ee5021fa1fc400f0",
+    "src/guidelines/engineering/tech-spec.md": "b6245b2ae749f388c27cc64221bbc922fab1d482421a203efa9beaff91b7b5d4",
     "src/guidelines/gamification/reference.md": "9a3c5c1a6eb7462e368522ab40a4d230e8494446ae19fc50668036ee3b3ca130",
     "src/guidelines/git/reference.md": "21e842c8d30793d0f7d444d73563e572f779fd62d6cb45f27c1660dfbd0d16d5",
     "src/guidelines/languages/dutch.md": "db52bdd4d06a81f971a4d9f898d68261321b7480a2d154b50c7348b8020de589",
@@ -227,6 +228,10 @@
     },
     "references/_stack/guidelines/docs/reference.md": {
       "sha256": "ea6490707d335770a28f2f5fe9db140096c9e80dfd68e884ee5021fa1fc400f0",
+      "mode": 420
+    },
+    "references/_stack/guidelines/engineering/tech-spec.md": {
+      "sha256": "b6245b2ae749f388c27cc64221bbc922fab1d482421a203efa9beaff91b7b5d4",
       "mode": 420
     },
     "references/_stack/guidelines/gamification/reference.md": {
@@ -406,7 +411,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "7ddcc7940aad4dae11e2c7b2fea4461f28ade9ef016f3833195164a2fdd6af3c",
+      "sha256": "612a5037c1d741ffdc52c0652f98f78f1a1050fe2fe8344254e2251ce66ef656",
       "mode": 420
     }
   }

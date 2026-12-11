@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "f8b36889f1d4b53127ebce4c63074a08fbee1e2bbcfd960550d86473f7bf4196",
+  "catalog_sha256": "aef42dd923319fe2d72152bc7a0b516872ca0961c25724004176fad3e6822184",
   "name": "browse-skills",
   "version": "1.1.0",
   "status": "experimental",
-  "stack_version": "0.58.0",
+  "stack_version": "0.59.0",
   "channel": "release",
   "dependencies": [
     {
@@ -51,7 +51,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "dce1c0cff220b874048f8b93a1ced5fdd70a44132947d484895a242769dc0edd",
+      "sha256": "bdd1f288465529ec99ac8084f16dbe5c3e149cefeed1384bac303aca063dc655",
       "mode": 420
     }
   }

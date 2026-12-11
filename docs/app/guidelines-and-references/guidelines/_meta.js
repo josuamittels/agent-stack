@@ -4,6 +4,7 @@ export default {
 	"coding": "Coding",
 	"data": "Data",
 	"docs": "Docs",
+	"engineering": "Engineering",
 	"gamification": "Gamification & game design",
 	"git": "Git",
 	"languages": "Languages",

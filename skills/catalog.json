@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stack_version": "0.58.0",
+  "stack_version": "0.59.0",
   "channel": "release",
   "skills": [
     "answer-interview",
@@ -32,6 +32,7 @@
     "show-me-your-work",
     "skill-issue",
     "spawn-evals",
+    "tech-spec",
     "think-deeper",
     "think-harder",
     "translate",

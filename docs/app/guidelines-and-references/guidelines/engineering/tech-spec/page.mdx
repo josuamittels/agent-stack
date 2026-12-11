@@ -1,0 +1,60 @@
+---
+title: Technical specifications
+---
+
+# Technical specifications
+
+> **Reference** · **experimental** · **v0.1.0** · updated 2026-12-11
+
+## Overview
+
+Use this guide to formulate, structure, review, and maintain software technical specifications and their implementation plans. It covers features, systems, integrations, infrastructure changes, and migrations, with detail proportional to risk, affected boundaries, reversibility, and coordination.
+
+A pitch explains the opportunity and proposed investment. A shaped idea bounds the solution and appetite. The technical spec connects that direction to implementable behavior, technical decisions, verification, and delivery. Link authoritative designs, architecture decisions, schemas, and operating documents rather than maintaining competing copies.
+
+## How to apply the guide
+
+Begin with the problem, bounded outcome, scope, observable requirements, edge behavior, technical approach, deliverables, dependencies, verification, and remaining decisions. Expand design, architecture, interface, data, security, and operational sections when the change affects them. Missing information is an open question, not a reason to mark an area irrelevant.
+
+Ground current-system claims in inspected sources and record their location and revision. Distinguish observed implementation, documented intent, reported behavior, assumptions, and proposals. Preserve existing project conventions unless a justified technical choice requires a departure.
+
+Write requirements with a stable ID, source, actor, condition, obligation, and observable result. Use acceptance scenarios with preconditions, a trigger, and expected behavior. Give quality thresholds units, workload conditions, a measurement method, and an evidence-based target. Separate delivery acceptance from product outcomes measured after release.
+
+## Coverage and conventions
+
+| Concern | What the guide helps settle |
+| --- | --- |
+| Product and design | Shaped boundaries, exclusions, appetite, user journeys, interface states, content, accessibility, localization, and unsettled design decisions. |
+| Architecture and contracts | Responsibilities, flows, business rules, invariants, alternatives, API and event shapes, errors, compatibility, retries, and concurrency. |
+| Data and migration | Ownership, schema, lifecycle, retention, version coexistence, backfill, reconciliation, destructive steps, and recovery limits. |
+| Quality, security, and privacy | Measurable operating constraints, trust boundaries, permissions, misuse, sensitive data handling, and required specialist decisions. |
+| DevOps and operation | Environments, infrastructure, configuration, CI/CD gates, telemetry, cost, support, maintenance, and handover. |
+| Delivery and review | Requirement-linked tasks, dependencies, milestones, verification evidence, rollout gates, recovery, open decisions, actual approvals, and revision history. |
+
+Use diagrams when they clarify a consequential boundary, sequence, lifecycle, or relationship. Keep names consistent across text, diagrams, contracts, and tasks. Leave reversible local code choices flexible when they do not affect a shared contract or material constraint.
+
+The guide includes a worked reservation-change fragment connecting requirements, acceptance, an atomic update, a product blocker, dependent tasks, and release recovery. Example thresholds and behavior are illustrative rather than default requirements.
+
+## Consumers and working template
+
+[Tech Spec](/capabilities/skills/tech-spec) applies the guide to a supplied pitch and shaped idea. Fill in its [technical-spec template](https://github.com/josuamittels/agent-stack/blob/main/src/skills/tech-spec/templates/tech-spec.md) with the actual requirements, evidence, technical decisions, and implementation plan. Remove unused prompts and keep consequential unknowns explicit.
+
+Use the [pitch guide](/guidelines-and-references/guidelines/product/pitch) for the investment case, [Design](/capabilities/skills/design) for interface planning, and [Build](/capabilities/skills/build) for authorized application implementation. This reference establishes conventions; it is not an independently invoked workflow.
+
+## Review and maintenance
+
+Review the spec for product intent, experience behavior, engineering feasibility, and operation. Include affected data, security, infrastructure, support, and consumer owners when needed. Record actual decisions and feedback rather than implying agreement from a completed template.
+
+Keep technical readiness separate from approval. Update requirements, diagrams, contracts, tasks, tests, and decision history when choices change. Structural checks can expose broken references and dependency cycles; they cannot establish completeness, feasibility, safety, or correct product interpretation.
+
+## Version and changes
+
+Version **0.1.0**, experimental. Introduces the technical-specification standard for trial use. See the [stack changelog](https://github.com/josuamittels/agent-stack/blob/main/CHANGELOG.md) for recorded changes.
+
+## References
+
+- [Canonical guide](https://github.com/josuamittels/agent-stack/blob/main/src/guidelines/engineering/tech-spec.md)
+- [Stack Overflow: A practical guide to writing technical specs](https://stackoverflow.blog/2020/04/06/a-practical-guide-to-writing-technical-specs/)
+- [HackerNoon: How to Write Technical Specs That Actually Ship](https://hackernoon.com/how-to-write-technical-specs-that-actually-ship)
+- [Notion: How to write a tech spec](https://www.notion.com/use-case/project-management/how-to-write-a-tech-spec)
+- [Spec Coding: Technical specification template and examples](https://spec-coding.dev/blog/how-to-write-technical-spec-template-guide)

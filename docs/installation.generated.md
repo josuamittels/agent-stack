@@ -357,6 +357,18 @@ Bundled dependencies: none.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present.
 
+## tech-spec
+
+Status: eligible experimental candidate.
+
+Translate a product pitch and shaped idea into a repository-aware technical specification and dependency-ordered implementation plan, covering behavior, design, architecture, data, operations, verification, and release.
+
+`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-design audit-ux browse-skills check-colour-contrast create-guidelines create-skill design mind-wandering pre-mortem spawn-evals tech-spec think-deeper think-harder translate write -a codex`
+
+Bundled dependencies: ask-user-question, audit-accessibility, audit-design, audit-ux, browse-skills, check-colour-contrast, create-guidelines, create-skill, design, mind-wandering, pre-mortem, spawn-evals, think-deeper, think-harder, translate, write.
+
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Repository and design artifact inspection tools; Browser or platform viewer for rendered evidence when available; Python >=3.10 for structural plan checks; Read-only access to the relevant project and technical sources when available.
+
 ## think-deeper
 
 Status: eligible stable candidate.

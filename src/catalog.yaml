@@ -587,6 +587,7 @@ skills:
       - guidelines/coding/typescript.md
       - guidelines/data/visualisation.md
       - guidelines/docs/reference.md
+      - guidelines/engineering/tech-spec.md
       - guidelines/git/reference.md
       - guidelines/languages/dutch.md
       - guidelines/gamification/reference.md
@@ -1068,6 +1069,35 @@ skills:
       - Python >=3.10 for Python helpers when present
     fallback: Read bundled instructions in the current context when native
       invocation is unavailable; report unavailable required tools.
+  tech-spec:
+    visibility: public
+    required:
+      - ask-user-question
+      - think-harder
+      - write
+    conditional:
+      - design
+      - spawn-evals
+    optional: []
+    routes: []
+    files:
+      - skills/tech-spec/SKILL.md.tmpl
+      - skills/tech-spec/templates/tech-spec.md
+    resources:
+      - guidelines/engineering/tech-spec.md
+      - guidelines/coding/mermaid.md
+    evaluations:
+      - tech-spec
+    hosts:
+      - codex
+      - claude-code
+      - chatgpt-work
+    requirements:
+      - Python >=3.10 for structural plan checks
+      - Read-only access to the relevant project and technical sources when
+        available
+    fallback: Read bundled instructions in context when native invocation is
+      unavailable; label inaccessible context and affected decisions provisional.
   think-deeper:
     visibility: public
     required:

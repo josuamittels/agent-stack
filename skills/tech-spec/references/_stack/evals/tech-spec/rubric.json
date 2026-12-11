@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "skill": "tech-spec",
+  "checks": [
+    {
+      "id": "declared-traceability",
+      "description": "Declared requirement, acceptance, and task IDs are unique, their anchors occur in the complete spec, references resolve, each declared requirement has acceptance and task coverage, and each unlinked task has an enabling purpose.",
+      "handler": "check_traceability",
+      "mandatory": true,
+      "required_inputs": ["/outputs/main", "/evidence/plan"]
+    },
+    {
+      "id": "task-dependency-order",
+      "description": "Declared task dependencies resolve to unique tasks and every prerequisite precedes its dependent in the implementation order, excluding self-dependencies and cycles.",
+      "handler": "check_dependencies",
+      "mandatory": true,
+      "required_inputs": ["/evidence/plan/tasks"]
+    }
+  ]
+}

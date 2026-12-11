@@ -1,0 +1,46 @@
+---
+title: Tech Spec
+---
+
+# Tech Spec
+
+> **Skill** · **experimental** · **v0.1.0** · updated 2026-12-11
+
+## Purpose
+
+Use Tech Spec to turn a product pitch and shaped idea into an engineering specification with a dependency-ordered implementation plan. It connects the intended outcome to system behavior, technical choices, verification, operation, and delivery.
+
+## Inputs
+
+Provide your pitch and shaped scope, separately or in one brief. Include the intended users and outcome, first release boundary, exclusions, investment appetite, constraints, and known risks. Share the target repository, designs, architecture, contracts, operating context, and delivery requirements when available.
+
+For example, provide a pitch for reservation rescheduling and a shaped first release limited to a customer's own eligible bookings. Tech Spec defines successful and conflicting moves, permission checks, the atomic update, affected interfaces, acceptance checks, and delivery tasks. Unconfirmed deadline rules remain a named blocker.
+
+## Workflow
+
+1. **Establish the planning contract.** Preserve settled scope and constraints, identify the decision requested, and distinguish recommendations from approved commitments.
+2. **Inspect the technical context.** Read relevant code, contracts, tests, configuration, CI, deployment materials, and operating documentation. Mark missing access and distinguish observed behavior from proposals.
+3. **Specify behavior and technical choices.** Apply the [technical-specification guide](/guidelines-and-references/guidelines/engineering/tech-spec) to define requirements, acceptance scenarios, edge cases, architecture, interfaces, data, quality, and security. Reuse settled designs. Use [Design](/capabilities/skills/design) for consequential unresolved interface planning when authorized.
+4. **Plan the transition and work.** Cover applicable infrastructure, migrations, telemetry, release, support, and recovery. Break the work into verifiable slices with requirement links, prerequisites, owners or proposed roles, and completion evidence.
+5. **Assemble and reconcile the spec.** Fill in the [technical-spec template](https://github.com/josuamittels/agent-stack/blob/main/src/skills/tech-spec/templates/tech-spec.md). Replace its prompts with evidence, proposals, or explicit unknowns. Keep relevant sections, remove irrelevant prompts, and use [Write](/capabilities/disciplines/write) to produce one readable document.
+6. **Check the handoff.** Reconcile requirements, contracts, states, tasks, dependencies, verification, and recovery. Structural checks identify broken declared references and dependency order. Record readiness, actual approval status, and decisions blocking specific work.
+
+## Result and limits
+
+Receive one technical specification containing the implementation plan, in your project's established format and location or your requested destination. Otherwise, the result is Markdown in the conversation. Large authoritative contracts can remain linked supporting files.
+
+The template covers product context, scope, requirements and acceptance, current-system evidence, design states, architecture and alternatives, integrations, data lifecycle and migrations, quality constraints, security and privacy, DevOps, operations, verification, task dependencies, milestones, rollout, recovery, risks, and review history. Detail scales with the change rather than requiring boilerplate in every section.
+
+A repository is useful but not mandatory. Greenfield designs and inaccessible context are labeled as proposals or gaps. Unknowns remain visible rather than becoming invented paths, measurements, estimates, owners, or approvals. Structural checks do not prove that the design is feasible, the inventory is exhaustive, or the proposal is approved.
+
+Tech Spec stops at planning. It does not automatically implement code, run migrations, provision services, create issues, contact reviewers, commit changes, or deploy the product. When you authorize implementation, pass the completed spec and its blockers to [Build](/capabilities/skills/build).
+
+## Version and changes
+
+Version **0.1.0**, experimental. Introduces the specification workflow and adaptable template for trial use. See the [stack changelog](https://github.com/josuamittels/agent-stack/blob/main/CHANGELOG.md) for recorded changes.
+
+## References
+
+- [Canonical instructions](https://github.com/josuamittels/agent-stack/blob/main/src/skills/tech-spec/SKILL.md.tmpl)
+- [Technical-spec template](https://github.com/josuamittels/agent-stack/blob/main/src/skills/tech-spec/templates/tech-spec.md)
+- [Technical-specification guideline](/guidelines-and-references/guidelines/engineering/tech-spec)

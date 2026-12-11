@@ -14,6 +14,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Added
 
+- Add experimental [Tech Spec](src/skills/tech-spec/SKILL.md.tmpl) and the [technical-specification guide](src/guidelines/engineering/tech-spec.md) to turn product pitches and shaped ideas into implementation-ready specifications and dependency-ordered plans, with an adaptable template covering design, architecture, data, security, DevOps, verification, and release.
+
 - Add six experimental [Product Management guides](docs/app/guidelines-and-references/guidelines/product/page.mdx) for stakeholder management, user stories and mapping, impact scoring, product vision, pitches and feature briefs, and Jobs to Be Done, with practical decision methods, examples, and linked documentation.
 
 - Add the experimental [Gamification and Game Design guide](src/guidelines/gamification/reference.md), covering motivation, mechanics, dynamics, rewards, economies, progression, narrative, social play, component integration, balancing, and playtesting, with three connected design examples.

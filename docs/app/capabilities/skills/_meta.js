@@ -17,5 +17,6 @@ export default {
 	"research": "Research",
 	"refactor": "Refactor",
 	"ship": "Ship",
+	"tech-spec": "Tech Spec",
 	"translate": "Translate"
 }

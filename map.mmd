@@ -89,6 +89,8 @@ flowchart LR
           refactor_plan@{ shape: tag-doc, label: "Refactor Audit and Plan" }
           refactor_decisions@{ shape: doc, label: "Component Decisions" }
           refactor_verification@{ shape: doc, label: "Refactor Verification Evidence" }
+          tech_spec_skill["Tech Spec"]
+          tech_spec_template@{ shape: tag-doc, label: "Tech Spec Template" }
           build["Build"]
           build_verification@{ shape: doc, label: "Build Verification Evidence" }
           prototype["Prototype"]
@@ -355,6 +357,11 @@ flowchart LR
     build -.- sql
     build -.- mermaid
     build -.- build_verification
+    tech_spec_skill --> write
+    tech_spec_skill --> design
+    tech_spec_skill -.- tech_spec
+    tech_spec_skill -.- tech_spec_template
+    tech_spec_skill -.- mermaid
     prototype -.- tech_spec
     classDef entry fill:#DFF7A5,stroke:#002B3D,color:#002B3D,stroke-width:2px
     classDef skill fill:#DFF7A5,stroke:#002B3D,color:#002B3D,stroke-width:1.5px
@@ -383,11 +390,12 @@ flowchart LR
     class skill_issue,missing_information decision
     class has_objective_criteria decision
     class stack entry
-    class build,audit_design,audit_ux,audit_accessibility,setup_agent_stack,create_guidelines,research,translate,compose_voice_profile,compose_career_profile,answer_interview,create_cv,draft_cover_letter,setup_career_stack,create_skill,create_docs,ship skill
+    class tech_spec_skill,build,audit_design,audit_ux,audit_accessibility,setup_agent_stack,create_guidelines,research,translate,compose_voice_profile,compose_career_profile,answer_interview,create_cv,draft_cover_letter,setup_career_stack,create_skill,create_docs,ship skill
     class write method
     class analyse_ads,analyse_data,brand_discovery,business_plan,cleanse_data,create_image_ads,design_shotgun,design_system,investor_deck,launch_ads,market_research,polish_video,product_video,prototype,steal,research_web,scrape_web,manage_ads,image_tools,video_tools,visualise_data,brainstorm,fresh_eyes planned
     class data_visualisation,accessibility_report,ux_report,global_routing_template,host_targets,english,german,dutch,french,cv_layout,typography,composition,colour,infographics,iconography,accessibility,sound,haptics,wireframes,motion,python,ts,sql,mermaid,changelog,git,versioning,openalex_docs,research_resources,literature_qualification,journal_selection,aesthetics,erim_journals,skill_template,reference_template,router_template,agents_template,voice_profile_template,career_profile_template,career_workspace_agents,professional_voice_profile,decision_log_template,interaction document;
-    class tech_spec,design_system_guide planned
+    class design_system_guide planned
+    class tech_spec,tech_spec_template document
     class product_guides,product_pitch,stakeholder_management,user_story,impact_scoring,product_vision,jobs_to_be_done document
     class build_verification,docs,nextra_docs,nextra_starter,docs_deployment document
     class data_guides,design_guides,product_biz_guides,coding_guides,tech_guides,skills,guidelines,admin_skills,language_guides,career_guides,academics_data_skills,design_skills,marketing_skills,product_skills,writing_skills,career_skills,video_skills,engineering_skills,discipline_map,guide_map,research_guides section
