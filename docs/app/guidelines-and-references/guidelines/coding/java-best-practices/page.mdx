@@ -1,0 +1,41 @@
+---
+title: Java best practices
+---
+
+# Java best practices
+
+> **Reference** · **experimental** · **v0.1.0** · updated 2026-12-11
+
+## Overview
+
+Use this guide when creating or changing Java code. It establishes conventions for naming, formatting, packages, APIs, types, ownership, errors, concurrency, security, testing, and review. Follow the project's supported JDK, framework contracts, build system, formatter, and test conventions first.
+
+## Apply the guide
+
+Read the [canonical Java reference](https://github.com/josuamittels/agent-stack/blob/main/src/guidelines/coding/java.md) alongside the target project's build and runtime requirements. Record compilation, minimum runtime, test runtime, and build JVM separately. The guide's Java 17 examples illustrate conventions; they do not prescribe a project's JDK.
+
+Preserve established tooling and use the repository's wrapper. Where the project leaves style open, the guide supplies a pinned formatter profile, explicit imports, cohesive packages, narrow visibility, and clear domain names. Keep authored code free of explanatory comments under its house default, while preserving required licenses and repository-mandated documentation.
+
+## Coverage
+
+| Concern | Conventions |
+| --- | --- |
+| Design and types | Cohesive responsibilities, explicit collaborators, compatibility-aware APIs, valid construction, nullability, equality, units and collection ownership. |
+| Failures and resources | Specific errors, preserved causes, intentional recovery, try-with-resources, interruption and cancellation handling. |
+| Concurrency | Confined or immutable state, protected invariants, lifecycle-owned asynchronous work, bounded queues and measured performance. |
+| External boundaries | Bounded validation, authorization, safe parsing, dependency integrity and sensitive-data handling. |
+| Verification | Behavior tests, integration boundaries, controlled nondeterminism, repeatable formatting and meaningful build checks. |
+
+The reference includes complete Java 17 examples for validated records and owned file resources. Apply newer language and runtime features only when the project's contract supports them.
+
+## Related application guidance
+
+For [Minecraft mod development](/guidelines-and-references/guidelines/apps/minecraft/mod-development), apply these Java conventions within the game's side, lifecycle, registration, and threading requirements. A general Java concurrency recommendation does not allow off-thread world mutation.
+
+## Version and changes
+
+Version **0.1.0**, experimental. Introduces the Java implementation and review standard for trial use. See the [stack changelog](https://github.com/josuamittels/agent-stack/blob/main/CHANGELOG.md).
+
+## References
+
+- [Canonical Java guide](https://github.com/josuamittels/agent-stack/blob/main/src/guidelines/coding/java.md)

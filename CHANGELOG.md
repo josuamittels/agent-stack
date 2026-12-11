@@ -14,6 +14,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Added
 
+- Add the experimental [Minecraft Mod Development guide](src/guidelines/apps/minecraft/mod-development.md) for version-aware loader selection, game architecture, mod interoperability, testing, migration, and CurseForge publishing, with the experimental [Java coding guide](src/guidelines/coding/java.md) for its implementation conventions.
+
 - Add experimental [Shape Product](src/skills/shape-product/SKILL.md.tmpl) for evidence-backed product direction and one actionable brief, and [Productise](src/skills/productise/SKILL.md.tmpl) to coordinate shaping, technical specification, executive decision and implementation-plan review, explicit user approval, and verified implementation through Build.
 
 - Add experimental [Tech Spec](src/skills/tech-spec/SKILL.md.tmpl) and the [technical-specification guide](src/guidelines/engineering/tech-spec.md) to turn product pitches and shaped ideas into implementation-ready specifications and dependency-ordered plans, with an adaptable template covering design, architecture, data, security, DevOps, verification, and release.

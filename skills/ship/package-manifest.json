@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "95d6766aedd76d8d77dbdd3cda9ee2283165bb6ae93b668c4861dbdac4d44e60",
+  "catalog_sha256": "602c5dbe4d34a0b1e6a1604e517ea8ba2c48115f0e500dead838ab97c2d6e8a2",
   "name": "ship",
   "version": "0.10.0",
   "status": "experimental",
-  "stack_version": "0.61.0",
+  "stack_version": "0.62.0",
   "channel": "release",
   "dependencies": [
     {
@@ -106,7 +106,9 @@
     "src/guidelines/aesthetics/references/iconography/construction.svg": "404497ecc4e7c19f0b01babcb7621e91008a75f30470c8d9628fb24465e2d06e",
     "src/guidelines/aesthetics/sound.md": "46876912b70b2471aac0c6d205004eb0180b2c1d033756c2915de3b8ad908336",
     "src/guidelines/aesthetics/typography.md": "fa8fef312c52c98ab32ef86df6f573fd9f0a03fa3bfc62e4f5537a23e06a1136",
+    "src/guidelines/apps/minecraft/mod-development.md": "514a8ebae736141e5c157b5a42178ba29c14238d1aad96da34f9f6c88ff6415d",
     "src/guidelines/changelog/reference.md": "c7fee9a580459c563c88a31f0b7f82b4a0750eb9f3830d122a30c5dc1e529ad6",
+    "src/guidelines/coding/java.md": "4effcce1a4ef5a7352f54c39422fff4e76aaecaac54f3ad670cf11ecf27de92c",
     "src/guidelines/coding/mermaid.md": "67fdfb1d306f164230836b4b5063fd30f03be50acc51ff97a107a36b4feb9a06",
     "src/guidelines/coding/python.md": "b09b59fa6e05cc0557352227af9a8e170a1749377845659a1bbd27582e6d3aa0",
     "src/guidelines/coding/sql.md": "7294697707db2135805742497b341837ca49cca24394703a560c47fa9be6fb6e",
@@ -241,8 +243,16 @@
       "sha256": "fa8fef312c52c98ab32ef86df6f573fd9f0a03fa3bfc62e4f5537a23e06a1136",
       "mode": 420
     },
+    "references/_stack/guidelines/apps/minecraft/mod-development.md": {
+      "sha256": "514a8ebae736141e5c157b5a42178ba29c14238d1aad96da34f9f6c88ff6415d",
+      "mode": 420
+    },
     "references/_stack/guidelines/changelog/reference.md": {
       "sha256": "c7fee9a580459c563c88a31f0b7f82b4a0750eb9f3830d122a30c5dc1e529ad6",
+      "mode": 420
+    },
+    "references/_stack/guidelines/coding/java.md": {
+      "sha256": "4effcce1a4ef5a7352f54c39422fff4e76aaecaac54f3ad670cf11ecf27de92c",
       "mode": 420
     },
     "references/_stack/guidelines/coding/mermaid.md": {
@@ -486,7 +496,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "23b35a99a131fbb755accbbc779f5eed90a08c855f8a3eddb0eac61dff58fefe",
+      "sha256": "cfc9ffb37b06f78c333b63cdbc80fa4471217e3a4e6a5f3c4ac63f6483cfce02",
       "mode": 420
     }
   }

@@ -580,7 +580,9 @@ skills:
       - guidelines/aesthetics/references/iconography/construction.svg
       - guidelines/aesthetics/sound.md
       - guidelines/aesthetics/typography.md
+      - guidelines/apps/minecraft/mod-development.md
       - guidelines/changelog/reference.md
+      - guidelines/coding/java.md
       - guidelines/coding/mermaid.md
       - guidelines/coding/python.md
       - guidelines/coding/sql.md

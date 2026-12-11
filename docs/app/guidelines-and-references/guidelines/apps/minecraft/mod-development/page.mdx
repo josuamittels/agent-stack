@@ -1,0 +1,52 @@
+---
+title: Minecraft mod development
+---
+
+# Minecraft mod development
+
+> **Reference** · **experimental** · **v0.2.1** · updated 2026-12-11
+
+## Overview
+
+Use this guide to plan, implement, integrate, test, port, and publish Minecraft Java Edition mods. It explains Fabric, NeoForge, Forge, and Quilt, with the shared architecture and version-aware conventions needed to choose the right toolchain. Bedrock add-ons, server plugins, shader authoring, and hybrid-server support require their own guidance.
+
+## Apply the guide
+
+Start with the exact game release, loader, API libraries, JDKs, build plugin, mappings where applicable, installation sides, and dependencies. Keep this support contract explicit: a successful build for one game/loader combination does not establish support for another.
+
+Read the [canonical Minecraft reference](https://github.com/josuamittels/agent-stack/blob/main/src/guidelines/apps/minecraft/mod-development.md) for the full conventions, examples, and authoritative resource lookup map. Use the [Java guidelines](/guidelines-and-references/guidelines/coding/java-best-practices) for implementation, datagen providers, adapters, and ordinary tests. Minecraft's game-thread ownership, loader lifecycle, and target JDK requirements govern how those general conventions apply.
+
+## Coverage
+
+| Decision | What the reference provides |
+| --- | --- |
+| Select an extension and loader | Java mods versus data/resource packs and plugins; loader/toolchain differences and exact support tuples. |
+| Structure the implementation | Project layout, metadata layers, stable identities, registration, events, transformation boundaries, and source sets. |
+| Connect game systems | Registries, blocks, items, entities, recipes, assets, data generation, world generation, storage, rendering, and configuration. |
+| Preserve authority and state | Logical/physical sides, server validation, packets, persistence, synchronization, death/respawn, reload and migration. |
+| Integrate and share code | Tags, public APIs, isolated optional integrations, capabilities, transactions, and separately tested multi-loader artifacts. |
+| Verify and port | Risk-based test matrices, dedicated servers, packaged-JAR checks, diagnostics, profiling, and release-by-release migration. |
+| Publish accurately | Mod versioning, CurseForge projects/files, dependency relations, review/publication states, upload automation and modpack boundaries. |
+
+A worked crusher example connects registration, recipes, inventory, server processing, persistence, menus, automation, and optional recipe-viewer integration. Additional examples cover tools, entities, world generation, player state, and commands.
+
+## Language and version boundaries
+
+Java is the existing coding guideline directly relevant to the mod implementation. The reference identifies missing guidance for the JSON, Gradle DSL, TOML, properties, optional Kotlin, and command/function files a mod may use. It directs you to the actual game, loader, and build schemas instead of applying unrelated coding standards.
+
+Select the exact documentation version before copying an API example. The reference highlights changes to Java requirements, stack components, resource paths, item models, transfer APIs, and unobfuscated game tooling, and explains where to inspect official game changelogs, loader porting notes, and target source. It does not maintain a frozen list of latest dependency versions.
+
+## Consumers and verification
+
+Use this as shared domain context for loader-specific implementation work. This release adds the reference, not a dedicated Minecraft development skill. Each implementation must still establish its supported target, acceptance conditions, actual runtime results, and publication evidence where publishing is requested.
+
+The guide's document structure and links have been checked. Its illustrative feature paths are architecture guidance, not a shipped or runtime-tested Minecraft mod.
+
+## Version and changes
+
+Version **0.2.1**, experimental. Introduces the Minecraft mod development foundation with contextual Java guidance. See the [stack changelog](https://github.com/josuamittels/agent-stack/blob/main/CHANGELOG.md) for recorded changes.
+
+## References
+
+- [Canonical Minecraft guide](https://github.com/josuamittels/agent-stack/blob/main/src/guidelines/apps/minecraft/mod-development.md)
+- [Java coding guide](/guidelines-and-references/guidelines/coding/java-best-practices)

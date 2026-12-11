@@ -1,5 +1,6 @@
 export default {
 	"aesthetics": "Aesthetics",
+	"apps": "Apps",
 	"changelog": "Changelog",
 	"coding": "Coding",
 	"data": "Data",
