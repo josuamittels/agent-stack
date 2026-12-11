@@ -4,7 +4,7 @@
   "name": "research-literature",
   "version": "1.0.0",
   "status": "stable",
-  "stack_version": "0.59.0",
+  "stack_version": "0.59.1",
   "channel": "release",
   "dependencies": [
     {
@@ -396,7 +396,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "62d975b388a04b8142e5407343e847d8a2a2cd0a18c4f9f466b53a8a2dc567b6",
+      "sha256": "3606a45db52fb0df0b0622db49d8bd772df2c0ce6ab58ac8cd8fbc7c329734b9",
       "mode": 420
     }
   }

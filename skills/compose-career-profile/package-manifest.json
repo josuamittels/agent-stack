@@ -4,7 +4,7 @@
   "name": "compose-career-profile",
   "version": "1.1.1",
   "status": "stable",
-  "stack_version": "0.59.0",
+  "stack_version": "0.59.1",
   "channel": "release",
   "dependencies": [
     {
@@ -101,7 +101,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "fd2db86297534fb8596c05a5ce3f3d7a522096142daa2555f80a0249a0ff4f43",
+      "sha256": "014ea647538a0a7b659fe788ae3d5d93da16cbe3aa5579fa0baacebdac7e5348",
       "mode": 420
     }
   }

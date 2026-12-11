@@ -4,7 +4,7 @@
   "name": "setup-career-stack",
   "version": "2.0.1",
   "status": "stable",
-  "stack_version": "0.59.0",
+  "stack_version": "0.59.1",
   "channel": "release",
   "dependencies": [
     {
@@ -671,7 +671,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "f4102f75a747ddf08681ddba0cd68fec43e6f8fce966d38043648f2cef7a308e",
+      "sha256": "0152ec8125c8164da7392bbad7a70d780d8abfe2e4db8570ce5e3bd2f2c922db",
       "mode": 420
     }
   }

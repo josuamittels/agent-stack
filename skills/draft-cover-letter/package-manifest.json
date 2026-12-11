@@ -4,7 +4,7 @@
   "name": "draft-cover-letter",
   "version": "2.0.1",
   "status": "stable",
-  "stack_version": "0.59.0",
+  "stack_version": "0.59.1",
   "channel": "release",
   "dependencies": [
     {
@@ -511,7 +511,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "510ab5b0250b9d37d0a7994cedaa50afc5b1ab4e8a246f2f83af27d676e2242c",
+      "sha256": "b3f90018da917f78ab1176d31e0a807b8fa8e14c5bf05e4ef1e0c447504fc060",
       "mode": 420
     }
   }
