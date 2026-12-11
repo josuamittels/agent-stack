@@ -252,6 +252,7 @@ flowchart LR
 
       subgraph app_guides [APPS]
           minecraft_mod_development@{ shape: doc, label: "Minecraft Mod Development" }
+          minecraft_resource_packs@{ shape: doc, label: "Minecraft Resource Packs" }
       end
 
       subgraph coding_guides [CODING]
@@ -296,6 +297,9 @@ flowchart LR
     create_guidelines -.- product_guides
     create_guidelines -.- data_visualisation
     create_guidelines -.- minecraft_mod_development
+    create_guidelines -.- minecraft_resource_packs
+    minecraft_resource_packs -.- minecraft_mod_development
+    minecraft_resource_packs -.- java
     create_guidelines -.- java
     minecraft_mod_development --- java
     create_guidelines -.- reference_template
@@ -422,7 +426,7 @@ flowchart LR
     class analyse_ads,analyse_data,brand_discovery,business_plan,cleanse_data,create_image_ads,design_shotgun,design_system,investor_deck,launch_ads,market_research,polish_video,product_video,prototype,steal,research_web,scrape_web,manage_ads,image_tools,video_tools,visualise_data,brainstorm,fresh_eyes planned
     class data_visualisation,accessibility_report,ux_report,global_routing_template,host_targets,english,german,dutch,french,cv_layout,typography,composition,colour,infographics,iconography,accessibility,sound,haptics,wireframes,motion,python,ts,sql,mermaid,changelog,git,versioning,openalex_docs,research_resources,literature_qualification,journal_selection,aesthetics,erim_journals,skill_template,reference_template,router_template,agents_template,voice_profile_template,career_profile_template,career_workspace_agents,professional_voice_profile,decision_log_template,interaction document;
     class design_system_guide planned
-    class java,minecraft_mod_development document
+    class java,minecraft_mod_development,minecraft_resource_packs document
     class tech_spec,tech_spec_template document
     class product_guides,product_pitch,stakeholder_management,user_story,impact_scoring,product_vision,jobs_to_be_done document
     class build_verification,docs,nextra_docs,nextra_starter,docs_deployment document

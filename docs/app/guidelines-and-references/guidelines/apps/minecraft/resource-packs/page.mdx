@@ -1,0 +1,45 @@
+---
+title: Minecraft resource packs
+---
+
+# Minecraft resource packs
+
+> **Reference** · **experimental** · **v0.1.0** · updated 2026-12-11
+
+## Overview
+
+Use this guide to understand, design, extend, review, and port Minecraft resource packs. It supplies technical contracts and art conventions for a future pack-production skill. Java Edition is the primary context, with a separate Bedrock section covering its different manifests, catalogs, geometry, and material system.
+
+## Apply the guide
+
+Read the [canonical resource-pack reference](https://github.com/josuamittels/agent-stack/blob/main/src/guidelines/apps/minecraft/resource-packs.md) with an exact game release, pack format, resolution tier, pack stack, and client profile in mind. Distinguish vanilla support from features requiring an additional renderer, mod, or shader.
+
+Use the resource inventory to account for supplied assets, intentional fallback, missing dependencies, planned artwork, shadowed resources, and unknown consumers. Keep runtime references separate from editable art dependencies: changing stone does not automatically update baked ore backgrounds, while a shared plank texture can update several models immediately.
+
+## Coverage
+
+| Subject | What the reference explains |
+| --- | --- |
+| Pack mechanics | Namespaces, path resolution, stack priority, merge exceptions, metadata, overlays, and filters. |
+| Asset coverage | Baselines, runtime and authoring dependency graphs, missingness, provenance, and effective providers. |
+| Texture and style systems | PNG/source formats, x16 through x512 tiers, UV density, memory, pixel clusters, palettes, tiling, and variants. |
+| Material families | Stone/ores, grass/dirt/tint, snowy states, wood, plants, leaves, fluids, glass, and technical blocks. |
+| Models and animation | Blockstates, multipart geometry, inheritance, UVs, culling, item definitions, transforms, and frame metadata. |
+| Other resources | Entity/equipment sheets, particles, environments, sounds, music, font providers, glyphs, localization, and UI states. |
+| Extended profiles | CTM, CIT, custom entities, emissive textures, shader material encodings, mod patches, and Bedrock contracts. |
+| Compatibility | Version boundaries, migration, static and runtime evidence, diagnosis, artifact identity, and permissions. |
+
+## Related guidance and limits
+
+Use [Minecraft mod development](/guidelines-and-references/guidelines/apps/minecraft/mod-development) when resource consumers require game code, registries, or loader integration. Apply the [Java guidelines](/guidelines-and-references/guidelines/coding/java-best-practices) only for companion Java code. Optional shader and Bedrock expression work can require GLSL or Molang knowledge; separate language guides are currently missing.
+
+The reference includes version-scoped JSON examples and lookup locations for exact engine and extension schemas. It does not create assets, implement a production skill, or establish that a real pack has passed runtime testing. Its front matter, JSON examples, and internal links have been checked.
+
+## Version and changes
+
+Version **0.1.0**, experimental. Introduces the resource-pack technical foundation. See the [stack changelog](https://github.com/josuamittels/agent-stack/blob/main/CHANGELOG.md) for recorded changes.
+
+## References
+
+- [Canonical Minecraft resource-pack guide](https://github.com/josuamittels/agent-stack/blob/main/src/guidelines/apps/minecraft/resource-packs.md)
+- [Minecraft mod-development guide](/guidelines-and-references/guidelines/apps/minecraft/mod-development)

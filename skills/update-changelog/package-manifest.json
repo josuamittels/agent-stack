@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "602c5dbe4d34a0b1e6a1604e517ea8ba2c48115f0e500dead838ab97c2d6e8a2",
+  "catalog_sha256": "515429ee3b2fd641ee35f141db87ce5ca867ec6daf276951de11a9abd0e49c2d",
   "name": "update-changelog",
   "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.62.0",
+  "stack_version": "0.63.0",
   "channel": "release",
   "dependencies": [
     {
@@ -66,7 +66,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "bb0e9eba23cf5f2421bfceb93daaf7ffcc2f94b5afd6d2723483f2218530d588",
+      "sha256": "342a41220f98385c6647cf8b045cfb5620fd6d91018c96816cddfaadf33c59ad",
       "mode": 420
     }
   }

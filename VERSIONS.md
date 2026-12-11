@@ -6,7 +6,7 @@ This file records the coordinated version of the Agent Stack and snapshots the v
 
 | Field | Value |
 | --- | --- |
-| Version | `0.62.0` |
+| Version | `0.63.0` |
 | Status | `experimental` |
 | Recorded | `2026-12-11` |
 | Release date | Not released |
@@ -33,6 +33,7 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Reference | `src/guidelines/aesthetics/sound.md` | `0.2.0` | `experimental` |
 | Reference | `src/guidelines/aesthetics/typography.md` | `0.3.0` | `experimental` |
 | Reference | `src/guidelines/apps/minecraft/mod-development.md` | `0.2.1` | `experimental` |
+| Reference | `src/guidelines/apps/minecraft/resource-packs.md` | `0.1.0` | `experimental` |
 | Reference | `src/guidelines/changelog/reference.md` | `0.1.0` | `experimental` |
 | Reference | `src/guidelines/coding/java.md` | `0.1.0` | `experimental` |
 | Reference | `src/guidelines/coding/mermaid.md` | `0.3.0` | `experimental` |

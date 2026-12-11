@@ -581,6 +581,7 @@ skills:
       - guidelines/aesthetics/sound.md
       - guidelines/aesthetics/typography.md
       - guidelines/apps/minecraft/mod-development.md
+      - guidelines/apps/minecraft/resource-packs.md
       - guidelines/changelog/reference.md
       - guidelines/coding/java.md
       - guidelines/coding/mermaid.md

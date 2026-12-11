@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "602c5dbe4d34a0b1e6a1604e517ea8ba2c48115f0e500dead838ab97c2d6e8a2",
+  "catalog_sha256": "515429ee3b2fd641ee35f141db87ce5ca867ec6daf276951de11a9abd0e49c2d",
   "name": "ship",
   "version": "0.10.0",
   "status": "experimental",
-  "stack_version": "0.62.0",
+  "stack_version": "0.63.0",
   "channel": "release",
   "dependencies": [
     {
@@ -107,6 +107,7 @@
     "src/guidelines/aesthetics/sound.md": "46876912b70b2471aac0c6d205004eb0180b2c1d033756c2915de3b8ad908336",
     "src/guidelines/aesthetics/typography.md": "fa8fef312c52c98ab32ef86df6f573fd9f0a03fa3bfc62e4f5537a23e06a1136",
     "src/guidelines/apps/minecraft/mod-development.md": "514a8ebae736141e5c157b5a42178ba29c14238d1aad96da34f9f6c88ff6415d",
+    "src/guidelines/apps/minecraft/resource-packs.md": "bceca5a9e00cb0211b2f9b685aa16dd62da1b2c4f24903bfac8af258326abf1a",
     "src/guidelines/changelog/reference.md": "c7fee9a580459c563c88a31f0b7f82b4a0750eb9f3830d122a30c5dc1e529ad6",
     "src/guidelines/coding/java.md": "4effcce1a4ef5a7352f54c39422fff4e76aaecaac54f3ad670cf11ecf27de92c",
     "src/guidelines/coding/mermaid.md": "67fdfb1d306f164230836b4b5063fd30f03be50acc51ff97a107a36b4feb9a06",
@@ -245,6 +246,10 @@
     },
     "references/_stack/guidelines/apps/minecraft/mod-development.md": {
       "sha256": "514a8ebae736141e5c157b5a42178ba29c14238d1aad96da34f9f6c88ff6415d",
+      "mode": 420
+    },
+    "references/_stack/guidelines/apps/minecraft/resource-packs.md": {
+      "sha256": "bceca5a9e00cb0211b2f9b685aa16dd62da1b2c4f24903bfac8af258326abf1a",
       "mode": 420
     },
     "references/_stack/guidelines/changelog/reference.md": {
@@ -496,7 +501,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "cfc9ffb37b06f78c333b63cdbc80fa4471217e3a4e6a5f3c4ac63f6483cfce02",
+      "sha256": "1ba2d04de37bc6cdbd69266d220c794642580b65ce82ffdfb0fce0f3c2e2f956",
       "mode": 420
     }
   }

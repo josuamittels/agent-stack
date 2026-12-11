@@ -1,1 +1,1 @@
-export default { "mod-development": "Mod development" }
+export default { "mod-development": "Mod development", "resource-packs": "Resource packs" }
