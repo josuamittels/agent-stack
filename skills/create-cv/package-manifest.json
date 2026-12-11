@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "6c317c5fc42478302455de06140d125f90b833c1d857f6943454ab2c62bf73d8",
+  "catalog_sha256": "95d6766aedd76d8d77dbdd3cda9ee2283165bb6ae93b668c4861dbdac4d44e60",
   "name": "create-cv",
   "version": "2.0.1",
   "status": "stable",
-  "stack_version": "0.60.0",
+  "stack_version": "0.61.0",
   "channel": "release",
   "dependencies": [
     {
@@ -241,7 +241,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "a551d0e47033cc6d06ccdf09d15655c9f806c31c40afec936c1e5a3f7b5fc14c",
+      "sha256": "46104983a7f0608949c684a4141c7ca94ab6be91d0047bbe48625e25c5de8df2",
       "mode": 420
     }
   }

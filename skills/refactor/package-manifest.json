@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "6c317c5fc42478302455de06140d125f90b833c1d857f6943454ab2c62bf73d8",
+  "catalog_sha256": "95d6766aedd76d8d77dbdd3cda9ee2283165bb6ae93b668c4861dbdac4d44e60",
   "name": "refactor",
   "version": "0.4.0",
   "status": "experimental",
-  "stack_version": "0.60.0",
+  "stack_version": "0.61.0",
   "channel": "release",
   "dependencies": [
     {
@@ -711,7 +711,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "777e135224e589cff9ceab7c0ade634838d3d1371bdfb8c75036023c1651fa99",
+      "sha256": "da2b83a1d75aa3eb5668928ba8324c9e818e882fe013cbe79be5dbbcf8638d47",
       "mode": 420
     }
   }

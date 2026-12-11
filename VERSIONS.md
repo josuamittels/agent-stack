@@ -6,7 +6,7 @@ This file records the coordinated version of the Agent Stack and snapshots the v
 
 | Field | Value |
 | --- | --- |
-| Version | `0.60.0` |
+| Version | `0.61.0` |
 | Status | `experimental` |
 | Recorded | `2026-12-11` |
 | Release date | Not released |
@@ -103,6 +103,7 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Discipline | `src/skills/show-me-your-work/SKILL.md.tmpl` | `0.2.0` | `experimental` |
 | Router | `src/skills/skill-issue/SKILL.md.tmpl` | `1.1.0` | `stable` |
 | Discipline | `src/skills/spawn-evals/SKILL.md.tmpl` | `1.0.0` | `stable` |
+| Skill | `src/skills/squish/SKILL.md.tmpl` | `0.2.0` | `draft` |
 | Skill | `src/skills/tech-spec/SKILL.md.tmpl` | `0.1.0` | `experimental` |
 | Discipline | `src/skills/think-deeper/SKILL.md.tmpl` | `1.0.0` | `stable` |
 | Discipline | `src/skills/think-harder/SKILL.md.tmpl` | `1.0.0` | `stable` |

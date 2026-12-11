@@ -1297,6 +1297,38 @@ skills:
       - Python >=3.10 for Python helpers when present
     fallback: Read bundled instructions in the current context when native
       invocation is unavailable; report unavailable required tools.
+  squish:
+    visibility: internal
+    required:
+      - ask-user-question
+      - think-harder
+    conditional:
+      - write
+      - spawn-evals
+    optional: []
+    routes: []
+    files:
+      - skills/squish/SKILL.md.tmpl
+      - skills/squish/references/audit.md
+      - skills/squish/references/fix.md
+      - skills/squish/references/measurement.md
+      - skills/squish/references/process.md
+      - skills/squish/references/verification.md
+      - skills/squish/scripts/measure.py
+    resources:
+      - guidelines/languages/english.md
+    evaluations:
+      - squish
+    hosts:
+      - codex
+      - claude-code
+      - chatgpt-work
+    requirements:
+      - Python >=3.10; optional locally cached tiktoken encoding for text token
+        counts
+    fallback: Read canonical instructions in context; report unavailable token
+      counts and behavior evidence.
+
 project_files:
   - VERSIONS.md
   - AGENTS.md

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "skill": "squish",
+  "checks": [
+    {
+      "id": "resource-size-reconciliation",
+      "description": "Every supplied affected resource's reported byte, character, and word counts and character-reduction percentage match its complete before and after text.",
+      "handler": "check_resource_sizes",
+      "mandatory": true,
+      "required_inputs": ["/evidence/resources", "/outputs"]
+    },
+    {
+      "id": "protected-literal-preservation",
+      "description": "Every declared protected literal occurs unchanged in a designated source resource and a designated final resource.",
+      "handler": "check_protected_literals",
+      "mandatory": true,
+      "required_inputs": ["/evidence/resources", "/evidence/protected_literals", "/outputs"]
+    }
+  ]
+}
