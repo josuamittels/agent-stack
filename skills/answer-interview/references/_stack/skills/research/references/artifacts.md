@@ -1,9 +1,9 @@
 ---
 name: "research-artifacts"
 description: "Required project artifacts, JSON record fields, provenance, and completion states for repeatable Research runs."
-version: "4.0.0"
+version: "4.1.0"
 created: "2026-10-30"
-updated: "2026-12-12"
+updated: "2026-12-13"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -21,6 +21,7 @@ Read before completing records. Templates and helpers define schema version 1 fo
 
 | Artifact | Required content |
 | --- | --- |
+| `delegations/<task-id>/request.md` / `result.md` and input snapshots | Research-owned task assignment, exact instruction path, frozen input hashes, writable destinations, actual worker/fallback status, artifact paths, limits and follow-up questions under the [worker contract](workflow.md#delegate-source-preparation). Keep these working records outside final deliverables; existing domain receipts remain authoritative. |
 | brief.json | Original request, topic, bounded question, scope, audience, language, field, canonical depth, formats, style, terminology, actual method, planned/observed outside check, assumptions, source_requests and resolved constraints with provenance. |
 | questions.json | Main question, realm_of_interest, breadth_review with actual moves and selection_rationale, and questions with stable question_id, text, parent_id, role, priority, why_needed and active/deferred/out_of_scope status. At least one active core question. Parent links cannot cycle. |
 | retrieved-sources.json / literature-contract.json | Original raw candidates, requested-input/search receipts, criteria, journal rules, depth/targets and actual search-pass history. Preserve rejected and inaccessible leads. |
@@ -33,7 +34,7 @@ Read before completing records. Templates and helpers define schema version 1 fo
 | iterations.json | Preserved ordered argument rounds with argument/critique paths and hashes, question/evidence snapshot paths and hashes, actual search_passes, decision/rationale and current final_argument. |
 | arguments/NN.md / NN-review.json | Fully written economical argument with [[source_id#item_id]] citations, and its actual critique. Keep each version. |
 | arguments/NN-questions.json / NN-evidence.json | Immutable full question snapshot and list of dossier identities, paths, item IDs, receipt/content hashes and Interrogate provenance used by that round. |
-| methods-provenance.json | Public source_url, actual stack_version and actual used skills with name, version, instruction_sha256 and nonempty uses. Init records Research; record-method adds actual calls; dossier sync imports Interrogate receipt versions. |
+| methods-provenance.json | Public source_url, actual stack_version and actual used skills with name, version, instruction_sha256 and nonempty uses. Init records Research; record-method adds actual uses, including local Write guidance; dossier sync imports Interrogate receipt versions. Worker aliases stay in delegation records, not in place of canonical skill names. |
 | argument-plan.json / outline.json | Reader knowledge, necessary context, main question, provisional contribution, ordered explanatory steps/gaps, and fixed article sections with purpose, sources/claims, inclusive word budget and neighboring context. These complement the written argument. |
 | argument-review.json / citation-review.json | Actual report reviews, draft and complete input hashes, checks, issues and manuscript-repair count. These are separate from argument-round critiques. |
 | exports.json | Conversion receipts, input/output/asset hashes, backend and PDF template/cover input hashes and actual PDF visual-review evidence. |

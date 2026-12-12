@@ -953,6 +953,7 @@ skills:
       - skills/research/scripts/build_pdf_template.py
       - skills/research/scripts/research.py
       - skills/research/SKILL.md.tmpl
+      - skills/research/templates/delegation-request.md
       - skills/research/templates/argument-plan.json
       - skills/research/templates/questions.json
       - skills/research/templates/interrogations.json
@@ -986,6 +987,7 @@ skills:
       - chatgpt-work
     requirements:
       - Python >=3.10
+      - Host subagent tools for isolated librarian and sherlock workers; documented inline fallback when unavailable
       - Pandoc for file exports
       - host-bundled LibreOffice for PDF
       - pypdf for PDF font and geometry verification

@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
+- Research delegates source preparation to fresh-context workers: **the librarian** runs Research Literature, and **sherlock** runs source-specific Interrogate jobs. Use frozen inputs, isolated write destinations, rich on-disk evidence and compact returns. Research writes and revises arguments and the article itself, applying Write locally. Unsupported hosts use an explicitly recorded inline fallback.
+
 - Tighten the Research PDF template to 1.3× line spacing and make tables span the full text width while preserving column proportions.
 
 - **Breaking:** Research 4.0 delivers Markdown by default or PDF on request, removing chat, LaTeX and Word as final formats. Add a generalized A4 academic PDF template with EB Garamond typography, a current-project cover, section pagination, font-substitution detection and template/cover/font provenance. No source document content or personal data is retained.

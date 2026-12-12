@@ -1,9 +1,9 @@
 ---
 name: skill-issue
 description: "Route an agent-stack request to an available skill, or a discipline for a small task or capability gap. Use at the start of a new task, when the requested outcome changes, or when deciding which stack capability fits."
-version: "1.2.1"
+version: "1.2.2"
 created: "2026-10-25"
-updated: "2026-12-12"
+updated: "2026-12-13"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -64,7 +64,7 @@ If any discipline is unavailable, perform it directly and report the fallback. C
 | Configure global skill routing after installation: "set up agent stack", "enable automatic skill routing", "configure global AGENTS.md or CLAUDE.md". | [/setup-agent-stack](../setup-agent-stack/SKILL.md.tmpl) | Preserves global instructions and adds an idempotent routing section for the selected host. Requires the installed router; does not install skills, maintain this repository's routing catalog, or initialize a career workspace. |
 | Set up a career application workspace: "organize my job search", "set up a career applications project", "create a system for job applications". | [setup-career-stack](../setup-career-stack/SKILL.md.tmpl) | Creates applications, references, staples, and working folders with routing instructions; builds career context and prepares staple CVs for distinct role families. For a profile alone, use Compose Career Profile. |
 | Prepare a supplied source for research: "interrogate this source", "extract evidence for these questions", "make a source dossier". | [interrogate](../interrogate/SKILL.md.tmpl) | Reads one source into a substantial question-led Markdown dossier with stable item citations, original locators, critical appraisal and access limits. Source discovery uses Research Literature or the owning workflow's web tools; cross-source arguments and final articles use Research. |
-| Produce a source-grounded report: "research this question", "write a research report", "synthesize the literature", "compare evidence", "research with stricter journals". | [research](../research/SKILL.md.tmpl) | Research expands a question realm with Mind Wandering, coordinates scholarly and useful non-academic discovery, sends each source through Interrogate, and iterates written arguments and critiques before Write develops the article. Supports quick/light, normal and deep/thorough depth and Markdown (default) or PDF output. Mechanical checks do not establish scientific correctness. |
+| Produce a source-grounded report: "research this question", "write a research report", "synthesize the literature", "compare evidence", "research with stricter journals". | [research](../research/SKILL.md.tmpl) | Research expands a question realm with Mind Wandering, delegates discovery to the librarian and source preparation through Interrogate to sherlock workers, then writes and critiques the arguments and article itself using Write locally. Supports quick/light, normal and deep/thorough depth and Markdown (default) or PDF output. Mechanical checks do not establish scientific correctness. |
 | Translate or localize supplied text: "translate into Dutch", "make a German version", "localize these strings", "adapt this for French readers", requested transcreation or transliteration. | [translate](../translate/SKILL.md.tmpl) | Drafting original text in another language. Translate owns its required handoff to Write. |
 | Ship changes in a repository: "ship it", "release this", "push to main", "create or update a PR/MR". | [ship](../ship/SKILL.md.tmpl) | Follow the target repository's release, checks, and Git rules. Agent Stack's `VERSIONS.md` and lifecycle gate apply only after its identity markers match. A changelog-only task routes to Update Changelog. |
 

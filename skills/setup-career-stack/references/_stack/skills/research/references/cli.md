@@ -1,9 +1,9 @@
 ---
 name: "research-cli"
 description: "Offline CLI inputs, outputs, dependency checks, replacement rules, and phase validation commands for Research."
-version: "4.0.0"
+version: "4.0.1"
 created: "2026-10-30"
-updated: "2026-12-12"
+updated: "2026-12-13"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -29,7 +29,7 @@ Complete the brief and question realm before validation. Only record a skill aft
 
 ## Discover and prepare dossiers
 
-Collect actual scholarly and useful non-academic candidates through the owning workflow, preserve raw records and qualify them with [the Literature gate](../../research-literature/references/qualification-gate.md). Use Research Literature's gate/secondary-discovery contracts for staged actions and pass accounting. Research's rank-references command is a project adapter to its offline ranker.
+Use the [worker contract](workflow.md#delegate-source-preparation) to dispatch the librarian and source-specific sherlock jobs through actual host tools. These Python helpers never spawn agents. Research applies Write locally and owns its manuscript. Collect actual scholarly and useful non-academic candidates through the owning workflow, preserve raw records and qualify them with [the Literature gate](../../research-literature/references/qualification-gate.md). Use Research Literature's gate/secondary-discovery contracts for staged actions and pass accounting. Research's rank-references command is a project adapter to its offline ranker.
 
 Invoke [Interrogate](../../interrogate/instructions.md) for every included source and follow its [dossier commands](../../interrogate/references/dossier.md). Register current versioned directories in interrogations.json, then derive the cache:
 
@@ -60,7 +60,7 @@ Fill the outline and argument plan from the accepted written argument. A later c
 
 ## Methods provenance, assembly and export
 
-Use record-method for each actual skill use, including Write and Research Literature when used. It reads the actual instruction version and hash. Never enumerate packaged dependencies as if they ran. The helper renders the public Agent Stack reference and recorded versions:
+Use record-method for each actual skill use, including locally applied Write and librarian-executed Research Literature. Record research-literature and interrogate by their canonical names; retain worker labels and actual IDs in delegation manifests. It reads the actual instruction version and hash. Never enumerate packaged dependencies as if they ran. The helper renders the public Agent Stack reference and recorded versions:
 
 ```sh
 python "$AGENT_STACK_ROOT/skills/research/scripts/research.py" record-method --project /private/tmp/research-project --skill write --use 'Article drafting and academic prose development'

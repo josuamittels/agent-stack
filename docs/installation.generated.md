@@ -19,7 +19,7 @@ Draft concise, evidence-backed answers to job application and interview question
 
 Bundled dependencies: ask-user-question, compose-career-profile, compose-voice-profile, draft-cover-letter, interrogate, mind-wandering, research, research-literature, spawn-evals, think-deeper, think-harder, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; ReportLab, pypdf and pypdfium2 for PDF generation and QA; Python >=3.10; source material access through available host tools; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF font and geometry verification; EB Garamond fonts available to the PDF converter; web/API access for retrieval; optional OPENALEX_API_KEY.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; ReportLab, pypdf and pypdfium2 for PDF generation and QA; Python >=3.10; source material access through available host tools; Host subagent tools for isolated librarian and sherlock workers; documented inline fallback when unavailable; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF font and geometry verification; EB Garamond fonts available to the PDF converter; web/API access for retrieval; optional OPENALEX_API_KEY.
 
 ## ask-user-question
 
@@ -127,7 +127,7 @@ Compose a detailed, evidence-backed brand or author voice profile from user dire
 
 Bundled dependencies: ask-user-question, interrogate, mind-wandering, research, research-literature, spawn-evals, think-deeper, think-harder, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; source material access through available host tools; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF font and geometry verification; EB Garamond fonts available to the PDF converter; web/API access for retrieval; optional OPENALEX_API_KEY.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; source material access through available host tools; Host subagent tools for isolated librarian and sherlock workers; documented inline fallback when unavailable; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF font and geometry verification; EB Garamond fonts available to the PDF converter; web/API access for retrieval; optional OPENALEX_API_KEY.
 
 ## convert-colour
 
@@ -211,7 +211,7 @@ Draft or revise a role-specific cover letter from a career profile and job detai
 
 Bundled dependencies: ask-user-question, compose-career-profile, compose-voice-profile, interrogate, mind-wandering, research, research-literature, spawn-evals, think-deeper, think-harder, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; ReportLab, pypdf and pypdfium2 for PDF generation and QA; Python >=3.10; source material access through available host tools; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF font and geometry verification; EB Garamond fonts available to the PDF converter; web/API access for retrieval; optional OPENALEX_API_KEY.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; ReportLab, pypdf and pypdfium2 for PDF generation and QA; Python >=3.10; source material access through available host tools; Host subagent tools for isolated librarian and sherlock workers; documented inline fallback when unavailable; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF font and geometry verification; EB Garamond fonts available to the PDF converter; web/API access for retrieval; optional OPENALEX_API_KEY.
 
 ## interrogate
 
@@ -295,7 +295,7 @@ Produce source-grounded research reports and literature reviews through repeatab
 
 Bundled dependencies: ask-user-question, interrogate, mind-wandering, research-literature, spawn-evals, think-deeper, think-harder, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; source material access through available host tools; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF font and geometry verification; EB Garamond fonts available to the PDF converter; web/API access for retrieval; optional OPENALEX_API_KEY.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; source material access through available host tools; Host subagent tools for isolated librarian and sherlock workers; documented inline fallback when unavailable; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF font and geometry verification; EB Garamond fonts available to the PDF converter; web/API access for retrieval; optional OPENALEX_API_KEY.
 
 ## research-literature
 
@@ -331,7 +331,7 @@ Initialize a project workspace for managing job applications, career context, re
 
 Bundled dependencies: answer-interview, ask-user-question, compose-career-profile, compose-voice-profile, create-cv, draft-cover-letter, interrogate, mind-wandering, research, research-literature, spawn-evals, think-deeper, think-harder, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; python-docx, Pillow, pypdf, and pypdfium2; LibreOffice or soffice for PDF export; ReportLab, pypdf and pypdfium2 for PDF generation and QA; source material access through available host tools; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF font and geometry verification; EB Garamond fonts available to the PDF converter; web/API access for retrieval; optional OPENALEX_API_KEY; Python >=3.10 for CV generation and PDF export; CV-generation tools and dependencies documented by Create CV.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; python-docx, Pillow, pypdf, and pypdfium2; LibreOffice or soffice for PDF export; ReportLab, pypdf and pypdfium2 for PDF generation and QA; source material access through available host tools; Host subagent tools for isolated librarian and sherlock workers; documented inline fallback when unavailable; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF font and geometry verification; EB Garamond fonts available to the PDF converter; web/API access for retrieval; optional OPENALEX_API_KEY; Python >=3.10 for CV generation and PDF export; CV-generation tools and dependencies documented by Create CV.
 
 ## shape-product
 

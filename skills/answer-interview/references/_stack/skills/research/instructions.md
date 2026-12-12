@@ -1,9 +1,9 @@
 ---
 name: "research"
 description: "Produce source-grounded research reports and literature reviews through repeatable stages, journal-filtered discovery, academic writing, deterministic citations, and Markdown or PDF output."
-version: "4.0.1"
+version: "4.1.0"
 created: "2026-10-26"
-updated: "2026-12-12"
+updated: "2026-12-13"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -13,13 +13,14 @@ references:
   - "Cochrane"
   - "Joanna Briggs Institute"
   - "ALLEA"
+  - "OpenAI"
 type: "skill"
 status: "stable"
 ---
 
 # Research
 
-Produce a source-grounded article through a question realm, source dossiers and iterative written arguments. Research owns framing, discovery coordination, cross-source synthesis and acceptance. Research Literature owns scholarly discovery. [Interrogate](../interrogate/instructions.md) owns reading, source-level appraisal and question-led evidence dossiers. Write owns prose development and polishing. Offline helpers manage traceability, snapshots, citations and conversion; they make no model or network calls.
+Produce a source-grounded article through a question realm, source dossiers and iterative written arguments. Research owns framing, discovery coordination, cross-source synthesis, argument/article writing and acceptance. Research Literature owns scholarly discovery and runs as the librarian subagent. [Interrogate](../interrogate/instructions.md) owns reading, source-level appraisal and question-led evidence dossiers, and runs in source-specific sherlock subagents. Research applies Write locally while composing and polishing its own prose. Offline helpers manage traceability, snapshots, citations and conversion; they make no model or network calls.
 
 ## Scope
 
@@ -53,7 +54,7 @@ Journal selection is lenient, default or strict, independently of depth; use def
 
 Preserve supplied papers, citations, URLs, source files and authors as stable brief.source_requests entries with verbatim inputs. Research Literature resolves scholarly works/authors; Research resolves non-academic source inputs through their actual publishers, archives or custodians. Account for each input as eligible, excluded, unresolved or no eligible work, with actual attempts and reasons. A supplied work is a lead, not an eligibility override. Send every included source through Interrogate, explain eligible requested works not used in the report, and keep excluded or inaccessible leads separate from inspected evidence.
 
-Apply [Write](../write/instructions.md) with the report language, audience, field, academic article purpose and citation contract. Write selects and applies the language guidance; Research supplies evidence and section requirements. Use the ownership table in [workflow and handoffs](references/workflow.md#ownership) when preparing calls.
+Apply [Write](../write/instructions.md) in the main Research context with the report language, audience, field, academic article purpose and citation contract. Research writes and revises the prose itself using that discipline’s language/reference selection; do not delegate article writing to another agent. Use the ownership table in [workflow and handoffs](references/workflow.md#ownership) when preparing calls.
 
 ### Default Procedures
 
@@ -63,7 +64,7 @@ If any discipline is unavailable, perform it directly and report the fallback. C
 
 ## Workflow
 
-Read [artifact contracts](references/artifacts.md) before completing records and [CLI operations](references/cli.md) before running helpers. Use a new task-local project unless deliberately resuming compatible records. Keep working files separate from the requested final outputs.
+Read [worker delegation](references/workflow.md#delegate-source-preparation) before discovery. It defines fresh-context librarian/sherlock calls, file ownership, compact returns and capability fallback. Read [artifact contracts](references/artifacts.md) before completing records and [CLI operations](references/cli.md) before running helpers. Use a new task-local project unless deliberately resuming compatible records. Keep working files separate from the requested final outputs.
 
 ### 1. Develop the question realm and research brief
 
@@ -75,31 +76,31 @@ Complete questions.json with stable IDs, question text, relationships, role, pri
 
 ### 2. Discover scholarly and useful non-academic sources
 
-Pass the active question realm and per-question evidence needs to Research Literature along with depth, supplied works/authors, source targets and unchanged journal rules. Request its initial-only working handoff first. Retain the full raw inventory and search receipt. Bibliographic metadata and abstracts guide discovery; they do not prove full-text inspection or supply unstated findings.
+Delegate Research Literature to **the librarian** with a focused request file containing the active question snapshot, per-question evidence needs, depth, supplied works/authors, source targets and unchanged journal rules. Request its initial-only working handoff first. Retain the full raw inventory and search receipt. Bibliographic metadata and abstracts guide discovery; they do not prove full-text inspection or supply unstated findings.
 
-For each active question, decide whether non-academic sources could add necessary context, primary evidence, chronology, institutional information, lived experience or useful challenge. Where beneficial, use available host web search and page-reading tools to find original publishers, archives, official documents, institutional collections, credible reporting and relevant community sources. Research Web is currently a planned capability; use this explicit host-tool fallback rather than pretending it ran. Record queries, dates, source roles, exclusions and access failures. Retain the actual publisher/archive record and provisional evidential role for qualification. Send content-level authority, evidential basis, interests and coverage questions to Interrogate with the source; discovery screening does not replace its appraisal.
+For each active question, decide whether non-academic sources could add necessary context, primary evidence, chronology, institutional information, lived experience or useful challenge. Where beneficial, assign the librarian a separate bounded Research host-web task using available search and page-reading tools to find original publishers, archives, official documents, institutional collections, credible reporting and relevant community sources. Research Web is currently a planned capability; use this explicit host-tool fallback rather than pretending it ran. Record queries, dates, source roles, exclusions and access failures. Retain the actual publisher/archive record and provisional evidential role for qualification. Send content-level authority, evidential basis, interests and coverage questions to Interrogate with the source; discovery screening does not replace its appraisal.
 
 Combine planned non-academic candidates with the scholarly pool. Use the [qualification gate](../research-literature/references/qualification-gate.md), including its non-journal publisher/archive identity path, without routing journal works around scholarly verification. Screen for relevance to the question realm and preserve exclusions. A non-academic source can support context or testimony without establishing a universal causal claim.
 
-For deep depth, hand the combined working pool back to Research Literature for its [secondary-discovery procedure](../research-literature/references/secondary-discovery.md). Request final qualification of the combined pool under [the gate contract](../research-literature/references/qualification-gate.md), and follow its returned action. Research stores the returned pool, graph and receipts and checks their compatibility with the brief. Source targets do not establish explanatory completeness. Run validate --phase discovery.
+For deep depth, return the combined working pool to the librarian, applying Research Literature’s [secondary-discovery procedure](../research-literature/references/secondary-discovery.md). Request final qualification of the combined pool under [the gate contract](../research-literature/references/qualification-gate.md), and follow its returned action. Research stores the returned pool, graph and receipts and checks their compatibility with the brief. Source targets do not establish explanatory completeness. Run validate --phase discovery.
 
 ### 3. Interrogate every included source
 
-Invoke [Interrogate](../interrogate/instructions.md) separately for every gate-qualified source, passing its identity, accessible location or material, whole active question realm, known gaps, output language, intended role and a versioned directory under interrogations/. Expect the completed dossier, index and receipt defined by [its contract](../interrogate/references/dossier.md), plus limitations and follow-up questions. Interrogate owns reading, extraction, appraisal, fidelity checking and dossier revisions. Research accepts that return or requests a correction through Interrogate; it does not repeat those procedures.
+Delegate [Interrogate](../interrogate/instructions.md) to **sherlock** separately for every gate-qualified source. Pass its identity, accessible location or material, immutable whole-active-question snapshot, known gaps, output language, intended role and an exclusive versioned directory under interrogations/. Run independent source jobs in parallel within host capacity and queue the rest. Expect the completed dossier, index and receipt defined by [its contract](../interrogate/references/dossier.md), plus limitations and follow-up questions. Interrogate owns reading, extraction, appraisal, fidelity checking and dossier revisions. Research accepts that return or requests a correction through Interrogate; it does not repeat those procedures.
 
 Register each dossier in interrogations.json and run interrogations --replace. This derives appraisals.json from sealed Markdown items and appraisal indexes. Do not hand-author new evidence into that cache. Build claims.json only from those findings, linking supporting and contrary items and preserving the strength and ownership of each proposition. Return unsupported claims to Interrogate or discovery, qualify them, or remove them. Record the Interrogate versions actually used; the sync helper imports their receipt provenance. Run validate --phase evidence.
 
 ### 4. Write, critique and refine the argument
 
-Read and follow [argument iterations](references/workflow.md#argument-iterations), which owns the round sequence, critique decisions, gap routing and stopping rules. Pass current dossiers and the argument-stage purpose to Write, record the returned argument and actual Research critique, and request further discovery or interrogation when the critique requires it. Preserve each round through record-argument. Accept a current final argument within the brief's refinement budget, then run validate --phase argument.
+Read and follow [argument iterations](references/workflow.md#argument-iterations), which owns the round sequence, critique decisions, gap routing and stopping rules. Write the argument and its critique in the main Research context, applying Write locally to the current dossiers and argument-stage purpose. Request further librarian discovery or sherlock interrogation when the critique requires it. Preserve each round through record-argument. Accept a current final argument within the brief's refinement budget, then run validate --phase argument.
 
 ### 5. Plan and draft the developed article
 
 Use the accepted argument, source dossiers, claim ledger and reader context to complete outline.json and refine argument-plan.json. Assign section purposes, source/claim IDs, word budgets and neighboring context without changing the seven top-level sections. Generate citation keys with citations --prepare from verified source metadata before report drafting.
 
-Invoke Write for each section with the final written argument, current dossiers and their locators, question realm, reader knowledge, terminology, evidence limits, citation map, section purpose and word budget. Preserve traceability to dossier items in the working claim map while using original-source Pandoc citations in the report. The internal argument citation notation does not appear in the final article.
+Draft each section in the main Research context using the final written argument, relevant current dossier items and their locators, question realm, reader knowledge, terminology, evidence limits, citation map, section purpose and word budget. Apply Write locally; its academic/language references remain the prose standard. Preserve traceability to dossier items in the working claim map while using original-source Pandoc citations in the report. The internal argument citation notation does not appear in the final article.
 
-Require Write to apply its academic language guidance to the developed article, then review the returned prose against that guidance. Keep the report's evidence, argument, section and citation contracts intact. The writing conventions are defined by the guide rather than repeated here.
+Apply Write’s academic language guidance while composing the developed article, then review the prose against that guidance. Keep the report's evidence, argument, section and citation contracts intact. The writing conventions are defined by the guide rather than repeated here.
 
 Methods describes the actual question development, discovery routes, source qualification, Interrogate preparation, synthesis, refinements and access limits. Include the public Agent Stack reference and the actual stack and skill versions recorded in methods-provenance.json. Use methods-note for the version text and integrate the concrete uses into the explanation. Record only skills actually used; unavailable web-skill or tool versions must not be invented. This methodology reference is separate from the substantive source-count target.
 
@@ -115,7 +116,7 @@ Allow at most two substantive manuscript repair passes after argument developmen
 
 ### 7. Polish for the reader while preserving evidence
 
-Invoke Write on canonical draft.md with the accepted argument, current dossiers, review findings, academic guidance, terminology and protected claims, numbers and citations. Pass the manuscript-polishing purpose and protected evidence/citation contract; Write applies its prose guidance and returns the revised manuscript. Research decides whether a changed proposition requires renewed evidence or argument acceptance.
+Polish canonical draft.md in the main Research context, applying Write locally with the accepted argument, relevant current dossier items, review findings, academic guidance, terminology and protected claims, numbers and citations. Research writes the revision and decides whether a changed proposition requires renewed evidence or argument acceptance.
 
 Refresh the Abstract, Introduction's contribution and title against the finished body. Check materially rewritten claims against the dossier; route source discrepancies through Interrogate. Complete both review records against the current draft and all current pipeline hashes, record the outside check's observed result and run validate --phase review.
 
@@ -126,6 +127,8 @@ Run citations --replace to compile report.md and the cited-source inventory with
 Read [export requirements](references/export.md). Deliver compiled report.md as the default Markdown file, keeping any local image assets alongside it; use export --format md when relocating it. For requested PDF, use the bundled A4 styling template and the documented Markdown-to-temporary-Word-to-host-bundled-LibreOffice route. Supply only current project cover details and omit unknown optional fields. Inspect all rendered PDF pages, fix layout problems and re-export. Preserve supported assets, equations, tables, references and evidence limits. Record actual visual-review evidence and run validate --phase final. Deliver only requested outputs and material limitations; retain working artifacts for repeatability.
 
 ### 9. Validate implementation
+
+Source-preparation workers are not graders. The restrictions below govern evaluation; do not delegate evaluation or treat worker agreement as independent validation.
 
 When invoked as a helper, return to the owning workflow without separate evaluation. For a skill with meaningful, deterministic, task-specific checks, invoke [Spawn Evals](../spawn-evals/instructions.md) once with a structured invocation record containing the original request, resolved constraints and their source, complete UTF-8 outputs, and machine-readable evidence. Its objective package in `src/evals/research/` defines only those checks. Report PASS, FAIL, or NOT PASSED — UNVERIFIED with the failing or unavailable verification steps. Do not use model judges, sub-agents, qualitative assessments, weighted scores, or synthetic scenarios. If no package exists for an objectively checkable skill, report NOT PASSED — UNVERIFIED; do not create one during an ordinary skill invocation. If no meaningful objective check is possible for this skill, omit this entire validation section and all Spawn Evals references from the skill.
 

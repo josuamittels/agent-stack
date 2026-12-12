@@ -3,7 +3,7 @@ title: "Research"
 ---
 # Research
 
-> **Skill** · **stable** · **v4.0.1** · updated 2026-12-12
+> **Skill** · **stable** · **v4.1.0** · updated 2026-12-13
 
 ## Purpose
 
@@ -11,16 +11,27 @@ Use Research to develop a source-grounded article from a broad question realm, s
 
 ## Ownership
 
-Research coordinates the question realm, source handoffs, cross-source arguments and final acceptance. Interrogate owns reading and source-level appraisal. Research Literature owns discovery and source identity. Write selects and applies the shared [Academic Writing guide](/guidelines-and-references/guidelines/languages/academia), with language-specific additions. [The ownership contract](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/workflow.md#ownership) identifies each handoff.
+Research coordinates the question realm and specialist workers, evaluates cross-source arguments, writes and revises the article, and accepts final outputs. Interrogate owns source preparation; Research Literature owns scholarly discovery and source identity. Research applies Write locally to select and use the shared [Academic Writing guide](/guidelines-and-references/guidelines/languages/academia), with language-specific additions. [The ownership contract](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/workflow.md#ownership) identifies each handoff.
 
 ## Workflow
 
 1. **Develop the question realm.** Frame the main question, scope and reader knowledge. Use [Mind Wandering](/capabilities/disciplines/mind-wandering) to explore relevant contexts, antecedents, consequences, perspectives and competing explanations, then prioritize core and supporting questions.
-2. **Discover and qualify sources.** Use [Research Literature](/capabilities/disciplines/research-literature) for scholarly discovery. Where useful, browse through available host web tools to original archives, official or institutional records, credible reporting and relevant community sources. Keep journal rules and source roles explicit.
-3. **Interrogate each source.** [Interrogate](/capabilities/skills/interrogate) prepares a critically appraised Markdown dossier with useful detail, original locators, access limits and question coverage. Research synthesizes from these dossiers. Corrections and further source reading return through Interrogate.
-4. **Write and critique an argument.** Develop a concrete prose argument from dossier items. Identify missing premises, unanswered contextual questions, counterevidence and explanatory gaps. Target further searches, interrogate additions and revised questions, and write the next argument. Preserve drafts, critiques and their question/evidence snapshots.
-5. **Develop the article.** Use [Write](/capabilities/disciplines/write) with the accepted argument and current dossiers. Build a full introduction and developed explanatory paragraphs throughout the report, with supported examples, specifics and narrative connections.
+2. **Discover and qualify sources.** Delegate [Research Literature](/capabilities/disciplines/research-literature) to **the librarian** for scholarly discovery. Where useful, assign a separate bounded Research web-discovery task through available host tools to original archives, official or institutional records, credible reporting and relevant community sources. Keep journal rules and source roles explicit.
+3. **Interrogate each source.** **sherlock** runs [Interrogate](/capabilities/skills/interrogate) for one source per job and prepares a critically appraised Markdown dossier with useful detail, original locators, access limits and question coverage. Research synthesizes from these dossiers. Corrections and further source reading return through Interrogate.
+4. **Write and critique an argument.** Research writes a concrete prose argument from dossier items in its main context. Identify missing premises, unanswered contextual questions, counterevidence and explanatory gaps. Target further searches, interrogate additions and revised questions, and write the next argument. Preserve drafts, critiques and their question/evidence snapshots.
+5. **Develop the article.** Research writes the article itself, applying [Write](/capabilities/disciplines/write) locally with the accepted argument and relevant current dossier evidence. Build a full introduction and developed explanatory paragraphs throughout the report, with supported examples, specifics and narrative connections.
 6. **Review, compile and deliver.** Review the report and its citations against current evidence, preserve uncertainty, compile the bibliography and export requested formats. Methods references Agent Stack and the actual stack and skill versions used.
+
+## Source-preparation workers
+
+| Worker | Assignment | Return |
+| --- | --- | --- |
+| **The librarian** | Run Research Literature for the assigned discovery/qualification pass. Research may also assign its own bounded non-academic web-discovery task separately. | Complete inventories, search/gate receipts and coverage records on disk, plus a compact result manifest. |
+| **sherlock** | Run Interrogate for one source and one versioned question snapshot; independent sources can run in parallel within host capacity. | A substantial sealed evidence dossier, item index, material capture and receipt, plus a compact result manifest. |
+
+Workers start with focused input files in fresh contexts. They return paths, status and consequential limits; raw searches and full source text stay out of the parent chat. Each job has explicit write destinations. Research alone updates shared questions, indices, claims and manuscript files, reads relevant original dossier items, and writes the arguments and final article. Short worker replies never replace dossier evidence.
+
+Use the [delegation request template](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/templates/delegation-request.md) to fill in the task, pinned instructions, frozen inputs, constraints, writable paths and result location. These aliases identify roles; they do not rename the skills or install native agent profiles. When a host lacks subagent tools or artifact transfer, Research reports that limit and uses the same specialist procedures inline, with the loss of context isolation recorded. Source preparation by separate agents is not independent peer review.
 
 ## Choose depth
 
@@ -54,7 +65,9 @@ Use the [bundled styling template](https://github.com/josuamittels/agent-stack/b
 
 ## Version and migration
 
-Version **4.0.1**; status **stable**. **Breaking:** final formats are now Markdown or PDF, with Markdown as the default. Chat, LaTeX and Word output options are removed. PDF uses the bundled A4 template and current-project cover details. Projects retain Interrogate dossiers, preserved argument iterations and actual Methods provenance. Older projects need [explicit migration](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/cli.md#explicit-migration); old manuscripts and receipts are preserved as provenance rather than silently reused as the new evidence chain.
+Version **4.1.0**; status **stable**. Research delegates source preparation to the librarian and sherlock while retaining writing in the main context. Domain artifacts and evidence requirements are unchanged.
+
+Research 4.0 narrowed final formats to Markdown or PDF, with Markdown as the default. Chat, LaTeX and Word output options are removed. PDF uses the bundled A4 template and current-project cover details. Projects retain Interrogate dossiers, preserved argument iterations and actual Methods provenance. Older projects need [explicit migration](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/cli.md#explicit-migration); old manuscripts and receipts are preserved as provenance rather than silently reused as the new evidence chain.
 
 ## References
 
