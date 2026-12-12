@@ -1,9 +1,9 @@
 ---
 name: "research"
 description: "Produce source-grounded research reports and literature reviews through repeatable stages, journal-filtered discovery, academic writing, deterministic citations, and Markdown, LaTeX, PDF or Word export."
-version: "1.0.0"
+version: "2.0.0"
 created: "2026-10-26"
-updated: "2026-10-31"
+updated: "2026-12-12"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -43,7 +43,7 @@ Accept **lenient**, **default**, or **strict** journal selection independently o
 
 The journal filter governs journal articles and reviews. Continue to use suitable primary records, official sources, books, and grey literature according to the question and stated inclusion criteria. Label their discovery separately. Journal eligibility does not establish individual study quality or replace the appraisal below.
 
-Invoke [Write](../write/SKILL.md.tmpl) as a writing helper with an academic writing focus. Pass the report language, audience, field, citation style, format, and depth; it owns language guidance and returns here without a separate evaluation. Use the field's established reporting guidance when the report type calls for it; consult a reporting checklist as a reporting aid, not proof that the underlying research was systematic or complete.
+Invoke [Write](../write/SKILL.md.tmpl) as a writing helper with an academic writing focus, including reader knowledge, scientific storytelling, contextual explanation and the extension of knowledge. Pass the report language, audience, field, citation style, format, and depth; it owns language guidance and returns here without a separate evaluation. Use the field's established reporting guidance when the report type calls for it; consult a reporting checklist as a reporting aid, not proof that the underlying research was systematic or complete.
 
 ### Depth choices
 
@@ -51,9 +51,9 @@ Depth changes research effort and report scale. It does not change standards for
 
 | Depth | Search and inspection | Synthesis and report |
 | --- | --- | --- |
-| **Quick** | Simple crawl: focused initial searches, record verification and screening, with no second-round citation expansion. Aim for 8–12 substantive cited sources. | 800–1,600 words: a concise answer, key findings, disagreements and limitations, with methods and references. |
-| **Normal** | Simple crawl across relevant databases, record verification and screening, with no second-round citation expansion. Inspect full text for sources carrying central claims. Aim for 16–24 substantive cited sources. | 2,000–4,000 words: a developed report with transparent methods, synthesis, source appraisal and competing explanations. This is the default depth. |
-| **Deep** | Broader initial discovery plus the one-hop backward-reference round, screening overlaps first. Inspect full texts and compare methods, contexts and counterevidence. Aim for 32–64 substantive cited sources across both rounds. | At least 6,000 words, with no default maximum: detailed synthesis, evidence comparisons, uncertainty and limitations. |
+| **Quick** | Simple crawl: focused initial searches, record verification and screening, with no second-round citation expansion. Add focused searches for consequential explanatory gaps within the effort budget. Aim for 8–12 substantive cited sources. | 800–1,600 words: a concise answer, key findings, disagreements and limitations, with methods and references. |
+| **Normal** | Simple crawl across relevant databases, record verification and screening, with no second-round citation expansion. Inspect full text for sources carrying central claims and conduct targeted supplementary searches as the argument develops. Aim for 16–24 substantive cited sources. | 2,000–4,000 words: a developed report with transparent methods, synthesis, source appraisal and competing explanations. This is the default depth. |
+| **Deep** | Broader initial discovery plus the one-hop backward-reference round, screening overlaps first. Inspect full texts, compare methods, contexts and counterevidence, and conduct targeted supplementary searches as the argument develops. Aim for 32–64 substantive cited sources across both rounds. | At least 6,000 words, with no default maximum: detailed synthesis, evidence comparisons, uncertainty and limitations. |
 
 Plan source discovery toward the upper source bound; be satisfied with the lower bound when no further helpful qualifying work is available. Research Literature's gate counts verified qualifying discoveries; Research's report evaluator separately counts substantive works actually cited. Do not add weak sources or filler text to meet either target.
 
@@ -77,7 +77,7 @@ Use [the workflow and handoff reference](references/workflow.md) for fixed secti
 
 Use the CLI `init` command to create a new task-local project from templates. Pass the original request, topic, type, depth, language, requested formats and selected journal preset. Use the requested output location or a new project folder in the task workspace. Never reuse a nonempty directory silently. `--resume` checks the existing topic/type and preserves its files.
 
-Complete brief.json with a bounded question, scope, audience, field, actual research method and constraints with request/default provenance. Keep research depth independent of journal selection. Preserve explicit numeric overrides, category restrictions and exceptions. Default citation style is the bundled APA 7 style; a different style requires an explicit local CSL file. Record consequential assumptions instead of asking for settled preferences again.
+Complete brief.json with a bounded question, scope, audience, field, actual research method and constraints with request/default provenance. In argument-plan.json, record the reader's expected prior knowledge, necessary context, the initial question sequence and a provisional contribution. Treat the proposed answer as revisable. Keep research depth independent of journal selection. Preserve explicit numeric overrides, category restrictions and exceptions. Default citation style is the bundled APA 7 style; a different style requires an explicit local CSL file. Record consequential assumptions instead of asking for settled preferences again.
 
 Invoke [Think Deeper](../think-deeper/SKILL.md.tmpl) to select appropriate primary evidence, search/appraisal methods and a practical outside check that could challenge the synthesis. Choose PICO or another framework only if it fits the question. Record the method and planned outside check in the brief. Mark the brief complete and run `validate --phase brief` before discovery.
 
@@ -111,31 +111,35 @@ Save appraisals.json using the appraisal/finding templates. Record the actual in
 
 Build claims.json with stable claim IDs, precise propositions, supporting and contrary finding references, qualifications and supported/qualified status. Remove unsupported claims or return to discovery/appraisal. Explain whether disagreements arise from definitions, methods, populations, timing or genuine uncertainty. Conduct quantitative pooling only when evidence and method justify it; otherwise state why narrative synthesis is appropriate. Run `validate --phase evidence`.
 
-### 4. Structure the report
+### 4. Develop the argument and close evidence gaps
 
-Complete outline.json's prescribed sections without changing their IDs, order or top-level headings. Assign each section its purpose, source IDs, claim IDs, inclusive word budget and neighboring context. Topic-specific subsections belong inside the synthesis sections. Use the selected depth's overall report bounds; do not pad sections or add weak sources to meet them. Reference-list words remain part of the existing complete-report word count.
+Read [the argument development and supplementary-search procedure](references/workflow.md#argument-development-and-supplementary-searches) before planning sections. Use the first appraised findings to revise argument-plan.json: connect the main question to ordered explanatory subquestions, supporting and contrary claims, necessary context, and the change in understanding each step should enable. Identify missing premises, unexplained relationships, and competing accounts. Keep the plan anchored to the bounded question.
+
+Before drafting, inspect every consequential gap. When it is answerable within scope, conduct targeted supplementary searches, appraise the results and revise the claims and argument. Search for contextual or competing evidence as well as direct answers. Record actual queries, outcomes and remaining limits. Repeat during drafting or review when a new gap would materially change the answer. A source-count target does not establish explanatory completeness. Stop under the procedure's relevance and effort limits, then narrow the answer or state the unresolved link honestly.
+
+Complete outline.json's prescribed sections without changing their IDs, order or top-level headings. Assign each section its purpose, source IDs, claim IDs, inclusive word budget and neighboring context. Map the argument's question sequence into Introduction, Results and Discussion; put limitations in Discussion. The Abstract summarizes the finished article compactly and stands alone. Topic-specific subsections belong inside the synthesis sections. Use the selected depth's overall report bounds; do not pad sections or add weak sources to meet them. Reference-list words remain part of the existing complete-report word count.
 
 Run `citations --prepare` to create bibliography.json and citation-keys.json from verified source metadata. Use those keys rather than constructing citation strings or guessing author-date disambiguation. The key builder preserves literal author names and supports DOI-less records. Run `validate --phase outline` before drafting.
 
 ### 5. Draft prescribed sections with Write
 
-For each section, invoke [Write](../write/SKILL.md.tmpl) in the current context. Pass the brief, document type, output language, academic style, section purpose, source/claim assignments, actual appraisal excerpts and locators, citation-key map, required terminology, word budget, neighboring context and unresolved restrictions. It owns loading the language guidance and returns prose to Research without a separate evaluation.
+For each section, invoke [Write](../write/SKILL.md.tmpl) in the current context. Pass the brief, argument plan, document type, output language, academic style, section purpose, source/claim assignments, actual appraisal excerpts and locators, citation-key map, required terminology, word budget, neighboring context and unresolved restrictions. Include the reader's starting knowledge, the question this passage answers, what preceding material establishes, and what the passage adds or prepares. It owns loading the language guidance and returns prose to Research without a separate evaluation.
 
 Write only to the assigned numbered section file while drafting. Preserve its required heading and use Pandoc citation keys at the supported claim, including checked locators and groups where appropriate. Use `[@MISSING]` for unresolved source support in a working draft; it blocks citation compilation and must be resolved or removed. Keep generated references out of hand-written prose. Findings, methods and locators must come from actual inspected evidence, not from a source title or assumed study design.
 
-Return new evidence needs to Research. Retrieve and appraise additional sources under the same journal rules, update claims/outline, and regenerate keys with deliberate `--replace`. Draft the report summary provisionally; refresh it after the body is settled. Do not create placeholder research to fill a template.
+Return new evidence needs to Research and use the supplementary-search procedure rather than filling the gap with a transition or an unsupported explanation. Qualify and appraise additions under the same journal rules, update the argument plan, claims and outline, and regenerate keys with deliberate `--replace`. Draft the Abstract provisionally; refresh it after the body is settled. Do not create placeholder research to fill a template.
 
 ### 6. Assemble and challenge the canonical draft
 
 Run `assemble` to combine exactly the manifest's sections into draft.md. It rejects missing/duplicate/out-of-order sections, unfilled templates and unexpected top-level structure. After assembly, draft.md is the sole manuscript editing target. Section files remain drafting inputs. Reassembly requires explicit `--replace` and deliberately replaces later canonical edits.
 
-Perform separate argument and citation reviews using the fixed argument-review.json and citation-review.json records. The argument review checks the answer, claim strength, counterevidence, cross-section consistency and outside check. The citation review checks source identity, claim support, quotations/numbers, locators and bibliography accuracy. Record findings with passage, severity, problem and actual correction, or record completed checks with concrete evidence. Never pre-mark them successful.
+Perform separate argument and citation reviews using the fixed argument-review.json and citation-review.json records. The argument review checks the answer, claim strength, counterevidence, cross-section consistency, reader progression, explanatory completeness and outside check. Trace each major answer or rebuttal to a question or inference the text has established. Check whether necessary context precedes its use and whether a substantive unresolved gap received a targeted search or an explicit scope/access decision. Return new evidence needs to step 4 within the repair budget. The citation review checks source identity, claim support, quotations/numbers, locators and bibliography accuracy. Record findings with passage, severity, problem and actual correction, or record completed checks with concrete evidence. Never pre-mark them successful.
 
 Apply at most two substantive repair passes. Resolve critical/major issues within scope or report the document as blocked/provisional with its remaining limitations. Do not simulate independent peer review or report model review as independent validation.
 
 ### 7. Polish without changing evidence
 
-Invoke Write for the canonical draft with the settled outline, academic language guidance, review findings, terminology, citation map and protected numbers/qualifications. Improve coherence, paragraph development and transitions while preserving evidence and attribution. Refresh the summary and title against the finished body. Do not add unsupported results or strengthen novelty or causal claims during polishing.
+Invoke Write for the canonical draft with the settled outline, academic language guidance, review findings, terminology, citation map and protected numbers/qualifications. Improve coherence, paragraph development and transitions while preserving evidence and attribution. Refresh the Abstract and title against the finished body, preserving the progression from prior understanding to supported contribution. Do not add unsupported results or strengthen novelty or causal claims during polishing.
 
 Recheck every materially changed claim, number, quotation and citation. Complete both review records against the current draft SHA-256 and record the outside check's actual result. The validator rejects stale review hashes and unresolved blockers. Run `validate --phase review` before compilation.
 

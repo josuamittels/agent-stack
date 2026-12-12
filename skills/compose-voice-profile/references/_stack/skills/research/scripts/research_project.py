@@ -13,7 +13,7 @@ DEPTHS = {"quick": (800, 1600, 8, 12), "normal": (2000, 4000, 16, 24),
           "deep": (6000, None, 32, 64)}
 PRESETS = {"lenient": (1.0, 60), "default": (2.5, 80), "strict": (5.0, 90)}
 REVIEW_CHECKS = {
-    "argument": ["question_answered", "claim_strength", "counterevidence", "cross_section_consistency", "outside_check"],
+    "argument": ["question_answered", "claim_strength", "counterevidence", "cross_section_consistency", "reader_progression", "explanatory_completeness", "outside_check"],
     "citation": ["source_identity", "claim_support", "quotations_and_numbers", "locators", "bibliography"],
 }
 STAGES = ["brief", "discovery", "evidence", "outline", "draft", "review", "final"]
@@ -71,7 +71,7 @@ def init_project(args):
     manifest["document_type"] = args.type
     sections = []
     files = {project / name: dump(template(name))
-             for name in ["sources.json", "appraisals.json", "claims.json", "citation-candidates.json"]}
+             for name in ["sources.json", "appraisals.json", "claims.json", "citation-candidates.json", "argument-plan.json"]}
     contract = load(TEMPLATES.parent.parent / "research-literature/templates/contract.json")
     contract.update(depth=args.depth, source_target={"min": bounds[2], "max": bounds[3], "source": "skill_default"},
                     constraints={k: v for k, v in brief["constraints"].items() if k.startswith("journal_")}, source_requests=source_requests)
@@ -104,7 +104,7 @@ def nonempty(value):
 
 
 def review_inputs(project):
-    names = ["brief.json", "sources.json", "appraisals.json", "claims.json", "outline.json"]
+    names = ["brief.json", "sources.json", "appraisals.json", "claims.json", "outline.json", "argument-plan.json"]
     for name in ["citation-candidates.json", "source-gate.json", "literature-contract.json", "retrieved-sources.json", "qualified-expansion.json"]:
         if (project / name).exists():
             names.append(name)
@@ -258,10 +258,30 @@ def validate_project(project, stage, executable=None):
         assigned = [c for c in claims["claims"] if c["claim_id"] in row["claim_ids"]]
         required_sources = {ref["source_id"] for c in assigned for side in ["supports", "contradicts"] for ref in c[side]}
         require(required_sources <= set(row["source_ids"]), "Section source assignments omit evidence for assigned claims")
-        if row["id"] in {"findings", "synthesis"}:
+        if row["id"] == "results":
             require(row["source_ids"] and row["claim_ids"], "Synthesis sections need explicit source and claim assignments")
         budget = row.get("word_budget", {})
         require(type(budget.get("min")) is int and budget["min"] >= 0 and type(budget.get("max")) is int and budget["max"] >= budget["min"], "Every section requires an inclusive integer word budget")
+    plan = load(project / "argument-plan.json")
+    require(plan.get("schema_version") == 1 and plan.get("status") == "complete", "Complete the argument plan before drafting")
+    for key in ["reader_knowledge", "main_question", "provisional_contribution"]:
+        require(nonempty(plan.get(key)), f"Complete argument-plan.{key}")
+    require(isinstance(plan.get("necessary_context"), list) and all(nonempty(c) for c in plan["necessary_context"]), "Argument context must be a list of concrete needs")
+    require(isinstance(plan.get("steps"), list) and plan["steps"], "Argument plan needs ordered steps")
+    step_ids = set()
+    for step in plan["steps"]:
+        require(all(nonempty(step.get(k)) for k in ["step_id", "question", "why_here", "adds"])
+                and step["step_id"] not in step_ids, "Argument steps need unique IDs, questions, dependencies and contributions")
+        step_ids.add(step["step_id"])
+        require(isinstance(step.get("claim_ids"), list) and set(step["claim_ids"]) <= claim_ids, "Unknown argument claim IDs")
+    require(isinstance(plan.get("gaps"), list), "Argument gaps must be a list")
+    gap_ids = set()
+    for gap in plan["gaps"]:
+        require(all(nonempty(gap.get(k)) for k in ["gap_id", "question", "why_needed", "evidence_needed", "outcome"])
+                and gap["gap_id"] not in gap_ids and gap.get("step_id") in step_ids, "Argument gaps need unique IDs, an affected step and an evidence need/outcome")
+        gap_ids.add(gap["gap_id"])
+        require(gap.get("status") in {"answered", "limited", "out_of_scope"}, "Resolve or explicitly limit argument gaps before drafting")
+        require(isinstance(gap.get("search_passes"), list) and all(p in {s["pass_id"] for s in load(project / "literature-contract.json")["search_passes"]} for p in gap["search_passes"]), "Unknown search pass in argument gap")
     if level == 3:
         return {"stage": stage, "outputs": []}
     draft = project / "draft.md"

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "515429ee3b2fd641ee35f141db87ce5ca867ec6daf276951de11a9abd0e49c2d",
+  "catalog_sha256": "53d9a90cb774244cfc4c272865558ef31080c004f0c281166f9b34795918e309",
   "name": "ship",
   "version": "0.10.0",
   "status": "experimental",
-  "stack_version": "0.63.0",
+  "stack_version": "0.64.0",
   "channel": "release",
   "dependencies": [
     {
@@ -120,7 +120,7 @@
     "src/guidelines/gamification/reference.md": "9a3c5c1a6eb7462e368522ab40a4d230e8494446ae19fc50668036ee3b3ca130",
     "src/guidelines/git/reference.md": "21e842c8d30793d0f7d444d73563e572f779fd62d6cb45f27c1660dfbd0d16d5",
     "src/guidelines/languages/dutch.md": "db52bdd4d06a81f971a4d9f898d68261321b7480a2d154b50c7348b8020de589",
-    "src/guidelines/languages/english.md": "ffe8f29098a69941108139fa49d8eccff52cc2adc1c903167b19c2731c3260cd",
+    "src/guidelines/languages/english.md": "c9a90c3c8683675f7a90d1f02d7ae7a59336f1bfdce72c2416305699fe47b731",
     "src/guidelines/languages/french.md": "b8881962c9917c9ef9518acad4b5df192b0f2751a11f69ca8089774ce74b7c36",
     "src/guidelines/languages/german.md": "55d99dc4c432d5259254882b5cd18647485060080c2eaf551ccbc6c3ca7d7d3e",
     "src/guidelines/product/impact-scoring.md": "ff84a2faddc379654df8f832593fb95d47aa3af4974490219fd59bb0397be4a9",
@@ -301,7 +301,7 @@
       "mode": 420
     },
     "references/_stack/guidelines/languages/english.md": {
-      "sha256": "ffe8f29098a69941108139fa49d8eccff52cc2adc1c903167b19c2731c3260cd",
+      "sha256": "c9a90c3c8683675f7a90d1f02d7ae7a59336f1bfdce72c2416305699fe47b731",
       "mode": 420
     },
     "references/_stack/guidelines/languages/french.md": {
@@ -501,7 +501,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "1ba2d04de37bc6cdbd69266d220c794642580b65ce82ffdfb0fce0f3c2e2f956",
+      "sha256": "b503ca1eac2a7c31f6062f8f7d1beedacf322aafaf36be1e9423ca10c8db0917",
       "mode": 420
     }
   }

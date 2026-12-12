@@ -4,6 +4,7 @@
   "sections": [],
   "artifacts": [
     "brief.json",
+    "argument-plan.json",
     "sources.json",
     "appraisals.json",
     "claims.json",

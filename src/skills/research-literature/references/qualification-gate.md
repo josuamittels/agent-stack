@@ -1,9 +1,9 @@
 ---
 name: "qualification-gate"
 description: "Mandatory final source qualification, fixed inventory/list format, independent identity observations, journal screening, and one-top-up receipts."
-version: "1.0.0"
+version: "1.1.0"
 created: "2026-10-31"
-updated: "2026-10-31"
+updated: "2026-12-12"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -39,7 +39,7 @@ Copy [contract.json](../templates/contract.json) for standalone use; Research in
 - `constraints`: the resolved journal fields, each exactly `{value, source}` with request or skill_default provenance. Fields are journal_preset, journal_article_influence_min, journal_influence_percentile_min, journal_combination, journal_filter_disabled, journal_category and journal_exceptions. Use the discipline's authoritative preset table; category/exceptions and disabling the filter require explicit request provenance. The gate never loosens these rules.
 - `criteria`: explicit additional inclusion criteria. Standard mechanically checked fields are year_min, year_max, language and work_types; keep other requested restrictions under clear keys. Every active key requires per-source screening evidence. Semantic criteria still need actual agent inspection; a nonempty note cannot prove scientific relevance.
 - `source_requests`: the original requested paper/author entries with stable request_id, kind work/author, and verbatim input. Leave [] if none were supplied.
-- `search_passes`: one initial pass, optionally followed by one top_up pass. Use the [pass](../templates/search-pass.json) and [query](../templates/search-query.json) templates. Each pass needs complete/blocked status, an actual reason/limit and nonempty queries. Queries require provider, query, actual filters, retrieved_at and outcome retrieved/zero_results/blocked/failed. A top-up may not repeat identical provider/query/filter requests already exhausted. Ordinary transient retries remain within the provider's bounded retry procedure, not another discovery pass.
+- `search_passes`: one initial pass, optionally followed by one top_up pass. A caller developing an argument may subsequently append question-driven supplement_NNN passes as specified below. Use the [pass](../templates/search-pass.json) and [query](../templates/search-query.json) templates. Each pass needs complete/blocked status, an actual reason/limit and nonempty queries. Queries require provider, query, actual filters, retrieved_at and outcome retrieved/zero_results/blocked/failed. A top-up may not repeat identical provider/query/filter requests already exhausted. Ordinary transient retries remain within the provider's bounded retry procedure, not another discovery pass.
 
 Keep the raw inventory in retrieved-sources.json: schema_version 1, search_receipt, and sources[]. It must stay distinct from the generated sources.json. Retain raw candidate metadata, provider IDs and provenance, supplied-input outcomes, reference lists and conflicting observations. If a considered_count was actually measured, record it in search_receipt; otherwise leave it unavailable rather than inferring it from overlapping provider totals.
 
@@ -81,7 +81,7 @@ After the first final receipt requests a top-up, complete exactly that query pas
 python src/skills/research-literature/scripts/verify_sources.py --contract /absolute/project/literature-contract.json --inventory /absolute/project/retrieved-sources.json --output-dir /absolute/project --attempt top_up --replace
 ```
 
-Include the same --expansion argument for deep mode. Initial and top-up rules/targets/requested inputs must agree. The first actual query pass remains unchanged. The helper requires the first below-minimum receipt and snapshot, freezes the completed top-up query/candidate set, and rejects attempts to reset history or extend it into another automatic search. Explicit replacement can repair metadata/formatting and rerun checks, not initiate a third pass. A newly authorized research invocation uses a new working directory.
+Include the same --expansion argument for deep mode. Initial and top-up rules/targets/requested inputs must agree. The first actual query pass remains unchanged. The helper requires the first below-minimum receipt and snapshot, freezes the completed top-up query/candidate set, and rejects attempts to reset history or extend it into another automatic search. Explicit replacement can repair metadata/formatting and rerun checks, not initiate a third pass. A newly authorized research invocation uses a new working directory. Question-driven supplementation follows the separate append-only procedure below; it does not reset this count-based retry history.
 
 The final outputs have fixed names:
 
@@ -98,6 +98,22 @@ The final outputs have fixed names:
 The Markdown list has a count heading and one numbered entry per qualified record, preserving title, stable ID, all authors, year, venue, work type, discovery level, verification basis, DOI, work-record link, reported open_access_url, journal decision and abstract or unavailable marker. Optional open-access links retain their reported/unconfirmed access status; identity verification does not establish full-text access. Secondary entries include the effective count of qualified initial citing works. Use this generated list without rewriting entries or counts. Excluded/unresolved leads are separate from the qualified source list.
 
 All operations print JSON. Exit 0 means the offline operation completed, including when it requests the top-up; exit 1 means invalid inputs, stale history, overwrite refusal or failed qualification mechanics. Missing optional tools cannot block this standard-library helper. Publication is staged; preserve raw inputs on failures. Filesystem errors during final replacement can still require recovery from retained inputs.
+
+## Question-driven supplementary searches
+
+Use after the initial final gate is handoff-ready when a caller's synthesis, drafting or review identifies a consequential question that needs additional evidence. Keep the original depth, targets, journal rules, criteria, requested-input outcomes, raw candidates and citation graph. Append a pass named supplement_001, then supplement_002, with a nonempty `question`, reason, status and actual query records. Queries should address the missing premise, relevant context or competing explanation. Record zero-result and blocked attempts. Do not use a supplementary pass merely to retry an exhausted count shortfall.
+
+Append new raw candidates with `search_pass` equal to that pass ID and `discovery_level: initial`. Earlier annotations remain unchanged. Qualify the combined inventory using:
+
+```sh
+python src/skills/research-literature/scripts/verify_sources.py --contract /absolute/project/literature-contract.json --inventory /absolute/project/retrieved-sources.json --output-dir /absolute/project --attempt supplement --replace
+```
+
+Keep --expansion /absolute/project/citation-candidates.json for deep projects. Supplementary sources must meet ordinary journal rules or existing explicit request overrides. They cannot use an overlap exception, become citation seeds or open another backward-reference hop. The frozen graph is preserved. The gate updates the canonical qualified pool/list and writes source-gate.supplement_NNN.json and gate-input.supplement_NNN.json. Previous receipts and snapshots stay available.
+
+Every supplemental pass requires a completed previous gate. A below-minimum initial gate still requires its one top-up before supplementation; an honest return_shortfall after that top-up can be supplemented for a distinct explanatory question. Completed pass queries and candidate sets are frozen. Replacement can repair metadata and rerun qualification; new searches require a new sequential pass. Earlier queries, rules and candidates cannot be reset. Current receipt validation checks the retained history and current qualified outputs.
+
+The caller owns relevance, effort boundaries and whether to revise the argument. A recorded question or successful receipt does not establish that a search was useful or an explanation supported. The original source-count targets still describe the combined pool, and cited-source bounds remain separate.
 
 ## Coordinated initial-only handoff
 

@@ -907,6 +907,7 @@ skills:
       - skills/research/scripts/research_render.py
       - skills/research/scripts/research.py
       - skills/research/SKILL.md.tmpl
+      - skills/research/templates/argument-plan.json
       - skills/research/templates/appraisal.json
       - skills/research/templates/appraisals.json
       - skills/research/templates/brief.json

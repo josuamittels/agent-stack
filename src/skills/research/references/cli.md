@@ -1,9 +1,9 @@
 ---
 name: "research-cli"
 description: "Offline CLI inputs, outputs, dependency checks, replacement rules, and phase validation commands for Research."
-version: "1.0.0"
+version: "2.0.0"
 created: "2026-10-30"
-updated: "2026-10-31"
+updated: "2026-12-12"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -62,7 +62,7 @@ Every operation prints a JSON object with schema_version 1, status, outputs, and
 
 `init` accepts repeatable `--source 'DOI, URL, title or full citation'` and `--author 'Name or ORCID, with identifying context'`. These preserve original values in `brief.source_requests`; they perform no retrieval. Research Literature resolves them and fills one `search_receipt.requested_inputs` outcome per request. Omit both options for normal topic discovery.
 
-`init --resume` requires matching topic/type and existing standard artifacts; it never resets the project. The reference-ranking command fills only its exact untouched pending scaffold without `--replace`. Other generated outputs refuse overwrite unless `--replace` is supplied. Export cannot overwrite its input. All generated content is staged before publication; dependency or conversion failures leave existing outputs intact. Filesystem errors during the final publication can still require recovery from retained source inputs.
+`init --resume` requires matching topic/type and existing standard artifacts; it never resets the project. Article-structure migration is explicit: for a project initialized under the older section inventory, create a new project with the same brief and evidence, initialize argument-plan.json, and deliberately redistribute prose into the seven article sections. Preserve original artifacts as provenance. Put previous standalone limits in Discussion and review-specific overview/themes/disagreements in Results or Discussion according to their function. Requalify sources against the new project's paths, regenerate citation keys and assembly, and perform fresh reviews/exports. Do not edit the manifest headings alone or reuse old receipts after moving their inputs. The reference-ranking command fills only its exact untouched pending scaffold without `--replace`. Other generated outputs refuse overwrite unless `--replace` is supplied. Export cannot overwrite its input. All generated content is staged before publication; dependency or conversion failures leave existing outputs intact. Filesystem errors during the final publication can still require recovery from retained source inputs.
 
 ## Citation syntax
 
@@ -99,3 +99,5 @@ For an existing project using an old depth value, deliberately map light to quic
 Use [Research Literature's standalone qualification CLI](../../research-literature/references/qualification-gate.md) after collecting raw candidates into retrieved-sources.json and completing literature-contract.json. The final gate writes the canonical sources.json; use --replace deliberately for the pending project scaffold and later generated outputs. It preserves its input ledger. Run --phase anchors first for deep discovery, then rank-references with --inventory /absolute/project/anchor-sources.json. Freeze seeds before the backward-reference round. The final gate accepts --expansion /absolute/project/citation-candidates.json.
 
 A top_up_required receipt blocks discovery acceptance. Conduct one additional query pass, append its receipt/candidates with search_pass top_up and rerun with --attempt top_up --replace. After that, return_shortfall is an honest usable pool limit. validate --phase discovery checks the bound receipts, generated list/inventory and retry history; source-count targets for the final cited report remain separate.
+
+After an accepted initial discovery, question-driven supplementary searches use sequential supplement_001, supplement_002 pass records and `--attempt supplement --replace`. Preserve the same contract rules and append raw candidates with the corresponding pass ID. Keep the existing --expansion file for deep runs. See the [supplementary gate procedure](../../research-literature/references/qualification-gate.md#question-driven-supplementary-searches). Revalidate evidence and outline, update argument-plan.json and regenerate keys before incorporating the new findings; existing reviews/compiled exports become stale.

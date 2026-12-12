@@ -200,8 +200,8 @@ def validate_expansion(brief, sources, artifact, raw_sources=None):
         require({s["source_id"] for s in anchors} == set(frozen), "Frozen sources missing from raw inventory")
         require(all(s.get("search_pass", "initial") == "initial" and s.get("discovery_level", "initial") == "initial" for s in anchors),
                 "Top-up or secondary sources cannot become frozen seeds")
-        require(all(s["source_id"] in frozen or s.get("search_pass") == "top_up" for s in sources if s.get("discovery_level", "initial") == "initial"),
-                "Additional initial sources require top-up annotations")
+        require(all(s["source_id"] in frozen or s.get("search_pass") == "top_up" or re.fullmatch(r"supplement_\d{3,}", str(s.get("search_pass", ""))) for s in sources if s.get("discovery_level", "initial") == "initial"),
+                "Additional initial sources require top-up or supplementary-pass annotations")
         expected = graph(anchors)
     else:
         expected = graph(sources)

@@ -1,9 +1,9 @@
 ---
 name: "research-artifacts"
 description: "Required project artifacts, JSON record fields, provenance, and completion states for repeatable Research runs."
-version: "1.0.0"
+version: "2.0.0"
 created: "2026-10-30"
-updated: "2026-10-31"
+updated: "2026-12-12"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -30,6 +30,7 @@ Read before completing project records. [Templates](../templates/brief.json) and
 | citation-candidates.json | Frozen initial pool, resolved ranked backward-reference graph, screening dispositions and coverage limits; pending scaffold at other depths. See [secondary records](#secondary-discovery-records). |
 | appraisals.json | `schema_version`, status and `appraisals` using the [appraisal](../templates/appraisal.json) and [finding](../templates/finding.json) templates. |
 | claims.json | `schema_version`, status and `claims` using the [claim template](../templates/claim.json). |
+| argument-plan.json | `schema_version`, pending/complete `status`, `reader_knowledge`, `necessary_context`, `main_question`, `provisional_contribution`, ordered `steps` and recorded `gaps`. See [argument fields](#argument-plan). |
 | outline.json | `schema_version`, status and prescribed ordered sections. Each has `id`, `heading`, `path`, `purpose`, `source_ids`, `claim_ids`, inclusive `word_budget` with min/max, and neighboring `context`. |
 | argument-review.json / citation-review.json | [Review template](../templates/review.json): type, status, reviewed draft SHA-256, `inputs_sha256` for the brief/sources/appraisals/claims/outline and citation-candidates artifacts, repair count, fixed checks and issues using the [issue template](../templates/issue.json). |
 | exports.json | Schema version and an `exports` array of generated conversion receipts. After actual page inspection, set each Word/PDF entry's `visual_review` to `complete` and add `visual_review_evidence` with rendered page paths and observations. |
@@ -70,9 +71,17 @@ An appraisal has one source_id, an `inspection` of full_text, abstract or metada
 
 A claim has a unique claim_id, text, supported/qualified status, `supports` and `contradicts` arrays of `{"source_id": ..., "finding_id": ...}`, and a qualification where needed. Unsupported/pending claims block structuring until supported, qualified or removed. Links establish traceability; the script cannot judge whether a finding semantically supports a proposition.
 
+## Argument plan
+
+The initialized [argument plan](../templates/argument-plan.json) is working material. Complete it before outline validation and update it when evidence changes. `reader_knowledge`, `main_question` and `provisional_contribution` are nonempty text. `necessary_context` is a list of concrete contextual needs, empty when none is needed beyond the intended reader's prior knowledge.
+
+Each ordered step has a unique `step_id`, `question`, `why_here` explaining its dependency on earlier understanding, `adds` describing what the reader learns, and `claim_ids` from the claims ledger. Each gap has a unique `gap_id`, affected `step_id`, `question`, `why_needed`, `evidence_needed`, `search_passes` referencing actual contract pass IDs, `outcome`, and status answered/limited/out_of_scope before drafting. An answer can come from an already inspected source; explain that in the outcome. A limited gap records actual searches or why a search was inaccessible or outside the task's effort boundary. Keep unanswered propositions out of the claims ledger until supported or qualified.
+
+The validator checks field completeness, IDs, claim links and search-pass links. It cannot establish that the sequence is coherent or a gap adequately investigated. The argument plan joins the review-input hashes, so changing it requires fresh reviews.
+
 ## Reviews and generated results
 
-Argument checks are question_answered, claim_strength, counterevidence, cross_section_consistency and outside_check. Citation checks are source_identity, claim_support, quotations_and_numbers, locators and bibliography. Each check has status pending/checked/not_applicable and evidence describing the actual check or reason it does not apply. Both completed reviews must match draft.md's current SHA-256 and the current input hashes, including citation-candidates.json when present. `validate --phase draft` returns these hashes after you perform the review.
+Argument checks are question_answered, claim_strength, counterevidence, cross_section_consistency, reader_progression, explanatory_completeness and outside_check. Reader progression checks question setup, prior knowledge, contextual dependencies and earned qualifications. Explanatory completeness checks the evidence chain and actual gap-search outcomes. Citation checks are source_identity, claim_support, quotations_and_numbers, locators and bibliography. Each check has status pending/checked/not_applicable and evidence describing the actual check or reason it does not apply. Both completed reviews must match draft.md's current SHA-256 and the current input hashes, including citation-candidates.json when present. `validate --phase draft` returns these hashes after you perform the review.
 
 Issues require issue_id, passage, severity critical/major/minor, status open/resolved, problem, and the actual correction for resolved issues. Open critical/major issues block finalization. `repair_passes` counts substantive repair rounds and cannot exceed two.
 
@@ -99,13 +108,13 @@ Set overall status complete after all candidates are screened with complete retr
 
 Secondary sources use `discovery_level: secondary` and the [secondary-discovery template](../templates/secondary-discovery.json): `candidate_id`, representative `citing_source_ids`, `overlap_count`, `journal_filter` (overlap_exempt or ordinary), `relevance_reason`, and `other_criteria_evidence`. The latter describes actual screening of remaining inclusion rules; scripts do not judge scientific relevance. overlap_exempt needs two distinct initial citing works; ordinary applies the CSV rule or existing explicit request overrides. A singleton journal article cannot bypass that rule. New secondary reference lists do not participate in the graph. Every addition must match one included candidate; citing paths, counts and graph hashes are checked against current initial references.
 
-Before freezing, the anchor gate applies the ordinary journal rule and second-record verification. Final overlap counts use only qualified initial works; rejected anchors stay in the raw ledger and frozen edge evidence but no longer earn exemptions. Topic-search top-ups carry `search_pass: top_up` and never become seeds. An empty qualified anchor pool produces an explicitly partial empty graph.
+Before freezing, the anchor gate applies the ordinary journal rule and second-record verification. Final overlap counts use only qualified initial works; rejected anchors stay in the raw ledger and frozen edge evidence but no longer earn exemptions. Topic-search top-ups carry `search_pass: top_up`; focused supplementary additions carry their `supplement_NNN` pass ID. Neither becomes a seed or receives a graph-backed journal exception. An empty qualified anchor pool produces an explicitly partial empty graph.
 
 The graph joins the review-input hashes so later edits invalidate argument/citation reviews. Preserve the full graph for objective checks even when only a subset of the initial pool is eventually cited. Do not transfer automatic overlap exceptions into the explicit request `journal_exceptions` list.
 
 
 ## Qualified discovery artifacts
 
-The Literature gate owns sources.json, sources.md, excluded-sources.json, qualified-expansion.json and source-gate.json. Preserve source-gate.initial.json and gate-input.initial.json; after a top-up also preserve source-gate.top_up.json and gate-input.top_up.json. Initial anchor qualification produces anchor-sources.json and anchor-gate.json. Every source retains search_pass (initial or top_up), verification observations, relevance/inclusion screening and original provenance. Templates for these observations live beside Research Literature.
+The Literature gate owns sources.json, sources.md, excluded-sources.json, qualified-expansion.json and source-gate.json. Preserve source-gate.initial.json and gate-input.initial.json; after a top-up also preserve source-gate.top_up.json and gate-input.top_up.json. Initial anchor qualification produces anchor-sources.json and anchor-gate.json. Every source retains search_pass (initial, top_up or a recorded supplement_NNN), verification observations, relevance/inclusion screening and original provenance. Templates for these observations live beside Research Literature.
 
 Research's discovery validator requires a current handoff-ready gate receipt bound to the exact raw inventory, contract and optional raw graph, checks the contract against the brief, and verifies generated list/data hashes. The source target counts qualified discoveries, not citations. A return_shortfall receipt is acceptable after one top-up; zero sources cannot support drafting a research report. Gate, contract, raw inventory and normalized graph join review input hashes, so changed discovery evidence requires fresh reviews and citation/export checks.

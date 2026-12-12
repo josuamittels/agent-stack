@@ -53,6 +53,9 @@ class HelperTests(unittest.TestCase):
                 (self.project / section["path"]).write_text(
                     f"## {section['heading']}\n\nUnicode café and α remain intact [@{citation_key('fixture-book')}, p. 3].\n", encoding="utf-8")
         self.save("outline.json", outline)
+        self.save("argument-plan.json", {"schema_version": 1, "status": "complete", "reader_knowledge": "Converter fixture objects",
+            "necessary_context": [], "main_question": "Do helper contracts hold?", "provisional_contribution": "Mechanical preservation only",
+            "steps": [{"step_id": "step-1", "question": "What survives conversion?", "why_here": "Starting question", "adds": "Fixture evidence", "claim_ids": ["c1"]}], "gaps": []})
 
     def assembled(self):
         self.ready()
@@ -127,16 +130,32 @@ class HelperTests(unittest.TestCase):
         self.save("sources.json", sources)
         self.call("validate", "--project", self.project, "--phase", "discovery", expected=1)
 
-    def test_literature_review_has_prescribed_extra_sections(self):
+    def test_both_document_types_use_article_structure(self):
         target = Path(self.tmp.name) / "review"
         self.call("init", "--project", target, "--topic", "Fixture", "--type", "literature-review")
         names = [r["heading"] for r in load(target / "outline.json")["sections"]]
-        self.assertEqual(len(names), 9)
-        self.assertIn("Evidence overview", names)
-        self.assertIn("Disagreements and evidence gaps", names)
+        expected = ["Abstract", "Introduction", "Methods", "Results", "Discussion", "Conclusion", "References"]
+        self.assertEqual(names, expected)
+        self.assertEqual([r["heading"] for r in load(self.project / "outline.json")["sections"]], expected)
         target2 = Path(self.tmp.name) / "explicit-chat"
         self.call("init", "--project", target2, "--topic", "Fixture", "--formats", "chat")
         self.assertEqual(load(target2 / "brief.json")["constraints"]["requested_formats"]["source"], "request")
+
+    def test_argument_plan_blocks_unresolved_gaps_and_tracks_review_inputs(self):
+        self.ready()
+        plan = load(self.project / "argument-plan.json")
+        plan["gaps"] = [{"gap_id": "gap-1", "step_id": "step-1", "question": "Missing premise?", "why_needed": "Affects answer",
+            "evidence_needed": "Fixture comparison", "outcome": "Pending", "status": "pending", "search_passes": []}]
+        self.save("argument-plan.json", plan)
+        self.call("validate", "--project", self.project, "--phase", "outline", expected=1)
+        plan["gaps"][0].update(status="limited", outcome="Outside fixture access")
+        self.save("argument-plan.json", plan)
+        self.call("validate", "--project", self.project, "--phase", "outline")
+        self.call("assemble", "--project", self.project)
+        self.reviews()
+        plan["provisional_contribution"] = "Changed contribution"
+        self.save("argument-plan.json", plan)
+        self.call("validate", "--project", self.project, "--phase", "review", expected=1)
 
     def test_manifest_order_missing_and_duplicate_sections(self):
         self.ready()

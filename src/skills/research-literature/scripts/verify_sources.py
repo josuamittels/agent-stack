@@ -20,7 +20,7 @@ def main(argv=None):
         parser.add_argument("--inventory", type=Path, required=True)
         parser.add_argument("--expansion", type=Path)
         parser.add_argument("--output-dir", type=Path, required=True)
-        parser.add_argument("--attempt", choices=["initial", "top_up"], default="initial")
+        parser.add_argument("--attempt", choices=["initial", "top_up", "supplement"], default="initial")
         parser.add_argument("--phase", choices=["pool", "anchors", "final"], default="final")
         parser.add_argument("--replace", action="store_true")
         result = run_gate(parser.parse_args(argv))

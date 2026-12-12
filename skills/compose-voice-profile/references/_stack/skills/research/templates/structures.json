@@ -3,39 +3,34 @@
   "types": {
     "research-report": [
       {
-        "id": "summary",
-        "heading": "Executive summary",
-        "purpose": "Answer the question with the central findings and decisive qualifications."
+        "id": "abstract",
+        "heading": "Abstract",
+        "purpose": "Summarize the question, actual approach, principal results, contribution and decisive limits in a compact standalone account."
       },
       {
-        "id": "scope",
-        "heading": "Research question and scope",
-        "purpose": "State the bounded question, reader, setting and inclusion boundaries."
+        "id": "introduction",
+        "heading": "Introduction",
+        "purpose": "Establish reader-relevant context and prior knowledge, develop the unresolved problem, and state the bounded question and intended contribution."
       },
       {
         "id": "methods",
-        "heading": "Search and selection methods",
-        "purpose": "Describe this report’s actual search, screening, appraisal and synthesis methods."
+        "heading": "Methods",
+        "purpose": "Describe the actual search, selection, supplementary searches, appraisal and synthesis used for this report, with coverage and access limits."
       },
       {
-        "id": "findings",
-        "heading": "Findings and evidence synthesis",
-        "purpose": "Synthesize supporting and contrary evidence by relevant themes."
+        "id": "results",
+        "heading": "Results",
+        "purpose": "Present and synthesize inspected findings in the order needed to answer the question, including contrary evidence and consequential gaps."
       },
       {
         "id": "discussion",
-        "heading": "Discussion and implications",
-        "purpose": "Interpret the synthesis, alternatives and supported implications."
-      },
-      {
-        "id": "limits",
-        "heading": "Limitations and unresolved questions",
-        "purpose": "Identify evidence and report-method limits and what remains unresolved."
+        "heading": "Discussion",
+        "purpose": "Explain how the results change understanding; assess explanations, context, alternatives and implications, with evidence and report-method limitations."
       },
       {
         "id": "conclusion",
         "heading": "Conclusion",
-        "purpose": "Answer within the established bounds without introducing new evidence."
+        "purpose": "Answer the opening question and state the supported contribution and essential limits without new evidence."
       },
       {
         "id": "references",
@@ -45,44 +40,34 @@
     ],
     "literature-review": [
       {
-        "id": "summary",
-        "heading": "Summary",
-        "purpose": "Summarize the question, coverage, principal synthesis and uncertainty."
+        "id": "abstract",
+        "heading": "Abstract",
+        "purpose": "Summarize the review question, actual coverage and approach, principal synthesis, contribution and decisive limits."
       },
       {
-        "id": "scope",
-        "heading": "Review question and scope",
-        "purpose": "State the review question and its conceptual, contextual and date boundaries."
+        "id": "introduction",
+        "heading": "Introduction",
+        "purpose": "Establish the conceptual and contextual background, relevant prior work, unresolved problem, bounded review question and intended contribution."
       },
       {
         "id": "methods",
-        "heading": "Search and selection methods",
-        "purpose": "Describe the review’s actual discovery, selection, appraisal and synthesis."
+        "heading": "Methods",
+        "purpose": "Describe the actual discovery, selection, supplementary searches, appraisal and synthesis, with coverage and access limits."
       },
       {
-        "id": "overview",
-        "heading": "Evidence overview",
-        "purpose": "Describe the included source types, contexts and inspection limitations."
+        "id": "results",
+        "heading": "Results",
+        "purpose": "Describe the evidence base and synthesize themes, convergences, disagreements and gaps in the order needed to answer the review question."
       },
       {
-        "id": "synthesis",
-        "heading": "Thematic synthesis",
-        "purpose": "Compare evidence across the themes needed to answer the review question."
-      },
-      {
-        "id": "disagreements",
-        "heading": "Disagreements and evidence gaps",
-        "purpose": "Explain supported differences and gaps within the inspected evidence."
-      },
-      {
-        "id": "limits",
-        "heading": "Interpretation and limitations",
-        "purpose": "Interpret the synthesis within study-level and review-level limits."
+        "id": "discussion",
+        "heading": "Discussion",
+        "purpose": "Interpret what the synthesis adds to prior understanding, compare explanations and implications, and assess study-level and review-level limitations."
       },
       {
         "id": "conclusion",
         "heading": "Conclusion",
-        "purpose": "State the supported answer and essential bounds without new evidence."
+        "purpose": "Answer the review question and state the supported contribution and essential limits without new evidence."
       },
       {
         "id": "references",

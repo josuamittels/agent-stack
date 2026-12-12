@@ -1,9 +1,9 @@
 ---
 name: "research-literature"
 description: "Search journal-filtered scholarly databases, cross-reference work identities and citation links, and return source-linked records, abstracts, and a caller-ready search receipt."
-version: "1.0.0"
+version: "1.1.0"
 created: "2026-10-25"
-updated: "2026-10-31"
+updated: "2026-12-12"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -83,6 +83,8 @@ If any discipline is unavailable, perform it directly and report the fallback. C
 ### 1. Frame the search
 
 Identify the main concepts, population or setting, and outcome or relationship in the topic where applicable. Build a short concept list with relevant synonyms, spelling variants, and closely related terms. Prepare a few focused searches that cover those terms. Do not force a clinical or other field-specific framework onto a topic that does not fit it.
+
+When Research returns a consequential contextual or explanatory gap after initial discovery, conduct a focused supplementary search under the same rules. Preserve earlier searches and raw candidates. Search for evidence that could support or weaken the proposed explanation, and return inspected metadata/abstracts, query outcomes and remaining limits. Follow [question-driven supplementary qualification](references/qualification-gate.md#question-driven-supplementary-searches) with the caller's sequential supplement_NNN pass ID. This is separate from the single source-count top-up and does not start another citation hop or add frozen seeds. A gap search has no new source-count quota; use the existing combined discovery target.
 
 Choose search angles that serve the question, such as foundations, current work, methods, applications, or limitations. For an interdisciplinary question, cover the relevant domains with distinct queries. Resolve seed references in an appropriate scholarly database and use their verified terminology to refine queries. Seek reviews, foundational work, recent studies, or alternative perspectives when relevant and permitted by the criteria. Do not impose quotas, default date windows, language restrictions, or citation thresholds to create that range. Do not use a general web search engine to find candidate works, even if all scholarly providers are unavailable; report discovery as incomplete instead.
 

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "515429ee3b2fd641ee35f141db87ce5ca867ec6daf276951de11a9abd0e49c2d",
+  "catalog_sha256": "53d9a90cb774244cfc4c272865558ef31080c004f0c281166f9b34795918e309",
   "name": "spawn-evals",
   "version": "1.0.0",
   "status": "stable",
-  "stack_version": "0.63.0",
+  "stack_version": "0.64.0",
   "channel": "release",
   "dependencies": [
     {
@@ -51,7 +51,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "7ad1138e6a76933a953d20918f2d08dfa0e2c6d7c79afcf7040f947852e90414",
+      "sha256": "256fa68ea1ef0029c6276da70d9c8dcd42f2e27eede9ec2355fa96392d80d495",
       "mode": 420
     }
   }

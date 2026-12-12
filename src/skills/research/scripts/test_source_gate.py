@@ -97,6 +97,53 @@ class GateTests(unittest.TestCase):
         self.contract["search_passes"].append({"pass_id": "top_up", "status": "complete", "reason": "Address one missing fixture topic", "queries": [
             {"provider": "fixture", "query": "additional fixture query", "filters": {"journal": "eligible fixtures"}, "outcome": "zero_results", "retrieved_at": "2026-10-31"}]})
 
+    def supplement(self, number, outcome="retrieved"):
+        self.contract["search_passes"].append({"pass_id": f"supplement_{number:03d}", "status": "complete",
+            "reason": "Address a missing explanatory link", "question": f"Which evidence resolves gap {number}?", "queries": [
+                {"provider": "fixture", "query": f"context and competing explanation {number}", "filters": {}, "outcome": outcome, "retrieved_at": "2026-12-12"}]})
+
+    def test_supplements_preserve_receipts_and_freeze_completed_rounds(self):
+        self.call()
+        original = (self.out / "source-gate.initial.json").read_bytes()
+        self.supplement(1)
+        self.inventory["sources"].append({**self.source("c"), "search_pass": "supplement_001"})
+        self.assertEqual(self.call(attempt="supplement", replace=True)["qualified_count"], 3)
+        validate_receipt(self.out / "source-gate.json")
+        self.assertEqual((self.out / "source-gate.initial.json").read_bytes(), original)
+        self.inventory["sources"].append({**self.source("d"), "search_pass": "supplement_001"})
+        self.call(attempt="supplement", replace=True, expected=1)
+        self.inventory["sources"].pop()
+        self.supplement(2, "zero_results")
+        self.call(attempt="supplement", replace=True)
+        validate_receipt(self.out / "source-gate.json")
+        self.contract["search_passes"][1]["question"] = "Changed earlier question"
+        self.call(attempt="supplement", replace=True, expected=1)
+
+    def test_supplement_cannot_bypass_top_up_or_original_constraints(self):
+        self.inventory["sources"] = self.inventory["sources"][:1]
+        self.call()
+        self.supplement(1)
+        self.call(attempt="supplement", replace=True, expected=1)
+        self.contract["search_passes"].pop()
+        self.top_up()
+        self.call(attempt="top_up", replace=True)
+        self.supplement(1)
+        result = self.call(attempt="supplement", replace=True)
+        self.assertTrue(result["top_up_used"])
+        validate_receipt(self.out / "source-gate.json")
+        self.contract["criteria"] = {"year_min": 2000}
+        self.call(attempt="supplement", replace=True, expected=1)
+
+    def test_supplement_requires_question_and_cannot_reset_history(self):
+        self.call()
+        self.supplement(1)
+        self.contract["search_passes"][-1].pop("question")
+        self.call(attempt="supplement", replace=True, expected=1)
+        self.contract["search_passes"][-1]["question"] = "Missing contextual link?"
+        self.call(attempt="supplement", replace=True)
+        self.contract["search_passes"] = self.contract["search_passes"][:1]
+        self.call(replace=True, expected=1)
+
     def test_complete_list_and_receipt(self):
         result = self.call()
         self.assertEqual(result["qualified_count"], 2)
@@ -264,6 +311,22 @@ class GateTests(unittest.TestCase):
         self.assertEqual(normalized["initial_source_ids"], ["a", "b"])
         self.assertEqual(graph(self.inventory["sources"])["initial_source_ids"], ["a", "b"])
         self.assertEqual(next(s for s in output["sources"] if s["source_id"] == "target")["secondary_discovery"]["overlap_count"], 2)
+
+    def test_deep_supplements_do_not_change_seeds_or_earn_overlap_exemptions(self):
+        expansion = self.deep_fixture()
+        self.supplement(1)
+        entry = self.source("context")
+        entry.update(search_pass="supplement_001", discovery_level="initial")
+        self.inventory["sources"].append(entry)
+        output, _, normalized, _, receipt = evaluate(self.contract, self.inventory, expansion, "supplement", "final")
+        self.assertEqual(receipt["qualified_count"], 4)
+        self.assertEqual(normalized["initial_source_ids"], ["a", "b"])
+        self.assertEqual(graph(output["sources"])["initial_source_ids"], ["a", "b"])
+        entry.update(publication_type="journal_article", journal_title="Unmatched fixture journal", issns=[],
+                     secondary_discovery={"journal_filter": "overlap_exempt", "overlap_count": 2})
+        self.assertEqual(evaluate(self.contract, self.inventory, expansion, "supplement", "final")[-1]["qualified_count"], 3)
+        entry["discovery_level"] = "secondary"
+        self.assertEqual(evaluate(self.contract, self.inventory, expansion, "supplement", "final")[-1]["qualified_count"], 3)
 
     def test_deep_empty_anchor_pool_and_anchor_phase(self):
         self.contract["depth"] = "deep"

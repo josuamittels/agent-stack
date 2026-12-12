@@ -79,8 +79,17 @@ def validate_contract(contract, attempt, phase):
         request_ids.append(item["request_id"])
     require(len(set(request_ids)) == len(request_ids), "Duplicate source request IDs")
     passes = contract.get("search_passes")
-    expected = ["initial", "top_up"] if attempt == "top_up" else ["initial"]
-    require(isinstance(passes, list) and [p.get("pass_id") for p in passes if isinstance(p, dict)] == expected, "Record exactly one initial pass and at most one top-up")
+    require(isinstance(passes, list) and all(isinstance(p, dict) for p in passes), "Invalid search passes")
+    ids = [p.get("pass_id") for p in passes]
+    base = ["initial", "top_up"] if "top_up" in ids else ["initial"]
+    if attempt == "supplement":
+        supplements = ids[len(base):]
+        require(supplements and supplements == [f"supplement_{i:03d}" for i in range(1, len(supplements) + 1)]
+                and ids[:len(base)] == base and phase == "final", "Append sequential supplementary passes after completed discovery")
+        require(all(text(p.get("question")) for p in passes[len(base):]), "Supplementary passes need a consequential question")
+    else:
+        expected = ["initial", "top_up"] if attempt == "top_up" else ["initial"]
+        require(ids == expected, "Record exactly one initial pass and at most one top-up")
     seen = set()
     for row in passes:
         require(row.get("status") in {"complete", "blocked"} and isinstance(row.get("queries"), list) and row["queries"], "Record actual search attempts, including blocked searches")
@@ -238,8 +247,8 @@ def qualify(contract, inventory, expansion=None, phase="final"):
             reason = "invalid discovery level"
         elif source.get("search_pass", "initial") not in allowed_passes:
             reason = "unrecorded search pass"
-        elif source.get("search_pass") == "top_up" and source.get("discovery_level", "initial") != "initial":
-            reason = "top-up results cannot be citation expansion additions"
+        elif (source.get("search_pass") == "top_up" or str(source.get("search_pass", "")).startswith("supplement_")) and source.get("discovery_level", "initial") != "initial":
+            reason = "Top-up and supplementary results cannot be citation expansion additions"
         elif not (url(source.get("article_url")) or source.get("doi") or any(url(p.get("record_url")) for p in source.get("provenance", []) if isinstance(p, dict))):
             reason = "no valid work link"
         else:
@@ -401,7 +410,7 @@ def evaluate(contract, inventory, expansion, attempt, phase):
     report = {"schema_version": 1, "status": "ok", "reference_sha256": {"journal_csv": file_hash(SKILL / "references/journals.csv")}, "phase": phase, "attempt": attempt, "action": action,
               "handoff_ready": phase == "final" and action != "top_up_required", "qualified_count": count,
               "target": target, "target_status": "below_minimum" if short else "above_target" if target["max"] is not None and count > target["max"] else "within_target",
-              "shortfall": max(0, target["min"] - count), "top_up_used": attempt == "top_up", "decisions": decisions,
+              "shortfall": max(0, target["min"] - count), "top_up_used": any(p["pass_id"] == "top_up" for p in contract["search_passes"]), "decisions": decisions,
               "counts": {"considered": inventory.get("search_receipt", {}).get("considered_count"),
                          "candidate_records": len(inventory["sources"]),
                          "retrieved": sum(bool(s.get("provenance")) for s in inventory["sources"]), "qualified": count,
@@ -410,8 +419,42 @@ def evaluate(contract, inventory, expansion, attempt, phase):
     return qualified, rejected, normalized, render(qualified), report
 
 
+def attempt_key(contract, attempt):
+    return contract["search_passes"][-1]["pass_id"] if attempt == "supplement" else attempt
+
+
+def supplement_history(contract, inventory, expansion, directory):
+    validate_contract(contract, "supplement", "final")
+    passes = contract["search_passes"]
+    base_size = 2 if passes[1]["pass_id"] == "top_up" else 1
+    for index in range(base_size, len(passes)):
+        previous_key = passes[index - 1]["pass_id"]
+        receipt = load(directory / f"source-gate.{previous_key}.json")
+        snapshot_path = directory / f"gate-input.{previous_key}.json"
+        prior = load(snapshot_path)
+        require(receipt.get("snapshot_sha256") == file_hash(snapshot_path), "Supplementary history snapshot changed")
+        expected = evaluate(prior["contract"], prior["inventory"], prior["expansion"], receipt["attempt"], "final")[-1]
+        require(all(receipt.get(k) == v for k, v in expected.items()) and receipt.get("handoff_ready") is True,
+                "Supplementary search requires a completed previous qualification gate")
+        require(contract_core(contract) == contract_core(prior["contract"])
+                and prior["contract"]["search_passes"] == passes[:index], "Preserve supplementary search rules and earlier queries")
+        previous = {s["source_id"]: s for s in prior["inventory"]["sources"]}
+        current = {s["source_id"]: s for s in inventory["sources"]}
+        require(previous.keys() <= current.keys(), "Preserve all earlier raw candidates during supplementation")
+        require(all(current[sid].get("search_pass", "initial") == source.get("search_pass", "initial")
+                    and current[sid].get("discovery_level", "initial") == source.get("discovery_level", "initial")
+                    for sid, source in previous.items()), "Preserve earlier discovery annotations")
+        later = {p["pass_id"] for p in passes[index:]}
+        require(all(s.get("search_pass") in later and s.get("discovery_level", "initial") == "initial"
+                    for sid, s in current.items() if sid not in previous), "New supplementary records need their recorded pass and initial discovery level")
+        require(expansion == prior["expansion"], "Supplementary searches preserve the frozen one-hop graph")
+    return attempt_key(contract, "supplement")
+
+
 def run_gate(args):
     contract, inventory = load(args.contract), load(args.inventory)
+    require(args.attempt == "supplement" or not list(args.output_dir.glob("source-gate.supplement_*.json")),
+            "Supplementary history exists; do not reset it with an earlier attempt")
     if args.phase == "final" and args.attempt == "initial":
         require(not (args.output_dir / "source-gate.top_up.json").exists(), "Top-up already used; start a new invocation rather than resetting history")
     if args.attempt == "top_up" and (args.output_dir / "gate-input.top_up.json").exists():
@@ -420,6 +463,15 @@ def run_gate(args):
                 and {s["source_id"] for s in inventory["sources"]} == {s["source_id"] for s in completed["inventory"]["sources"]},
                 "Top-up search/candidate set is frozen; replacement can repair metadata, not add another search pass")
     expansion = load(args.expansion) if args.expansion else None
+    key_name = attempt_key(contract, args.attempt)
+    if args.attempt == "supplement":
+        supplement_history(contract, inventory, expansion, args.output_dir)
+        completed_path = args.output_dir / f"gate-input.{key_name}.json"
+        if completed_path.exists():
+            completed = load(completed_path)
+            require(contract["search_passes"] == completed["contract"]["search_passes"]
+                    and {s["source_id"] for s in inventory["sources"]} == {s["source_id"] for s in completed["inventory"]["sources"]},
+                    "Completed supplementary pass is frozen; append a new question-driven pass")
     if args.attempt == "top_up":
         previous = load(args.output_dir / "source-gate.initial.json")
         snapshot = args.output_dir / "gate-input.initial.json"
@@ -450,8 +502,8 @@ def run_gate(args):
     name = "pool-gate.json" if args.phase == "pool" else "anchor-gate.json" if args.phase == "anchors" else "source-gate.json"
     payloads[output / name] = dump(receipt)
     if args.phase == "final":
-        payloads[output / f"source-gate.{args.attempt}.json"] = dump(receipt)
-        payloads[output / f"gate-input.{args.attempt}.json"] = snapshot
+        payloads[output / f"source-gate.{key_name}.json"] = dump(receipt)
+        payloads[output / f"gate-input.{key_name}.json"] = snapshot
     protected = [args.contract, args.inventory] + ([args.expansion] if args.expansion else [])
     outputs = publish(payloads, args.replace, protected)
     return {**receipt, "outputs": outputs}
@@ -468,7 +520,7 @@ def validate_receipt(path, contract_path=None, inventory_path=None, expansion_pa
         require((file_hash(saved) if saved else None) == receipt["input_sha256"][name], "Stale literature gate inputs")
     contract, inventory = load(paths["contract"]), load(paths["inventory"])
     expansion = load(paths["expansion"]) if paths["expansion"] else None
-    snapshot = Path(path).parent / f"gate-input.{receipt['attempt']}.json"
+    snapshot = Path(path).parent / f"gate-input.{attempt_key(contract, receipt['attempt'])}.json"
     require(receipt.get("snapshot_sha256") == file_hash(snapshot)
             == digest(dump({"contract": contract, "inventory": inventory, "expansion": expansion})),
             "Current gate snapshot changed or differs from source inputs")
@@ -478,6 +530,23 @@ def validate_receipt(path, contract_path=None, inventory_path=None, expansion_pa
     for name, data in zip(("inventory", "excluded", "expansion", "readable"), expected[:4]):
         content = data if name == "readable" else dump(data)
         require(digest(content) == receipt["output_sha256"][name] == file_hash(receipt["output_paths"][name]), "Stale or inconsistent final source list/data")
+    if receipt["attempt"] == "supplement":
+        supplement_history(contract, inventory, expansion, Path(path).parent)
+        if receipt["top_up_used"]:
+            first = load(Path(path).parent / "gate-input.initial.json")
+            top = load(Path(path).parent / "gate-input.top_up.json")
+            original_ids = {s["source_id"] for s in first["inventory"]["sources"]}
+            require(original_ids <= {s["source_id"] for s in top["inventory"]["sources"]}
+                    and all(s.get("search_pass") == "top_up" and s.get("discovery_level", "initial") == "initial"
+                            for s in top["inventory"]["sources"] if s["source_id"] not in original_ids),
+                    "Invalid original top-up candidate history")
+            require(contract_core(first["contract"]) == contract_core(top["contract"])
+                    and top["contract"]["search_passes"][0] == first["contract"]["search_passes"][0], "Invalid original top-up contract")
+            prior = evaluate(first["contract"], first["inventory"], first["expansion"], "initial", "final")[-1]
+            saved = load(Path(path).parent / "source-gate.initial.json")
+            require(saved.get("snapshot_sha256") == file_hash(Path(path).parent / "gate-input.initial.json")
+                    and all(saved.get(k) == v for k, v in prior.items()) and prior["action"] == "top_up_required",
+                    "Invalid original shortfall history")
     if receipt["attempt"] == "top_up":
         first_path = Path(path).parent / "source-gate.initial.json"
         first = load(first_path)

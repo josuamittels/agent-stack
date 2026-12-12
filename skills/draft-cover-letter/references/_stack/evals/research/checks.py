@@ -229,7 +229,7 @@ def check_literature_gate(context):
         receipt = load(project / "source-gate.json")
         return _result("pass", "literature gate", "verified qualifying source pool",
                        {"qualified_count": receipt["qualified_count"], "action": receipt["action"], "shortfall": receipt["shortfall"]},
-                       "qualified inventory and list match current inputs; any shortfall follows one top-up", evidence)
+                       "qualified inventory and list match current inputs; any initial shortfall follows one top-up; supplementary search history is preserved", evidence)
     except Exception as error:
         return _result("fail", "literature gate", "qualification/receipt consistency", str(error),
                        "current verified, journal-compliant inventory and bounded retry history", evidence)
@@ -519,3 +519,23 @@ def check_requested_formats(context):
     status = "fail" if "fail" in statuses else "unverified" if "unverified" in statuses else "pass"
     return _result(status, "requested formats", "report-to-export consistency", results,
                    "requested formats preserve current report revision and supported structures; binary layout review recorded", evidence)
+
+
+def check_article_structure(context):
+    evidence = ["/evidence/project_dir", "/outputs/report"]
+    project = _project_evidence(context)
+    if project is None:
+        return _result("unverified", "article structure", "project evidence", None,
+                       "current manuscript and prescribed article sections", evidence)
+    try:
+        sys.path.insert(0, str(ROOT / "skills/research/scripts"))
+        from research_common import load, parse_markdown, headers
+        from research_project import validate_project, structures
+        validate_project(project, "draft")
+        expected = [s["heading"] for s in structures(load(project / "brief.json")["document_type"])]
+        actual = headers(parse_markdown(context["outputs"]["report"]))
+        return _result("pass" if actual == expected else "fail", "article structure", "ordered sections and argument links",
+                       actual, expected, evidence)
+    except Exception as error:
+        return _result("unverified" if getattr(error, "unavailable", False) else "fail", "article structure", "manuscript contracts",
+                       str(error), "prescribed article structure and linked argument plan", evidence)

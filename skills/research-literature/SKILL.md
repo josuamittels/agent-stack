@@ -5,9 +5,9 @@ description: Search journal-filtered scholarly databases, cross-reference work
   and a caller-ready search receipt.
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   status: stable
-  stack-version: 0.63.0
+  stack-version: 0.64.0
   distribution: release
 ---
 

@@ -1,9 +1,9 @@
 ---
 name: "english-best-practices"
 description: "Reference for English-language writing conventions and examples. Consult when drafting or editing English content."
-version: "1.0.0"
+version: "1.1.0"
 created: "2026-10-24"
-updated: "2026-10-31"
+updated: "2026-12-12"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -679,6 +679,26 @@ Bound claims such as "the first study" or "no previous research" by what the ava
 
 The second version requires both statements to match the reviewed literature. A limitation of the available review is not necessarily a gap in the field as a whole.
 
+#### Scientific storytelling and the reader's changing understanding
+
+Build an intelligible path from the reader's starting knowledge to the paper's contribution. Establish the situation and relevant prior understanding, identify the unresolved question, develop the evidence that changes the answer, and explain what can now be understood more precisely. Scientific storytelling comes from the order and explanatory connection of supported material. Preserve uncertainty and conflicting findings throughout.
+
+Decide what the intended reader can reasonably know at entry. Introduce the people, institutions, concepts, chronology, scale, and conditions needed for the next inference before relying on them. Select context by its explanatory role. A background passage should help the reader understand the question, assess an explanation, or interpret a finding. Familiar readers may need only a short reminder; readers new to the subject need enough context to follow the same reasoning.
+
+Make each substantial passage answer a question the introduction, preceding evidence, or stated research question has made relevant. The question can be implicit when the connection is clear. State it when the reader would otherwise have to guess why the passage is present. Let an initial finding motivate the next explanatory question, then develop the evidence needed to answer it. A transition word cannot supply a missing premise or an unexplained change of scale.
+
+Explain the extension of knowledge as it occurs. Show how a finding confirms, revises, complicates, or limits the account established so far. Distinguish the question the paper can answer from a related question it cannot yet resolve. Keep the final contribution proportional to that actual change in understanding.
+
+When a qualification addresses a plausible inference from the preceding evidence, make that inference and the evidential limit clear together. Remove rebuttals to positions the reader has no reason to consider. State the supported claim with its scope where that is enough. An isolated sentence such as "This does not establish a general effect" needs a relevant generalization at issue and an explanation of what limits it. Preserve a decisive limitation even when it interrupts a preferred account, and place it beside the affected claim rather than repeating generic cautions after every fact.
+
+#### Context and explanatory completeness
+
+An account of what happened may leave the reader unable to understand how or why it happened. Identify the missing explanatory links and establish what kind of evidence could address them. Relevant context can include institutions, social formation, prevailing ideas, material conditions, incentives, technologies, and available alternatives. Include only dimensions that bear on the question, with dates and scale suited to the inference.
+
+Support contextual claims in their own right. Evidence about an environment establishes conditions or available ideas; attributing a particular belief, motive, decision, or effect requires an additional evidential connection. Make that connection explicit when supported. Distinguish an actor's stated reason, an observed constraint, a scholar's interpretation, and the writer's explanatory hypothesis.
+
+Use gaps to guide further investigation when research is in scope. An important missing link should prompt a targeted evidence request before becoming a final limitation. Seek evidence that could support or weaken the proposed explanation, and revise the explanation when findings warrant it. If access, available evidence, or scope prevents resolution, say which link remains open and how it limits the answer. Preserve ambiguity where the record cannot decide between serious alternatives.
+
 #### Titles, abstracts, and keywords
 
 A title should identify the central subject and the scope needed to distinguish the paper. Put useful concepts ahead of empty openers such as "An investigation of." Include the population, setting, material, or design when that information changes what readers should expect. Avoid unfamiliar abbreviations and wordplay whose meaning remains obscure.
@@ -713,7 +733,7 @@ Let the article type and its reasoning determine the structure. These functions 
 
 | Section | Writing function |
 | --- | --- |
-| Introduction | Establish the specific problem, necessary context, relevant uncertainty, and purpose. Make the question and contribution recognizable without an unnecessarily broad historical opening. |
+| Introduction | Build from the reader's expected knowledge through necessary context and prior work to the unresolved problem, explicit question, and contribution the paper can make. |
 | Literature or conceptual background | Establish the knowledge and concepts the argument depends on. Synthesize relevant evidence and explain the unresolved issue. |
 | Methods | Describe the design, material or participants, measures, procedures, and analysis in enough detail to understand how the evidence was produced. Explain consequential choices and limits. |
 | Results or findings | Present the findings relevant to the questions, including material negative or inconclusive findings. Lead with what was found rather than an unexplained name of a test. |
@@ -731,7 +751,7 @@ When results and discussion are separate, keep the distinction between reporting
 | Research proposal | Distinguish existing evidence and completed work from planned methods, expected outcomes, and potential benefits. Connect objectives to a feasible approach and acknowledge consequential uncertainties. |
 | Policy brief | Make the problem, evidence, options, tradeoffs, and recommendation accessible to the intended decision-maker. Distinguish a supported finding from a value judgment or preferred action, and state implementation constraints relevant to the recommendation. |
 
-These are available forms, not mandatory outlines. Use only the sections and amount of signposting that the argument and publication require.
+These are available forms, not mandatory outlines. Follow the owning workflow's or publication's required structure, and develop the argument within it. A common article sequence is Abstract, Introduction, Methods, Results, Discussion, Conclusion, and References. For a research synthesis, Results reports the inspected evidence and its synthesis; Methods describes the report's actual search, selection, appraisal, and synthesis. Place study-level and report-level limitations in Discussion. Use only the amount of signposting the reader needs.
 
 #### Methods and findings in concrete terms
 
