@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "b86505d4bf341718d741001e31048437d6512be63ad74592e3891a6b49a08621",
+  "catalog_sha256": "1c24738311cd242ee913598723276172690dc574929e1a963c63da9ddbe8f30a",
   "name": "setup-agent-stack",
   "version": "1.0.0",
   "status": "stable",
-  "stack_version": "0.67.0",
+  "stack_version": "0.68.0",
   "channel": "release",
   "dependencies": [
     {
@@ -19,7 +19,7 @@
     },
     {
       "name": "skill-issue",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "status": "stable"
     },
     {
@@ -42,7 +42,7 @@
     "src/skills/setup-agent-stack/references/hosts.md": "ffce05f9d2f8637dac3fc3603087adb0dddadeefa89b0cff4311fe548b948df6",
     "src/skills/setup-agent-stack/scripts/setup.mjs": "5f125f9bb2d86f1a331bbe5c6c735b77a5a15762aef7740528f087f0dba7ed1a",
     "src/skills/setup-agent-stack/templates/global-routing.md": "446e2f1fb5b66c88695a27b78f23f79e1f26c1658fd12c1cbd6a5e4e01d04208",
-    "src/skills/skill-issue/SKILL.md.tmpl": "7355f51f2b0fa01110fc9cf2bd0bbd36830ceb95cd1466112ee55c16dd66650d",
+    "src/skills/skill-issue/SKILL.md.tmpl": "d173e00c0ad5d9558eb781172f30f17ba6ccc81d2fb4d674be25fcbe00926e43",
     "src/skills/spawn-evals/SKILL.md.tmpl": "5932b814b96da73947e7cb335a517b5092b09578cf1f369effe3ae36f2c8104a",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
     "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
@@ -88,7 +88,7 @@
       "mode": 420
     },
     "references/_stack/skills/skill-issue/instructions.md": {
-      "sha256": "59d8d0610c7aaac1b894785b5a7705f1210acc1909268a1e467eb44b2ec94000",
+      "sha256": "8e46b1e413e0019df7ff2307bb361455980425f1af1f87bd8baca4bcb3e3231a",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/instructions.md": {
@@ -116,7 +116,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "694806a08a4e322224daaa9042b37b6d3db642c9d1a18e60433473c0a118d85c",
+      "sha256": "aeda566885c5534fa58e7c278b82394dc2c0202d638bc4808ba063276ba36e10",
       "mode": 420
     }
   }

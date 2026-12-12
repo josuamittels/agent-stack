@@ -12,7 +12,7 @@ import tempfile
 SKILL = Path(__file__).resolve().parents[1]
 TEMPLATES = SKILL / "templates"
 APA = SKILL / "references/csl/apa.csl"
-FORMATS = {"chat", "md", "latex", "pdf", "docx"}
+FORMATS = {"md", "pdf"}
 
 
 class ResearchError(Exception):
@@ -87,10 +87,10 @@ def binary(name, override=None):
     return value
 
 
-def run(argv, data=None, cwd=None, timeout=120):
+def run(argv, data=None, cwd=None, timeout=120, env=None):
     try:
         result = subprocess.run([str(v) for v in argv], input=data, cwd=cwd,
-                                text=True, capture_output=True, timeout=timeout)
+                                text=True, capture_output=True, timeout=timeout, env=env)
     except (OSError, subprocess.TimeoutExpired) as exc:
         raise ResearchError("process_unavailable", f"{Path(argv[0]).name}: {exc}", True) from exc
     if result.returncode:

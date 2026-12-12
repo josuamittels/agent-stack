@@ -30,7 +30,7 @@ def parser():
     init.add_argument("--type", choices=["research-report", "literature-review"], default="research-report")
     init.add_argument("--depth", type=lambda value: {"light": "quick", "thorough": "deep"}.get(value, value), choices=DEPTHS, default="normal")
     init.add_argument("--language", default="en")
-    init.add_argument("--formats", help="Comma-separated chat,md,latex,pdf,docx; defaults to chat")
+    init.add_argument("--formats", help="Comma-separated md,pdf; defaults to md")
     init.add_argument("--style", default="apa", help="apa or an explicit local CSL path")
     init.add_argument("--source", action="append", default=[], help="Optional paper citation, title, identifier or URL; repeat for each work")
     init.add_argument("--author", action="append", default=[], help="Optional author name/ORCID with identifying context; repeat for each author")
@@ -64,15 +64,16 @@ def parser():
     citations.add_argument("--style", help="Override the brief's style with a local CSL path or apa")
     export = commands.add_parser("export", help="Convert Markdown without model calls")
     export.add_argument("--input", type=Path, required=True)
-    export.add_argument("--format", choices=["md", "latex", "pdf", "docx"], required=True)
+    export.add_argument("--format", choices=["md", "pdf"], required=True)
     export.add_argument("--output", type=Path, required=True)
     export.add_argument("--project", type=Path, help="Register an export of this project's report.md")
     export.add_argument("--bibliography", type=Path, help="Local CSL JSON array for unrendered citation keys")
     export.add_argument("--style", help="Local CSL path or apa")
-    export.add_argument("--reference-doc", type=Path, help="Optional local Word styling document")
+    export.add_argument("--pdf-metadata", type=Path, help="Optional JSON cover fields: subtitle, author, affiliation, date")
+    export.add_argument("--font-dir", type=Path, action="append", default=[], help="Local font directory for Fontconfig-based PDF conversion; repeat if needed")
     export.add_argument("--soffice", help="Explicit host-resolved bundled LibreOffice executable for PDF")
     doctor = commands.add_parser("doctor", help="Read-only dependency checks")
-    doctor.add_argument("--formats", default="chat")
+    doctor.add_argument("--formats", default="md")
     doctor.add_argument("--soffice", help="Explicit host-resolved bundled LibreOffice executable")
     for sub in [validation, assembly, citations, export, doctor]:
         sub.add_argument("--pandoc", help="Explicit executable instead of PATH resolution")
@@ -84,7 +85,7 @@ def parser():
 def doctor(args):
     from research_common import binary, run
     formats = set(args.formats.split(","))
-    require(formats and formats <= {"chat", "md", "latex", "pdf", "docx"}, "Invalid requested formats")
+    require(formats and formats <= {"md", "pdf"}, "Invalid requested formats")
     results = {}
     missing = []
     for name, override in [("pandoc", args.pandoc), *([("soffice", args.soffice)] if "pdf" in formats else [])]:

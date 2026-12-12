@@ -35,8 +35,8 @@ def constraint(value, source="skill_default"):
 def init_project(args):
     project = args.project.resolve()
     require(args.topic.strip(), "Topic cannot be empty")
-    formats = list(dict.fromkeys((args.formats or "chat").split(",")))
-    require(set(formats) <= FORMATS and formats, "Formats must be chat,md,latex,pdf,docx")
+    formats = list(dict.fromkeys((args.formats or "md").split(",")))
+    require(set(formats) <= FORMATS and formats, "Formats must be md,pdf")
     requested = [("work", value) for value in args.source] + [("author", value) for value in args.author]
     require(all(value.strip() for _, value in requested), "Source/author inputs cannot be empty")
     source_requests = [{"request_id": f"input-{index:03d}", "kind": kind, "input": value}
@@ -345,16 +345,19 @@ def validate_project(project, stage, executable=None):
     require(receipt.get("report_sha256") == file_hash(project / "report.md"), "Compiled report changed; recompile")
     export_list = load(project / "exports.json").get("exports", [])
     for fmt in brief["formats"]:
-        if fmt in {"chat", "md"}:
+        if fmt == "md":
             continue
         matches = [e for e in export_list if e.get("format") == fmt and e.get("input_sha256") == receipt["report_sha256"]]
         require(matches, f"Missing/current {fmt} export")
         output = Path(matches[-1]["output"])
         require(output.is_file() and file_hash(output) == matches[-1]["output_sha256"], f"Missing/changed export: {output}")
-        for asset in matches[-1].get("asset_inputs", []) + matches[-1].get("asset_outputs", []):
+        for asset in matches[-1].get("asset_inputs", []) + matches[-1].get("asset_outputs", []) + matches[-1].get("template_inputs", []) + matches[-1].get("font_inputs", []):
             path = Path(asset["path"])
             require(path.is_file() and file_hash(path) == asset["sha256"], f"Missing/changed export asset: {path}")
-        if fmt in {"docx", "pdf"}:
+        if fmt == "pdf":
+            require(matches[-1].get("pdf_template", {}).get("page_size") == "A4"
+                    and len(matches[-1].get("template_inputs", [])) >= 2
+                    and matches[-1].get("pdf_inspection", {}).get("page_size") == "A4", "Regenerate PDF with the bundled A4 template")
             require(matches[-1].get("visual_review") == "complete" and matches[-1].get("visual_review_evidence"), f"Record actual rendered page review for {fmt}")
     return {"stage": stage, "outputs": [], "draft_sha256": file_hash(draft)}
 

@@ -2,12 +2,12 @@
 name: research
 description: Produce source-grounded research reports and literature reviews
   through repeatable stages, journal-filtered discovery, academic writing,
-  deterministic citations, and Markdown, LaTeX, PDF or Word export.
+  deterministic citations, and Markdown or PDF output.
 license: MIT
 metadata:
-  version: 3.0.1
+  version: 4.0.0
   status: stable
-  stack-version: 0.67.0
+  stack-version: 0.68.0
   distribution: release
 ---
 

@@ -458,19 +458,18 @@ def check_requested_formats(context):
     if project is None or provenance is None or not isinstance(formats, list) or not formats or not isinstance(exports, list):
         return _result("unverified", "requested formats", "format constraints/conversion receipts", None,
                        "requested_formats with provenance and current project/export evidence", evidence)
-    if any(f not in {"chat", "md", "latex", "pdf", "docx"} for f in formats):
+    if any(f not in {"md", "pdf"} for f in formats):
         return _result("fail", "requested formats", "supported formats", formats,
-                       "chat, md, latex, pdf, docx", evidence)
+                       "md, pdf", evidence)
     sys.path.insert(0, str(ROOT / "skills/research/scripts"))
     results = []
     try:
         from research_common import file_hash, headers, load, parse_markdown, walk
-        from research_render import docx_signature
         report = project / "report.md"
         ast = parse_markdown(report.read_text(encoding="utf-8"))
         counts = {kind: sum(n.get("t") == kind for n in walk(ast)) for kind in ["Table", "Math", "Image"]}
         for fmt in formats:
-            if fmt in {"chat", "md"}:
+            if fmt == "md":
                 results.append({"format": fmt, "status": "pass" if context.get("outputs", {}).get("report") == report.read_text(encoding="utf-8") else "fail"})
                 continue
             found = [e for e in exports if e.get("format") == fmt]
@@ -484,15 +483,10 @@ def check_requested_formats(context):
                 continue
             valid = (item.get("input_sha256") == file_hash(report)
                      and item.get("output_sha256") == file_hash(path) and item.get("features") == counts)
-            for asset in item.get("asset_inputs", []):
+            for asset in item.get("asset_inputs", []) + item.get("template_inputs", []) + item.get("font_inputs", []):
                 asset_path = Path(asset["path"])
                 valid = valid and asset_path.is_file() and file_hash(asset_path) == asset["sha256"]
-            if fmt == "docx":
-                signature = docx_signature(path)
-                valid = valid and signature["tables"] >= counts["Table"] and signature["math"] >= counts["Math"]
-                valid = valid and signature["images"] >= counts["Image"]
-                valid = valid and all(h in signature["text"] for h in headers(ast))
-            elif fmt == "pdf":
+            if fmt == "pdf":
                 valid = valid and path.read_bytes().startswith(b"%PDF-") and item.get("backend") == "pandoc-docx+libreoffice"
                 try:
                     from pypdf import PdfReader
@@ -504,14 +498,12 @@ def check_requested_formats(context):
                 # Some subset fonts expose corrupt text mappings despite correct visible glyphs.
                 # Page/text presence is mechanical; layout/content fidelity still needs the recorded visual review.
                 valid = valid and bool(pdf.pages) and bool(text.strip())
-            else:
-                text = path.read_text(encoding="utf-8")
-                valid = valid and "\\begin{document}" in text and "\\end{document}" in text
-                for asset in item.get("asset_outputs", []):
-                    asset_path = Path(asset["path"])
-                    valid = valid and asset_path.is_file() and file_hash(asset_path) == asset["sha256"]
+                valid = valid and all(abs(float(p.mediabox.width) - 595.276) < 1 and
+                                          abs(float(p.mediabox.height) - 841.89) < 1 for p in pdf.pages)
+                valid = valid and item.get("pdf_template", {}).get("page_size") == "A4"
+                valid = valid and len(item.get("template_inputs", [])) >= 2
             state = "pass" if valid else "fail"
-            if valid and fmt in {"pdf", "docx"} and not (item.get("visual_review") == "complete" and item.get("visual_review_evidence")):
+            if valid and fmt == "pdf" and not (item.get("visual_review") == "complete" and item.get("visual_review_evidence")):
                 state = "unverified"
             results.append({"format": fmt, "status": state})
     except Exception as error:

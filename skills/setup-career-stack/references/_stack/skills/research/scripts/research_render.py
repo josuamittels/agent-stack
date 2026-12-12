@@ -1,4 +1,4 @@
-"""Offline citation compilation and Markdown/LaTeX/Word/PDF conversion."""
+"""Offline citation compilation and Markdown/PDF conversion."""
 from __future__ import annotations
 
 import copy
@@ -13,6 +13,8 @@ from research_common import (APA, ResearchError, binary, check_document, citatio
                              digest, dump, file_hash, load, pandoc, parse_markdown,
                              publish, require, run, walk)
 from research_project import records
+from research_pdf import (REFERENCE, LAYOUT, apply_cover, font_environment, inspect_pdf,
+                          metadata, pdf_ast, template_receipt)
 
 
 def citation_key(source_id):
@@ -142,7 +144,7 @@ def export_document(args):
         protected = {project_root / "draft.md", project_root / "report.md"}
         protected.update((project_root / r["path"]).resolve() for r in manifest["sections"])
         require(output not in protected, "Project export cannot overwrite manuscript or section inputs")
-    suffix = {"md": ".md", "latex": ".tex", "pdf": ".pdf", "docx": ".docx"}
+    suffix = {"md": ".md", "pdf": ".pdf"}
     require(output.suffix.lower() == suffix[args.format], f"Expected {suffix[args.format]} destination")
     require(not output.exists() or args.replace, f"Output exists: {output}; use --replace", "output_exists")
     ast = parse_markdown(source.read_text(encoding="utf-8"), args.pandoc)
@@ -158,7 +160,7 @@ def export_document(args):
     files = {}
     asset_outputs = []
     # Text exports carry their own local assets; binary exports embed the originals.
-    if args.format in {"md", "latex"}:
+    if args.format == "md":
         for node in walk(ast):
             if node.get("t") == "Image":
                 from urllib.parse import unquote
@@ -171,18 +173,25 @@ def export_document(args):
                 asset_outputs.append({"path": str(target), "sha256": file_hash(path)})
                 node["c"][2][0] = relative.as_posix()
     args_common = ["-f", "json", "--standalone", "--resource-path", str(source.parent)]
-    if args.reference_doc:
-        require(args.format in {"docx", "pdf"}, "--reference-doc applies to Word/PDF only")
-        require(args.reference_doc.is_file(), "Missing Word reference document")
-        args_common.extend(["--reference-doc", args.reference_doc.resolve()])
+    cover = metadata(args.pdf_metadata) if args.pdf_metadata else {}
+    require(args.format == "pdf" or not args.pdf_metadata, "--pdf-metadata applies to PDF only")
+    require(args.format == "pdf" or not args.font_dir, "--font-dir applies to PDF only")
+    pdf_template = None
+    if args.format == "pdf":
+        require(REFERENCE.is_file() and LAYOUT.is_file(), "Missing bundled PDF template")
+        ast, title = pdf_ast(ast)
+        args_common.extend(["--reference-doc", REFERENCE])
+        pdf_template = template_receipt(args.pdf_metadata)
     backend = "pandoc"
+    font_inputs = []
     with tempfile.TemporaryDirectory(prefix="research-export-") as tmp:
         tmp = Path(tmp)
         target = tmp / ("report.docx" if args.format == "pdf" else "report" + suffix[args.format])
-        writer = {"md": "markdown-citations", "latex": "latex", "docx": "docx", "pdf": "docx"}[args.format]
+        writer = {"md": "markdown-citations", "pdf": "docx"}[args.format]
         pandoc(dump(ast), [*args_common, "-t", writer, "--wrap=none", "-o", target], args.pandoc, source.parent)
         require(target.is_file() and target.stat().st_size > 0, "Converter produced no output")
-        if args.format in {"docx", "pdf"}:
+        if args.format == "pdf":
+            apply_cover(target, title, cover)
             signature = docx_signature(target)
             require(signature["tables"] >= original_counts["Table"] and signature["math"] >= original_counts["Math"]
                     and signature["images"] >= original_counts["Image"], "Word conversion dropped tables, mathematics or images", "content_loss")
@@ -194,9 +203,11 @@ def export_document(args):
                 raise ResearchError("missing_dependency", "PDF requires --soffice pointing to bundled LibreOffice resolved by the host", True)
             executable = binary("soffice", args.soffice)
             profile = (tmp / "profile").as_uri()
-            run([executable, f"-env:UserInstallation={profile}", "--headless", "--convert-to", "pdf", "--outdir", tmp, target], timeout=180)
+            font_env, font_inputs = font_environment(args.font_dir, tmp)
+            run([executable, f"-env:UserInstallation={profile}", "--headless", "--convert-to", "pdf", "--outdir", tmp, target], timeout=180, env=font_env)
             target = tmp / "report.pdf"
             require(target.is_file() and target.read_bytes().startswith(b"%PDF-"), "LibreOffice did not produce a PDF")
+            pdf_inspection = inspect_pdf(target)
             backend = "pandoc-docx+libreoffice"
         files[output] = target.read_bytes()
     receipt = {"schema_version": 1, "status": "ok", "format": args.format, "input": str(source),
@@ -205,7 +216,13 @@ def export_document(args):
                "assets": [str(p) for p in assets],
                "asset_inputs": [{"path": str(p), "sha256": file_hash(p)} for p in assets],
                "asset_outputs": asset_outputs,
-               "visual_review": "pending" if args.format in {"docx", "pdf"} else "not_applicable"}
+               "visual_review": "pending" if args.format == "pdf" else "not_applicable"}
+    if pdf_template:
+        receipt["pdf_template"] = pdf_template
+        receipt["template_inputs"] = [{"path": pdf_template[k], "sha256": pdf_template[k + "_sha256"]}
+                                      for k in ["reference", "layout", "metadata"] if pdf_template[k]]
+        receipt["font_inputs"] = font_inputs
+        receipt["pdf_inspection"] = pdf_inspection
     if args.format == "pdf":
         receipt["libreoffice_version"] = run([executable, "--version"]).stdout.strip()
     if args.project:

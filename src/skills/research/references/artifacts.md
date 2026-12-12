@@ -1,7 +1,7 @@
 ---
 name: "research-artifacts"
 description: "Required project artifacts, JSON record fields, provenance, and completion states for repeatable Research runs."
-version: "3.0.1"
+version: "4.0.0"
 created: "2026-10-30"
 updated: "2026-12-12"
 author:
@@ -36,11 +36,11 @@ Read before completing records. Templates and helpers define schema version 1 fo
 | methods-provenance.json | Public source_url, actual stack_version and actual used skills with name, version, instruction_sha256 and nonempty uses. Init records Research; record-method adds actual calls; dossier sync imports Interrogate receipt versions. |
 | argument-plan.json / outline.json | Reader knowledge, necessary context, main question, provisional contribution, ordered explanatory steps/gaps, and fixed article sections with purpose, sources/claims, inclusive word budget and neighboring context. These complement the written argument. |
 | argument-review.json / citation-review.json | Actual report reviews, draft and complete input hashes, checks, issues and manuscript-repair count. These are separate from argument-round critiques. |
-| exports.json | Conversion receipts, input/output/asset hashes, backend and actual Word/PDF visual-review evidence. |
+| exports.json | Conversion receipts, input/output/asset hashes, backend and PDF template/cover input hashes and actual PDF visual-review evidence. |
 
 ## Constraints and defaults
 
-Each constraint is exactly {value, source}, with source request or skill_default. Explicit request bounds override defaults. Use Research's [depth defaults](../SKILL.md.tmpl#inputs) for report words and the caller's resolved cited-source bounds; discovery targets come from the Literature contract. References count toward the report word bound. Working dossiers and argument drafts do not. Journal fields retain Research Literature's authoritative thresholds and explicit override policy. requested_formats agrees with brief.formats.
+Each constraint is exactly {value, source}, with source request or skill_default. Explicit request bounds override defaults. Use Research's [depth defaults](../SKILL.md.tmpl#inputs) for report words and the caller's resolved cited-source bounds; discovery targets come from the Literature contract. References count toward the report word bound. Working dossiers and argument drafts do not. Journal fields retain Research Literature's authoritative thresholds and explicit override policy. requested_formats agrees with brief.formats. Both contain only md or pdf; the default is md. PDF cover details are optional current-project values supplied through --pdf-metadata, never inherited from a reference document.
 
 Depth is quick/normal/deep in records. The CLI accepts light as quick and thorough as deep. Argument refinement opportunities are one/two/four respectively, following the initial draft. These are maximum useful cycles, not a requirement to perform an empty search. The initial count-shortfall top-up remains separate. brief.constraints.argument_refinements records the one/two/four default or an explicit nonnegative request override, each with provenance.
 

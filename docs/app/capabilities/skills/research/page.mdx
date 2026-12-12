@@ -3,7 +3,7 @@ title: "Research"
 ---
 # Research
 
-> **Skill** · **stable** · **v3.0.1** · updated 2026-12-12
+> **Skill** · **stable** · **v4.0.0** · updated 2026-12-12
 
 ## Purpose
 
@@ -42,13 +42,19 @@ The main academic prose targets at least six sentences and at most 200 words per
 
 ## Inputs, provenance and output
 
-Provide a question and optionally readers, scope, depth, journal rules, sources/authors, language, citation style and formats. Default output is a research report in chat with APA 7 citations. Request Markdown, editable LaTeX, Word or PDF as needed. Pandoc handles citations and conversion; PDF follows the documented bundled LibreOffice route through Word.
+Provide a question and optionally readers, scope, depth, journal rules, sources/authors, language, citation style and formats. Default output is a Markdown (.md) research report with APA 7 citations. Request PDF instead, or both files when needed. PDF uses the bundled A4 academic template through Pandoc and bundled LibreOffice; Word is a temporary conversion stage. Chat contains the delivery link and material limits.
 
 Working artifacts preserve the question realm, source dossiers, derived findings, claims, written arguments, critiques, snapshots and actual method provenance. The report's Methods section identifies the public Agent Stack source and the actual stack/skill versions used, rather than listing every packaged dependency. Mechanical consistency checks do not establish scientific accuracy or writing quality.
 
+## PDF layout
+
+PDF reports use A4 portrait pages, 25 mm margins, 12 pt EB Garamond body text, double line spacing, centered main headings, a separate cover and lower-right page numbers. Each major section starts on a new page. Optional subtitle, author, affiliation and date come only from the current project; missing details remain omitted. The template retains no personal information, text, data or hidden objects from the supplied format reference.
+
+Use the [bundled styling template](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/templates/pdf-reference.docx) and [layout specification](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/templates/pdf-layout.json). The converter requires EB Garamond; local font directories can be supplied when its environment cannot see installed fonts. A substituted font blocks PDF delivery. Every PDF page is rendered and inspected before acceptance. [Export requirements](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/export.md) describe cover metadata, prerequisites and verification.
+
 ## Version and migration
 
-Version **3.0.1**; status **stable**. **Breaking:** projects now require Interrogate dossiers, dossier-derived appraisals, preserved argument iterations and actual Methods provenance. Word budgets allow fuller academic explanation. Older projects need [explicit migration](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/cli.md#explicit-migration); old manuscripts and receipts are preserved as provenance rather than silently reused as the new evidence chain.
+Version **4.0.0**; status **stable**. **Breaking:** final formats are now Markdown or PDF, with Markdown as the default. Chat, LaTeX and Word output options are removed. PDF uses the bundled A4 template and current-project cover details. Projects retain Interrogate dossiers, preserved argument iterations and actual Methods provenance. Older projects need [explicit migration](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/cli.md#explicit-migration); old manuscripts and receipts are preserved as provenance rather than silently reused as the new evidence chain.
 
 ## References
 

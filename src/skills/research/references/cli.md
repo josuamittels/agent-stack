@@ -1,7 +1,7 @@
 ---
 name: "research-cli"
 description: "Offline CLI inputs, outputs, dependency checks, replacement rules, and phase validation commands for Research."
-version: "3.0.1"
+version: "4.0.0"
 created: "2026-10-30"
 updated: "2026-12-12"
 author:
@@ -20,7 +20,7 @@ Read before running research.py. Use Python 3.10+ and the standard library. Pand
 
 ```sh
 python src/skills/research/scripts/research.py init --project /private/tmp/research-project --topic 'Question to research' --request 'Original request' --depth normal
-python src/skills/research/scripts/research.py doctor --formats chat
+python src/skills/research/scripts/research.py doctor --formats md
 python src/skills/research/scripts/research.py record-method --project /private/tmp/research-project --skill mind-wandering --use 'Question realm development'
 python src/skills/research/scripts/research.py validate --project /private/tmp/research-project --phase brief
 ```
@@ -79,7 +79,7 @@ python src/skills/research/scripts/research.py citations --project /private/tmp/
 python src/skills/research/scripts/research.py validate --project /private/tmp/research-project --phase final
 ```
 
-Final validation also requires all requested exports. See [export requirements](export.md). Word/PDF require actual rendered page inspection; PDF uses an explicit host-resolved bundled LibreOffice executable. Missing dependencies remain unavailable, never silently replaced. Pandoc paths can use --pandoc. Citation styles use the bundled apa/apa7 or an explicit local CSL file.
+Final validation also requires all requested exports. See [export requirements](export.md). PDF requires actual rendered page inspection and uses an explicit host-resolved bundled LibreOffice executable with the bundled A4 template. Missing dependencies remain unavailable, never silently replaced. Pandoc paths can use --pandoc. Citation styles use the bundled apa/apa7 or an explicit local CSL file.
 
 ## Commands and failure behavior
 
@@ -90,6 +90,8 @@ All operations print JSON with schema_version, status and outputs or an error. E
 Pandoc citation keys are generated from source IDs. Use those exact keys in supported claims, including checked original locators. Unknown keys and [@MISSING] block compilation. Unresolved-source markers are working-draft signals, not final citations. Portable exports preserve supported Markdown content and local assets; unsupported raw markup fails explicitly.
 
 ## Explicit migration
+
+Research 4.x supports only md and pdf and defaults new projects to md. For a 3.x project with chat, latex or docx in brief.formats, preserve the old records, deliberately choose md or pdf, update both brief.formats and its requested_formats constraint with the actual request/default provenance, and refresh argument/review snapshots affected by the brief change. Do not silently relabel an explicitly requested legacy format as a new request. PDF exports need new template-bearing receipts and a fresh visual review. The previous --reference-doc styling override is replaced by the bundled A4 template and optional --pdf-metadata cover fields.
 
 For a Research 2.x or earlier project, create a new project rather than resetting its records. Preserve the old brief, source/search evidence and manuscript as provenance. Complete the broad questions.json, interrogate every included source into versioned dossiers, derive the appraisal cache and remap claims to item IDs. Write and critique actual argument drafts, record their snapshots, create methods provenance from actual used versions, and redistribute article prose into the seven section files. Requalify moved source records against the new paths, regenerate citation keys, assemble, review and export. Old report or search receipts do not certify new locations, dossiers or arguments.
 

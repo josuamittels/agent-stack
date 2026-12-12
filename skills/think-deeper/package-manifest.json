@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "b86505d4bf341718d741001e31048437d6512be63ad74592e3891a6b49a08621",
+  "catalog_sha256": "1c24738311cd242ee913598723276172690dc574929e1a963c63da9ddbe8f30a",
   "name": "think-deeper",
   "version": "1.0.0",
   "status": "stable",
-  "stack_version": "0.67.0",
+  "stack_version": "0.68.0",
   "channel": "release",
   "dependencies": [
     {
@@ -51,7 +51,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "778e5c36d64c7e528f6468aebab7dfd4e201c0931dc4bb20de71ee28cf3baa7d",
+      "sha256": "c07cc6f22f94b20dbfa4f687b06d25b0a33a5807a76ca22a836711fa5c5c08c8",
       "mode": 420
     }
   }

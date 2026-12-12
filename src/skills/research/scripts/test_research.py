@@ -2,6 +2,7 @@
 from contextlib import redirect_stdout
 import io
 import json
+import os
 from pathlib import Path
 import shutil
 import tempfile
@@ -11,6 +12,8 @@ import research
 from research_common import dump, file_hash, load
 from research_project import REVIEW_CHECKS, review_inputs
 from research_render import citation_key, docx_signature
+from research_pdf import REFERENCE, apply_cover, pdf_ast
+from research_common import parse_markdown, pandoc
 from test_source_gate import refresh_project_gate
 from pipeline_fixture import prepare_questions, prepare_dossiers, prepare_argument, reset_arguments
 from research_pipeline import methods_note
@@ -76,6 +79,7 @@ class HelperTests(unittest.TestCase):
             self.save(f"{kind}-review.json", review)
 
     def test_init_pending_resume_and_no_overwrite(self):
+        self.assertEqual(load(self.project / "brief.json")["formats"], ["md"])
         self.assertEqual(load(self.project / "argument-review.json")["status"], "pending")
         self.assertFalse((self.project / "report.md").exists())
         self.assertEqual(load(self.project / "brief.json")["constraints"]["requested_formats"]["source"], "skill_default")
@@ -149,8 +153,8 @@ class HelperTests(unittest.TestCase):
         expected = ["Abstract", "Introduction", "Methods", "Results", "Discussion", "Conclusion", "References"]
         self.assertEqual(names, expected)
         self.assertEqual([r["heading"] for r in load(self.project / "outline.json")["sections"]], expected)
-        target2 = Path(self.tmp.name) / "explicit-chat"
-        self.call("init", "--project", target2, "--topic", "Fixture", "--formats", "chat")
+        target2 = Path(self.tmp.name) / "explicit-pdf"
+        self.call("init", "--project", target2, "--topic", "Fixture", "--formats", "pdf")
         self.assertEqual(load(target2 / "brief.json")["constraints"]["requested_formats"]["source"], "request")
 
     def test_argument_plan_blocks_unresolved_gaps_and_tracks_review_inputs(self):
@@ -258,37 +262,46 @@ class HelperTests(unittest.TestCase):
         image.write_bytes(base64.b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII="))
         source = Path(self.tmp.name) / "input.md"
         source.write_text("# Converter fixture\n\nUnicode café and α.\n\n$$E=mc^2$$\n\n| A | B |\n|---|---|\n| one | two |\n\n![Local fixture](asset.png)\n", encoding="utf-8")
-        for fmt, suffix in [("md", "md"), ("latex", "tex"), ("docx", "docx")]:
+        for fmt, suffix in [("md", "md")]:
             target = Path(self.tmp.name) / "exports" / ("report." + suffix)
             self.call("export", "--input", source, "--format", fmt, "--output", target)
             self.assertTrue(target.is_file())
             self.call("export", "--input", source, "--format", fmt, "--output", target, expected=1)
-        signature = docx_signature(Path(self.tmp.name) / "exports/report.docx")
-        self.assertEqual(signature["tables"], 1)
+        ast, title = pdf_ast(parse_markdown(source.read_text()))
+        intermediate = Path(self.tmp.name) / "intermediate.docx"
+        pandoc(dump(ast), ["-f", "json", "-t", "docx", "--reference-doc", REFERENCE, "-o", intermediate], cwd=source.parent)
+        apply_cover(intermediate, title, {"author": "Converter fixture author"})
+        signature = docx_signature(intermediate)
+        self.assertEqual(signature["tables"], 2)
+        self.assertIn("Converter fixture author", signature["text"])
         self.assertEqual(signature["math"], 1)
         source.write_text("# Fixture\n\n![remote](https://example.com/image.png)\n")
-        self.call("export", "--input", source, "--format", "docx", "--output", Path(self.tmp.name) / "blocked.docx", expected=1)
+        self.call("export", "--input", source, "--format", "md", "--output", Path(self.tmp.name) / "blocked.md", expected=1)
         source.write_text("# Fixture\n\n<img src='asset.png'>\n")
-        self.call("export", "--input", source, "--format", "latex", "--output", Path(self.tmp.name) / "blocked.tex", expected=1)
+        self.call("export", "--input", source, "--format", "md", "--output", Path(self.tmp.name) / "blocked.md", expected=1)
         source.write_text("# Fixture\n\n![missing](absent.png)\n")
-        self.call("export", "--input", source, "--format", "docx", "--output", Path(self.tmp.name) / "blocked.docx", expected=1)
+        self.call("export", "--input", source, "--format", "md", "--output", Path(self.tmp.name) / "blocked.md", expected=1)
 
     def test_missing_dependencies_and_bad_arguments_are_json(self):
         self.call("doctor", "--pandoc", "/no/such/executable", expected=2)
         self.call("export", "--format", "invalid", expected=1)
+        for fmt in ["chat", "latex", "docx"]:
+            self.call("init", "--project", Path(self.tmp.name) / fmt, "--topic", "Format constraint", "--formats", fmt, expected=1)
 
     @unittest.skipUnless(shutil.which("pandoc"), "Pandoc required")
+    @unittest.skipUnless(os.environ.get("RESEARCH_TEST_SOFFICE"), "Host-resolved LibreOffice required")
     def test_final_requires_current_citations_and_reviewed_exports(self):
         self.assembled()
         brief = load(self.project / "brief.json")
-        brief["formats"] = ["docx"]
-        brief["constraints"]["requested_formats"] = {"value": ["docx"], "source": "request"}
+        brief["formats"] = ["pdf"]
+        brief["constraints"]["requested_formats"] = {"value": ["pdf"], "source": "request"}
         self.save("brief.json", brief)
         self.reviews()
         self.call("citations", "--project", self.project)
         self.call("export", "--project", self.project, "--input", self.project / "report.md", "--format", "md", "--output", self.project / "draft.md", "--replace", expected=1)
         self.call("validate", "--project", self.project, "--phase", "final", expected=1)
-        self.call("export", "--project", self.project, "--input", self.project / "report.md", "--format", "docx", "--output", self.project / "output/report.docx")
+        font_args = ["--font-dir", os.environ["RESEARCH_TEST_FONT_DIR"]] if os.environ.get("RESEARCH_TEST_FONT_DIR") else []
+        self.call("export", "--project", self.project, "--input", self.project / "report.md", "--format", "pdf", "--output", self.project / "output/report.pdf", "--soffice", os.environ["RESEARCH_TEST_SOFFICE"], *font_args)
         self.call("validate", "--project", self.project, "--phase", "final", expected=1)
         register = load(self.project / "exports.json")
         register["exports"][0].update(visual_review="complete", visual_review_evidence=["Unit fixture annotation; no research-quality claim"])

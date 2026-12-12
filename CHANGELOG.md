@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
+- **Breaking:** Research 4.0 delivers Markdown by default or PDF on request, removing chat, LaTeX and Word as final formats. Add a generalized A4 academic PDF template with EB Garamond typography, a current-project cover, section pagination, font-substitution detection and template/cover/font provenance. No source document content or personal data is retained.
+
 - Consolidate shared academic-writing conventions in experimental [Academic Writing](src/guidelines/languages/academia.md), integrating the supplied framing/storytelling guide with the former language-guide Academic sections. Keep only language-specific additions in English, German, Dutch and French. Write loads the shared reference directly for academic work in every language.
 
 - Clarify ownership across the research complex: Interrogate remains experimental and owns source preparation; Research coordinates synthesis and argument iterations; Write applies language-owned prose conventions; Research Literature owns discovery, journal policy and reference ranking. Remove Literature's reverse dependency on the report workflow and move journal-specific mechanics out of the generic evaluator.

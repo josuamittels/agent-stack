@@ -1,7 +1,7 @@
 ---
 name: "research"
-description: "Produce source-grounded research reports and literature reviews through repeatable stages, journal-filtered discovery, academic writing, deterministic citations, and Markdown, LaTeX, PDF or Word export."
-version: "3.0.1"
+description: "Produce source-grounded research reports and literature reviews through repeatable stages, journal-filtered discovery, academic writing, deterministic citations, and Markdown or PDF output."
+version: "4.0.0"
 created: "2026-10-26"
 updated: "2026-12-12"
 author:
@@ -37,7 +37,7 @@ Evaluate a completed real use only. Helper tests check mechanics, not research o
 
 ## Inputs
 
-Use the topic, main question, intended readers and use, scope, language, requested formats, research depth, constraints and supplied sources. Default to research-report, normal depth, chat output and the bundled APA 7 citation style. Also support literature-review and Markdown, LaTeX, Word and PDF. A different citation style requires an explicit local CSL file.
+Use the topic, main question, intended readers and use, scope, language, requested formats, research depth, constraints and supplied sources. Default to research-report, normal depth, a Markdown (.md) file and the bundled APA 7 citation style. Also support literature-review. Final deliverables are Markdown or PDF; produce both only when requested. Chat carries the delivery link and material limits. PDF uses the bundled academic template described in [export requirements](references/export.md), with A4 pages. A different final format is outside this skill’s output contract. A different citation style requires an explicit local CSL file.
 
 Depth is quick, normal or deep. Map light to quick and thorough to deep; keep the canonical names in project records. Respect explicit word limits, source bounds, argument-refinement budgets, deadlines, fields, periods, places, populations and exclusions. Depth changes breadth and the number of argument refinements; evidence integrity and dossier fidelity apply at every depth.
 
@@ -123,7 +123,7 @@ Refresh the Abstract, Introduction's contribution and title against the finished
 
 Run citations --replace to compile report.md and the cited-source inventory with Pandoc citeproc. Unknown or missing keys block compilation. Bibliographic consistency does not establish claim support. Changes to source metadata, dossiers, questions, argument snapshots or manuscript invalidate affected reviews and outputs.
 
-Use compiled report.md directly for chat. For files, read [export requirements](references/export.md). Markdown, LaTeX and Word use Pandoc; PDF uses the documented Markdown-to-Word-to-host-bundled-LibreOffice route. Inspect rendered Word/PDF pages, fix layout problems and re-export. Preserve supported assets, equations, tables, references and evidence limits. Record actual visual-review evidence and run validate --phase final. Deliver only requested outputs and material limitations; retain working artifacts for repeatability.
+Read [export requirements](references/export.md). Deliver compiled report.md as the default Markdown file, keeping any local image assets alongside it; use export --format md when relocating it. For requested PDF, use the bundled A4 styling template and the documented Markdown-to-temporary-Word-to-host-bundled-LibreOffice route. Supply only current project cover details and omit unknown optional fields. Inspect all rendered PDF pages, fix layout problems and re-export. Preserve supported assets, equations, tables, references and evidence limits. Record actual visual-review evidence and run validate --phase final. Deliver only requested outputs and material limitations; retain working artifacts for repeatability.
 
 ### 9. Validate implementation
 
@@ -153,7 +153,7 @@ Each `evidence.sources` record must include `source_id`, `publication_type`, and
 
 The literature-gate check validates the current discovered pool, rendered source list and bounded retry history through `evidence.project_dir`. It counts qualifying discoveries separately from cited report sources. The citation-expansion check reads brief.json, sources.json, retrieved-sources.json and qualified-expansion.json through the same directory; the original citation-candidates.json remains bound into the gate receipt. Preserve discovery annotations on cited records. Keep the frozen full initial pool and edge evidence even when some initial works are not cited; the cited-only inventory cannot establish overlap counts. Automatic overlap exceptions stay separate from request-sourced `journal_exceptions`.
 
-Also include `requested_formats` as a resolved constraint with its provenance. Under `evidence`, include `project_dir` as the absolute project directory and `exports` as the entries from exports.json. Keep binary exports out of output_files, which accepts UTF-8 text only. The citation checker reads current draft.md, sources.json, bibliography.json, citation-receipt.json and report.md from that project. The requested-format checker compares the compiled report hash with conversion receipts and checks actual DOCX/PDF/LaTeX signatures and content structures. Missing dependencies or evidence remain unverified.
+Also include `requested_formats` as a resolved constraint with its provenance. Under `evidence`, include `project_dir` as the absolute project directory and `exports` as the entries from exports.json. Keep binary exports out of output_files, which accepts UTF-8 text only. The citation checker reads current draft.md, sources.json, bibliography.json, citation-receipt.json and report.md from that project. The requested-format checker compares the compiled report hash with conversion receipts and checks PDF signatures, A4 page geometry and template/cover/font input hashes. Missing dependencies or evidence remain unverified.
 
 Run the prepared objective package through the Research wrapper:
 

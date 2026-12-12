@@ -949,6 +949,8 @@ skills:
       - skills/research/scripts/research_pipeline.py
       - skills/research/scripts/research_references.py
       - skills/research/scripts/research_render.py
+      - skills/research/scripts/research_pdf.py
+      - skills/research/scripts/build_pdf_template.py
       - skills/research/scripts/research.py
       - skills/research/SKILL.md.tmpl
       - skills/research/templates/argument-plan.json
@@ -961,6 +963,8 @@ skills:
       - skills/research/templates/appraisal.json
       - skills/research/templates/appraisals.json
       - skills/research/templates/brief.json
+      - skills/research/templates/pdf-layout.json
+      - skills/research/templates/pdf-reference.docx
       - skills/research/templates/citation-candidates.json
       - skills/research/templates/claim.json
       - skills/research/templates/claims.json
@@ -984,7 +988,8 @@ skills:
       - Python >=3.10
       - Pandoc for file exports
       - host-bundled LibreOffice for PDF
-      - pypdf for PDF objective verification
+      - pypdf for PDF font and geometry verification
+      - EB Garamond fonts available to the PDF converter
     fallback: Read bundled instructions in the current context when native
       invocation is unavailable; report unavailable required tools.
   research-literature:
