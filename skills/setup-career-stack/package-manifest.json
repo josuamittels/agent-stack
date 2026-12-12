@@ -4,7 +4,7 @@
   "name": "setup-career-stack",
   "version": "2.0.1",
   "status": "stable",
-  "stack_version": "0.69.0",
+  "stack_version": "0.69.1",
   "channel": "release",
   "dependencies": [
     {
@@ -98,7 +98,7 @@
     "src/evals/research/rubric.json": "de7fe845e64e435d5cf01f89d3cdade16efb02ade0ce275898bd04a659c2c35c",
     "src/evals/setup-career-stack/checks.py": "cd0ec0c854b4301d3d3b0ebe54693ce049ce4368d0c75ca338d3534c91709074",
     "src/evals/setup-career-stack/rubric.json": "4f4962112a9b4cd31fc5593622605ed25f9135b84c746fbe52b7b18fc7500a63",
-    "src/guidelines/languages/academia.md": "5edd62b4b6e5c0b84bd2816084fbdf5219ef1545d2acde5c3534193031eeecd3",
+    "src/guidelines/languages/academia.md": "b3f60da289505446c49e88f71b04b30b3b2b715f54d25857e459856dace444e6",
     "src/guidelines/languages/dutch.md": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
     "src/guidelines/languages/english.md": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
     "src/guidelines/languages/french.md": "d636c417d3648038d04f73acb01ddef198de7a97db662b05133ccca52bebaeb2",
@@ -299,7 +299,7 @@
       "mode": 420
     },
     "references/_stack/guidelines/languages/academia.md": {
-      "sha256": "5edd62b4b6e5c0b84bd2816084fbdf5219ef1545d2acde5c3534193031eeecd3",
+      "sha256": "b3f60da289505446c49e88f71b04b30b3b2b715f54d25857e459856dace444e6",
       "mode": 420
     },
     "references/_stack/guidelines/languages/dutch.md": {
@@ -851,7 +851,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "31f754880e78d47bd658e7df78dffd94c2d7ad626bb22fc3f0ec0a22f6c4ab91",
+      "sha256": "0b2c9525eed5c34f57bc96d3f5117b29300051cb21f418f07716daf79db2434a",
       "mode": 420
     }
   }

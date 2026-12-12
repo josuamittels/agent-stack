@@ -4,7 +4,7 @@
   "name": "compose-voice-profile",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.69.0",
+  "stack_version": "0.69.1",
   "channel": "release",
   "dependencies": [
     {
@@ -65,7 +65,7 @@
     "src/evals/interrogate/rubric.json": "b6ebe93b10817140288f67e1b431c04611c4ffeb4ac21c160f47f55b29546458",
     "src/evals/research/checks.py": "1c70561beaef22d1a9ec6d808b50aca911b8e26f5516ae6a55c5db1d5be7d707",
     "src/evals/research/rubric.json": "de7fe845e64e435d5cf01f89d3cdade16efb02ade0ce275898bd04a659c2c35c",
-    "src/guidelines/languages/academia.md": "5edd62b4b6e5c0b84bd2816084fbdf5219ef1545d2acde5c3534193031eeecd3",
+    "src/guidelines/languages/academia.md": "b3f60da289505446c49e88f71b04b30b3b2b715f54d25857e459856dace444e6",
     "src/guidelines/languages/dutch.md": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
     "src/guidelines/languages/english.md": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
     "src/guidelines/languages/french.md": "d636c417d3648038d04f73acb01ddef198de7a97db662b05133ccca52bebaeb2",
@@ -198,7 +198,7 @@
       "mode": 420
     },
     "references/_stack/guidelines/languages/academia.md": {
-      "sha256": "5edd62b4b6e5c0b84bd2816084fbdf5219ef1545d2acde5c3534193031eeecd3",
+      "sha256": "b3f60da289505446c49e88f71b04b30b3b2b715f54d25857e459856dace444e6",
       "mode": 420
     },
     "references/_stack/guidelines/languages/dutch.md": {
@@ -606,7 +606,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "240811372471c01f714a86d59738c37d2ddcbf6c7251607f410c825e4d686e0e",
+      "sha256": "553c07539185d91bd3b3ceadd8f2452e6bc77e4d74dd8574906e8129f8f6a5c9",
       "mode": 420
     }
   }

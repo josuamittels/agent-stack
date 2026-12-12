@@ -4,7 +4,7 @@
   "name": "create-skill",
   "version": "0.14.0",
   "status": "experimental",
-  "stack_version": "0.69.0",
+  "stack_version": "0.69.1",
   "channel": "release",
   "dependencies": [
     {
@@ -82,7 +82,7 @@
     "src/guidelines/engineering/tech-spec.md": "b6245b2ae749f388c27cc64221bbc922fab1d482421a203efa9beaff91b7b5d4",
     "src/guidelines/gamification/reference.md": "9a3c5c1a6eb7462e368522ab40a4d230e8494446ae19fc50668036ee3b3ca130",
     "src/guidelines/git/reference.md": "21e842c8d30793d0f7d444d73563e572f779fd62d6cb45f27c1660dfbd0d16d5",
-    "src/guidelines/languages/academia.md": "5edd62b4b6e5c0b84bd2816084fbdf5219ef1545d2acde5c3534193031eeecd3",
+    "src/guidelines/languages/academia.md": "b3f60da289505446c49e88f71b04b30b3b2b715f54d25857e459856dace444e6",
     "src/guidelines/languages/dutch.md": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
     "src/guidelines/languages/english.md": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
     "src/guidelines/languages/french.md": "d636c417d3648038d04f73acb01ddef198de7a97db662b05133ccca52bebaeb2",
@@ -232,7 +232,7 @@
       "mode": 420
     },
     "references/_stack/guidelines/languages/academia.md": {
-      "sha256": "5edd62b4b6e5c0b84bd2816084fbdf5219ef1545d2acde5c3534193031eeecd3",
+      "sha256": "b3f60da289505446c49e88f71b04b30b3b2b715f54d25857e459856dace444e6",
       "mode": 420
     },
     "references/_stack/guidelines/languages/dutch.md": {
@@ -356,7 +356,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "6b01ea2fbef40fd2c127bd859a35edeb78b7a1f9f5b35fe77b0316f7b4e28eaf",
+      "sha256": "a07de269da3e0c9a8c35b3a565c7c87cd16c9b30b725eaa56dfc406f5d7d6be9",
       "mode": 420
     }
   }

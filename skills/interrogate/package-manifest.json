@@ -4,7 +4,7 @@
   "name": "interrogate",
   "version": "0.1.1",
   "status": "experimental",
-  "stack_version": "0.69.0",
+  "stack_version": "0.69.1",
   "channel": "release",
   "dependencies": [
     {
@@ -36,7 +36,7 @@
   "source_sha256": {
     "src/evals/interrogate/checks.py": "926d63aadd6a0a8c40b81f976b65b2350c74820407c9549eeeb7684de0d81afe",
     "src/evals/interrogate/rubric.json": "b6ebe93b10817140288f67e1b431c04611c4ffeb4ac21c160f47f55b29546458",
-    "src/guidelines/languages/academia.md": "5edd62b4b6e5c0b84bd2816084fbdf5219ef1545d2acde5c3534193031eeecd3",
+    "src/guidelines/languages/academia.md": "b3f60da289505446c49e88f71b04b30b3b2b715f54d25857e459856dace444e6",
     "src/guidelines/languages/dutch.md": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
     "src/guidelines/languages/english.md": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
     "src/guidelines/languages/french.md": "d636c417d3648038d04f73acb01ddef198de7a97db662b05133ccca52bebaeb2",
@@ -71,7 +71,7 @@
       "mode": 420
     },
     "references/_stack/guidelines/languages/academia.md": {
-      "sha256": "5edd62b4b6e5c0b84bd2816084fbdf5219ef1545d2acde5c3534193031eeecd3",
+      "sha256": "b3f60da289505446c49e88f71b04b30b3b2b715f54d25857e459856dace444e6",
       "mode": 420
     },
     "references/_stack/guidelines/languages/dutch.md": {
@@ -151,7 +151,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "9d9956de5f83b083f1d4fdf8828a82a7d3c3ad6480bf26e127d27faeda68548c",
+      "sha256": "68d467b88f5141e6cbecb0637cf9d6955a606933de068f82a399afc3fb51d0da",
       "mode": 420
     }
   }

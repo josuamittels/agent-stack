@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
+- Clarify affirmative framing in Academic Writing: open with the work's purpose, action or supported finding, and attach necessary disclaimers to that account. Preserve genuine negative findings and consequential limitations.
+
 - Research delegates source preparation to fresh-context workers: **the librarian** runs Research Literature, and **sherlock** runs source-specific Interrogate jobs. Use frozen inputs, isolated write destinations, rich on-disk evidence and compact returns. Research writes and revises arguments and the article itself, applying Write locally. Unsupported hosts use an explicitly recorded inline fallback.
 
 - Tighten the Research PDF template to 1.3× line spacing and make tables span the full text width while preserving column proportions.

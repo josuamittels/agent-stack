@@ -6,7 +6,7 @@ This file records the coordinated version of the Agent Stack and snapshots the v
 
 | Field | Value |
 | --- | --- |
-| Version | `0.69.0` |
+| Version | `0.69.1` |
 | Status | `experimental` |
 | Recorded | `2026-12-13` |
 | Release date | Not released |
@@ -45,7 +45,7 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Reference | `src/guidelines/engineering/tech-spec.md` | `0.1.0` | `experimental` |
 | Reference | `src/guidelines/gamification/reference.md` | `0.1.0` | `experimental` |
 | Reference | `src/guidelines/git/reference.md` | `0.1.0` | `experimental` |
-| Reference | `src/guidelines/languages/academia.md` | `0.1.0` | `experimental` |
+| Reference | `src/guidelines/languages/academia.md` | `0.1.1` | `experimental` |
 | Reference | `src/guidelines/languages/dutch.md` | `1.1.0` | `stable` |
 | Reference | `src/guidelines/languages/english.md` | `1.3.0` | `stable` |
 | Reference | `src/guidelines/languages/french.md` | `1.1.0` | `stable` |

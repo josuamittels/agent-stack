@@ -1,9 +1,9 @@
 ---
 name: "academia"
 description: "Shared academic-writing reference for framing, argument, scientific storytelling, manuscript architecture, explanation, evidence, citation, genre adaptation and revision in any language. Read with the output language's general conventions and academic additions."
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-12-12"
-updated: "2026-12-12"
+updated: "2026-12-13"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -530,7 +530,7 @@ Use point first as the developed-article default above. A justified point-last d
 
 An invented point-first example:
 
-> Matching pavement material did not remove the temperature contrast associated with shade. Within both stone and asphalt pairs, shaded sites had lower afternoon surface temperatures than exposed sites. The direction was consistent across the sampled afternoons, although the size of the contrast varied. These observations make material differences an insufficient explanation for the pattern in this sample.
+> Shaded sites had lower afternoon surface temperatures than exposed sites within both stone and asphalt pairs. The contrast persisted after matching pavement material. The direction was consistent across the sampled afternoons, although the size of the contrast varied. These observations make material differences an insufficient explanation for the pattern in this sample.
 
 The first sentence supplies the point; the middle sentences develop the pattern and a qualification; the ending states the inferential consequence. It does not claim that matching one variable proves causation.
 
@@ -672,6 +672,16 @@ Rhetorical questions can open a genuine problem or stage an inference. They beco
 Finally, check weight. Space, syntax, repetition, titles, citation form, and position all signal importance. If a minor qualification occupies half the section while the central finding receives one sentence, revise the distribution or reconsider what is actually central.
 
 During polishing, preserve the ownership and strength of each claim. A smoother transition must not turn a source author's interpretation into the report's observation, merge propositions supported differently or detach a citation from its qualification. Return materially changed numbers, quotations or evidence claims for checking against the authorized evidence inputs. Do not invent a limitation merely to sound cautious, or weaken a supported result automatically.
+
+#### Lead with what the work does and establishes
+
+Open descriptions of the work, sections and paragraphs with the substantive account: what is being examined, how it is approached, what happens or what the evidence supports. State the actual purpose, scope or contribution directly. Affirmative framing describes the work's content; it is separate from grammatical active voice or an optimistic tone.
+
+A necessary disclaimer accompanies that account in the same sentence or immediately after it, where it qualifies the relevant claim. It supports the active statement rather than substituting for it or serving as the opening. Replace a freestanding declaration of what a report is not with its actual scope and, where consequential, the specific boundary and its reason. Introduce a correction or contrast only when the preceding text, research question or established debate gives readers a reason to consider it.
+
+For example, an illustrative scope statement could read: "This review compares how the selected studies define and measure participation. Its synthesis concerns those definitions and measures; differences in study populations limit comparison of their prevalence estimates." The reader encounters the review's task before the qualification that shapes its use.
+
+Preserve genuine negative or null findings, necessary exclusions and consequential uncertainty accurately. Such findings can themselves be the substantive answer. The preference concerns framing, not the deletion of negation or the conversion of inconclusive evidence into a positive result.
 
 ### 34. Use grammar and punctuation to encode relationships
 
@@ -919,7 +929,7 @@ The paragraph has a topic and activities but no precise challenge. “Temperatur
 >
 > **Action.** We compared surface temperatures at 20 shaded–exposed site pairs on four clear afternoons. Ten pairs had asphalt surfaces and ten had stone surfaces. Each pair was measured during the same time window. Shaded surfaces were cooler in both material groups; the average within-pair contrast across observations was 4 °C. Its magnitude varied between pairs and afternoons.
 >
-> **Resolution and boundary.** Matching pavement material did not remove the observed contrast. Material differences alone therefore cannot account for this pattern in the sampled sites and conditions. Because shade was not assigned experimentally and other site characteristics could differ, the comparison does not isolate a causal shade effect. It also measures pavement surface temperature, not air temperature or human heat exposure. The result supports a more specific next question: which additional site conditions explain variation in the within-material contrast?
+> **Resolution and boundary.** The shade-associated contrast persisted within matched pavement materials. Material differences alone therefore cannot account for this pattern in the sampled sites and conditions. The comparison establishes an association in pavement surface temperature; non-random shade exposure and possible site differences limit causal interpretation. Its measurements concern pavement surfaces, with air temperature and human heat exposure requiring separate evidence. The result supports a more specific next question: which additional site conditions explain variation in the within-material contrast?
 
 This example intentionally omits the fuller sampling, measurement, and uncertainty information a real manuscript would require. The form shows how the functions connect; it is not publication-ready evidence.
 
@@ -1001,6 +1011,7 @@ These are hypotheses for diagnosis, not automatic explanations. The same symptom
 Before submission or sharing, test the manuscript with the following questions:
 
 - Can a reader identify the question, answer, and contribution without reconstructing the research history?
+- Do openings state the substantive purpose, action or finding, with necessary disclaimers accompanying the relevant affirmative account as described in section 33?
 - Does every major claim have visible evidence and a defensible warrant?
 - Have contrary evidence, alternative explanations, and consequential limitations been represented fairly?
 - Does each section change the reader's understanding in a way needed by the whole?
