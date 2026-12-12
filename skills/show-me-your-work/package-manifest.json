@@ -4,7 +4,7 @@
   "name": "show-me-your-work",
   "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.68.0",
+  "stack_version": "0.68.1",
   "channel": "release",
   "dependencies": [
     {
@@ -56,7 +56,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "eb412c21161cb3fc72217d1b6e13cb000863c272dd148fa2ee45194de974965c",
+      "sha256": "c1011e0998f0b2d96c0dc02fc5ab80dd0975b6f1d1aa727afc78586284890a1f",
       "mode": 420
     }
   }

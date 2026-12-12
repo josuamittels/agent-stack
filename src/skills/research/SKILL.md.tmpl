@@ -1,7 +1,7 @@
 ---
 name: "research"
 description: "Produce source-grounded research reports and literature reviews through repeatable stages, journal-filtered discovery, academic writing, deterministic citations, and Markdown or PDF output."
-version: "4.0.0"
+version: "4.0.1"
 created: "2026-10-26"
 updated: "2026-12-12"
 author:

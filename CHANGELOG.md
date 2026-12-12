@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
+- Tighten the Research PDF template to 1.3× line spacing and make tables span the full text width while preserving column proportions.
+
 - **Breaking:** Research 4.0 delivers Markdown by default or PDF on request, removing chat, LaTeX and Word as final formats. Add a generalized A4 academic PDF template with EB Garamond typography, a current-project cover, section pagination, font-substitution detection and template/cover/font provenance. No source document content or personal data is retained.
 
 - Consolidate shared academic-writing conventions in experimental [Academic Writing](src/guidelines/languages/academia.md), integrating the supplied framing/storytelling guide with the former language-guide Academic sections. Keep only language-specific additions in English, German, Dutch and French. Write loads the shared reference directly for academic work in every language.

@@ -4,7 +4,7 @@
   "name": "ask-user-question",
   "version": "1.0.0",
   "status": "stable",
-  "stack_version": "0.68.0",
+  "stack_version": "0.68.1",
   "channel": "release",
   "dependencies": [
     {
@@ -41,7 +41,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "68c40d6e38d1e59116578189d36ae297e0aab9c34b5eca6df202ae2699d0ceb7",
+      "sha256": "bce18d13e32731f344665be619943c7e7dabbe8ad91663f866b34ba0c3739f4f",
       "mode": 420
     }
   }

@@ -1,7 +1,7 @@
 ---
 name: "research-export"
 description: "Markdown/PDF delivery, the bundled A4 academic template, conversion prerequisites, source-free cover metadata and PDF verification."
-version: "2.0.0"
+version: "2.0.1"
 created: "2026-10-30"
 updated: "2026-12-12"
 author:
@@ -30,7 +30,7 @@ python src/skills/research/scripts/research.py export --input /private/tmp/resea
 
 ## PDF template and conversion
 
-PDF uses [the bundled styling document](../templates/pdf-reference.docx), generated from the source-free [layout specification](../templates/pdf-layout.json). The template provides A4 portrait pages (210 × 297 mm), 25 mm margins, 12 pt EB Garamond body text, double line spacing, justified paragraphs, a 12.7 mm first-line indent after the opening paragraph, centered 12 pt bold main headings, left-aligned subordinate headings, a separate cover with a centered 14 pt title, smaller captions/notes and lower-right page numbers. The cover has no visible number; subsequent pages retain physical page numbering. Each major report section begins on a new page. Paragraph, manuscript and citation standards remain owned by Write and its academic guide.
+PDF uses [the bundled styling document](../templates/pdf-reference.docx), generated from the source-free [layout specification](../templates/pdf-layout.json). The template provides A4 portrait pages (210 × 297 mm), 25 mm margins, 12 pt EB Garamond body text, 1.3× line spacing, justified paragraphs, a 12.7 mm first-line indent after the opening paragraph, centered 12 pt bold main headings, left-aligned subordinate headings, a separate cover with a centered 14 pt title, smaller captions/notes, tables spanning the full text width with proportional column widths, and lower-right page numbers. The cover has no visible number; subsequent pages retain physical page numbering. Each major report section begins on a new page. Paragraph, manuscript and citation standards remain owned by Write and its academic guide.
 
 The template was rebuilt from blank components to retain only a generalized visual system. It contains no source report text, bibliography, identity, institutional declaration, contact information, comments, data, charts, images or hidden source objects. Do not retain or require an original reference document in a research project.
 

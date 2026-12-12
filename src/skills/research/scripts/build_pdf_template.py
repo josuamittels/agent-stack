@@ -64,13 +64,12 @@ def build(executable=None):
                 child(rpr, "i")
         if style_id in {"Title", "Subtitle", "Author", "Date"}:
             ppr.find("w:jc", NS).set("{" + W + "}val", "center")
-            ppr.find("w:spacing", NS).attrib.update({"{" + W + "}line": "288", "{" + W + "}after": "140"})
+            ppr.find("w:spacing", NS).set("{" + W + "}after", "140")
             if style_id == "Title":
                 rpr.find("w:sz", NS).set("{" + W + "}val", str(2 * typography["title_pt"]))
                 child(rpr, "b")
         if style_id in {"Caption", "ImageCaption", "TableCaption", "FootnoteText", "FootnoteBlockText", "Table", "Compact"}:
             rpr.find("w:sz", NS).set("{" + W + "}val", str(2 * typography["small_pt"]))
-            ppr.find("w:spacing", NS).set("{" + W + "}line", "288")
         if style_id in {"Caption", "ImageCaption", "TableCaption"}:
             child(rpr, "i")
             ppr.find("w:jc", NS).set("{" + W + "}val", "center")

@@ -4,7 +4,7 @@
   "name": "compose-voice-profile",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.68.0",
+  "stack_version": "0.68.1",
   "channel": "release",
   "dependencies": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "research",
-      "version": "4.0.0",
+      "version": "4.0.1",
       "status": "stable"
     },
     {
@@ -118,18 +118,18 @@
     "src/skills/research-literature/templates/source.json": "1da2eb9069f4fc2b609b491010f8cfa43d6b62f86ff2adaccecfba80b8205b08",
     "src/skills/research-literature/templates/verification-record.json": "46c98f662a30ba62ca96c55aceb593c5348390e79a71a73e4fbc12077dec2452",
     "src/skills/research-literature/templates/verification.json": "55a0204ab3d5aa3ac1dac5c08d99114c991669875efc6a3a741dd5f3ee24d725",
-    "src/skills/research/SKILL.md.tmpl": "c8401260b836ac0f0a987092a0f4ad5dfda2cb80975b484957632070501a37e2",
+    "src/skills/research/SKILL.md.tmpl": "5b607e2e61039794c009413ad1ce9cabc9bac2dd753cbf1c26f4236e809df44d",
     "src/skills/research/references/artifacts.md": "822ef7ffe99c72a34b4c82165f65fc4b928be5ad3a1f517818ca2ca0af92939c",
     "src/skills/research/references/cli.md": "1c1b62731dd79f6c92117fdba6735a260832322ab45d3bfdb978a22566106fba",
     "src/skills/research/references/csl/README.md": "d7cd4d9ff92b95d7ca89ac4e461cb81f39d1bece470312e817c6434910ad2bbd",
     "src/skills/research/references/csl/apa.csl": "3917def5fc951b104d64216c3373096042368b9704ba269ca83c14ebaba889fc",
-    "src/skills/research/references/export.md": "9ea889c5feed117591f08a4ecf0ec90e8b1a9b12df9c8d4de15921bf21befe4c",
+    "src/skills/research/references/export.md": "f7a561c14e21b66306ba005ca89647aabd1d6c26a16d808ec798bcd145d6d407",
     "src/skills/research/references/workflow.md": "30cbff43f6630756a6cd7d0a16ac51efdd69abfb58c554cf3cc418e0e9f6d28c",
-    "src/skills/research/scripts/build_pdf_template.py": "dc4ee4a998f9678cf869c565f3582295c43285ee4476978c00236a635e671da6",
+    "src/skills/research/scripts/build_pdf_template.py": "1575ff173c41f427d38c290ebf04ba98c91afbbc11507493e9485fa5fb30cf34",
     "src/skills/research/scripts/complete.py": "b9897ebd5aa65e159d2f88b50160ce0f2ad29bbfbf059617090513d51bfe623d",
     "src/skills/research/scripts/research.py": "072c9ad670718ff7183dc67f2239efde29e7feee4ba4b533c90c4504a9537a2b",
     "src/skills/research/scripts/research_common.py": "fb651d42b2ccd38c7c33c2380947df8eae20ab84d1a71b7f036ca658cff71e94",
-    "src/skills/research/scripts/research_pdf.py": "bffc7a04b1939a90512adbf730d525552c54de3e9f7c1889955053ed68e0faba",
+    "src/skills/research/scripts/research_pdf.py": "d277e8036e68ccfae06098d554bf00eb5076f4f84b4e39975e58e69fbdeb5040",
     "src/skills/research/scripts/research_pipeline.py": "4e6400e3422f618617d369f7a3592899012000ac4b78583c93dd2f2be670693f",
     "src/skills/research/scripts/research_project.py": "456e5def9f567c990ba4ca8f1d86274da9f46fefc90caedb64aca3b5bddcc13e",
     "src/skills/research/scripts/research_references.py": "b27d5224c914d5ff42bb71eed80c19a881aed864bb99c16e75997910448ef63a",
@@ -149,8 +149,8 @@
     "src/skills/research/templates/iterations.json": "5138d8e334c29bd9d51cbe6622f7962ad448425646e604dfa4ddcb9bc7daaf2a",
     "src/skills/research/templates/manifest.json": "267174dc58967a6ffa95342e139e427f6997c8fa9533209df7553f12a28d4373",
     "src/skills/research/templates/methods-provenance.json": "a4bfaa5a66cc53c21374cb5fa265dd82ca008e2701258e80729ddaae27c4b4eb",
-    "src/skills/research/templates/pdf-layout.json": "9d2cd319e67a93f9924492d90be234598c699a1b32cfef939c602f37f93a31af",
-    "src/skills/research/templates/pdf-reference.docx": "ed3a2196b9daf8ec09eed367e4476ff32b6a40632e6d43ed5c1a7d36854cc0a0",
+    "src/skills/research/templates/pdf-layout.json": "46744d77125f3dae8e83aa4968baa686157db15113b7a6c62b518171053fe3e2",
+    "src/skills/research/templates/pdf-reference.docx": "9c142e20d0a2968469e55e9f611526050cf41f703a3842227d55daec935788f3",
     "src/skills/research/templates/questions.json": "2abf60c400f720c22e5477cdd121a496fe87950008fceb1a368178cd6463708d",
     "src/skills/research/templates/review.json": "fb70c47018b207c5b012a685c40120b9b1c03552ae8711ea5b35b972eeb064cb",
     "src/skills/research/templates/secondary-discovery.json": "bdb8b3cac4b1d2262f8a5a425943cfd90bff391b8efba0d4b1ddd9195287d81b",
@@ -409,7 +409,7 @@
       "mode": 420
     },
     "references/_stack/skills/research/instructions.md": {
-      "sha256": "c2492fa6ea2a5fd42266e1e78fe936496183b602d01ca20777922c20a77f40d9",
+      "sha256": "3f1cb2b5cdc11b5f87bb3a7a259191518ab16876b6b5f4e0aa84de0d48d38cf8",
       "mode": 420
     },
     "references/_stack/skills/research/references/artifacts.md": {
@@ -429,7 +429,7 @@
       "mode": 420
     },
     "references/_stack/skills/research/references/export.md": {
-      "sha256": "27e9cc2a02b922f0d7fe5251fc4c3e4ceafb921e2e1a7e822ef6a35d6b97346e",
+      "sha256": "dc8fc3a3c4f740f2674fe67782ebd6f6cc713dae2aa76419bcc80ab37dd10400",
       "mode": 420
     },
     "references/_stack/skills/research/references/workflow.md": {
@@ -437,7 +437,7 @@
       "mode": 420
     },
     "references/_stack/skills/research/scripts/build_pdf_template.py": {
-      "sha256": "dc4ee4a998f9678cf869c565f3582295c43285ee4476978c00236a635e671da6",
+      "sha256": "1575ff173c41f427d38c290ebf04ba98c91afbbc11507493e9485fa5fb30cf34",
       "mode": 420
     },
     "references/_stack/skills/research/scripts/complete.py": {
@@ -449,7 +449,7 @@
       "mode": 420
     },
     "references/_stack/skills/research/scripts/research_pdf.py": {
-      "sha256": "bffc7a04b1939a90512adbf730d525552c54de3e9f7c1889955053ed68e0faba",
+      "sha256": "d277e8036e68ccfae06098d554bf00eb5076f4f84b4e39975e58e69fbdeb5040",
       "mode": 420
     },
     "references/_stack/skills/research/scripts/research_pipeline.py": {
@@ -533,11 +533,11 @@
       "mode": 420
     },
     "references/_stack/skills/research/templates/pdf-layout.json": {
-      "sha256": "9d2cd319e67a93f9924492d90be234598c699a1b32cfef939c602f37f93a31af",
+      "sha256": "46744d77125f3dae8e83aa4968baa686157db15113b7a6c62b518171053fe3e2",
       "mode": 420
     },
     "references/_stack/skills/research/templates/pdf-reference.docx": {
-      "sha256": "ed3a2196b9daf8ec09eed367e4476ff32b6a40632e6d43ed5c1a7d36854cc0a0",
+      "sha256": "9c142e20d0a2968469e55e9f611526050cf41f703a3842227d55daec935788f3",
       "mode": 420
     },
     "references/_stack/skills/research/templates/questions.json": {
@@ -601,7 +601,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "0cd9bfc7014f1c5b2d81f1b948574fa4e8174fa1e0da9b706de8dea8064f4a05",
+      "sha256": "4d6bcf8ca989bd3d8a141482c4044c5d4a9bee2126b2e5d7838985e1f866fcfd",
       "mode": 420
     }
   }

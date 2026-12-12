@@ -85,6 +85,45 @@ def paragraph(style, text):
     return p
 
 
+def fit_table(table, width):
+    props = table.find("w:tblPr", NS)
+    if props is None:
+        props = element("tblPr")
+        table.insert(0, props)
+    for tag, values in [("tblW", {"w": width, "type": "dxa"}),
+                        ("tblInd", {"w": 0, "type": "dxa"}),
+                        ("jc", {"val": "center"}), ("tblLayout", {"type": "fixed"})]:
+        for old in props.findall("w:" + tag, NS):
+            props.remove(old)
+        child(props, tag, values)
+    grid = table.find("w:tblGrid", NS)
+    require(grid is not None and len(grid), "PDF table requires a column grid")
+    weights = [max(1, int(col.get("{" + W + "}w", "1"))) for col in grid]
+    widths, previous, cumulative = [], 0, 0
+    for col, weight in zip(grid, weights):
+        cumulative += weight
+        boundary = round(width * cumulative / sum(weights))
+        widths.append(boundary - previous)
+        col.set("{" + W + "}w", str(widths[-1]))
+        previous = boundary
+    for row in table.findall("w:tr", NS):
+        before = row.find("w:trPr/w:gridBefore", NS)
+        offset = int(before.get("{" + W + "}val", "0")) if before is not None else 0
+        for cell in row.findall("w:tc", NS):
+            cell_props = cell.find("w:tcPr", NS)
+            if cell_props is None:
+                cell_props = element("tcPr")
+                cell.insert(0, cell_props)
+            span = cell_props.find("w:gridSpan", NS)
+            count = int(span.get("{" + W + "}val", "1")) if span is not None else 1
+            require(count > 0 and offset + count <= len(widths), "PDF table cells exceed their column grid")
+            cell_width = sum(widths[offset:offset + count])
+            for old in cell_props.findall("w:tcW", NS):
+                cell_props.remove(old)
+            child(cell_props, "tcW", {"w": cell_width, "type": "dxa"})
+            offset += count
+
+
 def apply_cover(path, title, values):
     layout = load(LAYOUT)
     with ZipFile(path) as archive:
@@ -95,6 +134,8 @@ def apply_cover(path, title, values):
     table = element("tbl")
     props = child(table, "tblPr")
     width = twips(layout["page"]["width_mm"] - 2 * layout["page"]["margin_mm"])
+    for report_table in body.findall("w:tbl", NS):
+        fit_table(report_table, width)
     child(props, "tblW", {"w": width, "type": "dxa"})
     child(props, "tblLayout", {"type": "fixed"})
     borders = child(props, "tblBorders")

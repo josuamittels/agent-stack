@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "academic-serif",
   "page": {"width_mm": 210, "height_mm": 297, "margin_mm": 25, "footer_mm": 12.7},
-  "type": {"family": "EB Garamond", "body_pt": 12, "title_pt": 14, "small_pt": 10, "line_spacing": 2},
+  "type": {"family": "EB Garamond", "body_pt": 12, "title_pt": 14, "small_pt": 10, "line_spacing": 1.3},
   "paragraph": {"first_line_mm": 12.7, "after_pt": 0},
   "cover": {"title_region_mm": 154, "details_region_mm": 82},
   "headings": {"section_page_break": true, "before_pt": 4, "after_pt": 6}

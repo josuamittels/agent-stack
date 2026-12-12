@@ -4,7 +4,7 @@
   "name": "ship",
   "version": "0.10.0",
   "status": "experimental",
-  "stack_version": "0.68.0",
+  "stack_version": "0.68.1",
   "channel": "release",
   "dependencies": [
     {
@@ -506,7 +506,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "4f5ce958d1766cbdb55e5332c50d5b7afc16d528fae4192e11a980d2241f313d",
+      "sha256": "242370a6c09a4b03e8a72b220a1884b568f88b2e94e75c401612d1522e1c0e54",
       "mode": 420
     }
   }

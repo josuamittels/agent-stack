@@ -3,7 +3,7 @@ title: "Research"
 ---
 # Research
 
-> **Skill** · **stable** · **v4.0.0** · updated 2026-12-12
+> **Skill** · **stable** · **v4.0.1** · updated 2026-12-12
 
 ## Purpose
 
@@ -48,13 +48,13 @@ Working artifacts preserve the question realm, source dossiers, derived findings
 
 ## PDF layout
 
-PDF reports use A4 portrait pages, 25 mm margins, 12 pt EB Garamond body text, double line spacing, centered main headings, a separate cover and lower-right page numbers. Each major section starts on a new page. Optional subtitle, author, affiliation and date come only from the current project; missing details remain omitted. The template retains no personal information, text, data or hidden objects from the supplied format reference.
+PDF reports use A4 portrait pages, 25 mm margins, 12 pt EB Garamond body text, 1.3× line spacing, centered main headings, a separate cover and lower-right page numbers. Tables span the full text width, preserving their column proportions. Each major section starts on a new page. Optional subtitle, author, affiliation and date come only from the current project; missing details remain omitted. The template retains no personal information, text, data or hidden objects from the supplied format reference.
 
 Use the [bundled styling template](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/templates/pdf-reference.docx) and [layout specification](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/templates/pdf-layout.json). The converter requires EB Garamond; local font directories can be supplied when its environment cannot see installed fonts. A substituted font blocks PDF delivery. Every PDF page is rendered and inspected before acceptance. [Export requirements](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/export.md) describe cover metadata, prerequisites and verification.
 
 ## Version and migration
 
-Version **4.0.0**; status **stable**. **Breaking:** final formats are now Markdown or PDF, with Markdown as the default. Chat, LaTeX and Word output options are removed. PDF uses the bundled A4 template and current-project cover details. Projects retain Interrogate dossiers, preserved argument iterations and actual Methods provenance. Older projects need [explicit migration](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/cli.md#explicit-migration); old manuscripts and receipts are preserved as provenance rather than silently reused as the new evidence chain.
+Version **4.0.1**; status **stable**. **Breaking:** final formats are now Markdown or PDF, with Markdown as the default. Chat, LaTeX and Word output options are removed. PDF uses the bundled A4 template and current-project cover details. Projects retain Interrogate dossiers, preserved argument iterations and actual Methods provenance. Older projects need [explicit migration](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/cli.md#explicit-migration); old manuscripts and receipts are preserved as provenance rather than silently reused as the new evidence chain.
 
 ## References
 
