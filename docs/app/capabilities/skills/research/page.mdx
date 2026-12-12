@@ -3,50 +3,53 @@ title: "Research"
 ---
 # Research
 
-> **Skill** · **stable** · **v2.0.0** · updated 2026-12-12
+> **Skill** · **stable** · **v3.0.0** · updated 2026-12-12
 
 ## Purpose
 
-Use Research to produce an appraised research report or literature review with traceable evidence, citations and repeatable working artifacts.
+Use Research to develop a source-grounded article from a broad question realm, substantial source dossiers and iterative written arguments. The final report explains its subject for the intended reader, with traceable citations and honest limits.
 
 ## Workflow
 
-1. **Set the brief.** Record the question, scope, audience, language, depth, journal rules, citation style and requested outputs in a persistent project directory.
-2. **Discover and qualify sources.** Use [Research Literature](/capabilities/disciplines/research-literature) for scholarly discovery and verification. Account for supplied papers and authors; add planned primary or official sources before the final qualification gate. Deep research also checks references from qualified initial papers.
-3. **Develop and test the argument.** Inspect sources, record findings and limitations with locators, and map supporting and contrary evidence to claims. Plan the reader's progression from prior knowledge and necessary context to the question, evidence and contribution. Use focused supplementary searches to investigate missing explanatory links as synthesis and drafting expose them, then revise the argument and section assignments.
-4. **Draft the prescribed sections.** Use [Write](/capabilities/disciplines/write) with the argument plan, reader's starting knowledge, passage questions, section purposes, source and claim assignments, citation keys, terminology and neighboring context. Resolve missing support before accepting prose.
-5. **Assemble, review and polish.** Assemble sections into the canonical draft, review argument and citation support, and polish academic prose while preserving evidence and qualifications. Check that questions and context precede their answers and qualifications. Refresh the Abstract and title against the finished body. Allow at most two substantive repair passes; report remaining blockers.
-6. **Compile and deliver.** Format citations with Pandoc, generate the cited-source inventory, export requested formats and complete the objective checks. Chat delivery uses the compiled Markdown without another writing pass.
+1. **Develop the question realm.** Frame the main question, scope and reader knowledge. Use [Mind Wandering](/capabilities/disciplines/mind-wandering) to explore relevant contexts, antecedents, consequences, perspectives and competing explanations, then prioritize core and supporting questions.
+2. **Discover and qualify sources.** Use [Research Literature](/capabilities/disciplines/research-literature) for scholarly discovery. Where useful, browse through available host web tools to original archives, official or institutional records, credible reporting and relevant community sources. Keep journal rules and source roles explicit.
+3. **Interrogate each source.** [Interrogate](/capabilities/skills/interrogate) prepares a critically appraised Markdown dossier with useful detail, original locators, access limits and question coverage. Research synthesizes from these dossiers. Corrections and further source reading return through Interrogate.
+4. **Write and critique an argument.** Develop a concrete prose argument from dossier items. Identify missing premises, unanswered contextual questions, counterevidence and explanatory gaps. Target further searches, interrogate additions and revised questions, and write the next argument. Preserve drafts, critiques and their question/evidence snapshots.
+5. **Develop the article.** Use [Write](/capabilities/disciplines/write) with the accepted argument and current dossiers. Build a full introduction and developed explanatory paragraphs throughout the report, with supported examples, specifics and narrative connections.
+6. **Review, compile and deliver.** Review the report and its citations against current evidence, preserve uncertainty, compile the bibliography and export requested formats. Methods references Agent Stack and the actual stack and skill versions used.
 
-## Choose depth and document type
+## Choose depth
 
-| Depth | Cited sources | Complete report words | Discovery |
+| Depth | Argument refinements after the initial draft | Complete report words | Substantive cited sources |
 | --- | --- | --- | --- |
-| Quick | 8–12 | 800–1,600 | Initial searches and verification |
-| Normal, the default | 16–24 | 2,000–4,000 | Initial searches and verification |
-| Deep | 32–64 | 6,000 or more | Initial searches plus one backward-citation round |
+| Quick / light | Up to one useful refinement | 1,600–2,800 | 8–12 |
+| Normal, the default | Up to two | 3,500–6,500 | 16–24 |
+| Deep / thorough | Up to four, plus a separate one-hop citation expansion | At least 8,000 | 32–64 |
 
-Explicit requirements override these defaults. Source targets never justify padding or weakening eligibility. Journal selection is a separate choice and defaults to the Default preset.
+Stop sooner when there is no consequential actionable gap, no helpful new evidence, inaccessible material or a stated effort boundary. Do not invent a search to fill a round. Explicit limits and refinement budgets override defaults. Journal selection is a separate choice and defaults to the Default preset. Source targets do not establish explanatory completeness.
 
-Both **research report** and **literature review** use **Abstract, Introduction, Methods, Results, Discussion, Conclusion, and References**. A literature review places its evidence overview, themes, convergences, disagreements and gaps within Results; Discussion interprets the synthesis and its limitations. Topic-specific subsections fit within this article structure.
+## Article development
 
-At every depth, consequential missing context or explanatory links prompt targeted supplementary searches within the task's scope and effort budget. These searches can support or challenge the developing account. They preserve eligibility rules, earlier search receipts and the frozen deep citation graph. The usual budget is up to two focused supplementary rounds; stop sooner when the evidence is sufficient, searches yield no helpful evidence, or access prevents progress. Narrow the answer when an essential link remains unresolved. Source-count targets remain separate from explanatory completeness.
+Both report types use **Abstract, Introduction, Methods, Results, Discussion, Conclusion and References**. A literature review places evidence overview, themes, convergences, disagreements and gaps within Results, then interprets the synthesis in Discussion.
 
-## Inputs and outputs
+Develop the Introduction through **Common Ground, Complication, Concern, Course of Action and Contribution**. Give each function enough space. The opening sentences should reveal the argument when read in sequence, with the remaining sentences developing context, evidence, specifics and implications. A substantial article needs more than a two-paragraph announcement of its subject.
 
-Provide a question and optionally an audience, scope, depth, journal rules, papers, citations, authors, language, style and output formats. Supplied works receive explicit inclusion, exclusion or unresolved outcomes; author suggestions receive targeted searches. They remain subject to eligibility and verification rules.
+The main academic prose targets at least six sentences and at most 200 words per developed paragraph, beginning with a clear key sentence. This is a drafting convention with meaningful exceptions for abstracts, captions, constrained formats and complete shorter thoughts. Useful explanation is retained; repetitive padding is removed. Compact source dossiers and working arguments remain distinct from the final reader-facing article.
 
-The default is a research report in chat with APA 7 citations. Request Markdown, editable LaTeX, Word or PDF when needed. Pandoc is required for citation compilation and conversion; PDF uses the documented bundled LibreOffice route through Word. Other citation styles require a local CSL file. The offline helpers make no network or model calls. Read the [CLI and dependency guide](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/cli.md) before running commands.
+## Inputs, provenance and output
 
-Working artifacts persist for repeatability. Only requested outputs and relevant limitations are delivered. Bibliographic verification and mechanical checks do not establish scientific correctness; Research retains responsibility for appraisal and claim support.
+Provide a question and optionally readers, scope, depth, journal rules, sources/authors, language, citation style and formats. Default output is a research report in chat with APA 7 citations. Request Markdown, editable LaTeX, Word or PDF as needed. Pandoc handles citations and conversion; PDF follows the documented bundled LibreOffice route through Word.
 
-## Version and changes
+Working artifacts preserve the question realm, source dossiers, derived findings, claims, written arguments, critiques, snapshots and actual method provenance. The report's Methods section identifies the public Agent Stack source and the actual stack/skill versions used, rather than listing every packaged dependency. Mechanical consistency checks do not establish scientific accuracy or writing quality.
 
-Version **2.0.0**; status **stable**. This revision adds reader-aware argument planning, iterative gap-driven searches and scientific storytelling. **Breaking:** both document types now use the seven article sections, and working projects require an argument plan and updated reviews. For older projects, follow the [explicit migration instructions](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/cli.md#commands-and-results) before resuming. See the [changelog](https://github.com/josuamittels/agent-stack/blob/main/CHANGELOG.md) and [version inventory](https://github.com/josuamittels/agent-stack/blob/main/VERSIONS.md).
+## Version and migration
+
+Version **3.0.0**; status **stable**. **Breaking:** projects now require Interrogate dossiers, dossier-derived appraisals, preserved argument iterations and actual Methods provenance. Word budgets allow fuller academic explanation. Older projects need [explicit migration](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/cli.md#explicit-migration); old manuscripts and receipts are preserved as provenance rather than silently reused as the new evidence chain.
 
 ## References
 
 - [Canonical instructions](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/SKILL.md.tmpl)
-- [Workflow contracts](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/workflow.md)
-- [Artifact fields and templates](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/artifacts.md)
-- [Export requirements and limitations](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/export.md)
+- [Workflow and iteration contracts](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/workflow.md)
+- [Artifact fields](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/artifacts.md)
+- [Commands and migration](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/cli.md)
+- [Export requirements](https://github.com/josuamittels/agent-stack/blob/main/src/skills/research/references/export.md)

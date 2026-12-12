@@ -1,5 +1,10 @@
 {
   "finding_id": null,
   "text": null,
-  "locator": null
+  "locator": null,
+  "dossier_item_id": null,
+  "kind": null,
+  "basis": null,
+  "attribution": null,
+  "question_ids": []
 }

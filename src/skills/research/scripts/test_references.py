@@ -10,6 +10,7 @@ import unittest
 
 import research
 from test_source_gate import refresh_project_gate
+from pipeline_fixture import prepare_questions
 from research_common import ResearchError, dump, load
 from research_references import graph, validate_expansion
 
@@ -183,6 +184,7 @@ class ReferenceTests(unittest.TestCase):
 
     def test_discovery_phase_integrates_ranking_and_review_hashes(self):
         from research_project import review_inputs
+        prepare_questions(self.project)
         self.brief.update(status="complete", scope="Helper fixture only", audience="Helper tests", method="Offline fixture")
         self.save("brief.json", self.brief)
         self.save("sources.json", {"schema_version": 1, "search_receipt": {"status": "complete"}, "sources": self.sources})

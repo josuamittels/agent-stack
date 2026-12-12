@@ -1,7 +1,7 @@
 ---
 name: "qualification-gate"
 description: "Mandatory final source qualification, fixed inventory/list format, independent identity observations, journal screening, and one-top-up receipts."
-version: "1.1.0"
+version: "1.2.0"
 created: "2026-10-31"
 updated: "2026-12-12"
 author:
@@ -59,11 +59,19 @@ Every current verification observation records:
 - `comparisons`: title, authors, year, venue and identifier, each match/unavailable/conflict/unresolved as actually inspected. Counted observations must have a matching title and no outstanding conflicting/unresolved comparison.
 - Optional `comparison_notes` keyed by title/authors/year for an inspected variation, such as an online-versus-issue date or verified author-name variant. These explain a resolved variation; they never override a conflicting DOI. Preserve historical disagreements separately after actual resolution rather than deleting their retrieval evidence.
 
-At least two matching observations must have different provider IDs and different URLs, with at least one scholarly database. A reachable DOI or source URL alone does not count. Identifier matches use normalized exact IDs or evidenced crosswalks. Without a shared identifier, observed title, authors and year must match; DOI-less works are supported. Shared identifiers do not waive inspection of conflicting metadata. The helper cannot fetch the records to prove that observations were truthful; Research Literature owns that work. Bibliographic verification does not establish quality, peer review, full-text access or claim support.
+For the ordinary scholarly identity path, at least two matching observations must have different provider IDs and different URLs, with at least one scholarly database. A reachable DOI or source URL alone does not count. Identifier matches use normalized exact IDs or evidenced crosswalks. Without a shared identifier, observed title, authors and year must match; DOI-less works are supported. Shared identifiers do not waive inspection of conflicting metadata. The helper cannot fetch the records to prove that observations were truthful; Research Literature owns that work. Bibliographic verification does not establish quality, peer review, full-text access or claim support.
 
 Use [relevance.json](../templates/relevance.json): relevant status, actual inspection basis abstract/title_and_metadata (or caller-inspected full_text), a concrete reason, criteria_status pass and criteria_evidence keyed to active contract criteria. Pending, irrelevant and non-compliant records are not qualified. Additional criterion notes must describe actual checks; the helper directly enforces year/language/work-type constraints where requested.
 
 Initial and topic-search top-up sources must pass the CSV journal rule or explicit request overrides. Non-compliant or unestablished eligibility disqualifies journal articles/reviews. Deep secondary additions may instead use the recorded overlap exception, but only after recalculation using qualified distinct initial works. Duplicate identities count once, using exact aliases or DOI-less bibliographic identity, not provider record count. Unconfirmed/conflicting works and other useful leads remain in excluded-sources.json with separate unresolved/disqualified states.
+
+## Non-journal publisher and archive identity
+
+Research may add useful non-academic records discovered through original publishers, archives, official/institutional collections or credible reporting. Use [primary-verification.json](../templates/primary-verification.json) only for non-journal works. Journal articles/reviews, including a CSL article-journal record, retain ordinary scholarly identity checks and journal eligibility regardless of where found. Do not relabel a journal item as a webpage to bypass them.
+
+For status primary_record_confirmed, preserve the actual publisher/archive, record URL and retrieval date, version/date, observed title metadata, the basis for matching identity, authority for the specific question, concrete authenticity checks and limitations. The identity record URL must occur in actual retrieval provenance, and its title must match the source record. This path does not claim a matching second scholarly database. Retrieve corroborating catalog or archival identifiers when available, preserve uncertainty and exclude unresolved identity. A publisher's own page establishes the identity of its publication; its substantive claims still require source-level appraisal.
+
+The gate checks that recorded evidence is complete and consistent. Research and Interrogate judge whether provenance, method, proximity, interests and coverage make the source useful for a particular claim. Identity verification is not a declaration of reliability, independence or peer review. Dossiers retain the actual source perspective and limits. First-party records, testimony and journalism have distinct evidential roles; none automatically establishes a general causal explanation.
 
 ## CLI and generated artifacts
 

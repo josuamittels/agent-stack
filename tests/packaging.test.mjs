@@ -170,6 +170,13 @@ test("Research bundles checker packages, imports, templates, CSV and attribution
   for (const file of [
     "evals/research/checks.py",
     "evals/research/rubric.json",
+    "evals/interrogate/checks.py",
+    "evals/interrogate/rubric.json",
+    "skills/interrogate/scripts/interrogate.py",
+    "skills/interrogate/templates/record.json",
+    "skills/research/scripts/research_pipeline.py",
+    "skills/research/templates/questions.json",
+    "skills/research/templates/argument-critique.json",
     "skills/research-literature/references/journals.csv",
     "skills/research/references/csl/README.md",
     "skills/research/references/csl/apa.csl",
@@ -183,6 +190,16 @@ test("Research bundles checker packages, imports, templates, CSV and attribution
       "--skill",
       "research",
     ],
+    os.tmpdir(),
+  );
+  run(
+    "python3",
+    [path.join(base, "skills/interrogate/scripts/interrogate.py"), "--help"],
+    os.tmpdir(),
+  );
+  run(
+    "python3",
+    [path.join(base, "skills/spawn-evals/scripts/runner.py"), "--validate-package", "--skill", "interrogate"],
     os.tmpdir(),
   );
   run(

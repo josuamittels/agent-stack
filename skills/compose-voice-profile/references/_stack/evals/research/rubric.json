@@ -93,7 +93,7 @@
     },
     {
       "id": "article-structure-consistency",
-      "description": "The manuscript and compiled report retain the seven prescribed article sections in order, and the argument plan has valid claim and search-pass links. This does not judge argument quality.",
+      "description": "The manuscript and compiled report retain the seven article sections; dossier-derived appraisals, preserved argument rounds, current question/evidence snapshots and actual Agent Stack Methods version references agree. This checks pipeline traceability, not research or writing quality.",
       "handler": "check_article_structure",
       "mandatory": true,
       "required_inputs": [

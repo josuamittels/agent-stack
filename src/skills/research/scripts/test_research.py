@@ -12,6 +12,8 @@ from research_common import dump, file_hash, load
 from research_project import REVIEW_CHECKS, review_inputs
 from research_render import citation_key, docx_signature
 from test_source_gate import refresh_project_gate
+from pipeline_fixture import prepare_questions, prepare_dossiers, prepare_argument, reset_arguments
+from research_pipeline import methods_note
 
 
 class HelperTests(unittest.TestCase):
@@ -33,6 +35,8 @@ class HelperTests(unittest.TestCase):
         (self.project / name).write_text(dump(data), encoding="utf-8")
 
     def ready(self):
+        prepare_questions(self.project)
+        reset_arguments(self.project)
         brief = load(self.project / "brief.json")
         brief.update(status="complete", scope="Only a converter test, not a research report.",
                      audience="Helper test", method="Inspect fixture artifacts.")
@@ -43,8 +47,9 @@ class HelperTests(unittest.TestCase):
         other = {**source, "source_id": "uncited-fixture", "title": "Uncited Conversion Fixture"}
         self.save("sources.json", {"schema_version": 1, "search_receipt": {"status": "complete", "searches": [], "limits": ["test data only"]}, "sources": [source, other]})
         refresh_project_gate(self.project)
-        self.save("appraisals.json", {"schema_version": 1, "status": "complete", "appraisals": [{"source_id": "fixture-book", "inspection": "abstract", "limitations": ["test only"], "findings": [{"finding_id": "f1", "text": "Fixture finding", "locator": "fixture abstract"}]}]})
-        self.save("claims.json", {"schema_version": 1, "status": "complete", "claims": [{"claim_id": "c1", "text": "Fixture claim", "status": "qualified", "supports": [{"source_id": "fixture-book", "finding_id": "f1"}], "contradicts": [], "qualification": "Converter test only"}]})
+        prepare_dossiers(self.project)
+        prepare_argument(self.project)
+        self.save("claims.json", {"schema_version": 1, "status": "complete", "claims": [{"claim_id": "c1", "text": "Fixture claim", "status": "qualified", "supports": [{"source_id": "fixture-book", "finding_id": "i001"}], "contradicts": [], "qualification": "Converter test only"}]})
         outline = load(self.project / "outline.json")
         outline["status"] = "complete"
         for section in outline["sections"]:
@@ -53,6 +58,9 @@ class HelperTests(unittest.TestCase):
                 (self.project / section["path"]).write_text(
                     f"## {section['heading']}\n\nUnicode café and α remain intact [@{citation_key('fixture-book')}, p. 3].\n", encoding="utf-8")
         self.save("outline.json", outline)
+        method_row = next(row for row in outline['sections'] if row['id'] == 'methods')
+        with (self.project / method_row['path']).open('a') as stream:
+            stream.write('\n' + methods_note(self.project) + '\n')
         self.save("argument-plan.json", {"schema_version": 1, "status": "complete", "reader_knowledge": "Converter fixture objects",
             "necessary_context": [], "main_question": "Do helper contracts hold?", "provisional_contribution": "Mechanical preservation only",
             "steps": [{"step_id": "step-1", "question": "What survives conversion?", "why_here": "Starting question", "adds": "Fixture evidence", "claim_ids": ["c1"]}], "gaps": []})
@@ -82,7 +90,7 @@ class HelperTests(unittest.TestCase):
         self.assertEqual(brief["depth"], "normal")
         self.assertEqual(brief["constraints"]["source_count_min"]["value"], 16)
         self.assertEqual(brief["constraints"]["source_count_max"]["value"], 24)
-        for depth, bounds in {"quick": (800, 1600, 8, 12), "normal": (2000, 4000, 16, 24), "deep": (6000, None, 32, 64)}.items():
+        for depth, bounds in {"quick": (1600, 2800, 8, 12), "normal": (3500, 6500, 16, 24), "deep": (8000, None, 32, 64)}.items():
             target = Path(self.tmp.name) / ("depth-" + depth)
             self.call("init", "--project", target, "--topic", "Depth fixture", "--depth", depth)
             current = load(target / "brief.json")
@@ -92,7 +100,11 @@ class HelperTests(unittest.TestCase):
             self.assertEqual(current["constraints"]["journal_preset"], {"value": "default", "source": "skill_default"})
             self.assertEqual(current["constraints"]["journal_article_influence_min"]["value"], 2.5)
             self.assertEqual(current["constraints"]["journal_influence_percentile_min"]["value"], 80)
-        for legacy in ["light", "default", "thorough"]:
+        for alias, canonical in [("light", "quick"), ("thorough", "deep")]:
+            target = Path(self.tmp.name) / alias
+            self.call("init", "--project", target, "--topic", "Depth fixture", "--depth", alias)
+            self.assertEqual(load(target / "brief.json")["depth"], canonical)
+        for legacy in ["default"]:
             self.call("init", "--project", Path(self.tmp.name) / legacy,
                       "--topic", "Depth fixture", "--depth", legacy, expected=1)
 

@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 from research_references import validate_expansion
+from research_pipeline import (record_method, validate_questions, validate_interrogations,
+                               validate_iterations, validate_methods, methods_note, REFINEMENTS, refinement_budget)
 
 from pathlib import Path
 import re
@@ -9,14 +11,14 @@ import re
 from research_common import (FORMATS, TEMPLATES, dump, file_hash, headers, inside,
                              load, parse_markdown, publish, reject_pending, require, template)
 
-DEPTHS = {"quick": (800, 1600, 8, 12), "normal": (2000, 4000, 16, 24),
-          "deep": (6000, None, 32, 64)}
+DEPTHS = {"quick": (1600, 2800, 8, 12), "normal": (3500, 6500, 16, 24),
+          "deep": (8000, None, 32, 64)}
 PRESETS = {"lenient": (1.0, 60), "default": (2.5, 80), "strict": (5.0, 90)}
 REVIEW_CHECKS = {
     "argument": ["question_answered", "claim_strength", "counterevidence", "cross_section_consistency", "reader_progression", "explanatory_completeness", "outside_check"],
     "citation": ["source_identity", "claim_support", "quotations_and_numbers", "locators", "bibliography"],
 }
-STAGES = ["brief", "discovery", "evidence", "outline", "draft", "review", "final"]
+STAGES = ["brief", "discovery", "evidence", "argument", "outline", "draft", "review", "final"]
 
 
 def structures(document_type):
@@ -66,12 +68,13 @@ def init_project(args):
         "journal_combination": constraint("or"), "journal_filter_disabled": constraint(False),
         "journal_category": constraint(None), "journal_exceptions": constraint([]),
         "requested_formats": constraint(formats, "request" if args.formats is not None else "skill_default"),
+        "argument_refinements": constraint(REFINEMENTS[args.depth]),
     })
     manifest = template("manifest.json")
     manifest["document_type"] = args.type
     sections = []
     files = {project / name: dump(template(name))
-             for name in ["sources.json", "appraisals.json", "claims.json", "citation-candidates.json", "argument-plan.json"]}
+             for name in ["sources.json", "appraisals.json", "claims.json", "citation-candidates.json", "argument-plan.json", "questions.json", "interrogations.json", "iterations.json", "methods-provenance.json"]}
     contract = load(TEMPLATES.parent.parent / "research-literature/templates/contract.json")
     contract.update(depth=args.depth, source_target={"min": bounds[2], "max": bounds[3], "source": "skill_default"},
                     constraints={k: v for k, v in brief["constraints"].items() if k.startswith("journal_")}, source_requests=source_requests)
@@ -96,7 +99,10 @@ def init_project(args):
         review.update(review_type=kind, checks={key: {"status": "pending", "evidence": []}
                                                for key in REVIEW_CHECKS[kind]})
         files[project / f"{kind}-review.json"] = dump(review)
-    return {"project": str(project), "outputs": publish(files)}
+    outputs = publish(files)
+    from argparse import Namespace
+    record_method(Namespace(project=project, skill='research', use='Research orchestration'))
+    return {"project": str(project), "outputs": outputs}
 
 
 def nonempty(value):
@@ -104,11 +110,16 @@ def nonempty(value):
 
 
 def review_inputs(project):
-    names = ["brief.json", "sources.json", "appraisals.json", "claims.json", "outline.json", "argument-plan.json"]
+    names = ["brief.json", "sources.json", "appraisals.json", "claims.json", "outline.json", "argument-plan.json", "questions.json", "interrogations.json", "iterations.json", "methods-provenance.json"]
     for name in ["citation-candidates.json", "source-gate.json", "literature-contract.json", "retrieved-sources.json", "qualified-expansion.json"]:
         if (project / name).exists():
             names.append(name)
-    return {name: file_hash(project / name) for name in names}
+    hashes = {name: file_hash(project / name) for name in names}
+    for row in load(project / 'interrogations.json').get('entries', []):
+        for name in ['dossier.md', 'record.json', 'receipt.json']:
+            relative = row['directory'] + '/' + name
+            hashes[relative] = file_hash(inside(project, relative))
+    return hashes
 
 
 def records(project):
@@ -189,6 +200,9 @@ def validate_project(project, stage, executable=None):
                 and item["request_id"] not in request_ids and item.get("kind") in {"work", "author"}
                 and nonempty(item.get("input")), "Invalid/duplicate requested source or author")
         request_ids.add(item["request_id"])
+    validate_questions(project)
+    refinement_budget(project)
+    validate_methods(project)
     if level == 0:
         return {"stage": stage, "outputs": []}
     inventory = records(project)
@@ -217,6 +231,7 @@ def validate_project(project, stage, executable=None):
     ids = {s["source_id"] for s in inventory["sources"]}
     if level == 1:
         return {"stage": stage, "source_count": len(ids), "outputs": []}
+    validate_interrogations(project)
     appraisals, claims = load(project / "appraisals.json"), load(project / "claims.json")
     require(appraisals.get("schema_version") == claims.get("schema_version") == 1, "Appraisal/claim schema must be 1")
     require(appraisals.get("status") == claims.get("status") == "complete", "Complete appraisals and claims before structuring")
@@ -226,7 +241,7 @@ def validate_project(project, stage, executable=None):
         sid = item.get("source_id")
         require(sid in ids and sid not in reviewed, f"Unknown/duplicate appraisal source: {sid}")
         reviewed.add(sid)
-        require(item.get("inspection") in {"full_text", "abstract", "metadata"}, f"Invalid inspection basis: {sid}")
+        require(item.get("inspection") in {"full_text", "excerpt", "abstract", "metadata"}, f"Invalid inspection basis: {sid}")
         require(isinstance(item.get("limitations"), list), f"Missing limitations list: {sid}")
         require(isinstance(item.get("findings"), list), f"Missing findings list: {sid}")
         for finding in item.get("findings", []):
@@ -248,6 +263,9 @@ def validate_project(project, stage, executable=None):
     require(claim_ids, "Claims ledger is empty")
     if level == 2:
         return {"stage": stage, "claim_count": len(claim_ids), "outputs": []}
+    validate_iterations(project)
+    if level == 3:
+        return {"stage": stage, "outputs": []}
     outline = layout(project, brief)
     require(outline.get("schema_version") == 1 and outline.get("status") == "complete", "Outline schema invalid or pending")
     for row in outline["sections"]:
@@ -282,14 +300,21 @@ def validate_project(project, stage, executable=None):
         gap_ids.add(gap["gap_id"])
         require(gap.get("status") in {"answered", "limited", "out_of_scope"}, "Resolve or explicitly limit argument gaps before drafting")
         require(isinstance(gap.get("search_passes"), list) and all(p in {s["pass_id"] for s in load(project / "literature-contract.json")["search_passes"]} for p in gap["search_passes"]), "Unknown search pass in argument gap")
-    if level == 3:
+    if level == 4:
         return {"stage": stage, "outputs": []}
     draft = project / "draft.md"
     require(draft.is_file(), "Assemble draft.md first")
     ast = parse_markdown(draft.read_text(encoding="utf-8"), executable)
     reject_pending(ast)
     require(headers(ast) == [r["heading"] for r in structures(brief["document_type"])], "Draft top-level structure differs from selected template")
-    if level == 4:
+    manuscript = draft.read_text(encoding='utf-8')
+    methods_match = re.search(r'^## Methods\s*\n([\s\S]*?)(?=^## |\Z)', manuscript, re.M)
+    require(methods_match is not None, 'Methods section is missing')
+    provenance = validate_methods(project)
+    require(provenance['source_url'] in methods_match[1] and f"stack version {provenance['stack_version']}" in methods_match[1]
+            and all(f"{row['name']} v{row['version']}" in methods_match[1] for row in provenance['skills']),
+            'Methods must reference Agent Stack and the actual stack/skill versions used')
+    if level == 5:
         return {"stage": stage, "draft_sha256": file_hash(draft), "inputs_sha256": review_inputs(project), "outputs": []}
     for kind, required_checks in REVIEW_CHECKS.items():
         review = load(project / f"{kind}-review.json")
@@ -307,7 +332,7 @@ def validate_project(project, stage, executable=None):
             require(issue["status"] == "resolved" or issue["severity"] == "minor", f"Unresolved blocker: {issue['issue_id']}")
             require(issue["status"] != "resolved" or nonempty(issue.get("correction")), "Resolved issues require an actual correction")
     require(nonempty(brief.get("outside_check", {}).get("observed")), "Record the outside check's observed result")
-    if level == 5:
+    if level == 6:
         return {"stage": stage, "outputs": []}
     receipt = load(project / "citation-receipt.json")
     require(receipt.get("schema_version") == 1 and receipt.get("status") == "ok"

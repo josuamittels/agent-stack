@@ -12,6 +12,7 @@ from research_common import ResearchError, require
 from research_project import DEPTHS, PRESETS, assemble_project, init_project, validate_project
 from research_render import compile_project, export_document
 from research_references import rank_references
+from research_pipeline import record_method, sync_interrogations, record_argument, methods_note
 
 
 class Parser(argparse.ArgumentParser):
@@ -27,7 +28,7 @@ def parser():
     init.add_argument("--topic", required=True)
     init.add_argument("--request", help="Original user request; defaults to the topic")
     init.add_argument("--type", choices=["research-report", "literature-review"], default="research-report")
-    init.add_argument("--depth", choices=DEPTHS, default="normal")
+    init.add_argument("--depth", type=lambda value: {"light": "quick", "thorough": "deep"}.get(value, value), choices=DEPTHS, default="normal")
     init.add_argument("--language", default="en")
     init.add_argument("--formats", help="Comma-separated chat,md,latex,pdf,docx; defaults to chat")
     init.add_argument("--style", default="apa", help="apa or an explicit local CSL path")
@@ -40,7 +41,21 @@ def parser():
     ranking.add_argument("--inventory", type=Path, help="Qualified anchor inventory instead of sources.json")
     validation = commands.add_parser("validate", help="Check a completed phase's artifact requirements")
     validation.add_argument("--project", type=Path, required=True)
-    validation.add_argument("--phase", choices=["brief", "discovery", "evidence", "outline", "draft", "review", "final"], required=True)
+    validation.add_argument("--phase", choices=["brief", "discovery", "evidence", "argument", "outline", "draft", "review", "final"], required=True)
+    method = commands.add_parser("record-method", help="Record the version and actual use of a skill")
+    method.add_argument("--project", type=Path, required=True)
+    method.add_argument("--skill", required=True)
+    method.add_argument("--use", required=True)
+    note = commands.add_parser("methods-note", help="Render the recorded Agent Stack reference and skill versions")
+    note.add_argument("--project", type=Path, required=True)
+    interrogation = commands.add_parser("interrogations", help="Derive the appraisal cache only from current sealed dossiers")
+    interrogation.add_argument("--project", type=Path, required=True)
+    interrogation.add_argument("--replace", action="store_true")
+    argument = commands.add_parser("record-argument", help="Preserve a written argument, actual critique and input snapshots")
+    argument.add_argument("--project", type=Path, required=True)
+    argument.add_argument("--argument", required=True)
+    argument.add_argument("--critique", required=True)
+    argument.add_argument("--search-pass", action="append", default=[])
     assembly = commands.add_parser("assemble", help="Assemble exactly the prescribed sections")
     assembly.add_argument("--project", type=Path, required=True)
     citations = commands.add_parser("citations", help="Prepare citation keys or compile the final references")
@@ -93,6 +108,14 @@ def main(argv=None):
         args = parser().parse_args(argv)
         if args.command == "init":
             result = init_project(args)
+        elif args.command == "record-method":
+            result = record_method(args)
+        elif args.command == "methods-note":
+            result = {"text": methods_note(args.project.resolve()), "outputs": []}
+        elif args.command == "interrogations":
+            result = sync_interrogations(args)
+        elif args.command == "record-argument":
+            result = record_argument(args)
         elif args.command == "rank-references":
             result = rank_references(args)
         elif args.command == "validate":

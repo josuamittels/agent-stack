@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "status": "pending",
+  "checks": {
+    "question_coverage": {
+      "status": "pending",
+      "evidence": []
+    },
+    "explanatory_chain": {
+      "status": "pending",
+      "evidence": []
+    },
+    "counterevidence": {
+      "status": "pending",
+      "evidence": []
+    },
+    "dossier_fidelity": {
+      "status": "pending",
+      "evidence": []
+    },
+    "reader_context": {
+      "status": "pending",
+      "evidence": []
+    }
+  },
+  "gaps": [],
+  "decision": null,
+  "rationale": null
+}

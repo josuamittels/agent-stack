@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "skill": "interrogate",
+  "checks": [
+    {
+      "id": "source-locator-and-input-consistency",
+      "description": "Every indexed evidence item has a matching stable Markdown anchor, original source locator, attribution and active question links; question coverage, material capture and sealed dossier/index/question hashes agree. This checks traceability, not source fidelity or completeness.",
+      "handler": "check_dossier_consistency",
+      "mandatory": true,
+      "required_inputs": ["/outputs/dossier", "/evidence/dossier_dir", "/evidence/questions_path"]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 ---
 name: "english-best-practices"
 description: "Reference for English-language writing conventions and examples. Consult when drafting or editing English content."
-version: "1.1.0"
+version: "1.2.0"
 created: "2026-10-24"
 updated: "2026-12-12"
 author:
@@ -9,6 +9,8 @@ author:
 references:
   - "Aerospace, Security and Defence Industries Association of Europe"
   - "Federico De Ponte"
+  - "Brett Mensh"
+  - "Konrad Kording"
   - "Lauren Tan"
   - "Daniel Miessler"
   - "Cheng-I Wu"
@@ -690,6 +692,30 @@ Make each substantial passage answer a question the introduction, preceding evid
 Explain the extension of knowledge as it occurs. Show how a finding confirms, revises, complicates, or limits the account established so far. Distinguish the question the paper can answer from a related question it cannot yet resolve. Keep the final contribution proportional to that actual change in understanding.
 
 When a qualification addresses a plausible inference from the preceding evidence, make that inference and the evidential limit clear together. Remove rebuttals to positions the reader has no reason to consider. State the supported claim with its scope where that is enough. An isolated sentence such as "This does not establish a general effect" needs a relevant generalization at issue and an explanation of what limits it. Preserve a decisive limitation even when it interrupts a preferred account, and place it beside the affected claim rather than repeating generic cautions after every fact.
+
+#### Develop the introduction through five functions
+
+For a developed academic article or report, build the introduction through Common Ground, Complication, Concern, Course of Action and Contribution. Give each function enough space to do its work. Default to at least one developed paragraph per function, with additional contextual paragraphs where readers need them. A two-paragraph announcement of the topic and intended answer is insufficient for a substantial article.
+
+| Function | What the opening sentence establishes | What the paragraph develops |
+| --- | --- | --- |
+| Common Ground | The concept, situation or established understanding from which the reader can begin. | Necessary definitions, relevant setting and prior knowledge, with concrete detail that makes the topic intelligible and interesting. |
+| Complication | The specific tension, unresolved relationship, problem or gap in that understanding. | What the evidence or literature does and does not explain, how the difficulty arises, and which assumptions need examination. |
+| Concern | Why resolving this difficulty matters. | The consequences for understanding, affected people, interpretation or decisions. Connect the stakes to the established problem. |
+| Course of Action | How this work approaches the question. | The actual material, analytical approach and scope, and why they can address the problem. Keep procedural detail for Methods. |
+| Contribution | The change in understanding the work can support. | The payoff, its relation to prior knowledge, and its essential limits. Match the contribution to the finished findings. |
+
+These functions guide the argument; they need not appear as five labeled subheadings. Reading the paragraphs' opening sentences in sequence should reveal the problem, its importance, the approach and the contribution. Develop each opening with connected explanation and evidence. Do not invent a literature gap or inflate stakes to fill a prescribed function.
+
+#### Give academic explanation enough space
+
+A fully developed article needs more than a succession of correct facts. Explain unfamiliar concepts, reconstruct relevant chronology, show how a comparison works, develop a mechanism's evidential basis, and give concrete details or examples that help the reader follow an inference. Such development earns its space when it changes understanding or makes the evidence assessable. Remove repetition, empty importance claims and generic transitions while retaining explanation, specificity and supported narrative movement.
+
+In the main prose of a developed academic article, default to paragraphs of at least six sentences and no more than 200 words, beginning with one clear key sentence. Use the remaining sentences to develop that contribution through context, evidence, specifics, relationships, implications or a necessary qualification. This is a house drafting target, not a universal scientific rule or a reason to pad a complete thought. Split an overlong paragraph at a real change in contribution, and develop a thin paragraph by supplying the missing explanation. If there is no useful development, combine it with the related argument or keep a justified shorter paragraph.
+
+Apply the same care to Methods, Results, Discussion and Conclusion. Let the reader understand what was done, what was found, how it bears on the question and what remains open. Give each section the space its explanatory job needs. A working argument draft or source dossier can be compact and direct; the final article develops that reasoning for its reader.
+
+Abstracts, captions, table notes, quoted material, brief transitions and explicitly constrained formats may need shorter paragraphs. An explicit word limit or venue rule takes priority. Preserve the argument and necessary qualifications, narrow breadth where appropriate, and record a consequential constraint rather than adding filler or unexplained compression. Literary suspense is unnecessary: the abstract can reveal the answer while the body builds understanding of it.
 
 #### Context and explanatory completeness
 

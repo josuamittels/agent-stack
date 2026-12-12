@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "catalog_sha256": "90ebbe42be1b780a27dc316926de177a5d259fee4a5ca05596c0dde0c07cd9d3",
+  "name": "interrogate",
+  "version": "0.1.0",
+  "status": "experimental",
+  "stack_version": "0.65.0",
+  "channel": "release",
+  "dependencies": [
+    {
+      "name": "ask-user-question",
+      "version": "1.0.0",
+      "status": "stable"
+    },
+    {
+      "name": "interrogate",
+      "version": "0.1.0",
+      "status": "experimental"
+    },
+    {
+      "name": "spawn-evals",
+      "version": "1.0.0",
+      "status": "stable"
+    },
+    {
+      "name": "think-harder",
+      "version": "1.0.0",
+      "status": "stable"
+    },
+    {
+      "name": "write",
+      "version": "2.1.0",
+      "status": "stable"
+    }
+  ],
+  "source_sha256": {
+    "src/evals/interrogate/checks.py": "926d63aadd6a0a8c40b81f976b65b2350c74820407c9549eeeb7684de0d81afe",
+    "src/evals/interrogate/rubric.json": "b6ebe93b10817140288f67e1b431c04611c4ffeb4ac21c160f47f55b29546458",
+    "src/guidelines/languages/dutch.md": "db52bdd4d06a81f971a4d9f898d68261321b7480a2d154b50c7348b8020de589",
+    "src/guidelines/languages/english.md": "a04518e11ba49af5a23bfcd7e82eb909508b213f6ceea3cce99ef9b0fe3cd851",
+    "src/guidelines/languages/french.md": "b8881962c9917c9ef9518acad4b5df192b0f2751a11f69ca8089774ce74b7c36",
+    "src/guidelines/languages/german.md": "55d99dc4c432d5259254882b5cd18647485060080c2eaf551ccbc6c3ca7d7d3e",
+    "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
+    "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
+    "src/skills/interrogate/SKILL.md.tmpl": "15ef893a28efcb531c3da08e7282acc0ac41f7506f56c656b4cdbc910f34539f",
+    "src/skills/interrogate/references/dossier.md": "a8a8444c015db54cc49aa83e8b3e39f87a26d401560902a87976badd1aedd472",
+    "src/skills/interrogate/scripts/complete.py": "439fe6789ca0b4db0f412bc13889a7876fc8e9055bb05bfb129637f5b3e8c14e",
+    "src/skills/interrogate/scripts/interrogate.py": "a221877b5c354f1c0580a9aed2a72d57f0e5610cb744302c949c18434b0eff0b",
+    "src/skills/interrogate/templates/dossier.md": "0037e111ffa9f2e403a1f9ab9b5cad9b3e192eaae3f69fc17ffa56e1bf1f5013",
+    "src/skills/interrogate/templates/record.json": "65c47e84451aa21c3b9b0ab09cf2a7ee8a66c59f0fb43ae419de416e03916ada",
+    "src/skills/spawn-evals/SKILL.md.tmpl": "d360322beec5ced85098ea3cff5a1a7edc6e36aa64fa5aca96f22575cfdf7753",
+    "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
+    "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
+    "src/skills/spawn-evals/scripts/checklib.py": "af92f99ea5f213d71b842aa9bc1de7a6d48ebb9c660ed3b38ed3a654c553941e",
+    "src/skills/spawn-evals/scripts/runner.py": "d9198eb9bf7596851193801f8fa3bb1eacbc65878e63f398b6bc119f35310fb7",
+    "src/skills/think-harder/SKILL.md.tmpl": "be727f5f934e431ab6aebdedc70c0059c0020667d7d9732bd931f51490ae15c3",
+    "src/skills/write/SKILL.md.tmpl": "e7860999b575b5e9c3f50e8b37495c25265903332a67d812623cce28fec11df7"
+  },
+  "files": {
+    "LICENSE": {
+      "sha256": "cefec577d7399313b978e334d814d4bf6b3be3dbee1ea4fcf8ee2100be6b00c1",
+      "mode": 420
+    },
+    "references/_stack/evals/interrogate/checks.py": {
+      "sha256": "926d63aadd6a0a8c40b81f976b65b2350c74820407c9549eeeb7684de0d81afe",
+      "mode": 420
+    },
+    "references/_stack/evals/interrogate/rubric.json": {
+      "sha256": "b6ebe93b10817140288f67e1b431c04611c4ffeb4ac21c160f47f55b29546458",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/dutch.md": {
+      "sha256": "db52bdd4d06a81f971a4d9f898d68261321b7480a2d154b50c7348b8020de589",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/english.md": {
+      "sha256": "a04518e11ba49af5a23bfcd7e82eb909508b213f6ceea3cce99ef9b0fe3cd851",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/french.md": {
+      "sha256": "b8881962c9917c9ef9518acad4b5df192b0f2751a11f69ca8089774ce74b7c36",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/german.md": {
+      "sha256": "55d99dc4c432d5259254882b5cd18647485060080c2eaf551ccbc6c3ca7d7d3e",
+      "mode": 420
+    },
+    "references/_stack/runtime/paths.py": {
+      "sha256": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
+      "mode": 420
+    },
+    "references/_stack/skills/ask-user-question/instructions.md": {
+      "sha256": "5fcb8961af7102a6960c92e40aeca5e63161b87e0477c937031524a48fc96b85",
+      "mode": 420
+    },
+    "references/_stack/skills/interrogate/instructions.md": {
+      "sha256": "6852135931e1a0a607179d41c18e9490b8dfc6e679208b150c741c9a727aa011",
+      "mode": 420
+    },
+    "references/_stack/skills/interrogate/references/dossier.md": {
+      "sha256": "2c6479185b04f487b20f8aa074ea67b4efbbf2a6091c047f252e6caffdd92c5d",
+      "mode": 420
+    },
+    "references/_stack/skills/interrogate/scripts/complete.py": {
+      "sha256": "439fe6789ca0b4db0f412bc13889a7876fc8e9055bb05bfb129637f5b3e8c14e",
+      "mode": 420
+    },
+    "references/_stack/skills/interrogate/scripts/interrogate.py": {
+      "sha256": "a221877b5c354f1c0580a9aed2a72d57f0e5610cb744302c949c18434b0eff0b",
+      "mode": 420
+    },
+    "references/_stack/skills/interrogate/templates/dossier.md": {
+      "sha256": "0037e111ffa9f2e403a1f9ab9b5cad9b3e192eaae3f69fc17ffa56e1bf1f5013",
+      "mode": 420
+    },
+    "references/_stack/skills/interrogate/templates/record.json": {
+      "sha256": "65c47e84451aa21c3b9b0ab09cf2a7ee8a66c59f0fb43ae419de416e03916ada",
+      "mode": 420
+    },
+    "references/_stack/skills/spawn-evals/instructions.md": {
+      "sha256": "926c03507e38e2d91ba720992cbe22229a5c19069eea944cea51b434ee23903a",
+      "mode": 420
+    },
+    "references/_stack/skills/spawn-evals/references/package-setup.md": {
+      "sha256": "d8035003e8e092d712595f0abcb10a2f2c7ac684c3869cb08d8ec93961d65406",
+      "mode": 420
+    },
+    "references/_stack/skills/spawn-evals/references/runner.md": {
+      "sha256": "88f161aa98092aecff43e82cc59356f63bec8b5893a2837df67f1c9fccb8c885",
+      "mode": 420
+    },
+    "references/_stack/skills/spawn-evals/scripts/checklib.py": {
+      "sha256": "af92f99ea5f213d71b842aa9bc1de7a6d48ebb9c660ed3b38ed3a654c553941e",
+      "mode": 420
+    },
+    "references/_stack/skills/spawn-evals/scripts/runner.py": {
+      "sha256": "d9198eb9bf7596851193801f8fa3bb1eacbc65878e63f398b6bc119f35310fb7",
+      "mode": 420
+    },
+    "references/_stack/skills/think-harder/instructions.md": {
+      "sha256": "2e72b81a47cd6e26af8e5b061a2b21f8a8dee0944f760deeaa1a92baddbdf25b",
+      "mode": 420
+    },
+    "references/_stack/skills/write/instructions.md": {
+      "sha256": "9216c71257050f4ceb607e599e40301074248402803b3a60e2a563120faa3d8a",
+      "mode": 420
+    },
+    "SKILL.md": {
+      "sha256": "47908add30fa25cd5a9b393092fa66b274710243db7b63babc907db0ef9054b6",
+      "mode": 420
+    }
+  }
+}

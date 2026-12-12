@@ -3,5 +3,7 @@
   "inspection": null,
   "findings": [],
   "limitations": [],
-  "notes": null
+  "notes": null,
+  "dossier_directory": null,
+  "dossier_sha256": null
 }

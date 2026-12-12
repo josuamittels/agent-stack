@@ -1,0 +1,16 @@
+{
+  "status": "primary_record_confirmed",
+  "primary_record": {
+    "publisher_or_archive": null,
+    "record_url": null,
+    "retrieved_at": null,
+    "version_or_date": null,
+    "metadata": {
+      "title": null
+    },
+    "identity_basis": null,
+    "authority_for_question": null,
+    "authenticity_checks": [],
+    "limitations": []
+  }
+}

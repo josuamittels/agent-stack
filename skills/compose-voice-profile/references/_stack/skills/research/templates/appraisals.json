@@ -1,5 +1,8 @@
 {
   "schema_version": 1,
   "status": "pending",
-  "appraisals": []
+  "appraisals": [],
+  "derived_from": [],
+  "questions_sha256": null,
+  "sources_sha256": null
 }

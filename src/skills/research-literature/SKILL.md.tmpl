@@ -1,7 +1,7 @@
 ---
 name: "research-literature"
 description: "Search journal-filtered scholarly databases, cross-reference work identities and citation links, and return source-linked records, abstracts, and a caller-ready search receipt."
-version: "1.1.0"
+version: "1.2.0"
 created: "2026-10-25"
 updated: "2026-12-12"
 author:
@@ -32,7 +32,11 @@ This discipline returns bibliographic records, abstracts, search details, verifi
 
 Search eligible scholarly providers for records and abstracts, and cross-reference bibliographic identities across databases. Never use a general web search engine or general web-search results to discover, supplement, or replace scholarly database results. If a provider API is unavailable, try only that provider's own search website when it can enforce the active journal restrictions; otherwise record that discovery route as unavailable and continue through every other applicable eligible database. Return available full-text links without reading or evaluating whole papers. Do not infer missing metadata, peer-review status, journal reliability, or research conclusions. Do not treat journal classes, impact metrics, citation counts, or search ranking as substitutes for evaluating an individual study.
 
+When called by Research, source records feed [Interrogate](../interrogate/SKILL.md.tmpl) before they can support synthesis. Research owns that handoff and returns revised question sets or gaps for further discovery. Research Literature still returns bibliographic discovery records in standalone use; it does not claim full-text extraction or write dossiers merely because a work was found.
+
 ## Inputs
+
+Use the caller's broad question realm and per-question evidence needs to diversify focused searches. Preserve descriptive, contextual, explanatory and competing questions rather than searching only the proposed answer.
 
 Use the supplied topic or question and any stated inclusion and exclusion criteria. Accept optional filters for authors, journals, publication dates or years, work types, fields, language, open access, citation count, and result size. Preserve explicit query terms and constraints.
 

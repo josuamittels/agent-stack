@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "53d9a90cb774244cfc4c272865558ef31080c004f0c281166f9b34795918e309",
+  "catalog_sha256": "90ebbe42be1b780a27dc316926de177a5d259fee4a5ca05596c0dde0c07cd9d3",
   "name": "tech-spec",
   "version": "0.1.0",
   "status": "experimental",
-  "stack_version": "0.64.0",
+  "stack_version": "0.65.0",
   "channel": "release",
   "dependencies": [
     {
@@ -127,7 +127,7 @@
     "src/guidelines/gamification/reference.md": "9a3c5c1a6eb7462e368522ab40a4d230e8494446ae19fc50668036ee3b3ca130",
     "src/guidelines/git/reference.md": "21e842c8d30793d0f7d444d73563e572f779fd62d6cb45f27c1660dfbd0d16d5",
     "src/guidelines/languages/dutch.md": "db52bdd4d06a81f971a4d9f898d68261321b7480a2d154b50c7348b8020de589",
-    "src/guidelines/languages/english.md": "c9a90c3c8683675f7a90d1f02d7ae7a59336f1bfdce72c2416305699fe47b731",
+    "src/guidelines/languages/english.md": "a04518e11ba49af5a23bfcd7e82eb909508b213f6ceea3cce99ef9b0fe3cd851",
     "src/guidelines/languages/french.md": "b8881962c9917c9ef9518acad4b5df192b0f2751a11f69ca8089774ce74b7c36",
     "src/guidelines/languages/german.md": "55d99dc4c432d5259254882b5cd18647485060080c2eaf551ccbc6c3ca7d7d3e",
     "src/guidelines/product/impact-scoring.md": "ff84a2faddc379654df8f832593fb95d47aa3af4974490219fd59bb0397be4a9",
@@ -318,7 +318,7 @@
       "mode": 420
     },
     "references/_stack/guidelines/languages/english.md": {
-      "sha256": "c9a90c3c8683675f7a90d1f02d7ae7a59336f1bfdce72c2416305699fe47b731",
+      "sha256": "a04518e11ba49af5a23bfcd7e82eb909508b213f6ceea3cce99ef9b0fe3cd851",
       "mode": 420
     },
     "references/_stack/guidelines/languages/french.md": {
@@ -526,7 +526,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "82602720cdfc830dea90dcb0c52f0f6de2c01bd52e73eaf2a453b2caaf608114",
+      "sha256": "bce08704394f2a79abdd1a8d5e79dd608387deac962d1cd1f3175eef4fe15b6d",
       "mode": 420
     }
   }

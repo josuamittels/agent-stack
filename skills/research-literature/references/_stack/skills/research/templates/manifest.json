@@ -5,6 +5,10 @@
   "artifacts": [
     "brief.json",
     "argument-plan.json",
+    "questions.json",
+    "interrogations.json",
+    "iterations.json",
+    "methods-provenance.json",
     "sources.json",
     "appraisals.json",
     "claims.json",

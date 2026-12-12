@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "53d9a90cb774244cfc4c272865558ef31080c004f0c281166f9b34795918e309",
+  "catalog_sha256": "90ebbe42be1b780a27dc316926de177a5d259fee4a5ca05596c0dde0c07cd9d3",
   "name": "research-literature",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "status": "stable",
-  "stack_version": "0.64.0",
+  "stack_version": "0.65.0",
   "channel": "release",
   "dependencies": [
     {
@@ -13,13 +13,23 @@
       "status": "stable"
     },
     {
+      "name": "interrogate",
+      "version": "0.1.0",
+      "status": "experimental"
+    },
+    {
+      "name": "mind-wandering",
+      "version": "0.2.0",
+      "status": "experimental"
+    },
+    {
       "name": "research",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "status": "stable"
     },
     {
       "name": "research-literature",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "status": "stable"
     },
     {
@@ -44,15 +54,32 @@
     }
   ],
   "source_sha256": {
+    "src/evals/interrogate/checks.py": "926d63aadd6a0a8c40b81f976b65b2350c74820407c9549eeeb7684de0d81afe",
+    "src/evals/interrogate/rubric.json": "b6ebe93b10817140288f67e1b431c04611c4ffeb4ac21c160f47f55b29546458",
     "src/evals/research/checks.py": "b4f053069f173addb15e9337df95c57e14308155fedd9f3771d1341ca7ee84ef",
-    "src/evals/research/rubric.json": "2be14205b87c09ca9ed6dc7dd1f593a53a9e113e3e0c9a18c9633fd0823d64ba",
+    "src/evals/research/rubric.json": "736fced687f07d92b76b166608f990f26e94b4b53ba9a723c5519069a8a38e8e",
     "src/guidelines/languages/dutch.md": "db52bdd4d06a81f971a4d9f898d68261321b7480a2d154b50c7348b8020de589",
-    "src/guidelines/languages/english.md": "c9a90c3c8683675f7a90d1f02d7ae7a59336f1bfdce72c2416305699fe47b731",
+    "src/guidelines/languages/english.md": "a04518e11ba49af5a23bfcd7e82eb909508b213f6ceea3cce99ef9b0fe3cd851",
     "src/guidelines/languages/french.md": "b8881962c9917c9ef9518acad4b5df192b0f2751a11f69ca8089774ce74b7c36",
     "src/guidelines/languages/german.md": "55d99dc4c432d5259254882b5cd18647485060080c2eaf551ccbc6c3ca7d7d3e",
     "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
     "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
-    "src/skills/research-literature/SKILL.md.tmpl": "5eb81105098decb76e99fa4a6436134f6a7dcc4d11f72bef4497d256667ec91b",
+    "src/skills/interrogate/SKILL.md.tmpl": "15ef893a28efcb531c3da08e7282acc0ac41f7506f56c656b4cdbc910f34539f",
+    "src/skills/interrogate/references/dossier.md": "a8a8444c015db54cc49aa83e8b3e39f87a26d401560902a87976badd1aedd472",
+    "src/skills/interrogate/scripts/complete.py": "439fe6789ca0b4db0f412bc13889a7876fc8e9055bb05bfb129637f5b3e8c14e",
+    "src/skills/interrogate/scripts/interrogate.py": "a221877b5c354f1c0580a9aed2a72d57f0e5610cb744302c949c18434b0eff0b",
+    "src/skills/interrogate/templates/dossier.md": "0037e111ffa9f2e403a1f9ab9b5cad9b3e192eaae3f69fc17ffa56e1bf1f5013",
+    "src/skills/interrogate/templates/record.json": "65c47e84451aa21c3b9b0ab09cf2a7ee8a66c59f0fb43ae419de416e03916ada",
+    "src/skills/mind-wandering/SKILL.md.tmpl": "481648bbb118eaa0641996b09988d8820e20a58d0def00676a36f239b9155aa0",
+    "src/skills/mind-wandering/references/agent-translation-human-creativity-techniques.md": "2f52476f9a6f0564a88cc01b3917d5248650b70ac0d3f51205dc8d23566203bc",
+    "src/skills/mind-wandering/references/analogies-and-prompts.md": "19abb3a1557268a3a48638813fdc9600f0aab6a198e0ad2398436600230a271f",
+    "src/skills/mind-wandering/references/attention-and-mind-wandering-creativity.md": "1654e222b338d2e5b63e57fe50db7a7322e745fbab784b3ad6b91970d48f8058",
+    "src/skills/mind-wandering/references/changing-representations.md": "5ff23452f5793f62f3d94f06797b3daedb30cae20d5558c5ebb1149f01118884",
+    "src/skills/mind-wandering/references/creative-moves.md": "324d94dbaad047828a9ac34a0e4aff39f1310b0399c7a612d0bc87732f4cd012",
+    "src/skills/mind-wandering/references/generation-and-evaluation-research.md": "b8e7c1dfc831e6333a5a083f1b94813292d36f8952357074c061f33cbbca8a3f",
+    "src/skills/mind-wandering/references/measuring-creativity.md": "16b609160b6eb851194d074fedb6f18e9d9cffc3618cbfe0baed1a0968409074",
+    "src/skills/mind-wandering/references/research-incubation.md": "0173515d567219704de892cc22b3f07b42b2d62fdd733b16d715d53c46d16e18",
+    "src/skills/research-literature/SKILL.md.tmpl": "92ee311f5ddd1f2ee8186133334ac76bfaa03b0c55f1192d7c41387f42cad56d",
     "src/skills/research-literature/references/.env.example": "e973e52684c7651711814ebd24f05a84e6e32b2a88881c72162e1d10a2e50fe1",
     "src/skills/research-literature/references/arxiv-docs.md": "968303b774b7bf436c35dd3fd2239bd8bb0545cefd35b6e76860459a0a06d90e",
     "src/skills/research-literature/references/crossref-docs.md": "2528e2f611d925eab195728ebfc3ebba68017f4fa18af90b07223a6e258ef714",
@@ -62,42 +89,50 @@
     "src/skills/research-literature/references/journals.csv": "af3e9e96ffe1466b45001f911c37b39f2cf61760b69cf514f417455d0018233f",
     "src/skills/research-literature/references/openalex-docs.md": "f2b32acfaffbd643a5b5ebf4035dc83d6b4370334aa48eeabade63e46cc31b82",
     "src/skills/research-literature/references/pubmed-docs.md": "c739c88b6dfc4ec17862b8b1871833f406ef4f4e12d079c79a7ed4cd3ac833f0",
-    "src/skills/research-literature/references/qualification-gate.md": "51659df6215c97833ef66c44151f0951b5206f8b6c759fdaf92743d5af3d7079",
+    "src/skills/research-literature/references/qualification-gate.md": "9a6de3e0b27dbe7d354c2aba19b95d5963a4bc909365b108bef35f99453c0196",
     "src/skills/research-literature/references/secondary-discovery.md": "071cbc2d760337a08f1cb014a7002a2399acb3ab8a9375df5cf7478545e79b72",
     "src/skills/research-literature/references/semantic-scholar-docs.md": "d2fd2e9146a6e9ff2f5cf8cb6ee22ae539152d62339eb756d8ba6d6755c59a74",
     "src/skills/research-literature/scripts/literature_common.py": "e31f7344ef12bb1e8c2fdc8ef862528d90ae4befec588496992d6b77f96571f2",
-    "src/skills/research-literature/scripts/literature_gate.py": "ec4e857b11d620c194839cf18059eda58e50ff32081a3436b45483eaeef101c7",
+    "src/skills/research-literature/scripts/literature_gate.py": "b2ae66879e75e82d8b56bb5383451c1a95efd2cc3c22a0fa077ed8eca507153e",
     "src/skills/research-literature/scripts/literature_shared.py": "b0c9d211a1f0af456e56083c786d5c5153b28366871b4660f1eef163bdd78d1d",
     "src/skills/research-literature/scripts/verify_sources.py": "93e48fb562adff5d1c769243dd4d3297c1c14fd0a7cffc9d9e354a98234d6f1f",
     "src/skills/research-literature/templates/contract.json": "bbc14a99ad9f30c3aee45283635bac5c8ab3857ee14861f5e80c95331ca97a4c",
+    "src/skills/research-literature/templates/primary-verification.json": "eaea314dc0aaa26f8eaf21dc2b5111c4ebec2e4259e1789e01abda748819ad32",
     "src/skills/research-literature/templates/relevance.json": "348fc750784d27cf7da59b9a28327d25389cb8e6fed165696b634665fbddd8cc",
     "src/skills/research-literature/templates/search-pass.json": "98f33ecb21c6e8b727a68b809037c97cfd4ca39acb6bbc5a48816b36537b24df",
     "src/skills/research-literature/templates/search-query.json": "2b5f50bb689a401c383bd603585c8a26da257a3e1cb9c09022eb1199f18953c0",
     "src/skills/research-literature/templates/verification-record.json": "46c98f662a30ba62ca96c55aceb593c5348390e79a71a73e4fbc12077dec2452",
     "src/skills/research-literature/templates/verification.json": "55a0204ab3d5aa3ac1dac5c08d99114c991669875efc6a3a741dd5f3ee24d725",
-    "src/skills/research/SKILL.md.tmpl": "db364ec5d176edb74c23359b369fb37369e235c3b99ed2910f467e2110b2c9aa",
-    "src/skills/research/references/artifacts.md": "6a4d5600b8e27b7a00037ccd4a284f5599a97f0e7845bf127a5609012974d0b3",
-    "src/skills/research/references/cli.md": "f862d193d5784b5031a483dd03052f74641310e9268c574f917c51fb809f683a",
+    "src/skills/research/SKILL.md.tmpl": "fef2f5694a7a15856632b2413fc6706278d7401f151de972b038b593f5f0083f",
+    "src/skills/research/references/artifacts.md": "5de2b285ac8976e359beb00b093b936a93a47805a2046c67446623c45e0c21c3",
+    "src/skills/research/references/cli.md": "2f1482bf9dff4aeb78f20856b81eb684790036bce9a9558a968818e382715492",
     "src/skills/research/references/csl/README.md": "d7cd4d9ff92b95d7ca89ac4e461cb81f39d1bece470312e817c6434910ad2bbd",
     "src/skills/research/references/csl/apa.csl": "3917def5fc951b104d64216c3373096042368b9704ba269ca83c14ebaba889fc",
     "src/skills/research/references/export.md": "1064fea3c8c62a59db41fa5a1c3705a59e6936c5f5ba24bb7f582f0628700e8a",
-    "src/skills/research/references/workflow.md": "fbb2654b9f7ff45cce01c7516a8fa7d859b16570d6fa65410264297f9bb12f48",
+    "src/skills/research/references/workflow.md": "e690de24d4d6f74b7327e6e2bf785e72a1614fc09650bafdffdb7b61fc75cfc2",
     "src/skills/research/scripts/complete.py": "b9897ebd5aa65e159d2f88b50160ce0f2ad29bbfbf059617090513d51bfe623d",
-    "src/skills/research/scripts/research.py": "72caf57243f07ab6679e480a150154b4c40cb147598c5f65f484b7a3e3b0dd3c",
+    "src/skills/research/scripts/research.py": "e02bc5574ed3485b84e6bdc3de16befcfe2c5b48e13c6b918d249952e61c9661",
     "src/skills/research/scripts/research_common.py": "fb6dfdf9d419be0407b04c3b2636200bfd3c3fa8aafa8d1024471d3c1356b854",
-    "src/skills/research/scripts/research_project.py": "d4af092c82435061a61a158d29fe0f2f7b433602c9d36a3a68c3c4d2e955feb2",
+    "src/skills/research/scripts/research_pipeline.py": "4e6400e3422f618617d369f7a3592899012000ac4b78583c93dd2f2be670693f",
+    "src/skills/research/scripts/research_project.py": "665ed7bc9a747c4e33a372d6de711dbf6e27392d5ef0fa70d90564646696a61b",
     "src/skills/research/scripts/research_references.py": "e9ab53bdbfc27f97673d3d3eb2349d966e6b8ad80af443be7a2d59f504f0de37",
     "src/skills/research/scripts/research_render.py": "8e2fd01614633cafe5c81be619676d77eab7897af5415348680feb4adab806a7",
-    "src/skills/research/templates/appraisal.json": "c96cca5d37826c5757dba939955c594b1a39245bb1e4d9defb550a9805ff0b7e",
-    "src/skills/research/templates/appraisals.json": "4b4a09732b73134f3a4a45a4763ea4529263626aaa248b63cecb92b2d0efd529",
+    "src/skills/research/templates/appraisal.json": "d30bf972eb74b4f1cae9453343a599b0f6c22cd6b2ca62ed972685ac422fe1c0",
+    "src/skills/research/templates/appraisals.json": "f221af0b27206a98236ad2ab37e59607343c615517ff8de32d5ac1f855809e4f",
+    "src/skills/research/templates/argument-critique.json": "f996d92db3af703f8522d182b2eb9e4ed4f3b56329894003cef34fdd61cd06f1",
     "src/skills/research/templates/argument-plan.json": "d2366b6b99103fb7f97c42e5c56a9456cb20f0ab80b848c9c7cefbfdad6354bd",
+    "src/skills/research/templates/argument.md": "8f03893032240e6a16de20c01d1ead386bd4e787c3d38ae3fb49271f5084e4ac",
     "src/skills/research/templates/brief.json": "7774a3cfb05e5ec84aa3e9cdf7bf62142fd0dd3accbfc98c875a98c84eb9620e",
     "src/skills/research/templates/citation-candidates.json": "3a9b9907141208aeb2bb84ac8fc53b0cd089e3c7eec1e40a717678395eaa6b6c",
     "src/skills/research/templates/claim.json": "7965a1c52421c0dfee92a818381059e6bc5317740e880a8974c36fbcd1c8ad8b",
     "src/skills/research/templates/claims.json": "172eebb76867100353a036b4cb34db20f890a9fd7e17746838dd49d04424c868",
-    "src/skills/research/templates/finding.json": "8cc4cc937e8f6bd910128b3ea47f183c20c610567d8f22d9047987755dde088c",
+    "src/skills/research/templates/finding.json": "35255d3bab51343f3a3752965eabc6f1992b77b2b2c7503a6d2f2b8898af7558",
+    "src/skills/research/templates/interrogations.json": "f8e1a9ce6642c9b496fed0b5eea0ac978d9748742b6f9ce1de9853a9479dc57f",
     "src/skills/research/templates/issue.json": "9477e0e267bf2581a475a3b6769aac7a13c096b6abacb1467dad9657f95770d1",
-    "src/skills/research/templates/manifest.json": "86777fe2483268413246c2d3b12ee17019381b4cbb6e5f600ac7840f704fed93",
+    "src/skills/research/templates/iterations.json": "5138d8e334c29bd9d51cbe6622f7962ad448425646e604dfa4ddcb9bc7daaf2a",
+    "src/skills/research/templates/manifest.json": "267174dc58967a6ffa95342e139e427f6997c8fa9533209df7553f12a28d4373",
+    "src/skills/research/templates/methods-provenance.json": "a4bfaa5a66cc53c21374cb5fa265dd82ca008e2701258e80729ddaae27c4b4eb",
+    "src/skills/research/templates/questions.json": "2abf60c400f720c22e5477cdd121a496fe87950008fceb1a368178cd6463708d",
     "src/skills/research/templates/reference.json": "61e8e30744909d81cf77f77c6430b5c0b0e31a4e5440a2b8890d03d105c77b8c",
     "src/skills/research/templates/review.json": "fb70c47018b207c5b012a685c40120b9b1c03552ae8711ea5b35b972eeb064cb",
     "src/skills/research/templates/secondary-discovery.json": "bdb8b3cac4b1d2262f8a5a425943cfd90bff391b8efba0d4b1ddd9195287d81b",
@@ -105,7 +140,7 @@
     "src/skills/research/templates/source-gate.json": "1af62ebe0117064e2dfe125b066a86797150a81786e9efdc84c115074454f665",
     "src/skills/research/templates/source.json": "1da2eb9069f4fc2b609b491010f8cfa43d6b62f86ff2adaccecfba80b8205b08",
     "src/skills/research/templates/sources.json": "a01aab5354d2ab17d1d7f7ac1e939dde4631897ffc0ced08ec149c018fe78a07",
-    "src/skills/research/templates/structures.json": "1dd63bd8ec287cd2ff1e3102edf439c4d3a705513fce02f12778a352b1713ddb",
+    "src/skills/research/templates/structures.json": "02d8045a35c2840ea0af87f198e170782c8a0cd53d670f471be47670832043e6",
     "src/skills/spawn-evals/SKILL.md.tmpl": "d360322beec5ced85098ea3cff5a1a7edc6e36aa64fa5aca96f22575cfdf7753",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
     "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
@@ -120,12 +155,20 @@
       "sha256": "cefec577d7399313b978e334d814d4bf6b3be3dbee1ea4fcf8ee2100be6b00c1",
       "mode": 420
     },
+    "references/_stack/evals/interrogate/checks.py": {
+      "sha256": "926d63aadd6a0a8c40b81f976b65b2350c74820407c9549eeeb7684de0d81afe",
+      "mode": 420
+    },
+    "references/_stack/evals/interrogate/rubric.json": {
+      "sha256": "b6ebe93b10817140288f67e1b431c04611c4ffeb4ac21c160f47f55b29546458",
+      "mode": 420
+    },
     "references/_stack/evals/research/checks.py": {
       "sha256": "b4f053069f173addb15e9337df95c57e14308155fedd9f3771d1341ca7ee84ef",
       "mode": 420
     },
     "references/_stack/evals/research/rubric.json": {
-      "sha256": "2be14205b87c09ca9ed6dc7dd1f593a53a9e113e3e0c9a18c9633fd0823d64ba",
+      "sha256": "736fced687f07d92b76b166608f990f26e94b4b53ba9a723c5519069a8a38e8e",
       "mode": 420
     },
     "references/_stack/guidelines/languages/dutch.md": {
@@ -133,7 +176,7 @@
       "mode": 420
     },
     "references/_stack/guidelines/languages/english.md": {
-      "sha256": "c9a90c3c8683675f7a90d1f02d7ae7a59336f1bfdce72c2416305699fe47b731",
+      "sha256": "a04518e11ba49af5a23bfcd7e82eb909508b213f6ceea3cce99ef9b0fe3cd851",
       "mode": 420
     },
     "references/_stack/guidelines/languages/french.md": {
@@ -152,8 +195,68 @@
       "sha256": "5fcb8961af7102a6960c92e40aeca5e63161b87e0477c937031524a48fc96b85",
       "mode": 420
     },
+    "references/_stack/skills/interrogate/instructions.md": {
+      "sha256": "6852135931e1a0a607179d41c18e9490b8dfc6e679208b150c741c9a727aa011",
+      "mode": 420
+    },
+    "references/_stack/skills/interrogate/references/dossier.md": {
+      "sha256": "2c6479185b04f487b20f8aa074ea67b4efbbf2a6091c047f252e6caffdd92c5d",
+      "mode": 420
+    },
+    "references/_stack/skills/interrogate/scripts/complete.py": {
+      "sha256": "439fe6789ca0b4db0f412bc13889a7876fc8e9055bb05bfb129637f5b3e8c14e",
+      "mode": 420
+    },
+    "references/_stack/skills/interrogate/scripts/interrogate.py": {
+      "sha256": "a221877b5c354f1c0580a9aed2a72d57f0e5610cb744302c949c18434b0eff0b",
+      "mode": 420
+    },
+    "references/_stack/skills/interrogate/templates/dossier.md": {
+      "sha256": "0037e111ffa9f2e403a1f9ab9b5cad9b3e192eaae3f69fc17ffa56e1bf1f5013",
+      "mode": 420
+    },
+    "references/_stack/skills/interrogate/templates/record.json": {
+      "sha256": "65c47e84451aa21c3b9b0ab09cf2a7ee8a66c59f0fb43ae419de416e03916ada",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/instructions.md": {
+      "sha256": "6202f29e71fc67d9b9a47a04be6579f40f469fc69be76e665a2c573b8462b812",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/agent-translation-human-creativity-techniques.md": {
+      "sha256": "2f52476f9a6f0564a88cc01b3917d5248650b70ac0d3f51205dc8d23566203bc",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/analogies-and-prompts.md": {
+      "sha256": "19abb3a1557268a3a48638813fdc9600f0aab6a198e0ad2398436600230a271f",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/attention-and-mind-wandering-creativity.md": {
+      "sha256": "1654e222b338d2e5b63e57fe50db7a7322e745fbab784b3ad6b91970d48f8058",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/changing-representations.md": {
+      "sha256": "5ff23452f5793f62f3d94f06797b3daedb30cae20d5558c5ebb1149f01118884",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/creative-moves.md": {
+      "sha256": "324d94dbaad047828a9ac34a0e4aff39f1310b0399c7a612d0bc87732f4cd012",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/generation-and-evaluation-research.md": {
+      "sha256": "b8e7c1dfc831e6333a5a083f1b94813292d36f8952357074c061f33cbbca8a3f",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/measuring-creativity.md": {
+      "sha256": "16b609160b6eb851194d074fedb6f18e9d9cffc3618cbfe0baed1a0968409074",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/research-incubation.md": {
+      "sha256": "0173515d567219704de892cc22b3f07b42b2d62fdd733b16d715d53c46d16e18",
+      "mode": 420
+    },
     "references/_stack/skills/research-literature/instructions.md": {
-      "sha256": "e32f10be9128b3c52d12771670402bad3221266dc3099c30a824c83a4ae12680",
+      "sha256": "eb93b843716654b3e6d457aa9a85b8c3cddf4a965778e2293c0e856b97a5d067",
       "mode": 420
     },
     "references/_stack/skills/research-literature/references/.env.example": {
@@ -193,7 +296,7 @@
       "mode": 420
     },
     "references/_stack/skills/research-literature/references/qualification-gate.md": {
-      "sha256": "9f0144b68c5cdf454efc0221784442cc1879381de7c2ebf27b32a8d6aa248aa9",
+      "sha256": "fc90ac5306031d7b5316652b330f43d4cf0a33c87e6161b88131508ff88ca8fc",
       "mode": 420
     },
     "references/_stack/skills/research-literature/references/secondary-discovery.md": {
@@ -209,7 +312,7 @@
       "mode": 420
     },
     "references/_stack/skills/research-literature/scripts/literature_gate.py": {
-      "sha256": "ec4e857b11d620c194839cf18059eda58e50ff32081a3436b45483eaeef101c7",
+      "sha256": "b2ae66879e75e82d8b56bb5383451c1a95efd2cc3c22a0fa077ed8eca507153e",
       "mode": 420
     },
     "references/_stack/skills/research-literature/scripts/literature_shared.py": {
@@ -222,6 +325,10 @@
     },
     "references/_stack/skills/research-literature/templates/contract.json": {
       "sha256": "bbc14a99ad9f30c3aee45283635bac5c8ab3857ee14861f5e80c95331ca97a4c",
+      "mode": 420
+    },
+    "references/_stack/skills/research-literature/templates/primary-verification.json": {
+      "sha256": "eaea314dc0aaa26f8eaf21dc2b5111c4ebec2e4259e1789e01abda748819ad32",
       "mode": 420
     },
     "references/_stack/skills/research-literature/templates/relevance.json": {
@@ -245,15 +352,15 @@
       "mode": 420
     },
     "references/_stack/skills/research/instructions.md": {
-      "sha256": "3e0a94ada58a84ad9ba83a91a4ef7a35cf44579bca69fc4c445226d2da1080a3",
+      "sha256": "609a8264b8afb93e783ef8d4d481f8543b182097c60338065659b76074740b07",
       "mode": 420
     },
     "references/_stack/skills/research/references/artifacts.md": {
-      "sha256": "6a4d5600b8e27b7a00037ccd4a284f5599a97f0e7845bf127a5609012974d0b3",
+      "sha256": "5de2b285ac8976e359beb00b093b936a93a47805a2046c67446623c45e0c21c3",
       "mode": 420
     },
     "references/_stack/skills/research/references/cli.md": {
-      "sha256": "af4023b8c23ffff87c77f6ec015ad5920d80da66a08da9cc041fa554b3283b8e",
+      "sha256": "806e17821356a98fcdbb07e6ed1519602543d11752ea4d6e7233712e14d6dc4d",
       "mode": 420
     },
     "references/_stack/skills/research/references/csl/apa.csl": {
@@ -269,7 +376,7 @@
       "mode": 420
     },
     "references/_stack/skills/research/references/workflow.md": {
-      "sha256": "fbb2654b9f7ff45cce01c7516a8fa7d859b16570d6fa65410264297f9bb12f48",
+      "sha256": "e690de24d4d6f74b7327e6e2bf785e72a1614fc09650bafdffdb7b61fc75cfc2",
       "mode": 420
     },
     "references/_stack/skills/research/scripts/complete.py": {
@@ -280,8 +387,12 @@
       "sha256": "fb6dfdf9d419be0407b04c3b2636200bfd3c3fa8aafa8d1024471d3c1356b854",
       "mode": 420
     },
+    "references/_stack/skills/research/scripts/research_pipeline.py": {
+      "sha256": "4e6400e3422f618617d369f7a3592899012000ac4b78583c93dd2f2be670693f",
+      "mode": 420
+    },
     "references/_stack/skills/research/scripts/research_project.py": {
-      "sha256": "d4af092c82435061a61a158d29fe0f2f7b433602c9d36a3a68c3c4d2e955feb2",
+      "sha256": "665ed7bc9a747c4e33a372d6de711dbf6e27392d5ef0fa70d90564646696a61b",
       "mode": 420
     },
     "references/_stack/skills/research/scripts/research_references.py": {
@@ -293,19 +404,27 @@
       "mode": 420
     },
     "references/_stack/skills/research/scripts/research.py": {
-      "sha256": "72caf57243f07ab6679e480a150154b4c40cb147598c5f65f484b7a3e3b0dd3c",
+      "sha256": "e02bc5574ed3485b84e6bdc3de16befcfe2c5b48e13c6b918d249952e61c9661",
       "mode": 420
     },
     "references/_stack/skills/research/templates/appraisal.json": {
-      "sha256": "c96cca5d37826c5757dba939955c594b1a39245bb1e4d9defb550a9805ff0b7e",
+      "sha256": "d30bf972eb74b4f1cae9453343a599b0f6c22cd6b2ca62ed972685ac422fe1c0",
       "mode": 420
     },
     "references/_stack/skills/research/templates/appraisals.json": {
-      "sha256": "4b4a09732b73134f3a4a45a4763ea4529263626aaa248b63cecb92b2d0efd529",
+      "sha256": "f221af0b27206a98236ad2ab37e59607343c615517ff8de32d5ac1f855809e4f",
+      "mode": 420
+    },
+    "references/_stack/skills/research/templates/argument-critique.json": {
+      "sha256": "f996d92db3af703f8522d182b2eb9e4ed4f3b56329894003cef34fdd61cd06f1",
       "mode": 420
     },
     "references/_stack/skills/research/templates/argument-plan.json": {
       "sha256": "d2366b6b99103fb7f97c42e5c56a9456cb20f0ab80b848c9c7cefbfdad6354bd",
+      "mode": 420
+    },
+    "references/_stack/skills/research/templates/argument.md": {
+      "sha256": "8f03893032240e6a16de20c01d1ead386bd4e787c3d38ae3fb49271f5084e4ac",
       "mode": 420
     },
     "references/_stack/skills/research/templates/brief.json": {
@@ -325,15 +444,31 @@
       "mode": 420
     },
     "references/_stack/skills/research/templates/finding.json": {
-      "sha256": "8cc4cc937e8f6bd910128b3ea47f183c20c610567d8f22d9047987755dde088c",
+      "sha256": "35255d3bab51343f3a3752965eabc6f1992b77b2b2c7503a6d2f2b8898af7558",
+      "mode": 420
+    },
+    "references/_stack/skills/research/templates/interrogations.json": {
+      "sha256": "f8e1a9ce6642c9b496fed0b5eea0ac978d9748742b6f9ce1de9853a9479dc57f",
       "mode": 420
     },
     "references/_stack/skills/research/templates/issue.json": {
       "sha256": "9477e0e267bf2581a475a3b6769aac7a13c096b6abacb1467dad9657f95770d1",
       "mode": 420
     },
+    "references/_stack/skills/research/templates/iterations.json": {
+      "sha256": "5138d8e334c29bd9d51cbe6622f7962ad448425646e604dfa4ddcb9bc7daaf2a",
+      "mode": 420
+    },
     "references/_stack/skills/research/templates/manifest.json": {
-      "sha256": "86777fe2483268413246c2d3b12ee17019381b4cbb6e5f600ac7840f704fed93",
+      "sha256": "267174dc58967a6ffa95342e139e427f6997c8fa9533209df7553f12a28d4373",
+      "mode": 420
+    },
+    "references/_stack/skills/research/templates/methods-provenance.json": {
+      "sha256": "a4bfaa5a66cc53c21374cb5fa265dd82ca008e2701258e80729ddaae27c4b4eb",
+      "mode": 420
+    },
+    "references/_stack/skills/research/templates/questions.json": {
+      "sha256": "2abf60c400f720c22e5477cdd121a496fe87950008fceb1a368178cd6463708d",
       "mode": 420
     },
     "references/_stack/skills/research/templates/reference.json": {
@@ -365,7 +500,7 @@
       "mode": 420
     },
     "references/_stack/skills/research/templates/structures.json": {
-      "sha256": "1dd63bd8ec287cd2ff1e3102edf439c4d3a705513fce02f12778a352b1713ddb",
+      "sha256": "02d8045a35c2840ea0af87f198e170782c8a0cd53d670f471be47670832043e6",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/instructions.md": {
@@ -401,7 +536,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "03697e45be02d7b8a75afa76d55d0bfc66d7a8de9d866efcdcfffafa731ff120",
+      "sha256": "7783e201d6dfeb2eff933aadf154127137c2d759af27bd0e52ec925b55f41230",
       "mode": 420
     }
   }

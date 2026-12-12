@@ -38,18 +38,18 @@ npx skills add josuamittels/agent-stack --skill setup-career-stack compose-caree
 
 ## Research
 
-Get a clear, evidence-backed answer to a question, with sources you can inspect and limitations you can assess. Use the research workflow for a report or literature review, or [/research-literature](src/skills/research-literature/SKILL.md.tmpl) to find relevant scholarly sources.
+Get a clear, evidence-backed answer to a question, with sources you can inspect and limitations you can assess. Use the research workflow for a report or literature review, [/research-literature](src/skills/research-literature/SKILL.md.tmpl) to find scholarly sources, or [/interrogate](src/skills/interrogate/SKILL.md.tmpl) to prepare a question-led source dossier with original locators.
 
 1. **Frame the question**. Ask your agent to use [/research](src/skills/research/SKILL.md.tmpl), sharing your question and any starting sources.
 2. **Set the scope**. Choose quick, normal, or deep research and your preferred output format.
-3. **Review the evidence**. Read the synthesis alongside its sources, uncertainties, and evidence gaps.
+3. **Develop the answer**. Research prepares source dossiers, iterates concrete arguments and fills consequential gaps before writing the developed article. Review its evidence, explanations and limits.
 
 ```sh
 # Codex
-npx skills add josuamittels/agent-stack --skill research research-literature -a codex
+npx skills add josuamittels/agent-stack --skill research research-literature interrogate -a codex
 
 # Claude Code
-npx skills add josuamittels/agent-stack --skill research research-literature -a claude-code
+npx skills add josuamittels/agent-stack --skill research research-literature interrogate -a claude-code
 ```
 
 ## Writing

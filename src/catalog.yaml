@@ -646,6 +646,34 @@ skills:
       - Python >=3.10 for Python helpers when present
     fallback: Read bundled instructions in the current context when native
       invocation is unavailable; report unavailable required tools.
+  interrogate:
+    visibility: public
+    required:
+      - ask-user-question
+      - think-harder
+      - write
+      - spawn-evals
+    conditional: []
+    optional: []
+    routes: []
+    files:
+      - skills/interrogate/SKILL.md.tmpl
+      - skills/interrogate/references/dossier.md
+      - skills/interrogate/scripts/interrogate.py
+      - skills/interrogate/scripts/complete.py
+      - skills/interrogate/templates/dossier.md
+      - skills/interrogate/templates/record.json
+    resources: []
+    evaluations:
+      - interrogate
+    hosts:
+      - codex
+      - claude-code
+      - chatgpt-work
+    requirements:
+      - Python >=3.10
+      - source material access through available host tools
+    fallback: Read bundled instructions in context; preserve source access limits and never invent inaccessible evidence.
   mind-wandering:
     visibility: public
     required:
@@ -887,6 +915,8 @@ skills:
       - ask-user-question
       - write
       - research-literature
+      - interrogate
+      - mind-wandering
       - spawn-evals
       - think-deeper
       - think-harder
@@ -903,11 +933,18 @@ skills:
       - skills/research/scripts/complete.py
       - skills/research/scripts/research_common.py
       - skills/research/scripts/research_project.py
+      - skills/research/scripts/research_pipeline.py
       - skills/research/scripts/research_references.py
       - skills/research/scripts/research_render.py
       - skills/research/scripts/research.py
       - skills/research/SKILL.md.tmpl
       - skills/research/templates/argument-plan.json
+      - skills/research/templates/questions.json
+      - skills/research/templates/interrogations.json
+      - skills/research/templates/iterations.json
+      - skills/research/templates/argument.md
+      - skills/research/templates/argument-critique.json
+      - skills/research/templates/methods-provenance.json
       - skills/research/templates/appraisal.json
       - skills/research/templates/appraisals.json
       - skills/research/templates/brief.json
@@ -972,6 +1009,7 @@ skills:
       - skills/research-literature/templates/search-query.json
       - skills/research-literature/templates/verification-record.json
       - skills/research-literature/templates/verification.json
+      - skills/research-literature/templates/primary-verification.json
     resources: []
     evaluations: []
     hosts:

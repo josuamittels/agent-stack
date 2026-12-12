@@ -106,6 +106,21 @@ def validate_contract(contract, attempt, phase):
 
 def verification(source):
     state = source.get("verification")
+    if isinstance(state, dict) and state.get('status') == 'primary_record_confirmed':
+        if journal_applicable(source):
+            return False, 'Journal works require ordinary scholarly identity verification'
+        primary = state.get('primary_record', {})
+        required = ['publisher_or_archive', 'retrieved_at', 'version_or_date', 'identity_basis', 'authority_for_question']
+        if not (isinstance(primary, dict) and all(text(primary.get(k)) for k in required)
+                and url(primary.get('record_url')) and isinstance(primary.get('metadata'), dict)
+                and key(primary['metadata'].get('title')) == key(source.get('title'))
+                and isinstance(primary.get('authenticity_checks'), list) and primary['authenticity_checks']
+                and all(text(v) for v in primary['authenticity_checks'])
+                and isinstance(primary.get('limitations'), list) and all(text(v) for v in primary['limitations'])):
+            return False, 'Non-journal primary-record identity evidence is incomplete'
+        if not any(p.get('record_url') == primary['record_url'] for p in source.get('provenance', []) if isinstance(p, dict)):
+            return False, 'Primary identity record must match actual retrieval provenance'
+        return True, 'Verified non-journal publisher/archive record; no scholarly second-record claim'
     if not isinstance(state, dict) or state.get("status") not in {"multi_source_confirmed", "single_source"}:
         return False, "identity verification missing, unconfirmed or conflicting"
     records = state.get("records", [])

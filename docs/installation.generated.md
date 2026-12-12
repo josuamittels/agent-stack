@@ -15,11 +15,11 @@ Status: eligible stable candidate.
 
 Draft concise, evidence-backed answers to job application and interview questions from career context and a target job description, respecting exact word or character limits.
 
-`npx skills add josuamittels/agent-stack --skill answer-interview ask-user-question compose-career-profile compose-voice-profile draft-cover-letter research research-literature spawn-evals think-deeper think-harder write -a codex`
+`npx skills add josuamittels/agent-stack --skill answer-interview ask-user-question compose-career-profile compose-voice-profile draft-cover-letter interrogate mind-wandering research research-literature spawn-evals think-deeper think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, compose-career-profile, compose-voice-profile, draft-cover-letter, research, research-literature, spawn-evals, think-deeper, think-harder, write.
+Bundled dependencies: ask-user-question, compose-career-profile, compose-voice-profile, draft-cover-letter, interrogate, mind-wandering, research, research-literature, spawn-evals, think-deeper, think-harder, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; ReportLab, pypdf and pypdfium2 for PDF generation and QA; Python >=3.10; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF objective verification; web/API access for retrieval; optional OPENALEX_API_KEY.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; ReportLab, pypdf and pypdfium2 for PDF generation and QA; Python >=3.10; source material access through available host tools; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF objective verification; web/API access for retrieval; optional OPENALEX_API_KEY.
 
 ## ask-user-question
 
@@ -123,11 +123,11 @@ Status: eligible stable candidate.
 
 Compose a detailed, evidence-backed brand or author voice profile from user direction, research, guides, writing samples, visual references, and market context. Use when the user wants a reusable voice profile or tone-of-voice guide.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question compose-voice-profile research research-literature spawn-evals think-deeper think-harder write -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question compose-voice-profile interrogate mind-wandering research research-literature spawn-evals think-deeper think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, research, research-literature, spawn-evals, think-deeper, think-harder, write.
+Bundled dependencies: ask-user-question, interrogate, mind-wandering, research, research-literature, spawn-evals, think-deeper, think-harder, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF objective verification; web/API access for retrieval; optional OPENALEX_API_KEY.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; source material access through available host tools; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF objective verification; web/API access for retrieval; optional OPENALEX_API_KEY.
 
 ## convert-colour
 
@@ -207,11 +207,23 @@ Status: eligible stable candidate.
 
 Draft or revise a role-specific cover letter from a career profile and job details, in chat or as a designed PDF.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question compose-career-profile compose-voice-profile draft-cover-letter research research-literature spawn-evals think-deeper think-harder write -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question compose-career-profile compose-voice-profile draft-cover-letter interrogate mind-wandering research research-literature spawn-evals think-deeper think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, compose-career-profile, compose-voice-profile, research, research-literature, spawn-evals, think-deeper, think-harder, write.
+Bundled dependencies: ask-user-question, compose-career-profile, compose-voice-profile, interrogate, mind-wandering, research, research-literature, spawn-evals, think-deeper, think-harder, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; ReportLab, pypdf and pypdfium2 for PDF generation and QA; Python >=3.10; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF objective verification; web/API access for retrieval; optional OPENALEX_API_KEY.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; ReportLab, pypdf and pypdfium2 for PDF generation and QA; Python >=3.10; source material access through available host tools; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF objective verification; web/API access for retrieval; optional OPENALEX_API_KEY.
+
+## interrogate
+
+Status: eligible experimental candidate.
+
+Turn a supplied source and research questions into a substantial, critically appraised Markdown evidence dossier with stable item citations, original locators, access limits and question coverage. Use before research synthesis or to revisit a source for new questions.
+
+`npx skills add josuamittels/agent-stack --skill ask-user-question interrogate spawn-evals think-harder write -a codex`
+
+Bundled dependencies: ask-user-question, spawn-evals, think-harder, write.
+
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; source material access through available host tools.
 
 ## mind-wandering
 
@@ -279,11 +291,11 @@ Status: eligible stable candidate.
 
 Produce source-grounded research reports and literature reviews through repeatable stages, journal-filtered discovery, academic writing, deterministic citations, and Markdown, LaTeX, PDF or Word export.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question research research-literature spawn-evals think-deeper think-harder write -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question interrogate mind-wandering research research-literature spawn-evals think-deeper think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, research-literature, spawn-evals, think-deeper, think-harder, write.
+Bundled dependencies: ask-user-question, interrogate, mind-wandering, research-literature, spawn-evals, think-deeper, think-harder, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF objective verification; web/API access for retrieval; optional OPENALEX_API_KEY.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; source material access through available host tools; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF objective verification; web/API access for retrieval; optional OPENALEX_API_KEY.
 
 ## research-literature
 
@@ -291,11 +303,11 @@ Status: eligible stable candidate.
 
 Search journal-filtered scholarly databases, cross-reference work identities and citation links, and return source-linked records, abstracts, and a caller-ready search receipt.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question research research-literature spawn-evals think-deeper think-harder write -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question interrogate mind-wandering research research-literature spawn-evals think-deeper think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, research, spawn-evals, think-deeper, think-harder, write.
+Bundled dependencies: ask-user-question, interrogate, mind-wandering, research, spawn-evals, think-deeper, think-harder, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF objective verification; web/API access for retrieval; optional OPENALEX_API_KEY.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; source material access through available host tools; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF objective verification; web/API access for retrieval; optional OPENALEX_API_KEY.
 
 ## setup-agent-stack
 
@@ -315,11 +327,11 @@ Status: eligible stable candidate.
 
 Initialize a project workspace for managing job applications, career context, reusable CVs, and application materials. Use when setting up a fresh career application system or organizing a new job-search project.
 
-`npx skills add josuamittels/agent-stack --skill answer-interview ask-user-question compose-career-profile compose-voice-profile create-cv draft-cover-letter research research-literature setup-career-stack spawn-evals think-deeper think-harder write -a codex`
+`npx skills add josuamittels/agent-stack --skill answer-interview ask-user-question compose-career-profile compose-voice-profile create-cv draft-cover-letter interrogate mind-wandering research research-literature setup-career-stack spawn-evals think-deeper think-harder write -a codex`
 
-Bundled dependencies: answer-interview, ask-user-question, compose-career-profile, compose-voice-profile, create-cv, draft-cover-letter, research, research-literature, spawn-evals, think-deeper, think-harder, write.
+Bundled dependencies: answer-interview, ask-user-question, compose-career-profile, compose-voice-profile, create-cv, draft-cover-letter, interrogate, mind-wandering, research, research-literature, spawn-evals, think-deeper, think-harder, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; python-docx, Pillow, pypdf, and pypdfium2; LibreOffice or soffice for PDF export; ReportLab, pypdf and pypdfium2 for PDF generation and QA; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF objective verification; web/API access for retrieval; optional OPENALEX_API_KEY; Python >=3.10 for CV generation and PDF export; CV-generation tools and dependencies documented by Create CV.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; python-docx, Pillow, pypdf, and pypdfium2; LibreOffice or soffice for PDF export; ReportLab, pypdf and pypdfium2 for PDF generation and QA; source material access through available host tools; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF objective verification; web/API access for retrieval; optional OPENALEX_API_KEY; Python >=3.10 for CV generation and PDF export; CV-generation tools and dependencies documented by Create CV.
 
 ## shape-product
 

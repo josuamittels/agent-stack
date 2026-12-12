@@ -6,7 +6,9 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
-- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#commands-and-results). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
+- **Breaking:** Research 3.0 develops a broad question realm, uses Interrogate dossiers as its synthesis inputs, and preserves written argument drafts and critiques through depth-based refinement cycles. Add appropriate non-academic web discovery and publisher/archive identity qualification, fuller academic introduction and paragraph development, larger word budgets, and Methods references to actual Agent Stack and skill versions. Existing projects require [explicit migration](src/skills/research/references/cli.md#explicit-migration).
+
+- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#explicit-migration). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
 
 - Apply the experimental gamification and game design guide in Design and Build for games and gamified applications. Design hands off the affected play systems; Build verifies their rules, progression, rewards, and connected runtime behavior while keeping player-validation claims separate.
 
@@ -15,6 +17,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 - Extend experimental Refactor with translation and naming audits, complete reference migrations, inferred design direction, component-family outlier detection, and consistent typography, spacing, containers, and reusable page compositions.
 
 ### Added
+
+- Add experimental [Interrogate](src/skills/interrogate/SKILL.md.tmpl) to prepare substantial question-led source dossiers with stable evidence items, original locations, access limits, critical appraisal and sealed input provenance.
 
 - Add the experimental [Minecraft Resource Packs guide](src/guidelines/apps/minecraft/resource-packs.md) for asset structure and dependencies, texture families, resolution and style, models, animation, sound, fonts, UI, optional renderer features, and version-aware Java and Bedrock compatibility.
 
@@ -59,7 +63,7 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
-- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#commands-and-results). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
+- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#explicit-migration). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
 
 - Route Build through Design before interface implementation, reuse settled handoffs, and compare the working result against the design. Backend-only changes skip design planning.
 
@@ -124,7 +128,7 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
-- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#commands-and-results). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
+- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#explicit-migration). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
 
 - Refocus the nine aesthetic references on their distinct responsibilities and link their shared decisions through the framework.
 
@@ -132,7 +136,7 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
-- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#commands-and-results). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
+- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#explicit-migration). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
 
 - Require components included in a push to be at least experimental, promoting explicitly shipped drafts and asking when draft inclusion is unclear.
 - Promote all tracked draft skills, disciplines, routers, guides, and references to experimental for trial use.
@@ -153,7 +157,7 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
-- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#commands-and-results). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
+- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#explicit-migration). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
 
 - Move the Wireframes reference to `guidelines/wireframes/reference.md`.
 
@@ -177,7 +181,7 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
-- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#commands-and-results). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
+- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#explicit-migration). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
 
 - Refresh the map to show the completed aesthetic references and remove the empty Interface placeholder.
 
@@ -185,7 +189,7 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
-- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#commands-and-results). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
+- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#explicit-migration). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
 
 - Require each non-empty Agent Stack commit to include its own sequential stack version increment and component inventory snapshot.
 
@@ -197,7 +201,7 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
-- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#commands-and-results). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
+- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#explicit-migration). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
 
 - **Breaking:** Move disciplines under `skills/<name>/` while preserving `type: discipline`, and move each authoring template beside the skill that uses it. Update references that use the former paths.
 - Restructure the stack map and discovery catalog to show the new capability layout, grouped relationships, and planned resources distinctly.
@@ -213,7 +217,7 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
-- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#commands-and-results). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
+- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#explicit-migration). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
 
 - Promote `convert-colour` and `check-colour-contrast` to stable `1.0.0` disciplines after conversion and contrast results matched their verification references.
 
@@ -262,7 +266,7 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
-- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#commands-and-results). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
+- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#explicit-migration). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
 
 - Route every Ship request through Update Changelog to assess verified changes and record only notable user-facing outcomes.
 
@@ -270,7 +274,7 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
-- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#commands-and-results). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
+- **Breaking:** Research 2.0 uses Abstract, Introduction, Methods, Results, Discussion, Conclusion and References for both reports and literature reviews. Add a reader-aware argument plan, investigate consequential gaps through targeted supplementary searches during synthesis and drafting, and review explanatory flow. Older projects need [explicit migration](src/skills/research/references/cli.md#explicit-migration). Academic English guidance now develops context, questions, evidence and contribution in a connected progression, with qualifications introduced where they matter.
 
 - Expand Mind Wandering with research notes on attention, incubation, analogy, prompts, and evaluating creative work, with evidence limits made explicit.
 

@@ -1,0 +1,35 @@
+---
+title: "Interrogate"
+---
+# Interrogate
+
+> **Skill** · **experimental** · **v0.1.0** · updated 2026-12-12
+
+## Purpose
+
+Use Interrogate to turn a source into a substantial evidence dossier for your research questions. It retains useful context, specifics, examples, qualifications and contrary evidence, with original source locations and stable internal item citations. [Research](/capabilities/skills/research) uses these dossiers to develop arguments and write the final article.
+
+## Workflow
+
+1. **Provide a source and questions.** Supply accessible material or its actual location, the question set and intended use. The skill identifies the work, version, inspected ranges and access limits.
+2. **Read and extract relevant material.** Preserve enough detail for a later writer to explain the evidence. Keep observations, source arguments, context, quotations and interpretation distinguishable.
+3. **Appraise the source.** Assess provenance, purpose, method or evidential basis, scope, interests and reporting lineage. State what the source can establish and what it leaves open.
+4. **Account for each question.** Mark it addressed, partly addressed, not addressed, not relevant or unavailable, with linked items and reasons. A source's silence does not establish that something did not happen.
+5. **Verify and seal.** Compare items with the original, then bind the Markdown, item index, question set and inspected material to a receipt. Preserve consumed revisions when new questions or corrections require another pass.
+
+## Result and use
+
+Receive `dossier.md`, its `record.json` item/appraisal index and `receipt.json`, plus material provenance, access limits and follow-up questions. The dossier favors relevant explanatory detail over a very thin summary. It paraphrases rather than reproducing a whole work. Every item preserves attribution, the original locator and whether evidence was inspected directly or reported through this source.
+
+Use a dossier as the canonical input for synthesis. If it needs more information or correction, send it back through Interrogate to the original. The original remains the correction authority. Bibliographic metadata alone and inaccessible sections never become extracted facts. Related publications or accounts retain their common origins so they are not treated as independent corroboration.
+
+Interrogate works with journal articles, books, archival and official records, institutional material, testimony, journalism and other relevant supplied sources. It owns source-level preparation; Research owns cross-source interpretation and the article. Standalone [Research Literature](/capabilities/disciplines/research-literature) remains a discovery workflow.
+
+## Verification and limits
+
+The offline helper checks stable anchors, original locator accounting, question/item links and current material/dossier hashes. These checks do not establish completeness, factual accuracy or scientific validity. A standalone invocation uses the objective package; a Research helper returns its dossier without a nested evaluation.
+
+## References
+
+- [Canonical instructions](https://github.com/josuamittels/agent-stack/blob/main/src/skills/interrogate/SKILL.md.tmpl)
+- [Dossier fields and commands](https://github.com/josuamittels/agent-stack/blob/main/src/skills/interrogate/references/dossier.md)

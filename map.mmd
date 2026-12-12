@@ -56,6 +56,7 @@ flowchart LR
 
       subgraph academics_data_skills [ACADEMICS & DATA]
           research["Research"]
+          interrogate["Interrogate"]
           visualise_data["Visualise Data"]
           analyse_data["Analyse Data"]
           cleanse_data["Cleanse Data"]
@@ -174,6 +175,10 @@ flowchart LR
 
     mind_wandering -.- creative_moves
 
+    research --> interrogate
+    research --> mind_wandering
+    interrogate --> write
+    interrogate -.- interrogate_resources
     research --> research_literature
     research --> think_deeper
     research --> write
@@ -267,6 +272,7 @@ flowchart LR
         erim_journals@{ shape: win-pane, label: "Journals" }
         openalex_docs@{ shape: docs, label: "Literature Database Guides" }
         research_resources@{ shape: docs, label: "Research Workflow & Artifacts" }
+        interrogate_resources@{ shape: docs, label: "Source Dossier Contract & Templates" }
         literature_qualification@{ shape: docs, label: "Source Qualification & Citation Crawl" }
         journal_selection@{ shape: doc, label: "Journal Selection" }
       end
@@ -421,10 +427,10 @@ flowchart LR
     class skill_issue,missing_information decision
     class has_objective_criteria decision
     class stack entry
-    class productise,shape_product,tech_spec_skill,build,audit_design,audit_ux,audit_accessibility,setup_agent_stack,create_guidelines,research,translate,compose_voice_profile,compose_career_profile,answer_interview,create_cv,draft_cover_letter,setup_career_stack,create_skill,create_docs,ship skill
+    class productise,shape_product,tech_spec_skill,build,audit_design,audit_ux,audit_accessibility,setup_agent_stack,create_guidelines,research,interrogate,translate,compose_voice_profile,compose_career_profile,answer_interview,create_cv,draft_cover_letter,setup_career_stack,create_skill,create_docs,ship skill
     class write method
     class analyse_ads,analyse_data,brand_discovery,business_plan,cleanse_data,create_image_ads,design_shotgun,design_system,investor_deck,launch_ads,market_research,polish_video,product_video,prototype,steal,research_web,scrape_web,manage_ads,image_tools,video_tools,visualise_data,brainstorm,fresh_eyes planned
-    class data_visualisation,accessibility_report,ux_report,global_routing_template,host_targets,english,german,dutch,french,cv_layout,typography,composition,colour,infographics,iconography,accessibility,sound,haptics,wireframes,motion,python,ts,sql,mermaid,changelog,git,versioning,openalex_docs,research_resources,literature_qualification,journal_selection,aesthetics,erim_journals,skill_template,reference_template,router_template,agents_template,voice_profile_template,career_profile_template,career_workspace_agents,professional_voice_profile,decision_log_template,interaction document;
+    class data_visualisation,accessibility_report,ux_report,global_routing_template,host_targets,english,german,dutch,french,cv_layout,typography,composition,colour,infographics,iconography,accessibility,sound,haptics,wireframes,motion,python,ts,sql,mermaid,changelog,git,versioning,openalex_docs,research_resources,interrogate_resources,literature_qualification,journal_selection,aesthetics,erim_journals,skill_template,reference_template,router_template,agents_template,voice_profile_template,career_profile_template,career_workspace_agents,professional_voice_profile,decision_log_template,interaction document;
     class design_system_guide planned
     class java,minecraft_mod_development,minecraft_resource_packs document
     class tech_spec,tech_spec_template document
