@@ -1,7 +1,7 @@
 ---
 name: write
 description: "Write, edit, and translate any prose people will read, including product interfaces, websites, documentation, articles, and messages. Apply when producing human-facing text, including within implementation tasks, to preserve meaning, fit the intended voice and audience, and remove formulaic AI phrasing."
-version: "2.2.0"
+version: "2.3.0"
 created: "2026-10-24"
 updated: "2026-12-12"
 author:
@@ -62,9 +62,9 @@ Use English when the language is unspecified or unsupported. If the selected out
 
 Fallback selects guidance, not output language. Keep the requested language and apply transferable principles without imposing English grammar, punctuation, or idiom on another language. For multilingual output, read and apply the corresponding guidance to each language, using the same fallback where necessary.
 
-For academic writing in any language, also read the English reference's [Academic section](../../guidelines/languages/english.md#academic) for transferable article development and structure. Apply the selected language's grammar, punctuation and idiom. The caller supplies the artifact and evidence contract; the language guidance supplies prose conventions, including their exceptions.
+For academic writing in any language, read [Academic Writing](../../guidelines/languages/academia.md) as the primary shared reference before drafting or revising. Also read the selected language guide's general conventions and Academic additions. The shared guide owns academic framing, storytelling, argument development, manuscript functions, scholarly evidence/citation conventions and revision; the language guide owns its language-specific realization. The caller supplies the artifact and evidence contract.
 
-A usable reference is mandatory. If neither the selected reference nor the English fallback can be read, report the missing dependency and withhold the prose deliverable. Do not silently substitute general writing advice.
+A usable language reference is mandatory. If neither the selected reference nor the English fallback can be read, report the missing dependency and withhold the prose deliverable. For academic work, the shared Academic Writing guide is also mandatory; report its absence and withhold the academic prose deliverable if it cannot be read. Do not silently substitute general writing advice.
 
 ### 3. Tailor and compose
 

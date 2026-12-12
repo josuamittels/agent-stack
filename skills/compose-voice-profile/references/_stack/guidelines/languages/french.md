@@ -1,9 +1,9 @@
 ---
 name: "french-best-practices"
 description: "Comprehensive conventions and examples for clear, idiomatic, natural French prose across general, academic, technical, direct, article, and narrative writing."
-version: "1.0.0"
+version: "1.1.0"
 created: "2026-10-24"
-updated: "2026-10-31"
+updated: "2026-12-12"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -1206,192 +1206,29 @@ Style does not authorize invented evidence, unsupported certainty, ornamental te
 
 ### Academic
 
-#### Formality with accessible language
+Read [Academic Writing](academia.md) first as the primary guide for academic framing, storytelling, argument, section development, evidence, citation and revision. Apply this French guide's general conventions alongside it. The additions below concern French realization only.
 
-Use precise, accessible French appropriate to the scholarly context. Avoid slang, promotional claims, conversational padding, forced intimacy, and ceremonial abstraction.
+#### Register and terminology
 
-> Inflated: "La présente investigation se propose de mettre en lumière les interactions complexes et multidimensionnelles entre les facteurs susmentionnés."
->
-> Direct: "Cette étude examine les interactions entre les facteurs mentionnés."
+“Cette étude examine les interactions entre les facteurs mentionnés” can replace ceremonial wording such as “la présente investigation se propose de mettre en lumière.” Retain “complexes” or “multidimensionnelles” when they identify actual analytical distinctions. A defined statistical “interaction” keeps its technical meaning.
 
-Retain "complexes" or "multidimensionnelles" if those properties identify actual analytical distinctions. Name the factors where the preceding text does not. A defined statistical interaction should retain its exact term rather than a looser metaphor.
+#### Authorial pronouns and attributed positions
 
-Formality comes from explicit reasoning, proportionate claims, and dependable terminology. Rare words, long nominal groups, and unnecessary Latin cannot supply those qualities.
+“J'interprète ce passage comme une objection à cette lecture” identifies an interpretation; “Nous avons exclu les réponses incomplètes” identifies agency. A conventional scholarly “nous” can have a legitimate local role, but keep authorship and responsibility intelligible. Do not imply several researchers when one person acted. A vague “on” can conceal who analyzed or interpreted the evidence.
 
-#### Disciplinary voice and researcher position
+Keep the referent of “selon les auteurs” clear when combining sources or moving to the reviewer's interpretation. Reporting verbs such as “rapporte,” “suggère” and “démontre” express different relations to the evidence. Use the shared guide's claim and attribution principles when changing them.
 
-Use first person when it identifies a decision, argument, or relevant relationship to the material. "J'interprète ce passage comme une objection à cette lecture" locates an interpretation. "Nous avons exclu les réponses incomplètes" identifies agency.
+#### Syntax and temporal status
 
-First and third person do not independently guarantee objectivity. Match the particular field, form, and venue. A passive can foreground a specimen while an active sentence names a research choice.
+Use this guide's French clause and participial conventions to express the argument. Do not imitate trailing English participles or retain an overloaded sentence merely to match a compact source-language abstract. State the inferential step in idiomatic French.
 
-An established scholarly "nous" may have a conventional role; make authorship and responsibility intelligible. Do not invent several researchers when one person acted. Avoid a vague "on" where readers need to identify who analyzed or interpreted the evidence.
+Choose tense for the actual relationship: completed procedures, past observations, a continuing proposition and an interpretation of an enduring work can require different forms. Follow the French guide's general temporal and reported-speech conventions rather than imposing an English tense pattern on a whole section.
 
-| Kind of writing | Relevant emphasis |
-| --- | --- |
-| Empirical research | Separate measured observations, reported experiences, analytical decisions, and interpretations; identify consequential agency. |
-| Interpretive scholarship | Ground readings in the text, record, object, or experience and explain the inferential move. |
-| Theoretical argument | Define concepts, expose assumptions, develop relationships, and distinguish proposals from established findings. |
-| Practitioner-facing research | Explain practical consequences, intended users, conditions, and constraints without unsupported promises. |
+#### Evidential wording and formal presentation
 
-Where positionality affects interpretation, describe actual access, involvement, institutional role, or experience. A generic neutrality claim or personal confession does not explain that relationship. Keep participant perspectives separate from researcher interpretation.
+“Dans l'étude incluse, les auteurs ont recruté des participants” identifies the included study's procedure; an unqualified “nous avons recruté” assigns it to the current authors. “Ont signalé des améliorations” preserves reported experience that “ont bénéficié de l'intervention” may turn into another assertion.
 
-#### Research questions and contributions
-
-State the question precisely enough to identify the relevant phenomenon, population or material, setting, and relationship. Distinguish descriptive, comparative, predictive, causal, and exploratory purposes.
-
-Align the contribution with the problem established. Another prevalence estimate does not answer a gap concerning a mechanism. Explain the substantive difference from the nearest relevant work instead of declaring an entire topic unexplored.
-
-Bound "la première étude" and absence claims by the literature actually covered. "À notre connaissance" does not alone establish the scope of that knowledge. Where an absence claim matters, identify relevant scope and date.
-
-> Overbroad: "Aucune recherche n'a étudié ce problème."
->
-> More specific form: "Les études examinées estiment la fréquence dans les établissements urbains. Les données sur le mécanisme dans les établissements ruraux restent limitées."
-
-Both claims in the alternative require support. A limitation in a review is not automatically an absence across the field. Do not invent a location or mechanism gap to make a contribution seem original.
-
-#### Titles, abstracts, and keywords
-
-A title identifies the subject and necessary scope. Put useful concepts ahead of empty openers such as "Étude de". Include population, setting, material, or design where that information changes expectations.
-
-A declarative title needs the same evidential restraint as the paper. A question title should name a question actually addressed. Brevity and wordplay do not justify dropping a decisive qualification.
-
-An abstract should stand alone and represent purpose, approach, principal findings, and contribution accurately. Include decisive sample or contextual information and limits. Report findings rather than announcing that results will be discussed.
-
-Keep abstract and body consistent. Do not add a causal claim, numerical result, or recommendation absent from the paper. Define unfamiliar abbreviations sufficiently for independent reading.
-
-Structured and unstructured abstracts serve different forms. Follow the required form without imposing a universal word count or sentence recipe. Remove repeated background before removing a condition determining truth.
-
-Keywords should identify actual concepts, populations, settings, or distinctive methods using terms relevant readers would search for. Generic "recherche" and "étude" add little unless they name the subject. Align terminology across title, abstract, keywords, and main text.
-
-#### Literature synthesis
-
-Organize around questions, findings, methods, theoretical positions, or disagreements relevant to the argument. Use chronology where historical development matters. An author-by-author inventory is insufficient where readers need relationships.
-
-Explain convergence, conflict, and dependence on measurements, populations, settings, or designs. Distinguish an author's argument from an empirical finding. Group references supporting one proposition and separate those supporting materially different ones.
-
-Make citation scope explicit when a sentence or paragraph contains several claims. A source supporting a numerical estimate does not automatically support an adjoining causal explanation or recommendation. Place the reference beside the supported proposition, or split claims requiring different evidence. Wording such as "selon les auteurs" must identify which authors are meant; repeat the source where needed after moving to another study or the reviewer's interpretation. Preserve quotation locators and distinguish direct consultation of a source from attribution through another work.
-
-> Inventory: "Une étude examine la participation. Une autre étude analyse également la participation. Une troisième étude aborde le même sujet."
->
-> Synthesis form: "Les études constatent toutes une baisse de la participation, mais couvrent des périodes différentes. Seule l'étude longitudinale suit les mêmes personnes sur plusieurs années."
-
-The synthesis requires those relationships to be established. Do not manufacture agreement, two opposing camps, or a common mechanism for rhetorical neatness.
-
-Explain why a gap matters. Limited coverage of a location does not automatically justify another study there. Keep foundational work for conceptual origins and current evidence for time-sensitive claims. Age and prestige alone do not determine relevance.
-
-#### Sections that perform distinct functions
-
-Let article type and reasoning determine organization. Functions may occupy separate sections or be combined where the form requires.
-
-| Section | Writing function |
-| --- | --- |
-| Introduction | Establish the specific problem, necessary context, uncertainty, question, and contribution without a sweeping historical opening. |
-| Literature or conceptual background | Establish concepts and evidence the argument depends on and explain what remains unresolved. |
-| Methods | Describe design, participants or material, measures, procedures, analysis, and consequential choices sufficiently to understand the evidence. |
-| Results or findings | Present relevant findings, including negative and inconclusive ones; lead with what was found rather than an unexplained test name. |
-| Discussion | Explain meaning, relation to prior work, alternatives, limits, and supported implications; separate these from proposed future work. |
-| Conclusion | State the established contribution and essential bounds without new evidence or a stronger version of the finding. |
-
-When findings and discussion are separated, keep reporting and interpretation distinguishable. Qualitative and interpretive work may integrate them more closely. A conventional label does not require concealing an explanation essential to understanding a finding.
-
-| Form | Additional structural emphasis |
-| --- | --- |
-| Empirical paper | Connect question, design, findings, and interpretation; explain what the design permits. |
-| Research review | Explain coverage and selection principles; distinguish systematic coverage from selective or interpretive synthesis. |
-| Theoretical paper | Establish a problem in an existing account, develop reasoning, and specify what an extension explains or leaves open. |
-| Case study | Supply context, selection rationale, evidence, and analytical relevance; bound transfer beyond the case. |
-| Research proposal | Separate completed work and existing evidence from planned methods, expected outcomes, and possible benefits. |
-| Policy brief | Present the problem, evidence, options, tradeoffs, recommendation, and relevant constraints; distinguish findings from value judgments. |
-
-These are available forms rather than mandatory outlines or word allocations. A French paper does not need artificial dialectical symmetry where its question requires another structure.
-
-#### Methods and findings in concrete terms
-
-Describe what was actually done, measured, excluded, and observed. Specify relevant selection, recruitment, material, timing, instruments, missing data, and analytical choices. Do not fill unknown details with plausible conventions.
-
-In a review or research report, distinguish the writer's search, appraisal, and synthesis methods from the methods of included studies. Attribute recruitment, experiments, and analyses to the study that performed them. "Les auteurs de l'étude incluse ont recruté les participants" identifies whose procedure is described; an unqualified "nous avons recruté les participants" would incorrectly make it the review authors' procedure. Choose active or passive wording according to the context while keeping that ownership clear.
-
-Use "répartis aléatoirement" only for actual random assignment. Separate planned work from completed procedures and observed practice from formal approval.
-
-Define constructs operationally where needed. A self-report of confidence does not directly measure competence. An interview account differs from observing behavior. Name the distinction without dismissing a suitable method.
-
-Distinguish prior hypotheses from explanations developed after seeing results. Describe exploratory analyses as exploratory. An unexpected result can matter without being rewritten as a prediction.
-
-For qualitative findings, make the relationship between interpretation and material intelligible. Preserve participants' words, context, and translated terms' meaning. A quotation illustrates a theme without establishing prevalence. Counts of coded interviews need a denominator and do not automatically describe a wider population.
-
-#### Statistical findings with substantive meaning
-
-Report important estimates with sample information, magnitude, units, and uncertainty. Include the statistic, degrees of freedom, exact probability value, effect measure, and interval where relevant to the method and venue.
-
-Explain substantive meaning rather than leaving symbols to carry the conclusion. Distinguish standard deviation, standard error, and an interval for an estimate. Identify adjusted estimates, comparison groups, and relevant differences between original and analytical samples.
-
-Describe multiplicity adjustments, sensitivity analyses, and consequential departures from the stated analysis where they affect interpretation. Do not call a finding "robuste" solely because one alternative specification gives a similar result.
-
-Report material negative, contradictory, and inconclusive findings. Do not hide them through changed outcomes, omitted subgroups, or selective emphasis on exploratory patterns.
-
-Keep numbers, directions, labels, and qualifications consistent across prose, tables, figures, titles, and abstracts. Tables can carry comparative detail; prose should explain principal findings and meaning. Captions and notes need the sample, measures, units, abbreviations, uncertainty, and source information necessary to interpret them.
-
-#### Claims, evidence, and limits
-
-Tie claims to the actual design. Self-reported productivity differs from direct measurement; association differs from causation.
-
-> Too strong: "L'enquête prouve que le télétravail augmente la productivité."
->
-> Bounded, if supported: "Dans cette enquête, les personnes en télétravail ont déclaré une productivité plus élevée."
-
-Place material limits beside the claims they affect. General evidence conventions govern attribution, uncertainty, and inferential strength. Scholarly tone does not require stacks of "peut-être", "éventuellement", and "il serait possible de suggérer".
-
-Do not append generic limitations while leaving the body overstated. Explain the actual effect of a consequential limit on interpretation, transfer, or precision.
-
-#### Substantive sentences and stable terminology
-
-Each sentence should establish a fact, define a concept, explain a relationship, supply evidence, or delimit the argument. Avoid statements merely announcing importance.
-
-Use the same name for a construct, measure, group, or method. Reduce repeated phrasing without substituting near-synonyms for defined terms.
-
-When polishing a research draft, preserve the ownership and strength of every claim. Smoother transitions must not turn a cited author's interpretation into the report's observation, merge propositions with different support, or detach a citation from its qualification. Preserve attribution carried by phrases such as "selon les auteurs" or "l'étude rapporte" when shortening or combining sentences. Keep the source and scope of reported speech clear when changing tense or mood. Recheck materially rewritten numbers, quotations, and evidence claims against the inspected source.
-
-> Empty repetition: "Les résultats sont importants. Ces observations majeures ont des implications considérables."
->
-> Substantive treatment: State the actual implication and the evidence supporting it.
-
-A fashionable conceptual label should not replace a familiar precise relationship. Define a necessary specialized distinction and maintain it.
-
-#### Syntax that makes reasoning explicit
-
-Keep the main proposition visible. Use subordination for actual dependencies, conditions, and concessions without burying the assertion under layers of qualification.
-
-Use active voice to identify research decisions and passive voice to foreground methods or material. Avoid impersonal formulations that conceal who interpreted evidence.
-
-Completed procedures and observations normally concern the past; definitions, the current argument, and continuing propositions may use the present. An enduring work may be discussed in the present while its publication history remains past.
-
-Do not imitate English trailing participles or overload a French sentence to match a compact source-language abstract. State the inferential step explicitly.
-
-#### Necessary formal conventions
-
-Use the publication's citation system consistently. Author-date and numbered systems organize references differently; neither is universal for French scholarship. Keep entries, locators, and attached claims aligned.
-
-Preserve required parentheses, brackets, abbreviations, bibliographic punctuation, statistical symbols, equations, variables, and units. Necessary notation can differ from ordinary typography or locale presentation.
-
-These conventions do not justify optional asides everywhere, needless Latin, or inflated diction. Keep exact quoted wording distinct from surrounding house typography.
-
-#### Correspondence and declarations
-
-Academic correspondence identifies the substantive point in professional French. A submission letter can explain question, contribution, and relevance without praising the journal or overstating novelty.
-
-A response to criticism should identify the issue, explain a change or reasoned disagreement, and locate the passage where useful. Distinguish completed changes from proposed work. Formulaic gratitude does not answer a methodological concern; respect does not require accepting unsupported criticism.
-
-State contributions, funding, conflicts, ethics approval, consent, assistance, and material availability accurately when required. Describe actual activities instead of vague assurances. Do not imply approval, access, preregistration, independent review, or verification that did not occur.
-
-Distinguish open access, restricted access, access on request, and material that cannot be shared. Give real conditions. Describe assistance by its actual use and extent without transferring responsibility for the claims.
-
-#### Worked example
-
-> Before: "Il convient de souligner que nos résultats démontrent incontestablement que tous les participants ont bénéficié de l'intervention, ce qui pourrait constituer une avancée révolutionnaire."
->
-> Bounded alternative, for evidence supporting reported benefits only: "Des participants ont signalé des améliorations après l'intervention. L'étude ne permet pas d'établir si l'intervention a causé ces changements."
-
-The alternative requires evidence for both the reported improvements and the inferential limit. If benefits for every participant or a causal conclusion are supported, retain that information instead of weakening it automatically.
+Select conditional or modal wording for the actual commitment under the shared evidential convention. French typography and ordinary citation-adjacent prose follow this language guide, while exact quotations, required statistical symbols, units and bibliographic punctuation retain the destination's formal notation.
 
 ### Technical
 

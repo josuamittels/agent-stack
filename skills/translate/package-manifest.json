@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "92be83dcb85f0939873c80d168f652006713490beb0a4dec68ca46e377af601d",
+  "catalog_sha256": "b86505d4bf341718d741001e31048437d6512be63ad74592e3891a6b49a08621",
   "name": "translate",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.66.0",
+  "stack_version": "0.67.0",
   "channel": "release",
   "dependencies": [
     {
@@ -24,40 +24,45 @@
     },
     {
       "name": "write",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "status": "stable"
     }
   ],
   "source_sha256": {
-    "src/guidelines/languages/dutch.md": "db52bdd4d06a81f971a4d9f898d68261321b7480a2d154b50c7348b8020de589",
-    "src/guidelines/languages/english.md": "a04518e11ba49af5a23bfcd7e82eb909508b213f6ceea3cce99ef9b0fe3cd851",
-    "src/guidelines/languages/french.md": "b8881962c9917c9ef9518acad4b5df192b0f2751a11f69ca8089774ce74b7c36",
-    "src/guidelines/languages/german.md": "55d99dc4c432d5259254882b5cd18647485060080c2eaf551ccbc6c3ca7d7d3e",
+    "src/guidelines/languages/academia.md": "5edd62b4b6e5c0b84bd2816084fbdf5219ef1545d2acde5c3534193031eeecd3",
+    "src/guidelines/languages/dutch.md": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
+    "src/guidelines/languages/english.md": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
+    "src/guidelines/languages/french.md": "d636c417d3648038d04f73acb01ddef198de7a97db662b05133ccca52bebaeb2",
+    "src/guidelines/languages/german.md": "501388ee48fe3ffc805b23782e1067c8900e657a445aa11bc326f1dfb2fe0ce7",
     "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
     "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
     "src/skills/think-harder/SKILL.md.tmpl": "be727f5f934e431ab6aebdedc70c0059c0020667d7d9732bd931f51490ae15c3",
     "src/skills/translate/SKILL.md.tmpl": "a5bad1ba652106bad7d17d80ac8f5aa325f0ec1a956e2d32802680329f0951d6",
-    "src/skills/write/SKILL.md.tmpl": "ac75528e8a47c8cc14779b863e32ea4c24b14b7d591855236faa94c52c4e54a1"
+    "src/skills/write/SKILL.md.tmpl": "0c767c8cadae3af68bf48e14ddbea30695cd93304c28b94cd2a66e9426e9790c"
   },
   "files": {
     "LICENSE": {
       "sha256": "cefec577d7399313b978e334d814d4bf6b3be3dbee1ea4fcf8ee2100be6b00c1",
       "mode": 420
     },
+    "references/_stack/guidelines/languages/academia.md": {
+      "sha256": "5edd62b4b6e5c0b84bd2816084fbdf5219ef1545d2acde5c3534193031eeecd3",
+      "mode": 420
+    },
     "references/_stack/guidelines/languages/dutch.md": {
-      "sha256": "db52bdd4d06a81f971a4d9f898d68261321b7480a2d154b50c7348b8020de589",
+      "sha256": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
       "mode": 420
     },
     "references/_stack/guidelines/languages/english.md": {
-      "sha256": "a04518e11ba49af5a23bfcd7e82eb909508b213f6ceea3cce99ef9b0fe3cd851",
+      "sha256": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
       "mode": 420
     },
     "references/_stack/guidelines/languages/french.md": {
-      "sha256": "b8881962c9917c9ef9518acad4b5df192b0f2751a11f69ca8089774ce74b7c36",
+      "sha256": "d636c417d3648038d04f73acb01ddef198de7a97db662b05133ccca52bebaeb2",
       "mode": 420
     },
     "references/_stack/guidelines/languages/german.md": {
-      "sha256": "55d99dc4c432d5259254882b5cd18647485060080c2eaf551ccbc6c3ca7d7d3e",
+      "sha256": "501388ee48fe3ffc805b23782e1067c8900e657a445aa11bc326f1dfb2fe0ce7",
       "mode": 420
     },
     "references/_stack/runtime/paths.py": {
@@ -77,11 +82,11 @@
       "mode": 420
     },
     "references/_stack/skills/write/instructions.md": {
-      "sha256": "4f66c5a9a063301c3bb7c5f84e323b3f5714e808ad55339f5aa8a4f578fc8c43",
+      "sha256": "a74029ea8d0e0c9613b0dc5e54d08d52d830f5477399d9478af7bfd0ec0cc2dc",
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "0ef976267edd78b2ec192abfbbebd82abe71c41d5b2f34374ef2efa304b4f964",
+      "sha256": "52ccf46562a026f3f9aa2dcd4a4355c7df091499333fed1affab00a6c81e37a7",
       "mode": 420
     }
   }

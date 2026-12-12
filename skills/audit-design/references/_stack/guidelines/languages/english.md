@@ -1,7 +1,7 @@
 ---
 name: "english-best-practices"
 description: "Reference for English-language writing conventions and examples. Consult when drafting or editing English content."
-version: "1.2.0"
+version: "1.3.0"
 created: "2026-10-24"
 updated: "2026-12-12"
 author:
@@ -9,8 +9,6 @@ author:
 references:
   - "Aerospace, Security and Defence Industries Association of Europe"
   - "Federico De Ponte"
-  - "Brett Mensh"
-  - "Konrad Kording"
   - "Lauren Tan"
   - "Daniel Miessler"
   - "Cheng-I Wu"
@@ -642,222 +640,29 @@ Required citation notation, exact technical syntax, and character speech can dep
 
 ### Academic
 
-#### Formality with accessible language
+Read [Academic Writing](academia.md) first as the primary guide for academic framing, storytelling, argument, section development, evidence, citation and revision. Apply this English guide's general conventions alongside it. The additions below concern English realization only.
 
-Use formal English and familiar words where they express the relevant concept accurately. Avoid slang, conversational fillers, forced intimacy, and promotional language. Formality comes from precision, disciplined claims, and explicit reasoning.
+#### Register and terminology
 
-> Inflated: "The present investigation endeavors to elucidate the intricate interplay between the aforementioned factors."
->
-> Direct: "This study examines how the factors interact."
+Replace ceremonial English when the meaning is ordinary: “The present investigation endeavors to elucidate” can become “This study examines.” Keep a defined term such as “interaction” when it denotes a particular statistical relationship; a looser synonym can change it. Select the term and level of formality for the scholarly community rather than imitating ornate wording.
 
-Name the factors where the surrounding text does not already identify them. Retain a term such as "interaction" when it names a defined statistical relationship, rather than replacing it with a looser everyday paraphrase.
+#### Agency, attribution and stance
 
-#### Disciplinary voice and researcher position
+“I interpret the passage” identifies a personal interpretive position; “we estimated” identifies the research team's analysis. Use “the included study recruited participants” when describing another study's procedure. “It is believed” leaves the source of the belief unspecified. Resolve the referent before selecting an impersonal construction.
 
-Use first person when it identifies an argument, a research decision, or a relevant relationship to the material. "I interpret the passage as a challenge to that account" identifies the interpretive claim as the writer's. First person is not a requirement for natural academic prose, and third person is not a guarantee of objectivity.
+Reporting verbs such as “reports,” “argues,” “suggests” and “demonstrates” realize different source relations in English. A phrase such as “according to the authors” needs an identifiable source, especially after combining paragraphs. Apply the shared guide's claim and citation-scope rules when changing the verb or removing attribution.
 
-| Kind of writing | Relevant emphasis |
-| --- | --- |
-| Empirical research | Distinguish measured observations, reported experiences, analytical decisions, and interpretations. Make the researcher's agency clear where it affects the evidence. |
-| Interpretive scholarship | Ground an interpretation in the text, object, record, or experience under discussion. Close reading and contextual description should support the interpretive move. |
-| Theoretical argument | Define concepts, expose assumptions, explain relationships, and distinguish proposed propositions from established findings. |
-| Practitioner-facing research | Explain the practical consequence, intended users, conditions, and constraints without promising outcomes beyond the evidence. |
+#### Tense and sentence perspective
 
-Match the particular field, form, and venue rather than assigning one voice to all work in a discipline. A method can use passive voice to foreground a specimen while a discussion uses active voice to identify an argument. Humanities scholarship may discuss an enduring text in the present tense while describing its publication history in the past.
+English often uses past tense for completed procedures and observations, present tense for the current argument or interpretation of an enduring text, and present perfect to connect earlier research with the present discussion. Select according to the actual temporal relationship; these are not compulsory tenses for whole sections.
 
-Where positionality affects interpretation, describe the relevant relationship concretely. State what access, involvement, institutional role, or experience shaped the work. A generic claim to neutrality or a personal confession does not explain that relationship. Keep participant perspectives distinguishable from the researcher's interpretation of them.
+An active or passive construction can continue different sentence topics: “We excluded incomplete responses” foregrounds the decision-maker; “Incomplete responses were excluded” foregrounds the material. Follow the shared voice principle and this guide's general syntax rules when choosing the form.
 
-#### Research questions and contributions
+#### Local wording and formal presentation
 
-State the question precisely enough to identify the phenomenon, population or material, setting, and relationship that matter. Distinguish a descriptive question from a comparative, predictive, causal, or exploratory one. The purpose of the paper should answer the problem established in its introduction.
+“In this survey, remote workers reported higher productivity” expresses a self-report; replacing “reported” with “achieved” changes the English assertion. “May” can carry a necessary qualification, while repeated “perhaps,” “possibly” and “it could be suggested” can obscure the actual degree of commitment. Select the wording under the shared evidential rules.
 
-Describe the contribution as a specific change in understanding, evidence, method, or interpretation. Explain the relationship to the nearest relevant prior work instead of declaring the entire topic unexplored. A gap concerning a mechanism is not answered merely by another estimate of prevalence.
-
-Bound claims such as "the first study" or "no previous research" by what the available literature and documented search can support. "To our knowledge" alone does not explain the scope of that knowledge. Where an absence claim matters, identify the relevant search scope and date. Prefer an accurate statement of the remaining uncertainty when a stronger novelty claim cannot be supported.
-
-> Inflated: "No research has examined this problem."
->
-> More specific form: "The reviewed studies estimate prevalence in urban schools. Evidence about the mechanism in rural schools remains limited."
-
-The second version requires both statements to match the reviewed literature. A limitation of the available review is not necessarily a gap in the field as a whole.
-
-#### Scientific storytelling and the reader's changing understanding
-
-Build an intelligible path from the reader's starting knowledge to the paper's contribution. Establish the situation and relevant prior understanding, identify the unresolved question, develop the evidence that changes the answer, and explain what can now be understood more precisely. Scientific storytelling comes from the order and explanatory connection of supported material. Preserve uncertainty and conflicting findings throughout.
-
-Decide what the intended reader can reasonably know at entry. Introduce the people, institutions, concepts, chronology, scale, and conditions needed for the next inference before relying on them. Select context by its explanatory role. A background passage should help the reader understand the question, assess an explanation, or interpret a finding. Familiar readers may need only a short reminder; readers new to the subject need enough context to follow the same reasoning.
-
-Make each substantial passage answer a question the introduction, preceding evidence, or stated research question has made relevant. The question can be implicit when the connection is clear. State it when the reader would otherwise have to guess why the passage is present. Let an initial finding motivate the next explanatory question, then develop the evidence needed to answer it. A transition word cannot supply a missing premise or an unexplained change of scale.
-
-Explain the extension of knowledge as it occurs. Show how a finding confirms, revises, complicates, or limits the account established so far. Distinguish the question the paper can answer from a related question it cannot yet resolve. Keep the final contribution proportional to that actual change in understanding.
-
-When a qualification addresses a plausible inference from the preceding evidence, make that inference and the evidential limit clear together. Remove rebuttals to positions the reader has no reason to consider. State the supported claim with its scope where that is enough. An isolated sentence such as "This does not establish a general effect" needs a relevant generalization at issue and an explanation of what limits it. Preserve a decisive limitation even when it interrupts a preferred account, and place it beside the affected claim rather than repeating generic cautions after every fact.
-
-#### Develop the introduction through five functions
-
-For a developed academic article or report, build the introduction through Common Ground, Complication, Concern, Course of Action and Contribution. Give each function enough space to do its work. Default to at least one developed paragraph per function, with additional contextual paragraphs where readers need them. A two-paragraph announcement of the topic and intended answer is insufficient for a substantial article.
-
-| Function | What the opening sentence establishes | What the paragraph develops |
-| --- | --- | --- |
-| Common Ground | The concept, situation or established understanding from which the reader can begin. | Necessary definitions, relevant setting and prior knowledge, with concrete detail that makes the topic intelligible and interesting. |
-| Complication | The specific tension, unresolved relationship, problem or gap in that understanding. | What the evidence or literature does and does not explain, how the difficulty arises, and which assumptions need examination. |
-| Concern | Why resolving this difficulty matters. | The consequences for understanding, affected people, interpretation or decisions. Connect the stakes to the established problem. |
-| Course of Action | How this work approaches the question. | The actual material, analytical approach and scope, and why they can address the problem. Keep procedural detail for Methods. |
-| Contribution | The change in understanding the work can support. | The payoff, its relation to prior knowledge, and its essential limits. Match the contribution to the finished findings. |
-
-These functions guide the argument; they need not appear as five labeled subheadings. Reading the paragraphs' opening sentences in sequence should reveal the problem, its importance, the approach and the contribution. Develop each opening with connected explanation and evidence. Do not invent a literature gap or inflate stakes to fill a prescribed function.
-
-#### Give academic explanation enough space
-
-A fully developed article needs more than a succession of correct facts. Explain unfamiliar concepts, reconstruct relevant chronology, show how a comparison works, develop a mechanism's evidential basis, and give concrete details or examples that help the reader follow an inference. Such development earns its space when it changes understanding or makes the evidence assessable. Remove repetition, empty importance claims and generic transitions while retaining explanation, specificity and supported narrative movement.
-
-In the main prose of a developed academic article, default to paragraphs of at least six sentences and no more than 200 words, beginning with one clear key sentence. Use the remaining sentences to develop that contribution through context, evidence, specifics, relationships, implications or a necessary qualification. This is a house drafting target, not a universal scientific rule or a reason to pad a complete thought. Split an overlong paragraph at a real change in contribution, and develop a thin paragraph by supplying the missing explanation. If there is no useful development, combine it with the related argument or keep a justified shorter paragraph.
-
-Apply the same care to Methods, Results, Discussion and Conclusion. Let the reader understand what was done, what was found, how it bears on the question and what remains open. Give each section the space its explanatory job needs. A working argument draft or source dossier can be compact and direct; the final article develops that reasoning for its reader.
-
-Abstracts, captions, table notes, quoted material, brief transitions and explicitly constrained formats may need shorter paragraphs. An explicit word limit or venue rule takes priority. Preserve the argument and necessary qualifications, narrow breadth where appropriate, and record a consequential constraint rather than adding filler or unexplained compression. Literary suspense is unnecessary: the abstract can reveal the answer while the body builds understanding of it.
-
-#### Context and explanatory completeness
-
-An account of what happened may leave the reader unable to understand how or why it happened. Identify the missing explanatory links and establish what kind of evidence could address them. Relevant context can include institutions, social formation, prevailing ideas, material conditions, incentives, technologies, and available alternatives. Include only dimensions that bear on the question, with dates and scale suited to the inference.
-
-Support contextual claims in their own right. Evidence about an environment establishes conditions or available ideas; attributing a particular belief, motive, decision, or effect requires an additional evidential connection. Make that connection explicit when supported. Distinguish an actor's stated reason, an observed constraint, a scholar's interpretation, and the writer's explanatory hypothesis.
-
-Use gaps to guide further investigation when research is in scope. An important missing link should prompt a targeted evidence request before becoming a final limitation. Seek evidence that could support or weaken the proposed explanation, and revise the explanation when findings warrant it. If access, available evidence, or scope prevents resolution, say which link remains open and how it limits the answer. Preserve ambiguity where the record cannot decide between serious alternatives.
-
-#### Titles, abstracts, and keywords
-
-A title should identify the central subject and the scope needed to distinguish the paper. Put useful concepts ahead of empty openers such as "An investigation of." Include the population, setting, material, or design when that information changes what readers should expect. Avoid unfamiliar abbreviations and wordplay whose meaning remains obscure.
-
-A declarative title makes a substantive claim and needs the same evidential restraint as the paper. A question title should identify a real question the work addresses. Neither brevity nor a striking phrase justifies omitting a condition that changes the meaning.
-
-An abstract should stand alone and accurately represent the paper's purpose, approach, principal findings, and contribution. Include decisive sample or contextual information and qualifications within the available space. Report actual findings rather than announcing that results or implications will be discussed. Do not add a result, causal claim, or recommendation absent from the body.
-
-Structured and unstructured abstracts serve different publication forms. Follow the required form and length without importing a universal word count or a fixed number of sentences. Compression should remove background and repetition before it removes a qualification that determines whether a claim is true.
-
-Keywords should identify the paper's actual concepts, population, setting, or distinctive method using terms relevant readers would search for. Avoid generic entries such as "study" or "research" unless they are themselves part of the subject. Keep terminology aligned with the title, abstract, and main text.
-
-#### Literature synthesis
-
-Organize a literature review around the questions, theoretical positions, findings, methods, or disagreements relevant to the argument. Chronology is useful when development over time matters. An author-by-author inventory is insufficient when the reader needs an account of how the studies relate.
-
-State the claim each source contributes. Explain where findings converge, conflict, or depend on different measurements, populations, settings, or designs. Distinguish a scholar's argument from an empirical result. Group citations when they support the same proposition, and separate them when they support materially different ones.
-
-Make the scope of a citation clear when a sentence or paragraph contains several claims. A source supporting one numerical estimate does not automatically support the adjoining causal explanation or recommendation. Place the citation beside the supported proposition, or split the passage when its claims require different evidence. Preserve quotation locators and the distinction between primary and indirect attribution when combining passages.
-
-> Inventory: "One study examined attendance. Another study examined attendance. A third study discussed attendance."
->
-> Synthesis form: "The studies agree that attendance declined, but they measure different periods. Only the longitudinal study follows the same pupils over time."
-
-The synthesis is suitable only if those relationships are established. Do not invent agreement, two opposing camps, or a common mechanism merely to make the review read as an argument.
-
-Explain why a reported gap matters to the question. Limited coverage of a location or population does not automatically make another study valuable. Keep foundational work where it establishes conceptual origins, and use sufficiently current evidence for claims that depend on recent developments. Neither age nor prestige alone determines a source's relevance.
-
-#### Sections that perform distinct functions
-
-Let the article type and its reasoning determine the structure. These functions can occupy separate sections or be combined where the form requires it.
-
-| Section | Writing function |
-| --- | --- |
-| Introduction | Build from the reader's expected knowledge through necessary context and prior work to the unresolved problem, explicit question, and contribution the paper can make. |
-| Literature or conceptual background | Establish the knowledge and concepts the argument depends on. Synthesize relevant evidence and explain the unresolved issue. |
-| Methods | Describe the design, material or participants, measures, procedures, and analysis in enough detail to understand how the evidence was produced. Explain consequential choices and limits. |
-| Results or findings | Present the findings relevant to the questions, including material negative or inconclusive findings. Lead with what was found rather than an unexplained name of a test. |
-| Discussion | Explain what the findings mean, how they relate to prior work, what alternatives remain, and what the limitations permit. Distinguish supported implications from proposals for further investigation. |
-| Conclusion | State the contribution the paper has established and its essential bounds. Avoid new evidence, a stronger version of the finding, or a generic demand for more research. |
-
-When results and discussion are separate, keep the distinction between reporting evidence and explaining its implications visible. Qualitative and interpretive work may integrate evidence and analysis more closely. A conventional section label does not require concealing the interpretation necessary to understand a finding.
-
-| Form | Additional structural emphasis |
-| --- | --- |
-| Empirical paper | Connect the question, design, findings, and interpretation. Explain the extent to which the design supports the conclusion. |
-| Research review | State scope and selection principles sufficiently to explain what the synthesis covers. Distinguish systematic coverage from a selective or interpretive account. |
-| Theoretical paper | Establish the problem in the existing account, develop the reasoning, and specify what the proposed extension explains or leaves open. |
-| Case study | Supply the case's context, selection rationale, evidence, and analytical relevance. Explain possible transfer to other settings without assuming population-wide representativeness. |
-| Research proposal | Distinguish existing evidence and completed work from planned methods, expected outcomes, and potential benefits. Connect objectives to a feasible approach and acknowledge consequential uncertainties. |
-| Policy brief | Make the problem, evidence, options, tradeoffs, and recommendation accessible to the intended decision-maker. Distinguish a supported finding from a value judgment or preferred action, and state implementation constraints relevant to the recommendation. |
-
-These are available forms, not mandatory outlines. Follow the owning workflow's or publication's required structure, and develop the argument within it. A common article sequence is Abstract, Introduction, Methods, Results, Discussion, Conclusion, and References. For a research synthesis, Results reports the inspected evidence and its synthesis; Methods describes the report's actual search, selection, appraisal, and synthesis. Place study-level and report-level limitations in Discussion. Use only the amount of signposting the reader needs.
-
-#### Methods and findings in concrete terms
-
-Describe what was actually done and observed. Specify relevant selection, recruitment, material, timing, instruments, exclusions, missing data, and analytical choices without filling unknown details with plausible conventions. In a review or research report, distinguish the writer's search, appraisal and synthesis methods from the methods of included studies. Attribute a source study's recruitment, experiment or analysis to that study rather than implying the report's author performed it. Use "randomly assigned" only for actual random assignment. Do not turn an intention into a completed procedure or an observed practice into a formally approved one.
-
-Define a construct through the measure or evidence used to represent it where that distinction matters. A self-report scale of confidence does not directly measure competence, and an interview account of behavior differs from observation of that behavior. Name the distinction without dismissing a method that suits the question.
-
-Distinguish prior hypotheses from explanations developed after the findings were known. Describe exploratory analyses as exploratory. An unexpected result can be informative without being rewritten as a prediction the study made in advance.
-
-Present qualitative findings through an intelligible relationship between the interpretation and its supporting material. Attribute participants' words accurately, explain relevant context, and preserve the meaning of translated terms. A quotation can illustrate a theme without establishing its prevalence. Counts of coded interviews need their actual denominator and do not automatically describe a wider population.
-
-#### Statistical findings with substantive meaning
-
-Report important estimates with the sample information, magnitude, units, and uncertainty needed to interpret them. Where relevant to the method and venue, identify the statistic, degrees of freedom, exact probability value, effect measure, and interval. Explain a result in the terms of the research question rather than leaving a string of symbols to carry the conclusion.
-
-Distinguish standard deviation, standard error, and an interval for an estimate. They describe different quantities and should retain their proper labels. Identify adjusted estimates, comparison groups, and relevant differences between the original sample and the sample used in a particular analysis.
-
-Describe multiplicity adjustments, sensitivity analyses, and consequential departures from the stated analysis when they affect interpretation. Report what those analyses establish without calling a finding "robust" solely because one alternative specification produces a similar result.
-
-Include relevant negative, contradictory, and inconclusive findings. Do not hide them by changing the outcome of interest, omitting an inconvenient subgroup, or presenting an exploratory pattern as the sole result. Keep numbers, comparison directions, labels, and qualifications consistent across prose, tables, figures, titles, and abstracts.
-
-Use tables and figures for detail that benefits from comparison, and use prose to explain the principal finding and its meaning. Do not repeat every cell. Captions and notes should identify the sample, measures, units, abbreviations, uncertainty, and source information needed to understand the display.
-
-#### Claims, evidence, and limits
-
-Distinguish the research question, method, observation, interpretation, and limitation. State what the evidence supports without making its implications universal.
-
-> Too strong: "The survey proves that remote work improves productivity."
->
-> Bounded form: "In this survey, remote workers reported higher productivity."
-
-The bounded sentence is appropriate only if those are the actual findings. Self-reported productivity differs from measured productivity, and an association differs from a causal effect.
-
-Place qualifications where they affect the claim. Avoid strings of "perhaps," "possibly," "arguably," and "it could be suggested." One accurate qualification is usually stronger than several evasive ones.
-
-#### Substantive sentences and stable terminology
-
-Avoid trivial observations that merely announce the importance of the topic. Each sentence should establish a necessary fact, define a concept, explain a relation, supply evidence, or delimit the argument.
-
-Use a consistent name for a construct, measure, group, or method. Reduce unnecessary repeated phrasing without substituting a near-synonym for a defined term.
-
-When polishing a research draft, preserve the ownership and strength of every claim. Smoother transitions must not turn a cited author's interpretation into the report's observation, merge differently supported propositions, or detach a citation from its qualification. Recheck materially rewritten numbers, quotations and evidence claims against the inspected source.
-
-> Repetitive: "The findings are important. These important findings have important implications."
->
-> Informative form: State the particular implication and the evidence supporting it.
-
-#### Syntax that makes reasoning explicit
-
-Keep the main proposition visible. Use subordinate clauses to express actual dependencies, conditions, and concessions. Split long sentences whose claims need separate development.
-
-Active voice can identify responsibility: "We excluded incomplete responses." Passive voice can foreground the method: "Incomplete responses were excluded." Neither construction determines scholarly legitimacy.
-
-Use tense according to the relationship being described. Completed procedures and observations generally concern the past; established definitions and the current argument may use the present. Avoid tense shifts that obscure whether a statement reports a result or asserts a continuing fact.
-
-#### Necessary formal conventions
-
-Citation systems may require parentheses, brackets, abbreviations, and punctuation excluded from ordinary house prose. Preserve the required notation. Equations, units, variable names, and technical labels also retain their exact form.
-
-These exceptions cover scholarly function. They do not permit stacks of parenthetical commentary, needless Latin expressions, or more elaborate words chosen merely to sound academic.
-
-Use the citation system required by the publication consistently. An author-date system and a numbered system organize references differently. Neither is a universal default for scholarly English. Keep citations connected to their reference entries, and preserve the exact bibliographic details needed to identify the work. Required quotation locators, reference punctuation, title capitalization, statistical notation, and table conventions take precedence over ordinary presentation defaults within their formal scope.
-
-#### Correspondence and declarations
-
-Academic correspondence should identify the substantive point directly and use a professional tone. A submission letter can explain the paper's question, contribution, and relevance to the intended readership without praising the journal or overstating novelty.
-
-A response to criticism should accurately identify the issue, explain the change or reasoned disagreement, and locate the relevant passage where useful. Separate completed changes from proposed work. Support disagreements with reasoning and evidence. Formulaic gratitude does not answer a methodological concern, and a respectful tone does not require accepting an unsupported criticism.
-
-State author contributions, funding, conflicts, ethics approval, consent, assistance, and data or code availability accurately when such declarations are required. Describe the specific contribution or activity rather than relying on a vague assurance. Do not claim approval, access, preregistration, independent review, or verification that did not occur.
-
-An availability statement should distinguish openly accessible material, restricted access, access on request, and material that cannot be shared. Give the real access conditions. Describe relevant assistance by its actual use and extent, with the detail the applicable publication requires. Do not use a declaration to imply that another person or a tool assumes responsibility for the paper's claims.
-
-#### Worked example
-
-> Before: "It is important to note that the results clearly demonstrate that all participants benefited from the intervention, potentially suggesting a revolutionary development."
->
-> After, if the evidence supports the narrower claim: "Participants reported benefits after the intervention. The study does not establish whether the intervention caused those changes."
-
-The revision illustrates bounded reporting. It requires evidence for both the reported benefits and the methodological limitation. Caution does not justify adding a limitation or result that the evidence does not establish.
+Use the required English heading labels, title capitalization, citation punctuation and quotation conventions where the destination specifies them. Ordinary English house presentation governs the surrounding prose; formal notation follows the required system.
 
 ### Technical
 

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "92be83dcb85f0939873c80d168f652006713490beb0a4dec68ca46e377af601d",
+  "catalog_sha256": "b86505d4bf341718d741001e31048437d6512be63ad74592e3891a6b49a08621",
   "name": "skill-issue",
   "version": "1.2.0",
   "status": "stable",
-  "stack_version": "0.66.0",
+  "stack_version": "0.67.0",
   "channel": "release",
   "dependencies": [
     {
@@ -51,7 +51,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "abbd5ecc6bea496376cb10ac629eceb422368c355dd8beb3916cabfdda470190",
+      "sha256": "21731191b41ddafec5fcd0c77a91e147290ae57f083fa865eb1dd22a28c8971f",
       "mode": 420
     }
   }

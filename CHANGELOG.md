@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
+- Consolidate shared academic-writing conventions in experimental [Academic Writing](src/guidelines/languages/academia.md), integrating the supplied framing/storytelling guide with the former language-guide Academic sections. Keep only language-specific additions in English, German, Dutch and French. Write loads the shared reference directly for academic work in every language.
+
 - Clarify ownership across the research complex: Interrogate remains experimental and owns source preparation; Research coordinates synthesis and argument iterations; Write applies language-owned prose conventions; Research Literature owns discovery, journal policy and reference ranking. Remove Literature's reverse dependency on the report workflow and move journal-specific mechanics out of the generic evaluator.
 
 - **Breaking:** Research 3.0 develops a broad question realm, uses Interrogate dossiers as its synthesis inputs, and preserves written argument drafts and critiques through depth-based refinement cycles. Add appropriate non-academic web discovery and publisher/archive identity qualification, fuller academic introduction and paragraph development, larger word budgets, and Methods references to actual Agent Stack and skill versions. Existing projects require [explicit migration](src/skills/research/references/cli.md#explicit-migration).

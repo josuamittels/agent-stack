@@ -1,9 +1,9 @@
 ---
 name: "german-best-practices"
 description: "Comprehensive conventions and examples for clear, idiomatic, natural German prose across general, academic, technical, direct, article, and narrative writing."
-version: "1.0.0"
+version: "1.1.0"
 created: "2026-10-24"
-updated: "2026-10-31"
+updated: "2026-12-12"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -996,190 +996,29 @@ Style does not authorize factual invention, unsupported certainty, decorative te
 
 ### Academic
 
-#### Formality with accessible language
+Read [Academic Writing](academia.md) first as the primary guide for academic framing, storytelling, argument, section development, evidence, citation and revision. Apply this German guide's general conventions alongside it. The additions below concern German realization only.
 
-Use precise, accessible German suited to the scholarly context. Avoid slang, promotional claims, conversational padding, forced intimacy, and ceremonial abstraction. Formality comes from disciplined claims and explicit reasoning.
+#### Register and nominal expression
 
-> Inflated: "Die vorliegende Untersuchung unternimmt den Versuch, das vielschichtige Zusammenspiel der vorgenannten Einflussfaktoren einer eingehenden Betrachtung zu unterziehen."
->
-> Direct: "Diese Untersuchung analysiert das Zusammenspiel der genannten Einflussfaktoren."
+“Diese Untersuchung analysiert das Zusammenspiel der genannten Faktoren” can replace ceremonial formulations such as “die vorliegende Untersuchung unternimmt den Versuch.” A defined “statistische Interaktion” should keep its technical meaning. Use this guide's rules for nominal groups, compounds and clause structure rather than importing an English sentence's compression.
 
-Name the factors where the surrounding text does not identify them. A defined statistical interaction needs its proper term; a loose paraphrase about interplay may change the claim.
+#### Authorial pronouns and reported positions
 
-German academic prose can be readable without becoming colloquial. Avoid choosing uncommon words, Latin expressions, or extended nominal groups merely to advertise intellectual seriousness. Familiar terminology can carry a complex argument.
+“Ich verstehe die Passage als Einwand gegen diese Deutung” identifies an interpretation; “Wir schlossen unvollständige Antworten aus” identifies agency. Avoid “der Verfasser” as a cumbersome substitute for an otherwise suitable “ich.” Apply the shared guide's voice convention under the particular venue's requirements.
 
-#### Disciplinary voice and researcher position
+Keep the referent of “den Autoren zufolge” clear when shortening or combining passages. A change between Konjunktiv and indicative must preserve the source, degree of certainty and intended stance. Neither mood alone establishes endorsement or doubt. Use the general German indirect-speech conventions for the grammatical form.
 
-Use first person when it clarifies an argument, decision, or relevant relationship to the material. "Ich verstehe die Passage als Einwand gegen diese Deutung" identifies an interpretation as the writer's. "Wir schlossen unvollständige Antworten aus" identifies agency.
+#### Syntax and temporal status
 
-First person is neither universally required nor universally forbidden. Follow the particular field, form, and venue without assigning one voice to an entire discipline. Passive voice can foreground a method or specimen while active voice identifies a decision. Avoid "der Verfasser" as a cumbersome substitute for an otherwise appropriate "ich".
+German subordination and verb placement can express a condition or concession, but an overloaded sentence can bury the main assertion. Do not imitate English academic prose with a succession of trailing participles. A compact English abstract does not require every qualification to remain in one German sentence.
 
-| Kind of writing | Relevant emphasis |
-| --- | --- |
-| Empirical research | Distinguish observations, reported experiences, analytical choices, and interpretations. Make consequential researcher agency visible. |
-| Interpretive scholarship | Ground readings in the text, record, object, or experience. Explain how particular evidence supports the interpretation. |
-| Theoretical argument | Define concepts, expose assumptions, develop relationships, and separate proposed propositions from established findings. |
-| Practitioner-facing research | Explain practical consequences, intended users, conditions, and constraints without promising unsupported outcomes. |
+Choose tense for the actual temporal relationship. Completed procedures or historical publication events concern the past; the current argument or interpretation of an enduring work can use the present. The shared guide governs the distinction between a reported finding and an asserted continuing fact; this guide governs its German expression.
 
-Where positionality affects interpretation, describe the relevant access, involvement, institutional role, or experience. A generic declaration of neutrality or a personal confession does not explain that relationship. Keep participants' perspectives distinguishable from researcher interpretation.
+#### Evidential wording and notation
 
-#### Research questions and contributions
+“In der einbezogenen Studie wurden Teilnehmende rekrutiert” attributes a procedure to the included study; “wir rekrutierten Teilnehmende” assigns it to the present authors. “Zufällig zugewiesen” is the German wording for actual random assignment, not a substitute for an unspecified selection process.
 
-State the question precisely enough to identify the relevant phenomenon, population or material, setting, and relationship. Distinguish descriptive, comparative, predictive, causal, and exploratory purposes. The question answered should match the problem established.
-
-Describe the contribution as a specific addition to evidence, understanding, method, or interpretation. Relate it to the nearest relevant work. Another prevalence estimate does not by itself answer a gap concerning a mechanism.
-
-Bound novelty claims by the literature actually covered. "Soweit bekannt" does not explain the scope of that knowledge. Where an absence claim matters, state the relevant scope and date. A limitation of a review is not automatically an absence across the field.
-
-> Overbroad: "Zu diesem Problem liegt bislang keinerlei Forschung vor."
->
-> More specific form: "Die berücksichtigten Studien untersuchen die Häufigkeit an städtischen Schulen. Über den zugrunde liegenden Mechanismus an ländlichen Schulen ist weniger bekannt."
-
-Both statements in the alternative require evidence. Do not invent an unexplored population or mechanism to make a contribution appear distinctive.
-
-#### Titles, abstracts, and keywords
-
-A title should identify the central subject and the scope needed to distinguish the paper. Prefer meaningful concepts to empty openers such as "Eine Untersuchung über". Include population, setting, material, or design where it changes what readers should expect.
-
-A declarative title needs the same evidential restraint as the paper. A question title should identify a question the work actually addresses. Brevity, wordplay, or an attractive claim does not justify removing a decisive qualification.
-
-An abstract should stand alone. Represent the purpose, approach, principal findings, and contribution accurately. Include decisive sample or contextual information and relevant limits. Report findings rather than announcing that results will be discussed.
-
-Keep abstract and body consistent. Do not add a causal claim, recommendation, or numerical result absent from the paper. Define unfamiliar abbreviations sufficiently for independent reading.
-
-Structured and unstructured abstracts serve different forms. Use the applicable form without imposing a universal number of words or sentences. Remove repeated background before removing a qualification that determines truth.
-
-Keywords should identify useful concepts, populations, settings, or distinctive methods. Avoid generic entries such as "Forschung" and "Untersuchung" unless those concepts are the subject. Align terminology across title, abstract, keywords, and main text.
-
-#### Literature synthesis
-
-Organize literature around questions, findings, methods, theoretical positions, or disagreements relevant to the argument. Use chronology when development over time matters. An author-by-author list is insufficient where the reader needs relationships.
-
-Explain agreement, conflict, and dependence on measurement, population, design, or context. Distinguish an author's argument from an empirical result. Group references that support the same proposition and separate references that support different ones.
-
-Make citation scope explicit when a sentence or paragraph contains several claims. A source supporting a numerical estimate does not automatically support an adjoining causal explanation or recommendation. Place the reference beside the supported proposition, or split claims requiring different evidence. Wording such as "den Autoren zufolge" must have a clear referent; repeat the source where needed after moving to another study or the reviewer's interpretation. Preserve quotation locators and distinguish direct consultation of a source from attribution through another work.
-
-> Inventory: "Eine Studie untersuchte die Teilnahme. Eine weitere Studie befasste sich ebenfalls mit der Teilnahme. Eine dritte Studie diskutierte dasselbe Thema."
->
-> Synthesis form: "Die Studien berichten übereinstimmend von einer sinkenden Teilnahme, erfassen jedoch unterschiedliche Zeiträume. Nur die Längsschnittstudie begleitet dieselben Personen über mehrere Jahre."
-
-The synthesis requires those relationships to be established. Do not invent two opposing camps, agreement, or a shared mechanism for rhetorical neatness.
-
-Explain why a reported gap matters. Limited coverage of a location does not automatically justify another study there. Keep foundational work where it establishes conceptual origins and current evidence where claims depend on recent developments. Age and prestige alone do not determine relevance.
-
-#### Sections that perform distinct functions
-
-Let the article type and reasoning determine the organization. Functions may occupy separate sections or be combined where the form requires.
-
-| Section | Writing function |
-| --- | --- |
-| Introduction | Establish the problem, necessary context, uncertainty, question, and contribution without a sweeping historical preamble. |
-| Literature or conceptual background | Establish the concepts and evidence the argument depends on; explain the unresolved issue. |
-| Methods | Describe the design, participants or material, measures, procedures, and analysis sufficiently to understand the evidence and consequential choices. |
-| Results or findings | Present relevant findings, including negative and inconclusive ones; lead with what was found rather than an unexplained test name. |
-| Discussion | Explain meaning, relation to prior work, alternatives, limits, and supported implications. Separate these from proposed future work. |
-| Conclusion | State the established contribution and essential bounds without new evidence or a stronger version of the finding. |
-
-Where findings and discussion are separated, retain the difference between reporting evidence and explaining implications. Qualitative and interpretive work may integrate evidence and interpretation more closely. A section label does not require concealing the explanation needed to understand a finding.
-
-| Form | Additional structural emphasis |
-| --- | --- |
-| Empirical paper | Connect question, design, findings, and interpretation. State what the design permits. |
-| Research review | Explain coverage and selection principles; distinguish systematic coverage from selective or interpretive synthesis. |
-| Theoretical paper | Establish the problem in an existing account, develop the reasoning, and identify what the proposed account explains or leaves open. |
-| Case study | Supply context, selection rationale, evidence, and analytical relevance; bound transfer beyond the case. |
-| Research proposal | Separate completed work and existing evidence from planned methods, expected outcomes, and possible benefits. |
-| Policy brief | Present the problem, evidence, options, tradeoffs, recommendation, and relevant constraints for the intended decision-maker. Distinguish findings from value judgments. |
-
-These are available forms, not mandatory outlines or word allocations. Use only the divisions and signposting the argument requires.
-
-#### Methods and findings in concrete terms
-
-Describe what was actually done, measured, excluded, and observed. Specify relevant selection, recruitment, material, timing, instruments, missing data, and analytical choices. Do not fill unknown details with plausible conventions.
-
-In a review or research report, distinguish the writer's search, appraisal, and synthesis methods from the methods of included studies. Attribute recruitment, experiments, and analyses to the study that performed them. "In der einbezogenen Studie wurden Teilnehmende rekrutiert" identifies whose procedure is described; an unqualified "wir rekrutierten Teilnehmende" would incorrectly make it the review authors' procedure. Choose active or passive wording according to the context while keeping that ownership clear.
-
-Use "zufällig zugewiesen" only for actual random assignment. Distinguish a planned procedure from completed work and an observed practice from formal approval.
-
-Define constructs operationally where needed. A self-report of confidence is not direct measurement of competence. An interview account differs from observation of behavior. Name the distinction without dismissing a method appropriate to the question.
-
-Separate prior hypotheses from explanations developed after seeing the findings. Describe exploratory analyses as exploratory. An unexpected result can matter without being rewritten as a prediction.
-
-For qualitative findings, make the relationship between interpretation and supporting material intelligible. Preserve participants' words, relevant context, and the meaning of translated terms. A quotation can illustrate a theme without establishing its prevalence. Counts of coded interviews require their denominator and do not automatically describe a wider population.
-
-#### Statistical findings with substantive meaning
-
-Give important estimates the sample information, magnitude, units, and uncertainty needed for interpretation. Supply the statistic, degrees of freedom, exact probability value, effect measure, and interval where relevant to the method and publication.
-
-Explain the substantive result instead of leaving symbols to carry the conclusion. Distinguish standard deviation, standard error, and intervals for estimates. Identify adjusted estimates, comparison groups, and relevant differences between the original sample and the analytical sample.
-
-Describe multiplicity adjustments, sensitivity analyses, and consequential departures from the stated analysis when they affect interpretation. Do not call a finding "robust" solely because one alternative specification produces a similar result.
-
-Report relevant negative, contradictory, and inconclusive findings. Do not hide them through an outcome change, omitted subgroup, or selective emphasis on an exploratory pattern.
-
-Keep numbers, directions, labels, and qualifications consistent across prose, tables, figures, titles, and abstracts. Use tables for detail that benefits from comparison; use prose for the principal finding and its meaning. Captions and notes need the sample, measures, units, abbreviations, uncertainty, and source information required to understand the display.
-
-#### Claims, evidence, and limits
-
-Keep the claim tied to the actual design. A survey account of productivity is not direct measurement of productivity, and an association does not establish a causal effect.
-
-> Too strong: "Die Befragung beweist, dass Homeoffice die Produktivität steigert."
->
-> Bounded, if supported: "In dieser Befragung berichteten Beschäftigte im Homeoffice von höherer Produktivität."
-
-Place material limits beside the claim they qualify. The distinction between evidence, interpretation, attribution, and modal strength follows the general evidence conventions. Scholarly tone does not require stacking "möglicherweise", "vermutlich", and "es ließe sich annehmen".
-
-Do not append a generic limitations paragraph while leaving earlier claims overstated. A limitation should explain its actual consequence for interpretation, transfer, or precision.
-
-#### Substantive sentences and stable terminology
-
-Each sentence should establish a necessary fact, define a concept, explain a relationship, supply evidence, or delimit the argument. Avoid passages that merely assert the topic's importance.
-
-Use the same name for a construct, measure, group, or method. Rephrase repetition without replacing a defined term with a near-synonym.
-
-When polishing a research draft, preserve the ownership and strength of every claim. Smoother transitions must not turn a cited author's interpretation into the report's observation, merge propositions with different support, or detach a citation from its qualification. Preserve the reporting boundary carried by attribution phrases and indirect speech. A change between Konjunktiv and indicative must keep the source, degree of certainty, and intended stance clear; neither mood alone determines endorsement or doubt. Recheck materially rewritten numbers, quotations, and evidence claims against the inspected source.
-
-> Empty repetition: "Die Ergebnisse sind von großer Bedeutung. Diese bedeutsamen Befunde haben wichtige Implikationen."
->
-> Substantive treatment: State the particular implication and the evidence supporting it.
-
-Do not introduce a fashionable conceptual label when the passage only means a familiar relationship. Where a specialized distinction is necessary, define it and use it accurately.
-
-#### Syntax that makes reasoning explicit
-
-Keep the main proposition visible. German subordination can express actual conditions, dependencies, and concessions; it should not conceal the assertion inside several levels of qualification.
-
-Use active voice to identify decisions and passive voice to foreground relevant material or methods. Avoid impersonal constructions that obscure who made an interpretive choice.
-
-Completed procedures and observations normally concern the past; definitions, the present argument, and continuing propositions can use the present. A literary work may be discussed in the present while its publication history remains past. Preserve the difference between a reported finding and an asserted continuing fact.
-
-Do not imitate English academic syntax with a succession of trailing participles. State the inferential step directly. Nor should an English abstract's compact structure force a German sentence to retain every qualification in one clause.
-
-#### Necessary formal conventions
-
-Use the required citation system consistently. Author-date and numbered systems organize references differently; neither is a universal rule of German scholarship. Keep reference entries, quotation locators, and attached claims aligned.
-
-Preserve required parentheses, brackets, abbreviations, title capitalization, bibliographic punctuation, statistical symbols, equations, variables, and units. Required notation can differ from ordinary prose and locale formatting.
-
-Formal requirements do not justify stacks of optional asides, needless Latin, or words selected merely for academic appearance. Keep exact quoted wording distinct from the surrounding house typography.
-
-#### Correspondence and declarations
-
-Academic correspondence should identify the substantive point in professional German. A submission letter can state the question, contribution, and relevance without praising the journal or inflating novelty.
-
-A response to criticism should identify the issue, explain the change or reasoned disagreement, and locate the relevant passage where useful. Separate completed changes from proposals. Formulaic gratitude does not answer a methodological objection; respect does not require accepting an unsupported criticism.
-
-State contributions, funding, conflicts, ethics approval, consent, assistance, and data or code availability accurately when required. Describe actual activities rather than vague assurances. Do not imply approval, access, preregistration, independent review, or verification that did not occur.
-
-Distinguish open material, restricted access, access on request, and material that cannot be shared. Give real conditions. Describe relevant assistance by its actual use and extent without transferring responsibility for the claims to a person or tool.
-
-#### Worked example
-
-> Before: "Es ist wichtig hervorzuheben, dass unsere Ergebnisse eindeutig beweisen, dass alle Teilnehmenden von der Maßnahme profitierten, was auf einen revolutionären Fortschritt hindeuten könnte."
->
-> Bounded alternative, for evidence supporting only reported benefits: "Teilnehmende berichteten nach der Maßnahme von Verbesserungen. Die Untersuchung zeigt nicht, ob die Maßnahme diese Veränderungen verursacht hat."
-
-The alternative changes an overstated passage into a different, bounded account. It requires evidence for both the reported improvements and the inferential limitation. If the evidence supports benefits for every participant or a causal conclusion, preserve that information instead of weakening it automatically.
+“Berichteten von höherer Produktivität” preserves a self-report that “steigerten die Produktivität” would change. Choose among “möglicherweise,” “vermutlich” and a direct qualified assertion according to the intended commitment, rather than accumulating modal expressions. Required citation, statistical and quotation notation follows the destination; ordinary German presentation governs the surrounding prose.
 
 ### Technical
 

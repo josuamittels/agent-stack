@@ -1,7 +1,7 @@
 ---
 name: "research-workflow"
 description: "Fixed document structures, phase completion requirements, and Research handoff ownership."
-version: "3.0.1"
+version: "3.0.2"
 created: "2026-10-30"
 updated: "2026-12-12"
 author:
@@ -25,7 +25,7 @@ Read before starting or resuming a report. Research coordinates the question rea
 | Research Literature and its references | Scholarly discovery, provider operations, bibliographic identity, journal selection, backward-reference expansion and qualification receipts. | Receives question/evidence needs and constraints; returns qualified records, graph and limits. Host web discovery is Research's explicit fallback for useful non-academic sources. |
 | Interrogate and its dossier contract | Reading one source, relevant extraction, source-level appraisal, original locators, coverage and source-dossier revisions. | Receives each source and the selected questions; returns a sealed dossier. Research sends correction/expansion requests back to it. |
 | Write | Selecting and applying language/style guidance to the supplied writing contract. | Receives evidence, audience, artifact stage and section purpose; returns prose. |
-| Language guidance | Scientific storytelling, explanatory development, introduction functions, paragraphs and language conventions. | Consulted through Write and used to review the resulting article; no parallel prose standard in Research. |
+| Shared Academic Writing guide and language additions | The shared guide owns academic framing, storytelling, explanatory development, introduction functions and revision. Language guides own language-specific expression. | Consulted through Write and used to review the resulting article; no parallel prose standard in Research. |
 | Spawn Evals | Objective package setup, invocation and result semantics. | Receives the completed Research invocation; target checks consume specialist-owned mechanics without redefining their policy. |
 
 A caller states required inputs, outputs and acceptance conditions. It links to the owner's procedure and returns corrections there. A shared record or adapter does not transfer method ownership. The tables below describe Research's artifact and orchestration contract, not replacement procedures for its helpers.

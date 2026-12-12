@@ -35,6 +35,7 @@ skills:
       - guidelines/aesthetics/sound.md
       - guidelines/aesthetics/typography.md
       - guidelines/coding/mermaid.md
+      - guidelines/languages/academia.md
       - guidelines/languages/english.md
     evaluations:
       - audit-accessibility
@@ -79,6 +80,7 @@ skills:
       - guidelines/aesthetics/sound.md
       - guidelines/aesthetics/typography.md
       - guidelines/coding/mermaid.md
+      - guidelines/languages/academia.md
       - guidelines/languages/english.md
     evaluations: []
     hosts:
@@ -123,6 +125,7 @@ skills:
       - guidelines/aesthetics/sound.md
       - guidelines/aesthetics/typography.md
       - guidelines/coding/mermaid.md
+      - guidelines/languages/academia.md
       - guidelines/languages/english.md
     evaluations: []
     hosts:
@@ -193,6 +196,7 @@ skills:
       - guidelines/coding/sql.md
       - guidelines/coding/typescript.md
       - guidelines/gamification/reference.md
+      - guidelines/languages/academia.md
       - guidelines/languages/english.md
     evaluations:
       - build
@@ -308,6 +312,7 @@ skills:
       - skills/create-cv/templates/cv-content.example.json
       - skills/create-cv/templates/cv-profile.example.json
     resources:
+      - guidelines/languages/academia.md
       - guidelines/languages/dutch.md
       - guidelines/languages/english.md
       - guidelines/languages/french.md
@@ -343,6 +348,7 @@ skills:
       - skills/answer-interview/SKILL.md.tmpl
       - skills/answer-interview/scripts/count_answer.py
     resources:
+      - guidelines/languages/academia.md
       - guidelines/languages/dutch.md
       - guidelines/languages/english.md
       - guidelines/languages/french.md
@@ -380,6 +386,7 @@ skills:
       - skills/draft-cover-letter/requirements.txt
       - skills/draft-cover-letter/scripts/verify_letter_pdf.py
     resources:
+      - guidelines/languages/academia.md
       - guidelines/languages/dutch.md
       - guidelines/languages/english.md
       - guidelines/languages/french.md
@@ -471,6 +478,7 @@ skills:
       - skills/compose-voice-profile/templates/voice-profile.md
       - skills/compose-voice-profile/references/professional-voice-profile.md
     resources:
+      - guidelines/languages/academia.md
       - guidelines/languages/dutch.md
       - guidelines/languages/english.md
       - guidelines/languages/french.md
@@ -535,6 +543,7 @@ skills:
     resources:
       - guidelines/coding/mermaid.md
       - guidelines/docs/reference.md
+      - guidelines/languages/academia.md
       - guidelines/languages/english.md
     evaluations:
       - create-docs
@@ -592,6 +601,7 @@ skills:
       - guidelines/docs/reference.md
       - guidelines/engineering/tech-spec.md
       - guidelines/git/reference.md
+      - guidelines/languages/academia.md
       - guidelines/languages/dutch.md
       - guidelines/gamification/reference.md
       - guidelines/languages/english.md
@@ -634,6 +644,7 @@ skills:
       - skills/create-skill/SKILL.md.tmpl
       - skills/create-skill/templates/SKILL.md.tmpl
     resources:
+      - guidelines/languages/academia.md
       - guidelines/languages/english.md
       - guidelines/versioning/reference.md
     evaluations: []
@@ -715,6 +726,7 @@ skills:
     files:
       - skills/write/SKILL.md.tmpl
     resources:
+      - guidelines/languages/academia.md
       - guidelines/languages/dutch.md
       - guidelines/languages/english.md
       - guidelines/languages/french.md
@@ -863,6 +875,7 @@ skills:
       - guidelines/aesthetics/sound.md
       - guidelines/aesthetics/typography.md
       - guidelines/gamification/reference.md
+      - guidelines/languages/academia.md
       - guidelines/languages/english.md
     evaluations: []
     hosts:
@@ -1359,6 +1372,7 @@ skills:
       - skills/squish/references/verification.md
       - skills/squish/scripts/measure.py
     resources:
+      - guidelines/languages/academia.md
       - guidelines/languages/english.md
     evaluations:
       - squish

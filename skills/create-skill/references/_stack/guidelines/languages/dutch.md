@@ -1,9 +1,9 @@
 ---
 name: "dutch-best-practices"
 description: "Comprehensive conventions and examples for clear, idiomatic, natural Dutch prose across general, academic, technical, direct, article, and narrative writing."
-version: "1.0.0"
+version: "1.1.0"
 created: "2026-10-24"
-updated: "2026-10-31"
+updated: "2026-12-12"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -1187,190 +1187,29 @@ Style does not authorize invented evidence, unsupported certainty, decorative ja
 
 ### Academic
 
-#### Formality with accessible language
+Read [Academic Writing](academia.md) first as the primary guide for academic framing, storytelling, argument, section development, evidence, citation and revision. Apply this Dutch guide's general conventions alongside it. The additions below concern Dutch realization only.
 
-Use precise, accessible Dutch appropriate to the scholarly context. Avoid slang, promotional language, conversational padding, forced intimacy, and ceremonial abstraction.
+#### Register and terminology
 
-> Inflated: "De onderhavige studie beoogt het veelomvattende samenspel van de voornoemde factoren aan een diepgaande beschouwing te onderwerpen."
->
-> Direct: "Deze studie onderzoekt het samenspel van de genoemde factoren."
+“Deze studie onderzoekt het samenspel van de genoemde factoren” can replace “de onderhavige studie beoogt … aan een diepgaande beschouwing te onderwerpen.” Keep “interactie” when it is the defined analytical concept. Express the relationship through Dutch syntax rather than copying English wording or German nominal groups.
 
-Name the factors when the surrounding passage does not identify them. Retain a defined statistical term such as "interactie" when a looser paraphrase would change the concept.
+#### Agency and source attribution
 
-Formality comes from explicit reasoning, disciplined claims, and precise terminology. Rare vocabulary, long noun groups, and unnecessary Latin do not supply those qualities.
+“Ik lees de passage als een bezwaar tegen die interpretatie” identifies a reading; “We sloten onvolledige antwoorden uit” names the decision-maker. Select “ik,” “wij” or “we” with the shared voice convention and the intended register; do not imply a team that did not act.
 
-#### Disciplinary voice and researcher position
+Phrases such as “volgens de auteurs” and “de studie rapporteert” preserve a source boundary. Repeat the source when moving between studies or returning to the review author's interpretation would otherwise leave that boundary unclear. Apply the shared citation-scope rule when combining sentences.
 
-Use first person when it identifies a research decision, argument, or relevant relationship to the material. "Ik lees de passage als een bezwaar tegen die interpretatie" locates an interpretive claim. "We sloten onvolledige antwoorden uit" identifies agency.
+#### Syntax and temporal status
 
-Neither first nor third person guarantees scholarly legitimacy. Match the particular field, form, and venue rather than assigning a single voice to a discipline. A passive can foreground a specimen while an active sentence identifies a methodological decision.
+Use this guide's Dutch clause and verb-group conventions for the inferential relation. Do not reproduce trailing English participles or overload a Dutch sentence to match a compressed source-language abstract. A direct clause can make an unstated relationship explicit without changing its evidential strength.
 
-| Kind of writing | Relevant emphasis |
-| --- | --- |
-| Empirical research | Distinguish observations, reported experiences, analytical choices, and interpretation; identify consequential researcher agency. |
-| Interpretive scholarship | Ground readings in the text, record, object, or experience and explain the inferential move. |
-| Theoretical argument | Define concepts, expose assumptions, develop relationships, and distinguish proposals from established findings. |
-| Practitioner-facing research | Explain consequences, intended users, conditions, and constraints without unsupported promises. |
+Completed procedures and observations concern past events; the current argument or interpretation of an enduring work may use the present. Select the actual Dutch tense under the temporal relationship, rather than assigning one tense to an entire section.
 
-Where positionality affects interpretation, describe actual access, involvement, institutional role, or experience. Generic neutrality claims and personal confession do not explain that relationship. Keep participant perspectives separate from researcher interpretation.
+#### Evidential wording and notation
 
-#### Research questions and contributions
+“In de geïncludeerde studie werden deelnemers geworven” attributes recruitment to the included study; “wij wierven deelnemers” assigns it to the current authors. “Willekeurig toegewezen” expresses actual random assignment and should not be substituted for an unspecified procedure.
 
-State the question precisely enough to identify the phenomenon, population or material, setting, and relationship that matter. Distinguish descriptive, comparative, predictive, causal, and exploratory purposes.
-
-Align the contribution with the problem established. Another prevalence estimate does not answer a claimed gap concerning a mechanism. Explain the substantive difference from the nearest relevant work rather than declaring an entire field unexplored.
-
-Bound "de eerste studie" and absence claims by the literature actually covered. "Voor zover bekend" alone does not establish that scope. Where an absence claim matters, identify its relevant scope and date. A limitation in the review is not necessarily an absence across the field.
-
-> Overbroad: "Naar dit probleem is nog geen onderzoek gedaan."
->
-> More specific form: "De besproken studies schatten de frequentie op stedelijke scholen. Over het onderliggende mechanisme op plattelandsscholen is minder bekend."
-
-Both statements in the alternative need support. Do not invent a population or mechanism gap to make a contribution appear original.
-
-#### Titles, abstracts, and keywords
-
-A title identifies the subject and scope needed to distinguish the paper. Prefer useful concepts to empty openers such as "Een onderzoek naar". Include population, setting, material, or design when it changes what readers should expect.
-
-A declarative title needs the same restraint as the paper's claim. A question title should identify a question actually addressed. Brevity and wordplay do not justify dropping a decisive qualification.
-
-An abstract should stand alone and represent purpose, approach, principal findings, and contribution accurately. Include decisive sample or contextual information and limits. Report actual findings instead of announcing that results will be discussed.
-
-Keep abstract and body consistent. Do not add a causal claim, number, or recommendation absent from the paper. Define unfamiliar abbreviations sufficiently for independent reading.
-
-Structured and unstructured abstracts serve different forms. Use the required form without a universal word count or sentence recipe. Remove repeated background before removing conditions that determine truth.
-
-Keywords identify actual concepts, populations, settings, or distinctive methods using terms relevant readers would search for. Avoid generic "onderzoek" and "studie" unless those concepts are themselves the subject. Align terminology across title, abstract, keywords, and body.
-
-#### Literature synthesis
-
-Organize around questions, findings, methods, theoretical positions, or disagreements relevant to the argument. Use chronology where historical development matters. An author-by-author inventory is insufficient where readers need relationships.
-
-Explain convergence, conflict, and dependence on measurement, population, design, or context. Distinguish an author's argument from an empirical result. Group references for the same proposition and separate references supporting different ones.
-
-Make citation scope explicit when a sentence or paragraph contains several claims. A source supporting a numerical estimate does not automatically support an adjoining causal explanation or recommendation. Place the reference beside the supported proposition, or split claims requiring different evidence. Wording such as "volgens de auteurs" must have a clear referent; repeat the source where needed after moving to another study or the reviewer's interpretation. Preserve quotation locators and distinguish direct consultation of a source from attribution through another work.
-
-> Inventory: "Een studie onderzocht de deelname. Een andere studie bekeek eveneens de deelname. Een derde studie besprak hetzelfde onderwerp."
->
-> Synthesis form: "De studies melden allemaal een dalende deelname, maar bestrijken verschillende perioden. Alleen de longitudinale studie volgt dezelfde personen gedurende meerdere jaren."
-
-The synthesis requires those relationships to be established. Do not manufacture agreement, opposing camps, or a common mechanism to make the review look argumentative.
-
-Explain why a gap matters. Limited coverage of a location does not automatically justify another study there. Retain foundational work for conceptual origins and current evidence for time-sensitive claims. Age and prestige alone do not decide relevance.
-
-#### Sections that perform distinct functions
-
-Let article type and reasoning determine organization. Functions may occupy separate sections or be combined where the form requires.
-
-| Section | Writing function |
-| --- | --- |
-| Introduction | Establish the specific problem, context, uncertainty, question, and contribution without an unnecessarily broad historical preamble. |
-| Literature or conceptual background | Establish concepts and evidence the argument depends on and explain the unresolved issue. |
-| Methods | Describe design, participants or material, measures, procedures, analysis, and consequential choices sufficiently to understand how the evidence was produced. |
-| Results or findings | Present relevant findings, including negative and inconclusive results; lead with what was found rather than an unexplained test name. |
-| Discussion | Explain meaning, relation to prior work, alternatives, limits, and supported implications; separate them from proposals for future work. |
-| Conclusion | State the established contribution and essential bounds without new evidence or a stronger version of the finding. |
-
-When results and discussion are separate, keep reporting and interpretation distinguishable. Qualitative and interpretive work may integrate them more closely. A conventional label does not require suppressing explanation necessary to understand a finding.
-
-| Form | Additional structural emphasis |
-| --- | --- |
-| Empirical paper | Connect question, design, findings, and interpretation; state what the design permits. |
-| Research review | Explain coverage and selection principles; distinguish systematic coverage from a selective or interpretive account. |
-| Theoretical paper | Establish a problem in an existing account, develop the reasoning, and identify what the extension explains or leaves open. |
-| Case study | Supply context, selection rationale, evidence, and analytical relevance; bound transfer beyond the case. |
-| Research proposal | Separate completed work and existing evidence from planned methods, expected outcomes, and possible benefits. |
-| Policy brief | Present problem, evidence, options, tradeoffs, recommendation, and relevant constraints; distinguish findings from value judgments. |
-
-These are available forms, not mandatory outlines or word allocations. Use the divisions and signposting the argument requires.
-
-#### Methods and findings in concrete terms
-
-Describe what was actually done, measured, excluded, and observed. Specify relevant selection, recruitment, material, timing, instruments, missing data, and analytical choices. Do not fill unknown details with plausible conventions.
-
-In a review or research report, distinguish the writer's search, appraisal, and synthesis methods from the methods of included studies. Attribute recruitment, experiments, and analyses to the study that performed them. "In de geïncludeerde studie werden deelnemers geworven" identifies whose procedure is described; an unqualified "wij wierven deelnemers" would incorrectly make it the review authors' procedure. Choose active or passive wording according to the context while keeping that ownership clear.
-
-Use "willekeurig toegewezen" only for actual random assignment. Separate a plan from a completed procedure and observed practice from formal approval.
-
-Define constructs operationally where needed. A confidence self-report is not direct measurement of competence. An interview account differs from observing behavior. Name the distinction without dismissing a suitable method.
-
-Distinguish prior hypotheses from explanations developed after seeing findings. Describe exploratory analyses as exploratory. An unexpected result can be informative without being rewritten as a prediction.
-
-For qualitative findings, make the connection between interpretation and material intelligible. Preserve participants' words, context, and the meaning of translated terms. A quotation can illustrate a theme without establishing prevalence. Counts of coded interviews need a denominator and do not automatically describe a wider population.
-
-#### Statistical findings with substantive meaning
-
-Report important estimates with sample information, magnitude, units, and uncertainty. Include the statistic, degrees of freedom, exact probability value, effect measure, and interval where relevant to the method and venue.
-
-Explain the substantive result rather than leaving symbols to carry it. Distinguish standard deviation, standard error, and an interval for an estimate. Identify adjusted estimates, comparison groups, and relevant differences between the original and analytical samples.
-
-Describe multiplicity adjustments, sensitivity analyses, and consequential departures from the stated analysis when they affect interpretation. Do not label a finding "robuust" solely because one alternative specification produces a similar result.
-
-Report material negative, contradictory, and inconclusive findings. Do not hide them through an outcome change, omitted subgroup, or selective emphasis on an exploratory pattern.
-
-Keep numbers, directions, labels, and qualifications consistent across prose, tables, figures, titles, and abstracts. Use tables for comparative detail and prose for the principal finding and its meaning. Captions and notes need the sample, measures, units, abbreviations, uncertainty, and source information necessary to interpret the display.
-
-#### Claims, evidence, and limits
-
-Keep claims tied to the actual design. Self-reported productivity differs from direct measurement, and association differs from causation.
-
-> Too strong: "De enquête bewijst dat thuiswerken de productiviteit verhoogt."
->
-> Bounded, if supported: "In deze enquête meldden thuiswerkers een hogere productiviteit."
-
-Place material limits beside the claim they affect. General evidence conventions govern attribution, modal strength, and inference. Academic tone does not require stacks of "mogelijk", "wellicht", and "er zou kunnen worden gesteld".
-
-Do not append a generic limitations section while leaving earlier assertions overstated. Explain each consequential limitation's actual effect on interpretation, transfer, or precision.
-
-#### Substantive sentences and stable terminology
-
-Each sentence should establish a fact, define a concept, explain a relationship, provide evidence, or delimit the argument. Avoid assertions that merely announce importance.
-
-Use a consistent name for a construct, measure, group, or method. Reduce repeated wording without substituting near-synonyms for defined terms.
-
-When polishing a research draft, preserve the ownership and strength of every claim. Smoother transitions must not turn a cited author's interpretation into the report's observation, merge propositions with different support, or detach a citation from its qualification. Preserve attribution carried by phrases such as "volgens de auteurs" or "de studie rapporteert" when shortening or combining sentences. Recheck materially rewritten numbers, quotations, and evidence claims against the inspected source.
-
-> Empty repetition: "De resultaten zijn belangrijk. Deze belangrijke bevindingen hebben belangrijke implicaties."
->
-> Substantive treatment: State the actual implication and the evidence supporting it.
-
-Do not introduce a fashionable conceptual label for a relationship the passage could name precisely. Where a specialized distinction matters, define and maintain it.
-
-#### Syntax that makes reasoning explicit
-
-Keep the main proposition visible. Use subordination for actual dependencies and concessions without burying the assertion inside several layers of qualification.
-
-Use active voice to identify decisions and passive voice to foreground methods or material. Avoid impersonal phrasing that conceals who interpreted evidence or made a choice.
-
-Completed procedures and observations concern past events; definitions, the present argument, and continuing propositions may use the present. An enduring work can be discussed in the present while its publication history remains past.
-
-Do not copy trailing English participles or overloaded German noun phrases. State inferential steps directly. Compact source-language abstracts do not require equally compressed Dutch sentences.
-
-#### Necessary formal conventions
-
-Use the publication's citation system consistently. Author-date and numbered systems organize references differently; neither is universal for Dutch scholarship. Keep reference entries, locators, and attached claims aligned.
-
-Preserve required parentheses, brackets, abbreviations, bibliographic punctuation, statistical symbols, equations, variables, and units. Required notation can differ from ordinary locale formatting.
-
-These requirements do not justify stacks of optional asides, unnecessary Latin, or inflated diction. Keep exact quoted wording distinct from the surrounding house typography.
-
-#### Correspondence and declarations
-
-Academic correspondence should identify the substantive point in professional Dutch. A submission letter can explain question, contribution, and relevance without praising the journal or exaggerating novelty.
-
-A response to criticism should identify the issue, explain the change or reasoned disagreement, and locate the passage where useful. Separate completed changes from proposals. Formulaic thanks do not answer a methodological objection; respect does not require accepting unsupported criticism.
-
-State contributions, funding, conflicts, ethics approval, consent, assistance, and material availability accurately when required. Describe actual activities rather than vague assurances. Do not imply approval, access, preregistration, independent review, or verification that did not occur.
-
-Distinguish open material, restricted access, access on request, and unshareable material. Give actual conditions. Describe assistance by its real use and extent without transferring responsibility for the claims.
-
-#### Worked example
-
-> Before: "Het is belangrijk te benadrukken dat onze resultaten onomstotelijk bewijzen dat alle deelnemers baat hadden bij de interventie, wat mogelijk op een revolutionaire ontwikkeling wijst."
->
-> Bounded alternative, for evidence supporting reported benefits only: "Deelnemers meldden na de interventie verbeteringen. Het onderzoek laat niet zien of de interventie die veranderingen heeft veroorzaakt."
-
-The alternative requires evidence for the reported improvements and the inferential limitation. If benefits for all participants or a causal conclusion are supported, preserve that information rather than weakening the account automatically.
+“Meldden een hogere productiviteit” preserves a report that “verhoogden hun productiviteit” would change. “Mogelijk,” “wellicht” and “er zou kunnen worden gesteld” realize different degrees and forms of qualification; choose the appropriate form under the shared evidential rules. Keep required citation and statistical notation exact even when the surrounding Dutch prose follows another locale convention.
 
 ### Technical
 

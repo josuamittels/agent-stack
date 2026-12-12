@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "92be83dcb85f0939873c80d168f652006713490beb0a4dec68ca46e377af601d",
+  "catalog_sha256": "b86505d4bf341718d741001e31048437d6512be63ad74592e3891a6b49a08621",
   "name": "research-literature",
   "version": "1.2.1",
   "status": "stable",
-  "stack_version": "0.66.0",
+  "stack_version": "0.67.0",
   "channel": "release",
   "dependencies": [
     {
@@ -186,7 +186,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "96f2d1bfe2df215b9a485270a597abe9012c7b3a272e6513e6c1876e25179ca6",
+      "sha256": "98bfe5a4f07e8f1dac30357e335a23c6e845ff5ebad060313c0db9ba0b892ba3",
       "mode": 420
     }
   }
