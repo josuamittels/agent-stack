@@ -1,9 +1,9 @@
 ---
 name: spawn-evals
 description: "Prepare and run deterministic, objective checks for completed skill outputs without qualitative assessment or agent delegation."
-version: "1.0.0"
+version: "1.0.1"
 created: "2026-10-25"
-updated: "2026-10-31"
+updated: "2026-12-12"
 author:
   - "Josua Mittelstaedt"
 references:

@@ -221,6 +221,22 @@ test("Research bundles checker packages, imports, templates, CSV and attribution
     os.tmpdir(),
   );
 });
+test("Literature discovery packages rank references without the Research workflow", (t) => {
+  const root = temp(t);
+  writePackage(root, buildSkill(ctx, "research-literature", { preview: true }));
+  const base = path.join(root, "references/_stack/skills");
+  assert.equal(fs.existsSync(path.join(base, "research")), false);
+  assert.equal(fs.existsSync(path.join(base, "interrogate")), false);
+  const inventory = path.join(root, "inventory.json");
+  const output = path.join(root, "ranked.json");
+  fs.writeFileSync(inventory, JSON.stringify({ sources: [] }));
+  run("python3", [path.join(base, "research-literature/scripts/rank_references.py"),
+    "--inventory", inventory, "--output", output], os.tmpdir());
+  const graph = JSON.parse(fs.readFileSync(output, "utf8"));
+  assert.deepEqual(graph.initial_source_ids, []);
+  assert.equal(graph.status, "ranked");
+  run("python3", [path.join(base, "research-literature/scripts/verify_sources.py"), "--help"], os.tmpdir());
+});
 test("packages exclude secrets, development files and nested discovery entries", () => {
   for (const name of ["research", "create-skill", "ship"]) {
     const out = buildSkill(ctx, name, { preview: true });

@@ -11,9 +11,10 @@ import re
 from research_common import (FORMATS, TEMPLATES, dump, file_hash, headers, inside,
                              load, parse_markdown, publish, reject_pending, require, template)
 
-DEPTHS = {"quick": (1600, 2800, 8, 12), "normal": (3500, 6500, 16, 24),
-          "deep": (8000, None, 32, 64)}
-PRESETS = {"lenient": (1.0, 60), "default": (2.5, 80), "strict": (5.0, 90)}
+from literature_policy import PRESETS, TARGETS
+
+REPORT_WORDS = {"quick": (1600, 2800), "normal": (3500, 6500), "deep": (8000, None)}
+DEPTHS = {depth: (*words, *TARGETS[depth]) for depth, words in REPORT_WORDS.items()}
 REVIEW_CHECKS = {
     "argument": ["question_answered", "claim_strength", "counterevidence", "cross_section_consistency", "reader_progression", "explanatory_completeness", "outside_check"],
     "citation": ["source_identity", "claim_support", "quotations_and_numbers", "locators", "bibliography"],

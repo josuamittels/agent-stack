@@ -1,7 +1,7 @@
 ---
 name: "research-artifacts"
 description: "Required project artifacts, JSON record fields, provenance, and completion states for repeatable Research runs."
-version: "3.0.0"
+version: "3.0.1"
 created: "2026-10-30"
 updated: "2026-12-12"
 author:
@@ -40,7 +40,7 @@ Read before completing records. Templates and helpers define schema version 1 fo
 
 ## Constraints and defaults
 
-Each constraint is exactly {value, source}, with source request or skill_default. Explicit request bounds override defaults. Quick uses 1,600–2,800 complete-report words and 8–12 cited substantive sources; normal 3,500–6,500 and 16–24; deep at least 8,000 with no maximum and 32–64. References count toward the report word bound. Working dossiers and argument drafts do not. Journal fields retain Research Literature's authoritative thresholds and explicit override policy. requested_formats agrees with brief.formats.
+Each constraint is exactly {value, source}, with source request or skill_default. Explicit request bounds override defaults. Use Research's [depth defaults](../SKILL.md.tmpl#inputs) for report words and the caller's resolved cited-source bounds; discovery targets come from the Literature contract. References count toward the report word bound. Working dossiers and argument drafts do not. Journal fields retain Research Literature's authoritative thresholds and explicit override policy. requested_formats agrees with brief.formats.
 
 Depth is quick/normal/deep in records. The CLI accepts light as quick and thorough as deep. Argument refinement opportunities are one/two/four respectively, following the initial draft. These are maximum useful cycles, not a requirement to perform an empty search. The initial count-shortfall top-up remains separate. brief.constraints.argument_refinements records the one/two/four default or an explicit nonnegative request override, each with provenance.
 
@@ -72,6 +72,6 @@ The generated bibliography includes actual cited works only. Cite indirectly rep
 
 ## Deep citation and gate records
 
-Keep Research Literature's raw and normalized graph contracts unchanged. Only deep mode expands one backward hop. Initial seed identities and reference-list evidence remain frozen. Resolve work identity through verified identifiers or evidenced crosswalks, not fuzzy title guessing. Reference coverage and unresolved identities remain explicit. An overlap exception requires two distinct qualified initial works; supplementary and top-up sources are never new anchors and receive no automatic overlap exception.
+Research consumes the graph and qualification records under [Research Literature's secondary-discovery contract](../../research-literature/references/secondary-discovery.md) and [gate contract](../../research-literature/references/qualification-gate.md). Those references own seed eligibility, ranking, identity resolution, exemptions, pass limits and receipt fields. Research's adapters validate and store those outputs without defining a second discovery policy.
 
 Retain source-gate.initial.json and gate-input.initial.json, the corresponding top_up files if used, and every source-gate.supplement_NNN.json / gate-input.supplement_NNN.json pair. Source search_pass is initial, top_up or the actual supplement_NNN; secondary discovery remains a separate deep graph annotation. Current receipts bind raw inventory, contract, graph, qualified pool and readable list. An honest shortfall after the one count top-up is a coverage limit, not permission to fabricate or cite unqualified evidence.

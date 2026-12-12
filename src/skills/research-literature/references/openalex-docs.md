@@ -1,9 +1,9 @@
 ---
 name: "openalex-docs"
 description: "Operational reference for searching and filtering OpenAlex works and interpreting returned records."
-version: "1.0.0"
+version: "1.0.1"
 created: "2026-10-25"
-updated: "2026-10-31"
+updated: "2026-12-12"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -20,11 +20,39 @@ Use this reference for routine literature searches through the OpenAlex API. Rea
 
 - API base URL: `https://api.openalex.org`.
 - Use `/works` to find publications, `/authors` to resolve researchers, and `/sources` to resolve journals and other sources. All return JSON.
-- Basic metadata requests work without a key. A free API key is required to follow cursor pagination after its first page. Follow [the skill's optional-key setup](../SKILL.md.tmpl#configure-the-optional-openalex-key): check `OPENALEX_API_KEY` in the process environment and the external `research-literature.env` under the user configuration directory (`AGENT_STACK_CONFIG_DIR` or the documented XDG/home default), then ask for a key to save or a choice to research without one when both are empty. Use the HTTP client's `api_key` parameter for authenticated requests. Redact that parameter from recorded URLs and errors; never expose the key.
+- Basic metadata requests work without a key. See [credential setup](#credential-setup-and-access-outcomes) and [paging](#paging-and-returned-fields) for authentication and configuration requirements.
 - Pass request parameters through an HTTP client's parameter map so it encodes spaces, quotes, `|`, and other reserved characters.
 
 OpenAlex also provides its own website search for locating works and OpenAlex IDs. Use it only after the API route is unavailable, and only for discovery when its visible controls can enforce the active journal restrictions. If those controls cannot preserve the restriction, mark OpenAlex unavailable for discovery; continue with Crossref, Semantic Scholar, and every other applicable scholarly provider. Never substitute a general web search or web-search results. The OpenAlex website may not expose the API's filters, result totals, fields, or pagination; report those limits rather than inferring API behavior from visible records.
 - OpenAlex returns its curated core works corpus by default. State when the `corpus` parameter was changed, because `corpus=all` includes a larger expansion set and changes result counts.
+
+## Credential setup and access outcomes
+
+Before the first OpenAlex request, check `OPENALEX_API_KEY` in the process environment, then in `research-literature.env` under the user configuration directory: `AGENT_STACK_CONFIG_DIR`, otherwise `$XDG_CONFIG_HOME/agent-stack`, otherwise `~/.config/agent-stack`. Use the first nonempty value after trimming surrounding whitespace and optional matching quotes. Resolve the configuration directory independently of the installed skill and caller working directory. Do not read credentials from the installed package. Read the file as environment data; do not execute or source it as shell code.
+
+If no key exists, return that configuration state to Research Literature for its user-choice workflow. Resume requests with the supplied key or explicit task-level keyless choice.
+
+When the user supplies a key for storage, create the external `research-literature.env` file from [the environment template](.env.example) if the file is absent. Set `OPENALEX_API_KEY` in the existing file otherwise, preserving unrelated settings and comments. Save only the supplied value, with valid dotenv quoting, without shell interpolation. Restrict the file to owner read/write access where supported. Keep this file outside the checkout and installed skill; do not modify the template with a real key. If storage is unavailable, report that the key was not saved and never claim future reuse is configured.
+
+Pass the selected key through the HTTP client's `api_key` parameter only to `https://api.openalex.org`. Omit the parameter for keyless research. Never print the key, dump the environment file, or include credentials in search receipts, saved request URLs, logs, or reports; redact `api_key` from diagnostic URLs. Existing environment keys need no local copy. Record only whether requests used a key. If authentication rejects a key, report the failure without exposing or deleting it and return the authentication failure to the discipline for a replacement/keyless decision; a key cannot repair a DNS or transport failure.
+
+#### OpenAlex filters and access
+
+Use the request, filter and paging sections in this reference for parameters and limits.
+
+- Resolve a named author through the OpenAlex Authors endpoint. Confirm the candidate using available identifiers such as ORCID, affiliation, and known works before filtering by author ID. Do not silently choose between people with similar names.
+- Build the eligible journal set from the CSV using [journal selection](journal-selection.md#selection-policy). Intersect it with explicit journal and category restrictions. Resolve eligible journals by ISSN through the OpenAlex Sources endpoint, confirming titles and retaining all confirmed source IDs. Report ambiguous or unresolved venues rather than guessing. When the journal filter is disabled, resolve only requested journal constraints.
+- Apply requested year bounds with publication-date filters and other requested constraints with supported work filters. Apply the stated default journal selection, but do not add further prestige, citation-count, open-access, language, or date cutoffs without a request.
+- Combine multiple author IDs or source IDs with OpenAlex's OR syntax within that filter. Combine separate filter dimensions with AND only when the user intends all of them to apply together.
+
+Use an available HTTP/API client to call `https://api.openalex.org`. Basic metadata queries can be made without an API key. Classify the result of a small read-only request before continuing:
+
+- A valid OpenAlex response, including a successful response with zero matches, establishes API access. Record API errors separately from successful zero-result searches.
+- A DNS, connection, TLS, or tool-access failure means the selected route could not reach the API. It does not establish that OpenAlex is down, that the query has zero matches, or that the API rejected the request. Do not repeat the same blocked route or broaden a query to compensate for transport failure.
+- If direct API access is unavailable, use an available browser to search the OpenAlex website and inspect its work, author, or source records. Identify this as an OpenAlex website search, record the queries and which fields or result counts were visible, and mark filters or pagination that the interface could not verify. Do not present generic web-search results that merely mention OpenAlex as an OpenAlex search.
+- If neither the API nor the OpenAlex website is available, stop that provider's retrieval, report the access gap, and continue other eligible providers. Do not install clients, configure proxies, or seek credentials to work around host restrictions.
+
+If a requested value cannot be resolved or OpenAlex does not expose the needed filter, report the gap. Continue only where useful results can still honor the inclusion criteria. The CSV metrics are local criteria, not OpenAlex filter fields.
 
 ## Search modes
 

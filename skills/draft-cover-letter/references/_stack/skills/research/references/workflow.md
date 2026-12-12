@@ -1,7 +1,7 @@
 ---
 name: "research-workflow"
 description: "Fixed document structures, phase completion requirements, and Research handoff ownership."
-version: "3.0.0"
+version: "3.0.1"
 created: "2026-10-30"
 updated: "2026-12-12"
 author:
@@ -16,6 +16,20 @@ status: "stable"
 
 Read before starting or resuming a report. Research coordinates the question realm, discovery, dossiers, argument iterations and final article. Interrogate owns source reading and faithful source-level preparation. All model work runs in the caller's context; helpers never generate findings or contact a model.
 
+## Ownership
+
+| Owner | Defines | Research handoff or use |
+| --- | --- | --- |
+| Research | Main question and scope, selected question realm, cross-source claims, argument refinement, report section/evidence contracts, Methods provenance and final acceptance. | Coordinates the specialist calls and accepts their returned artifacts. |
+| Mind Wandering | Creative exploration and return methods. | Receives the bounded question and returns candidate questions; Research selects and prioritizes them. |
+| Research Literature and its references | Scholarly discovery, provider operations, bibliographic identity, journal selection, backward-reference expansion and qualification receipts. | Receives question/evidence needs and constraints; returns qualified records, graph and limits. Host web discovery is Research's explicit fallback for useful non-academic sources. |
+| Interrogate and its dossier contract | Reading one source, relevant extraction, source-level appraisal, original locators, coverage and source-dossier revisions. | Receives each source and the selected questions; returns a sealed dossier. Research sends correction/expansion requests back to it. |
+| Write | Selecting and applying language/style guidance to the supplied writing contract. | Receives evidence, audience, artifact stage and section purpose; returns prose. |
+| Language guidance | Scientific storytelling, explanatory development, introduction functions, paragraphs and language conventions. | Consulted through Write and used to review the resulting article; no parallel prose standard in Research. |
+| Spawn Evals | Objective package setup, invocation and result semantics. | Receives the completed Research invocation; target checks consume specialist-owned mechanics without redefining their policy. |
+
+A caller states required inputs, outputs and acceptance conditions. It links to the owner's procedure and returns corrections there. A shared record or adapter does not transfer method ownership. The tables below describe Research's artifact and orchestration contract, not replacement procedures for its helpers.
+
 ## Fixed structures
 
 The [structures template](../templates/structures.json) owns section IDs and order for both research-report and literature-review.
@@ -23,18 +37,18 @@ The [structures template](../templates/structures.json) owns section IDs and ord
 | Section | Purpose |
 | --- | --- |
 | Abstract | Compact standalone question, actual approach, principal answer, contribution and decisive limits. Finalize after the body. |
-| Introduction | Develop Common Ground, Complication, Concern, Course of Action and Contribution, with the context and prior work the intended reader needs. |
+| Introduction | Establish the article's bounded question, context and contribution; Write applies the language guide's introduction conventions. |
 | Methods | Describe actual question development, scholarly/web discovery, source qualification, Interrogate preparation, synthesis, refinements and limits. Reference Agent Stack and the actual stack/skill versions used. |
 | Results | Present and synthesize dossier-grounded evidence in the sequence needed to answer the questions. A review includes an evidence overview, themes, convergences, disagreements and gaps here. |
 | Discussion | Explain the contribution, contextual and competing explanations, implications, and source-level and report-level limitations. |
 | Conclusion | Answer the opening question and state the supported change in understanding with its essential bounds. |
 | References | Original consulted works cited through the deterministic citation processor. Preserve indirect attribution. |
 
-Top-level headings retain these English labels in this revision; prose uses the configured report language. Topic-specific headings use level 3 or deeper. Follow the language guide's academic writing conventions and pass the five introduction functions and developed-paragraph target to Write in every language. A venue requiring another top-level structure needs an explicit contract change.
+Top-level headings retain these English labels in this revision; prose uses the configured report language. Topic-specific headings use level 3 or deeper. Use Write to load and apply the relevant academic language guidance for the report language. A venue requiring another top-level structure needs an explicit contract change.
 
 ## Develop the realm of interest
 
-Begin with the user's question and the knowledge its intended readers can reasonably bring. Invoke Mind Wandering to explore relevant perspectives, temporal and causal sequences, scale, institutions, material and social conditions, formative influences where relevant, affected voices, incentives, alternatives and counterfactual questions. These are exploratory lenses, not assumptions about what the evidence will show. Keep questions that help explain the main issue, rank their roles and explicitly defer or exclude tangents.
+Begin with the user's question and the knowledge its intended readers can reasonably bring. Request candidate questions from Mind Wandering using the bounded question, context and fixed scope. For research relevance, consider what the main answer needs about antecedents and consequences, mechanisms, social/material/institutional context, formative influences, affected voices and competing explanations where applicable. These are evidence needs for Research to select, not an alternative creative procedure or assumed findings. Keep questions that help explain the main issue, rank their roles and explicitly defer or exclude tangents.
 
 Save questions.json before discovery. Each active question needs a stable ID, text, relationship to the main question, descriptive/contextual/explanatory/comparative/critical role, core/supporting/exploratory priority, reason and scope status. Broadening should expose dependencies a narrow first query would miss. Revise the realm as dossiers and argument critiques reveal new questions; preserve IDs and the history captured in argument snapshots.
 
@@ -42,7 +56,7 @@ Save questions.json before discovery. Each active question needs a stable ID, te
 
 Use Research Literature for scholarly discovery under its journal rules. Research evaluates whether non-academic sources could contribute direct evidence, needed context or a serious challenge. When useful, browse through available host web search and page-reading tools to original publishers, archives, official and institutional records, credible reporting and relevant community sources. There is no implemented Research Web skill to invoke; report the actual host-tool route. Never use general web search to bypass journal eligibility or scholarly identity verification.
 
-Record every query and source's role, identity, date/version, authority for the particular question, method or evidential basis, interests, coverage and lineage. The shared gate retains scholarly identity checks for journal works and admits suitable non-journal publisher/archive records under its explicit primary-record path. Identity admission does not establish accuracy or usefulness. Interrogate supplies the source-level appraisal before synthesis.
+Record every discovery query and candidate's provisional role, identity and date/version. Include unresolved content-level questions in the Interrogate handoff. The shared gate retains scholarly identity checks for journal works and admits suitable non-journal publisher/archive records under its explicit primary-record path. Identity admission does not establish accuracy or usefulness. Interrogate supplies the source-level appraisal before synthesis.
 
 Every included source receives its own Interrogate dossier and receipt for the active question set, including honest partial-access or no-relevant-material outcomes. Relevant context, examples, specifics, numbers and conditions belong in dossiers even when the final report uses only part of them. Preserve the actual material capture. Research reads the dossiers and metadata; it sends source corrections and additional reading needs back to Interrogate. The original source is the correction authority and the dossier is the canonical synthesis input.
 
@@ -63,7 +77,7 @@ The one source-count top-up, deep citation expansion, argument refinement and tw
 
 For the working argument, supply the question realm, current dossier items, claims, necessary context and the economical argument-draft purpose. For the report, also supply the accepted written argument, reader knowledge, prior section context, section purpose and budget, source/citation map, unresolved limits and the requested academic development.
 
-The final report uses space to teach the subject and make reasoning assessable. Its Introduction performs the five functions with developed paragraphs rather than a two-paragraph announcement. Across the body, use the academic guide's default target of at least six sentences and at most 200 words per paragraph, with a clear key sentence first and relevant development afterward. Abstracts and genuinely constrained formats use the guide's exceptions. Preserve useful explanation, supported examples, specifics and narrative connections; remove repetition and empty claims. These prose standards belong in the language guide, not numerical quality scores.
+Write owns composing and polishing the returned article under the selected language guidance. Research reviews whether the prose fulfills the report's question, evidence and section contracts and whether the applicable guide was followed. Return prose defects to Write; return missing evidence to discovery or Interrogate before refreshing the accepted argument.
 
 Methods describes the report's own work separately from procedures in included studies. Reference the public Agent Stack repository and the actual stack/skill versions from methods-provenance.json. Record only skills actually used. Do not invent a version for an unavailable skill or web tool. The helper's methods-note supplies exact version text; the writer explains the actual uses. This software reference does not count as a substantive evidence source.
 

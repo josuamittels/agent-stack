@@ -1,7 +1,7 @@
 ---
 name: "qualification-gate"
 description: "Mandatory final source qualification, fixed inventory/list format, independent identity observations, journal screening, and one-top-up receipts."
-version: "1.2.0"
+version: "1.2.1"
 created: "2026-10-31"
 updated: "2026-12-12"
 author:
@@ -36,7 +36,7 @@ Copy [contract.json](../templates/contract.json) for standalone use; Research in
 
 - `schema_version: 1`, `status: complete`, and depth quick/normal/deep.
 - `source_target: {min, max, source}` where source is request or skill_default. Skill-default bounds must match the depth table.
-- `constraints`: the resolved journal fields, each exactly `{value, source}` with request or skill_default provenance. Fields are journal_preset, journal_article_influence_min, journal_influence_percentile_min, journal_combination, journal_filter_disabled, journal_category and journal_exceptions. Use the discipline's authoritative preset table; category/exceptions and disabling the filter require explicit request provenance. The gate never loosens these rules.
+- `constraints`: the resolved journal fields, each exactly `{value, source}` with request or skill_default provenance. Fields are journal_preset, journal_article_influence_min, journal_influence_percentile_min, journal_combination, journal_filter_disabled, journal_category and journal_exceptions. Use [the selection policy](journal-selection.md#selection-policy); category/exceptions and disabling the filter require explicit request provenance. The gate never loosens these rules.
 - `criteria`: explicit additional inclusion criteria. Standard mechanically checked fields are year_min, year_max, language and work_types; keep other requested restrictions under clear keys. Every active key requires per-source screening evidence. Semantic criteria still need actual agent inspection; a nonempty note cannot prove scientific relevance.
 - `source_requests`: the original requested paper/author entries with stable request_id, kind work/author, and verbatim input. Leave [] if none were supplied.
 - `search_passes`: one initial pass, optionally followed by one top_up pass. A caller developing an argument may subsequently append question-driven supplement_NNN passes as specified below. Use the [pass](../templates/search-pass.json) and [query](../templates/search-query.json) templates. Each pass needs complete/blocked status, an actual reason/limit and nonempty queries. Queries require provider, query, actual filters, retrieved_at and outcome retrieved/zero_results/blocked/failed. A top-up may not repeat identical provider/query/filter requests already exhausted. Ordinary transient retries remain within the provider's bounded retry procedure, not another discovery pass.

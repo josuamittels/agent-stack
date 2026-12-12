@@ -8,7 +8,7 @@ from urllib.parse import urlparse, quote
 from literature_common import SKILL, digest, dump, file_hash, load, publish, require, LiteratureError
 from literature_shared import aliases, graph, identifier, journal_applicable, journal_qualifies, text, validate_expansion
 
-TARGETS = {"quick": (8, 12), "normal": (16, 24), "deep": (32, 64)}
+from literature_policy import PRESETS, TARGETS
 JOURNAL_KEYS = ("journal_preset", "journal_article_influence_min", "journal_influence_percentile_min",
                 "journal_combination", "journal_filter_disabled", "journal_category", "journal_exceptions")
 
@@ -68,7 +68,7 @@ def validate_contract(contract, attempt, phase):
     require(criteria.get("work_types") is None or isinstance(criteria["work_types"], list) and all(text(t) for t in criteria["work_types"]), "Invalid requested work types")
     preset = val("journal_preset")
     if not val("journal_filter_disabled") and preset in {"lenient", "default", "strict"}:
-        scores = {"lenient": (1.0, 60), "default": (2.5, 80), "strict": (5.0, 90)}[preset]
+        scores = PRESETS[preset]
         for name, expected in zip(("journal_article_influence_min", "journal_influence_percentile_min"), scores):
             require(config[name]["source"] != "skill_default" or val(name) == expected, "Journal defaults must match the selected preset; numeric overrides need request provenance")
     requests = contract.get("source_requests")

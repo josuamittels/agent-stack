@@ -4,7 +4,7 @@ from functools import wraps
 from pathlib import Path
 import sys
 
-from research_common import ResearchError, dump, load, publish, require
+from research_common import ResearchError, load, require
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "research-literature/scripts"))
 import literature_shared as shared
 from literature_common import LiteratureError
@@ -30,15 +30,5 @@ def rank_references(args):
     project = args.project.resolve()
     brief = load(project / "brief.json")
     require(isinstance(brief, dict) and brief.get("depth") == "deep", "Reference expansion is deep-only")
-    ranked = graph(load(args.inventory or project / "sources.json")["sources"])
-    path = project / "citation-candidates.json"
-    if path.exists():
-        previous = load(path)
-        require(isinstance(previous, dict), "Citation candidate artifact must be an object")
-        if previous.get("status") != "pending":
-            require(previous.get("initial_source_ids") == ranked["initial_source_ids"], "Initial pool is frozen; do not add or relabel expansion seeds")
-        else:
-            # The initialized pending scaffold is the only implicit replacement.
-            require(previous == {"schema_version": 1, "status": "pending", "initial_source_ids": [], "candidates": [], "limits": []}, "Modified pending ranking scaffold; use explicit replacement")
-            return {"outputs": publish({path: dump(ranked)}, replace=True), "candidates": len(ranked["candidates"])}
-    return {"outputs": publish({path: dump(ranked)}, replace=args.replace), "candidates": len(ranked["candidates"])}
+    from rank_references import rank_inventory
+    return adapt(rank_inventory)(args.inventory or project / "sources.json", project / "citation-candidates.json", args.replace)

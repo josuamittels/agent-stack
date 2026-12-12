@@ -1,9 +1,9 @@
 ---
 name: "journal-selection"
-description: "Evidence and CSV calibration behind Research Literature's journal-influence presets."
-version: "1.0.0"
+description: "Authoritative journal-selection policy, preset and override rules, CSV calibration and provenance limits."
+version: "1.1.0"
 created: "2026-10-26"
-updated: "2026-10-31"
+updated: "2026-12-12"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -14,13 +14,33 @@ type: "reference"
 status: "stable"
 ---
 
-# Journal-selection rationale
+# Journal selection
 
-Consult this reference when explaining or revisiting the journal-selection presets. The [discipline](../instructions.md#journal-selection) owns the operational cutoffs and eligibility rules. Evidence was checked on 2026-10-26.
+Read before selecting or applying journal rules. This reference owns cutoffs, overrides, matching and scope. The discipline owns when to load and apply this policy. The executable mirror is literature_policy.py; consumers import it rather than defining their own presets. Rationale evidence was checked on 2026-10-26.
+
+## Selection policy
+
+Accept **lenient**, **default**, or **strict** journal selection, independently of research depth. Use **default** when unspecified. Interpret "more lenient" as lenient and "stricter" as strict when no explicit preset or numeric cutoffs were supplied. Announce the selection and cutoffs, and proceed without asking the user to choose again.
+
+| Selection | Minimum `article_influence` | Minimum `influence_percentile` |
+| --- | --- | --- |
+| Lenient | 1.0 | 60 |
+| Default | 2.5 | 80 |
+| Strict | 5.0 | 90 |
+
+Accept a journal when `article_influence >= minimum OR influence_percentile >= minimum`. Boundaries are inclusive. Honor explicit numeric cutoffs or a request to disable the filter as overrides, rather than additional presets. If only one numeric cutoff is supplied, use only that metric unless the user also requests a preset for the other. Preserve the user's explicit combination rule if it differs from OR.
+
+The CSV does not specify the metric year or percentile calculation. Use its supplied percentile values without recomputing them or labeling them as JIF, CiteScore, or field-normalized percentiles.
+
+Parse finite, nonnegative Article Influence scores and percentiles in 0–100. Compare without rounding. Zero is valid. Missing or invalid values fail only their own branch, so one available score can qualify a journal. If neither branch passes, exclude the journal from the eligible set. Record unknown scores or unmatched journals separately from measured below-threshold exclusions.
+
+Match normalized print or electronic ISSNs first, ignoring hyphens and case, then confirm titles. Use title matching only when usable ISSNs are unavailable, and report ambiguous matches. Preserve category rows. For an explicit category restriction, test only matching category rows. Otherwise any qualifying category row suffices. Retain the qualifying row and metric branch in the search log rather than averaging or silently collapsing scores.
+
+Apply this filter to journal articles and reviews. Search requested preprints, conference papers, books, and other source types separately and label them. Use the publishing journal to judge a journal article's eligibility, even when an accessible copy is hosted in a repository. An OA hosting location does not override the journal filter. Automatic citation-overlap exceptions are defined only by [secondary discovery](secondary-discovery.md); record its required supporting graph evidence. All other scope and inclusion criteria still apply.
 
 ## Why use these cutoffs?
 
-The user selected the three presets: lenient uses Article Influence at least 1.0 or percentile at least 60, default uses 2.5 or 80, and strict uses 5.0 or 90. These are user-defined selection thresholds, rather than externally validated quality standards. Article Influence is a different metric from Journal Impact Factor. An Article Influence cutoff of 5.0 does not mean Impact Factor at least 5.
+The presets above are user-defined selection thresholds, rather than externally validated quality standards. Article Influence is a different metric from Journal Impact Factor. An Article Influence cutoff of 5.0 does not mean Impact Factor at least 5.
 
 Clarivate defines Article Influence with an article-level mean of 1.00 across its network. This gives context for the absolute cutoffs. It does not mean that the unweighted mean of journal scores is 1.0. See [Clarivate's Journal Profile, Other Metrics](https://journalcitationreports.zendesk.com/hc/en-gb/articles/28351430970001-Journal-Profile).
 
@@ -28,11 +48,11 @@ The percentile bounds express upper-40%, upper-20%, and upper-10% selection band
 
 OR admits journals through either supplied metric. This preserves journals that meet the percentile threshold despite a lower absolute score, and journals with a qualifying absolute score despite a lower or unavailable percentile. It does not guarantee that the retained set is exactly a named percentile band. Higher cutoffs on both metrics make the three eligible sets nested.
 
-Journal influence describes a venue. It does not validate an individual paper's methods or conclusions. Retain source-level appraisal throughout Research. See the [DORA Declaration](https://sfdora.org/read/).
+Journal influence describes a venue. It does not validate an individual paper's methods or conclusions. Interrogate appraises individual sources before Research uses them for synthesis. See the [DORA Declaration](https://sfdora.org/read/).
 
 ## Calibration against the supplied CSV
 
-The [CSV](journals.csv) contains 30,991 category rows, 21,996 distinct combinations of print ISSN, electronic ISSN, and journal title, and 21,995 distinct titles. Using any qualifying category row and the discipline's inclusive OR rule gives:
+The [CSV](journals.csv) contains 30,991 category rows, 21,996 distinct combinations of print ISSN, electronic ISSN, and journal title, and 21,995 distinct titles. Using any qualifying category row and the inclusive OR rule above gives:
 
 | Selection | Eligible journal identities | Share of all identities |
 | --- | ---: | ---: |

@@ -1,7 +1,7 @@
 ---
 name: "interrogate"
 description: "Turn a supplied source and research questions into a substantial, critically appraised Markdown evidence dossier with stable item citations, original locators, access limits and question coverage. Use before research synthesis or to revisit a source for new questions."
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-12-12"
 updated: "2026-12-12"
 author:
@@ -21,7 +21,7 @@ Transform one inspected source into a question-led evidence dossier. Preserve en
 
 ## Scope
 
-Use for an article, book, chapter, archival document, dataset documentation, official record, institutional page, testimony, interview, journalism or other supplied source. The caller owns discovery and the research question. Interrogate owns reading, relevant extraction, source-level appraisal, question coverage and faithful source locations. Process each source separately. Preserve common study, collection or reporting lineage so related sources are not counted as independent corroboration.
+Use for an article, book, chapter, archival document, dataset documentation, official record, institutional page, testimony, interview, journalism or other supplied source. The caller owns discovery and the research question. Interrogate owns reading, relevant extraction, source-level appraisal, question coverage and faithful source locations. Process each source separately. Record the source's stated study, collection or reporting lineage for the caller's cross-source assessment.
 
 ### Boundaries
 
@@ -48,7 +48,7 @@ If any discipline is unavailable, perform it directly and report the fallback. C
 
 Read [the dossier contract and helper commands](references/dossier.md) before initializing. Confirm which work, edition, version and material you can inspect. Retain the actual URL or local source path, retrieval date, a preserved material capture and its hash. Record whether inspection is full text, an excerpt, abstract or metadata, and the actual inspected ranges. Use partial or blocked status honestly. Do not infer the contents of unavailable sections.
 
-Read the question realm before reading selectively. Identify direct questions and relevant contextual questions about definitions, chronology, conditions, mechanisms, actors, institutions, experiences, motivations, alternatives and consequences where applicable. These are lenses, not a checklist every source must satisfy. Keep the research boundary fixed.
+Read the caller's selected question realm before reading selectively. Use it to identify relevant material in this source. Return potentially useful new questions as follow-ups; the caller owns adding them to the realm, setting priorities and changing scope.
 
 ### 2. Read for relevance and explanatory detail
 
@@ -76,7 +76,7 @@ Give every active question a coverage outcome: addressed, partial, not addressed
 
 Compare every retained item with the inspected source, checking attribution, paraphrase, numbers, chronology, scope, qualifiers and locators. Check that useful context and contrary evidence survived compression. Correct the dossier before accepting it. Record the work actually done; do not describe self-review as independent validation.
 
-Run the helper's seal command only after this check. It binds the dossier, index, current question set and inspected material to a receipt. Once a dossier is used in an argument snapshot, preserve that revision and create a new directory for corrections or expanded questions. Return the dossier paths, receipt, access limits and follow-up questions to the caller. Research then derives its appraisal cache from these dossiers.
+Run the helper's seal command only after this check. It binds the dossier, index, current question set and inspected material to a receipt. Once the caller consumes a dossier revision, preserve it and create a new directory for corrections or expanded questions. Return the dossier paths, receipt, access limits and follow-up questions to the caller. Research then derives its appraisal cache from these dossiers.
 
 ### 6. Validate implementation
 
@@ -88,4 +88,4 @@ For standalone use, supply schema_version 1, skill interrogate, a unique invocat
 
 ## Output
 
-Return dossier.md, its record.json index and receipt.json, together with the inspected material location, source/version identity, question coverage, access and appraisal limits, and useful follow-up questions. As a helper, return these to Research without a nested evaluator. Cite the original source internally; the final report's citations identify the actual consulted works and preserve indirect attribution.
+Return dossier.md, its record.json index and receipt.json, together with the inspected material location, source/version identity, question coverage, access and appraisal limits, and useful follow-up questions. As a helper, return these to Research without a nested evaluator. Return original-source identity and locators with internal item citations. The caller owns cross-source claims, report citations and final article decisions.

@@ -10,6 +10,8 @@ import json
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "skills" / "spawn-evals" / "scripts"))
 import checklib  # noqa: E402
+sys.path.insert(0, str(ROOT / "skills" / "research-literature" / "scripts"))
+import literature_policy
 
 
 JOURNAL_WORK_TYPES = {"journal_article", "review"}
@@ -151,7 +153,7 @@ def _journal_config(context):
                     return None, f"{key} is outside its valid range"
         if values["article_influence_min"] is None and values["influence_percentile_min"] is None:
             return None, "at least one journal threshold is required"
-        preset = checklib.JOURNAL_PRESETS.get(values["preset"])
+        preset = literature_policy.JOURNAL_PRESETS.get(values["preset"])
         if values["preset"] in {"lenient", "default", "strict"} and preset is None:
             return None, "journal preset is unknown"
         for key, expected_value in (("article_influence_min", (preset or {}).get("article_influence")),
@@ -313,7 +315,7 @@ def check_journal_selection(context):
         if not isinstance(title, str) or not title.strip() or not isinstance(issns, list):
             results.append({"status": "unverified", "source_id": source_id, "reason": "journal identity missing"})
             continue
-        matched = checklib.journal_rows(rows, title=title, issns=issns)
+        matched = literature_policy.journal_rows(rows, title=title, issns=issns)
         if matched["status"] != "matched":
             results.append({"status": "unverified", "source_id": source_id,
                             "reason": "journal score row missing or ambiguous", "match_method": matched["method"]})
@@ -322,7 +324,7 @@ def check_journal_selection(context):
             results.append({"status": "unverified", "source_id": source_id,
                             "reason": "ISSN match conflicts with supplied journal title", "match_method": matched["method"]})
             continue
-        qualification = checklib.journal_qualification(
+        qualification = literature_policy.journal_qualification(
             matched["rows"],
             article_influence=selection["article_influence_min"],
             influence_percentile=selection["influence_percentile_min"],

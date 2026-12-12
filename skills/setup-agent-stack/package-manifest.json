@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "90ebbe42be1b780a27dc316926de177a5d259fee4a5ca05596c0dde0c07cd9d3",
+  "catalog_sha256": "92be83dcb85f0939873c80d168f652006713490beb0a4dec68ca46e377af601d",
   "name": "setup-agent-stack",
   "version": "1.0.0",
   "status": "stable",
-  "stack_version": "0.65.0",
+  "stack_version": "0.66.0",
   "channel": "release",
   "dependencies": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "name": "spawn-evals",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "status": "stable"
     },
     {
@@ -43,10 +43,10 @@
     "src/skills/setup-agent-stack/scripts/setup.mjs": "5f125f9bb2d86f1a331bbe5c6c735b77a5a15762aef7740528f087f0dba7ed1a",
     "src/skills/setup-agent-stack/templates/global-routing.md": "446e2f1fb5b66c88695a27b78f23f79e1f26c1658fd12c1cbd6a5e4e01d04208",
     "src/skills/skill-issue/SKILL.md.tmpl": "7355f51f2b0fa01110fc9cf2bd0bbd36830ceb95cd1466112ee55c16dd66650d",
-    "src/skills/spawn-evals/SKILL.md.tmpl": "d360322beec5ced85098ea3cff5a1a7edc6e36aa64fa5aca96f22575cfdf7753",
+    "src/skills/spawn-evals/SKILL.md.tmpl": "5932b814b96da73947e7cb335a517b5092b09578cf1f369effe3ae36f2c8104a",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
     "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
-    "src/skills/spawn-evals/scripts/checklib.py": "af92f99ea5f213d71b842aa9bc1de7a6d48ebb9c660ed3b38ed3a654c553941e",
+    "src/skills/spawn-evals/scripts/checklib.py": "2cca20c1b4544d6cbf34ff8ace8d60480883291af139064bc2723a1ebd33f709",
     "src/skills/spawn-evals/scripts/runner.py": "d9198eb9bf7596851193801f8fa3bb1eacbc65878e63f398b6bc119f35310fb7",
     "src/skills/think-harder/SKILL.md.tmpl": "be727f5f934e431ab6aebdedc70c0059c0020667d7d9732bd931f51490ae15c3"
   },
@@ -92,7 +92,7 @@
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/instructions.md": {
-      "sha256": "926c03507e38e2d91ba720992cbe22229a5c19069eea944cea51b434ee23903a",
+      "sha256": "2eaa355d6c9c2be97ff43249bbdecd4b62ae03050b903abd84288a481998fac6",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/references/package-setup.md": {
@@ -104,7 +104,7 @@
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/scripts/checklib.py": {
-      "sha256": "af92f99ea5f213d71b842aa9bc1de7a6d48ebb9c660ed3b38ed3a654c553941e",
+      "sha256": "2cca20c1b4544d6cbf34ff8ace8d60480883291af139064bc2723a1ebd33f709",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/scripts/runner.py": {
@@ -116,7 +116,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "4a1a182bda0d671f66fe8622c724f69af9ba02c667d8b342b315aa43154f83b3",
+      "sha256": "b60093a37761bc3b7d26b8d1072cdebcb003e9eaf3729f7525174b2ecd991c29",
       "mode": 420
     }
   }

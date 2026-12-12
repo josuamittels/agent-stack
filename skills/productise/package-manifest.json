@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "90ebbe42be1b780a27dc316926de177a5d259fee4a5ca05596c0dde0c07cd9d3",
+  "catalog_sha256": "92be83dcb85f0939873c80d168f652006713490beb0a4dec68ca46e377af601d",
   "name": "productise",
   "version": "0.1.0",
   "status": "experimental",
-  "stack_version": "0.65.0",
+  "stack_version": "0.66.0",
   "channel": "release",
   "dependencies": [
     {
@@ -99,7 +99,7 @@
     },
     {
       "name": "spawn-evals",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "status": "stable"
     },
     {
@@ -139,7 +139,7 @@
     },
     {
       "name": "write",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "status": "stable"
     }
   ],
@@ -247,10 +247,10 @@
     "src/skills/shape-product/templates/product-brief.md": "1d7325a2969ed8d9a34636203bd383d75654d29bbf1804de2cce7fb053725313",
     "src/skills/ship/SKILL.md.tmpl": "f31b7d4de19974edd46d2ffcff6c9b51170d352ec58e37a30df66431e37172d8",
     "src/skills/skill-issue/SKILL.md.tmpl": "7355f51f2b0fa01110fc9cf2bd0bbd36830ceb95cd1466112ee55c16dd66650d",
-    "src/skills/spawn-evals/SKILL.md.tmpl": "d360322beec5ced85098ea3cff5a1a7edc6e36aa64fa5aca96f22575cfdf7753",
+    "src/skills/spawn-evals/SKILL.md.tmpl": "5932b814b96da73947e7cb335a517b5092b09578cf1f369effe3ae36f2c8104a",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
     "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
-    "src/skills/spawn-evals/scripts/checklib.py": "af92f99ea5f213d71b842aa9bc1de7a6d48ebb9c660ed3b38ed3a654c553941e",
+    "src/skills/spawn-evals/scripts/checklib.py": "2cca20c1b4544d6cbf34ff8ace8d60480883291af139064bc2723a1ebd33f709",
     "src/skills/spawn-evals/scripts/runner.py": "d9198eb9bf7596851193801f8fa3bb1eacbc65878e63f398b6bc119f35310fb7",
     "src/skills/tech-spec/SKILL.md.tmpl": "cbc6e5134b9f40ceaa3126a9b5b4f3b008604df68e097524129c808780868212",
     "src/skills/tech-spec/templates/tech-spec.md": "9d7c1cf74e60f2a8786e9873acee9907742c58f6efad407ab95d8df6b3255799",
@@ -263,7 +263,7 @@
     "src/skills/update-router/scripts/sections.mjs": "cda918e5ecbc98a2a5a7244f44bb5c6e549134f8c7dadf08b1539895b07f3f81",
     "src/skills/update-router/templates/AGENTS.md": "138f75403cb61e637e4e401c18f81f2011d3d6b9c4a8d77bdb30f72429f5385d",
     "src/skills/update-router/templates/router.md": "5329ed400fbf483cb13b28b7de57ebf375b65c274c360b8be3d98889912963ae",
-    "src/skills/write/SKILL.md.tmpl": "e7860999b575b5e9c3f50e8b37495c25265903332a67d812623cce28fec11df7"
+    "src/skills/write/SKILL.md.tmpl": "ac75528e8a47c8cc14779b863e32ea4c24b14b7d591855236faa94c52c4e54a1"
   },
   "files": {
     "LICENSE": {
@@ -683,7 +683,7 @@
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/instructions.md": {
-      "sha256": "926c03507e38e2d91ba720992cbe22229a5c19069eea944cea51b434ee23903a",
+      "sha256": "2eaa355d6c9c2be97ff43249bbdecd4b62ae03050b903abd84288a481998fac6",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/references/package-setup.md": {
@@ -695,7 +695,7 @@
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/scripts/checklib.py": {
-      "sha256": "af92f99ea5f213d71b842aa9bc1de7a6d48ebb9c660ed3b38ed3a654c553941e",
+      "sha256": "2cca20c1b4544d6cbf34ff8ace8d60480883291af139064bc2723a1ebd33f709",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/scripts/runner.py": {
@@ -747,11 +747,11 @@
       "mode": 420
     },
     "references/_stack/skills/write/instructions.md": {
-      "sha256": "9216c71257050f4ceb607e599e40301074248402803b3a60e2a563120faa3d8a",
+      "sha256": "4f66c5a9a063301c3bb7c5f84e323b3f5714e808ad55339f5aa8a4f578fc8c43",
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "6705170a686c8af1854b09b0078becfaaf32a4f5d6b243f7f89ee8fbe33d993b",
+      "sha256": "e9b5574ba28fd5cb5dfcef5e1d9d0967857efd2704e7dff09b84a5ef3e61d0f2",
       "mode": 420
     }
   }

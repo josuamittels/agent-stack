@@ -1,9 +1,9 @@
 ---
 name: write
 description: "Write, edit, and translate any prose people will read, including product interfaces, websites, documentation, articles, and messages. Apply when producing human-facing text, including within implementation tasks, to preserve meaning, fit the intended voice and audience, and remove formulaic AI phrasing."
-version: "2.1.0"
+version: "2.2.0"
 created: "2026-10-24"
-updated: "2026-11-17"
+updated: "2026-12-12"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -61,6 +61,8 @@ Read its general guidance and applicable style sections before drafting. Metadat
 Use English when the language is unspecified or unsupported. If the selected output language's reference is missing, unreadable, or only a scaffold, read the English reference instead.
 
 Fallback selects guidance, not output language. Keep the requested language and apply transferable principles without imposing English grammar, punctuation, or idiom on another language. For multilingual output, read and apply the corresponding guidance to each language, using the same fallback where necessary.
+
+For academic writing in any language, also read the English reference's [Academic section](../../guidelines/languages/english.md#academic) for transferable article development and structure. Apply the selected language's grammar, punctuation and idiom. The caller supplies the artifact and evidence contract; the language guidance supplies prose conventions, including their exceptions.
 
 A usable reference is mandatory. If neither the selected reference nor the English fallback can be read, report the missing dependency and withhold the prose deliverable. Do not silently substitute general writing advice.
 

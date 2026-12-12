@@ -954,12 +954,10 @@ skills:
       - skills/research/templates/finding.json
       - skills/research/templates/issue.json
       - skills/research/templates/manifest.json
-      - skills/research/templates/reference.json
       - skills/research/templates/review.json
       - skills/research/templates/secondary-discovery.json
       - skills/research/templates/section.md
       - skills/research/templates/source-gate.json
-      - skills/research/templates/source.json
       - skills/research/templates/sources.json
       - skills/research/templates/structures.json
     resources: []
@@ -980,7 +978,6 @@ skills:
     visibility: public
     required:
       - ask-user-question
-      - research
       - think-harder
     conditional: []
     optional: []
@@ -1000,10 +997,14 @@ skills:
       - skills/research-literature/references/semantic-scholar-docs.md
       - skills/research-literature/scripts/literature_common.py
       - skills/research-literature/scripts/literature_gate.py
+      - skills/research-literature/scripts/literature_policy.py
+      - skills/research-literature/scripts/rank_references.py
       - skills/research-literature/scripts/literature_shared.py
       - skills/research-literature/scripts/verify_sources.py
       - skills/research-literature/SKILL.md.tmpl
       - skills/research-literature/templates/contract.json
+      - skills/research-literature/templates/reference.json
+      - skills/research-literature/templates/source.json
       - skills/research-literature/templates/relevance.json
       - skills/research-literature/templates/search-pass.json
       - skills/research-literature/templates/search-query.json

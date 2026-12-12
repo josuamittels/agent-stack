@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "90ebbe42be1b780a27dc316926de177a5d259fee4a5ca05596c0dde0c07cd9d3",
+  "catalog_sha256": "92be83dcb85f0939873c80d168f652006713490beb0a4dec68ca46e377af601d",
   "name": "translate",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.65.0",
+  "stack_version": "0.66.0",
   "channel": "release",
   "dependencies": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "name": "write",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "status": "stable"
     }
   ],
@@ -37,7 +37,7 @@
     "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
     "src/skills/think-harder/SKILL.md.tmpl": "be727f5f934e431ab6aebdedc70c0059c0020667d7d9732bd931f51490ae15c3",
     "src/skills/translate/SKILL.md.tmpl": "a5bad1ba652106bad7d17d80ac8f5aa325f0ec1a956e2d32802680329f0951d6",
-    "src/skills/write/SKILL.md.tmpl": "e7860999b575b5e9c3f50e8b37495c25265903332a67d812623cce28fec11df7"
+    "src/skills/write/SKILL.md.tmpl": "ac75528e8a47c8cc14779b863e32ea4c24b14b7d591855236faa94c52c4e54a1"
   },
   "files": {
     "LICENSE": {
@@ -77,11 +77,11 @@
       "mode": 420
     },
     "references/_stack/skills/write/instructions.md": {
-      "sha256": "9216c71257050f4ceb607e599e40301074248402803b3a60e2a563120faa3d8a",
+      "sha256": "4f66c5a9a063301c3bb7c5f84e323b3f5714e808ad55339f5aa8a4f578fc8c43",
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "8bcdeabd54089d8bb0156c6af6736cef4d078eaa5c709e813f8cd90840b061ae",
+      "sha256": "0ef976267edd78b2ec192abfbbebd82abe71c41d5b2f34374ef2efa304b4f964",
       "mode": 420
     }
   }

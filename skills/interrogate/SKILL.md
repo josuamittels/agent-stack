@@ -6,9 +6,9 @@ description: Turn a supplied source and research questions into a substantial,
   synthesis or to revisit a source for new questions.
 license: MIT
 metadata:
-  version: 0.1.0
+  version: 0.1.1
   status: experimental
-  stack-version: 0.65.0
+  stack-version: 0.66.0
   distribution: release
 ---
 

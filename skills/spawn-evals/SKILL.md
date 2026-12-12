@@ -4,9 +4,9 @@ description: Prepare and run deterministic, objective checks for completed skill
   outputs without qualitative assessment or agent delegation.
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   status: stable
-  stack-version: 0.65.0
+  stack-version: 0.66.0
   distribution: release
 ---
 

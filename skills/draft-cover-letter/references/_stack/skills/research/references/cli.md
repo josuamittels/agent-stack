@@ -1,7 +1,7 @@
 ---
 name: "research-cli"
 description: "Offline CLI inputs, outputs, dependency checks, replacement rules, and phase validation commands for Research."
-version: "3.0.0"
+version: "3.0.1"
 created: "2026-10-30"
 updated: "2026-12-12"
 author:
@@ -29,7 +29,7 @@ Complete the brief and question realm before validation. Only record a skill aft
 
 ## Discover and prepare dossiers
 
-Collect actual scholarly and useful non-academic candidates through the owning workflow, preserve raw records and qualify them with [the Literature gate](../../research-literature/references/qualification-gate.md). Deep runs qualify anchors and use rank-references before one backward hop. A below-minimum initial final gate requires its single top_up pass. Question-driven supplements append their own pass history and use --attempt supplement --replace.
+Collect actual scholarly and useful non-academic candidates through the owning workflow, preserve raw records and qualify them with [the Literature gate](../../research-literature/references/qualification-gate.md). Use Research Literature's gate/secondary-discovery contracts for staged actions and pass accounting. Research's rank-references command is a project adapter to its offline ranker.
 
 Invoke [Interrogate](../../interrogate/instructions.md) for every included source and follow its [dossier commands](../../interrogate/references/dossier.md). Register current versioned directories in interrogations.json, then derive the cache:
 

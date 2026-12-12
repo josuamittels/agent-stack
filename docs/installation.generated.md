@@ -303,11 +303,11 @@ Status: eligible stable candidate.
 
 Search journal-filtered scholarly databases, cross-reference work identities and citation links, and return source-linked records, abstracts, and a caller-ready search receipt.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question interrogate mind-wandering research research-literature spawn-evals think-deeper think-harder write -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question research-literature think-harder -a codex`
 
-Bundled dependencies: ask-user-question, interrogate, mind-wandering, research, spawn-evals, think-deeper, think-harder, write.
+Bundled dependencies: ask-user-question, think-harder.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; source material access through available host tools; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF objective verification; web/API access for retrieval; optional OPENALEX_API_KEY.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; web/API access for retrieval; optional OPENALEX_API_KEY.
 
 ## setup-agent-stack
 

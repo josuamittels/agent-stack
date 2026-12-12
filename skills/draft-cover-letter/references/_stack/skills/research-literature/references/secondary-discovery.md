@@ -1,9 +1,9 @@
 ---
 name: "secondary-discovery"
 description: "Deep-only backward-reference retrieval, overlap ranking, journal exceptions, and caller handoff."
-version: "1.0.0"
+version: "1.0.1"
 created: "2026-10-31"
-updated: "2026-10-31"
+updated: "2026-12-12"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -23,7 +23,7 @@ Read for deep research only. This procedure expands one backward-citation hop fr
 
 For a staged Research invocation, return initial results first, then resume this procedure when Research supplies the finished combined initial pool, including any separately retrieved official/grey sources. Preserve the existing topic searches and supplied-input outcomes rather than replacing them. Direct deep requests complete both rounds in one workflow.
 
-Qualify initial candidates with the gate in anchor phase, then freeze only its deduplicated verified qualifying work IDs. Keep disqualified/unresolved candidates in the raw ledger. Preserve records for confirmed versions under a common identity; multiple database records or versions of one citing work count once. Explicitly supplied papers belong to this initial pool only if they passed initial inclusion. For a Research project, the first `rank-references --inventory anchor-sources.json` run freezes those source IDs; subsequent runs cannot introduce new initial seeds.
+Qualify initial candidates with the gate in anchor phase, then freeze only its deduplicated verified qualifying work IDs. Keep disqualified/unresolved candidates in the raw ledger. Preserve records for confirmed versions under a common identity; multiple database records or versions of one citing work count once. Explicitly supplied papers belong to this initial pool only if they passed initial inclusion. The first ranker output freezes those source IDs; subsequent calls cannot introduce new initial seeds.
 
 Attempt backward-reference retrieval for every initial work. Use the provider's local instructions for request fields, pagination, access restrictions and bounded retries:
 
@@ -44,7 +44,7 @@ For each reference preserve identifiers, raw citation text where available, iden
 
 Build the graph from frozen initial sources and their references only. Count unique citing works after confirmed version/record deduplication, not reference occurrences, providers, citation counts, or new additions. Sort by overlap descending and stable candidate ID ascending for ties. Screen overlapping references before single-paper references; deduplicate targets already in the initial pool without relabeling them.
 
-When a Research project is present, populate its [reference template](../../research/templates/reference.json) and [source fields](../../research/references/artifacts.md#secondary-discovery-records), then run its offline `rank-references` command. The script computes groups and ordering from supplied evidence; Research Literature still performs retrieval, identity checking and relevance screening. Without that project, return the same graph fields under `citation_expansion` rather than requiring a separate project or tool dependency.
+Use [the source record](../templates/source.json) and [reference item](../templates/reference.json) scaffolds for the supplied graph fields. Use the Literature-owned offline ranker after collecting actual reference records: `python "$AGENT_STACK_ROOT/skills/research-literature/scripts/rank_references.py" --inventory /absolute/inventory.json --output /absolute/citation-expansion.json`. It computes the groups and ordering from supplied evidence. Keep an existing completed output immutable unless deliberately replacing it with the same frozen seed pool. A caller may use an adapter to store this graph in its own project; standalone Literature does not require the Research report workflow.
 
 ## Screen and hand off
 
@@ -54,7 +54,7 @@ For a single-paper target, preserve the active journal filter, including categor
 
 Record every candidate as included, excluded, unresolved, not inspected, or already initial, with reasons where applicable. A blocked identity/full-text route is an access limit, not scientific disproof. Mark additions `discovery_level: secondary` and retain citing initial IDs, overlap count, relevance basis and journal decision. Never crawl additions to create another round or increase overlap counts. Stop after screening the one-hop candidate set or at an actual access/resource limit; do not impose an invented default quota.
 
-Return initial and secondary records, original reference lists, ranked candidate dispositions, citation-edge evidence, unresolved references and coverage limits. Show discovery level and overlap count in readable results. Use partial status for incomplete lists, unresolved candidates or uninspected remainder, explaining the limits. Research owns full-text appraisal, claim support and the final decision to cite each addition; methods and handoff must disclose the second round and its different journal rule.
+Return initial and secondary records, original reference lists, ranked candidate dispositions, citation-edge evidence, unresolved references and coverage limits. Show discovery level and overlap count in readable results. Use partial status for incomplete lists, unresolved candidates or uninspected remainder, explaining the limits. Interrogate owns source-level appraisal when Research consumes the pool; Research owns cross-source claim assessment and the final decision to cite each addition; methods and handoff must disclose the second round and its different journal rule.
 
 
 ## Final gate and top-up interaction

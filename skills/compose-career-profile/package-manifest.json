@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "90ebbe42be1b780a27dc316926de177a5d259fee4a5ca05596c0dde0c07cd9d3",
+  "catalog_sha256": "92be83dcb85f0939873c80d168f652006713490beb0a4dec68ca46e377af601d",
   "name": "compose-career-profile",
   "version": "1.1.1",
   "status": "stable",
-  "stack_version": "0.65.0",
+  "stack_version": "0.66.0",
   "channel": "release",
   "dependencies": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "name": "write",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "status": "stable"
     }
   ],
@@ -41,7 +41,7 @@
     "src/skills/compose-career-profile/scripts/career_workspace.py": "6feae03c62d3482244acac0917ed4ddfe2d1d01e085b3252772f45d48d2ba64b",
     "src/skills/compose-career-profile/templates/career-profile.md": "2242205449d3211353accdff5b9a13725e1d1a3048fc7fd4c6ba236f8eb0fd8e",
     "src/skills/think-harder/SKILL.md.tmpl": "be727f5f934e431ab6aebdedc70c0059c0020667d7d9732bd931f51490ae15c3",
-    "src/skills/write/SKILL.md.tmpl": "e7860999b575b5e9c3f50e8b37495c25265903332a67d812623cce28fec11df7"
+    "src/skills/write/SKILL.md.tmpl": "ac75528e8a47c8cc14779b863e32ea4c24b14b7d591855236faa94c52c4e54a1"
   },
   "files": {
     "LICENSE": {
@@ -97,11 +97,11 @@
       "mode": 420
     },
     "references/_stack/skills/write/instructions.md": {
-      "sha256": "9216c71257050f4ceb607e599e40301074248402803b3a60e2a563120faa3d8a",
+      "sha256": "4f66c5a9a063301c3bb7c5f84e323b3f5714e808ad55339f5aa8a4f578fc8c43",
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "b362ffa0dec804f97d1c4b990723e1363de3b3409eef9b0e0e1cc4b0da5e6624",
+      "sha256": "39aed2282f08226fbef7d513d686915589deb123ea6fcaf008a85d43846612a0",
       "mode": 420
     }
   }
