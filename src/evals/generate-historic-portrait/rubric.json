@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "skill": "generate-historic-portrait",
+  "checks": [
+    {
+      "id": "portrait-aspect-ratio",
+      "description": "The measured pixel dimensions of the delivered portrait match the resolved aspect ratio, which defaults to 1:1.",
+      "handler": "check_portrait_aspect_ratio",
+      "mandatory": true,
+      "required_inputs": ["/constraints/aspect_ratio/value", "/evidence/image_dimensions"]
+    }
+  ]
+}

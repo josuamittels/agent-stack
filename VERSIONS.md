@@ -6,7 +6,7 @@ This file records the coordinated version of the Agent Stack and snapshots the v
 
 | Field | Value |
 | --- | --- |
-| Version | `0.70.0` |
+| Version | `0.71.0` |
 | Status | `experimental` |
 | Recorded | `2026-12-13` |
 | Release date | Not released |
@@ -77,6 +77,7 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Skill | `src/skills/create-skill/SKILL.md.tmpl` | `0.14.0` | `experimental` |
 | Skill | `src/skills/design/SKILL.md.tmpl` | `0.3.0` | `experimental` |
 | Skill | `src/skills/draft-cover-letter/SKILL.md.tmpl` | `2.0.1` | `stable` |
+| Skill | `src/skills/generate-historic-portrait/SKILL.md.tmpl` | `0.1.0` | `experimental` |
 | Reference | `src/skills/interrogate/references/dossier.md` | `0.1.0` | `experimental` |
 | Skill | `src/skills/interrogate/SKILL.md.tmpl` | `0.1.1` | `experimental` |
 | Discipline | `src/skills/mind-wandering/SKILL.md.tmpl` | `0.2.0` | `experimental` |
@@ -107,7 +108,7 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Skill | `src/skills/shape-product/SKILL.md.tmpl` | `0.1.0` | `experimental` |
 | Skill | `src/skills/ship/SKILL.md.tmpl` | `0.10.0` | `experimental` |
 | Discipline | `src/skills/show-me-your-work/SKILL.md.tmpl` | `0.2.0` | `experimental` |
-| Router | `src/skills/skill-issue/SKILL.md.tmpl` | `1.2.2` | `stable` |
+| Router | `src/skills/skill-issue/SKILL.md.tmpl` | `1.3.0` | `stable` |
 | Discipline | `src/skills/spawn-evals/SKILL.md.tmpl` | `1.0.1` | `stable` |
 | Skill | `src/skills/squish/SKILL.md.tmpl` | `0.2.0` | `draft` |
 | Skill | `src/skills/tech-spec/SKILL.md.tmpl` | `0.1.0` | `experimental` |

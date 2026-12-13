@@ -657,6 +657,29 @@ skills:
       - Python >=3.10 for Python helpers when present
     fallback: Read bundled instructions in the current context when native
       invocation is unavailable; report unavailable required tools.
+  generate-historic-portrait:
+    visibility: public
+    required:
+      - ask-user-question
+      - think-harder
+    conditional:
+      - spawn-evals
+    optional: []
+    routes: []
+    files:
+      - skills/generate-historic-portrait/SKILL.md.tmpl
+    resources: []
+    evaluations:
+      - generate-historic-portrait
+    hosts:
+      - codex
+      - claude-code
+      - chatgpt-work
+    requirements:
+      - Image inspection and reference-capable image generation for a rendered portrait
+      - Python >=3.10 for the aspect-ratio check
+    fallback: Return a source-grounded copy-ready prompt when reference-capable
+      image generation is unavailable.
   interrogate:
     visibility: public
     required:
@@ -1147,6 +1170,7 @@ skills:
       - create-docs
       - create-guidelines
       - create-skill
+      - generate-historic-portrait
       - mind-wandering
       - write
       - pre-mortem

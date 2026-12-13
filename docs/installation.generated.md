@@ -213,6 +213,18 @@ Bundled dependencies: ask-user-question, compose-career-profile, compose-voice-p
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; ReportLab, pypdf and pypdfium2 for PDF generation and QA; Python >=3.10; source material access through available host tools; Host subagent tools for isolated librarian and sherlock workers; documented inline fallback when unavailable; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF font and geometry verification; EB Garamond fonts available to the PDF converter; web/API access for retrieval; optional OPENALEX_API_KEY.
 
+## generate-historic-portrait
+
+Status: eligible experimental candidate.
+
+Turn a supplied painting, statue, bust, or historical photograph into a photorealistic headshot of the depicted person. Use for source-grounded historical portrait reconstruction and reconstruction prompts.
+
+`npx skills add josuamittels/agent-stack --skill ask-user-question generate-historic-portrait spawn-evals think-harder -a codex`
+
+Bundled dependencies: ask-user-question, spawn-evals, think-harder.
+
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Image inspection and reference-capable image generation for a rendered portrait; Python >=3.10 for the aspect-ratio check.
+
 ## interrogate
 
 Status: eligible experimental candidate.

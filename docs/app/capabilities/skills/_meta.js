@@ -14,6 +14,7 @@ export default {
 	"create-docs": "Create Docs",
 	"create-guidelines": "Create Guidelines",
 	"create-skill": "Create Skill",
+	"generate-historic-portrait": "Generate Historic Portrait",
 	"research": "Research",
 	"interrogate": "Interrogate",
 	"shape-product": "Shape Product",

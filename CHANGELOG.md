@@ -32,6 +32,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Added
 
+- Add experimental [Generate Historic Portrait](src/skills/generate-historic-portrait/SKILL.md.tmpl) to turn a painting, sculpture, or historic photograph into a source-grounded photographic headshot, with a copy-ready prompt option.
+
 - Add experimental [Interrogate](src/skills/interrogate/SKILL.md.tmpl) to prepare substantial question-led source dossiers with stable evidence items, original locations, access limits, critical appraisal and sealed input provenance.
 
 - Add the experimental [Minecraft Resource Packs guide](src/guidelines/apps/minecraft/resource-packs.md) for asset structure and dependencies, texture families, resolution and style, models, animation, sound, fonts, UI, optional renderer features, and version-aware Java and Bedrock compatibility.
