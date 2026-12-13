@@ -4,7 +4,7 @@
   "name": "spawn-evals",
   "version": "1.0.1",
   "status": "stable",
-  "stack_version": "0.71.0",
+  "stack_version": "0.72.0",
   "channel": "release",
   "dependencies": [
     {
@@ -51,7 +51,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "73b8eaca8e93ec42602d1446132770d1239453a6bb46e6833d918a0659cb452e",
+      "sha256": "ba6e176f5cb5539aa2139d2c06e9e4b325c29bb0ea31bbca805163ef77075632",
       "mode": 420
     }
   }

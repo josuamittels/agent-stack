@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
+- [Generate Historic Portrait](src/skills/generate-historic-portrait/SKILL.md.tmpl) renders the sitter in natural color by default, including from monochrome sources, with a neutral background. Request monochrome explicitly to retain that treatment.
+
 - Research produces requested PDFs from its configured A4 template and accepts formatting through mechanical export checks. Remove PDF viewing, page rendering and visual-review receipt gates while retaining citation, structure, font, geometry and input/output consistency checks.
 
 - Clarify affirmative framing in Academic Writing: open with the work's purpose, action or supported finding, and attach necessary disclaimers to that account. Preserve genuine negative findings and consequential limitations.

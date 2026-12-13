@@ -5,9 +5,9 @@ description: Turn a supplied painting, statue, bust, or historical photograph
   historical portrait reconstruction and reconstruction prompts.
 license: MIT
 metadata:
-  version: 0.1.0
+  version: 0.2.0
   status: experimental
-  stack-version: 0.71.0
+  stack-version: 0.72.0
   distribution: release
 ---
 

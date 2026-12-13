@@ -1,7 +1,7 @@
 ---
 name: "generate-historic-portrait"
 description: "Turn a supplied painting, statue, bust, or historical photograph into a photorealistic headshot of the depicted person. Use for source-grounded historical portrait reconstruction and reconstruction prompts."
-version: "0.1.0"
+version: "0.2.0"
 created: "2026-12-13"
 updated: "2026-12-13"
 author:
@@ -18,7 +18,7 @@ status: "experimental"
 
 ## Scope
 
-Generate one photographic reconstruction of a person from a supplied historical likeness. Use the source's period presentation and correct visible effects of the medium, damage, and documented or well-supported flattery. For a prompt-only request, prepare the same reconstruction instructions for the user's image tool.
+Generate one full-color photographic reconstruction of a person from a supplied historical likeness. Use the source's period presentation and correct visible effects of the medium, damage, and documented or well-supported flattery. For a prompt-only request, prepare the same reconstruction instructions for the user's image tool.
 
 ### Boundaries
 
@@ -48,13 +48,15 @@ Distinguish observed features from effects introduced by the medium and from pla
 
 - **Painting.** Translate brushwork, canvas, varnish cast, cracks, aged pigments, flat shading and simplified forms into believable anatomy, light, skin, hair and materials. Consider porcelain skin, idealized proportions, reduced wrinkles, rouge and other flattering conventions only when the image, corroboration or user notes give grounds.
 - **Sculpture.** Translate carving, casting, folds and planes into living anatomy and period materials. Account for chips, weathering, patina, drill marks and stylized features. Treat blank eyes, broken facial features, and bare stone or metal as incomplete evidence for the sitter's appearance or coloring.
-- **Historic photograph.** Preserve photographed facial geometry and meaningful texture. Correct fading, scratches, chemical stains, scanning effects, and apparent retouching where distinguishable. Use monochrome by default if the source is monochrome and reliable coloring is unavailable. Follow a color request with restrained interpretation and acknowledge material guesses.
+- **Historic photograph.** Preserve photographed facial geometry and meaningful texture. Correct fading, scratches, chemical stains, scanning effects, and apparent retouching where distinguishable. Use monochrome or sepia references for structure and tonal relationships. Reconstruct natural color using the color guidance below.
 
-Change anatomy conservatively. A repeated feature across credible images, a visible artifact, or specific user context can justify a small correction. Keep ordinary variation and age-appropriate texture. When a feature is obscured, use a plain plausible completion where necessary, and avoid inventing a distinctive nose shape, scar, eye color, insignia, or accessory. Treat symmetry, cosmetics, and grooming as possible features of the sitter or period.
+Change anatomy conservatively. A repeated feature across credible images, a visible artifact, or specific user context can justify a small correction. Keep ordinary variation and age-appropriate texture. When a feature is obscured, use a plain plausible completion where necessary, and avoid inventing a distinctive nose shape, scar, insignia, or accessory. Treat symmetry, cosmetics, and grooming as possible features of the sitter or period.
 
 ### 3. Compose and generate
 
 Write one tailored prompt that identifies the main reference and the narrow role of each support. Describe the visible details to preserve and the applicable corrections. Translate visible garments and accessories into plausible textiles, metals and construction for the period. Retain the sitter's period styling and characteristic expression.
+
+Render the sitter in natural color by default, including lifelike skin tone and undertone, subtle complexion variation, natural hair and eye color, and plausible colors for period clothing and accessories. Apply this to paintings, sculpture, and historic photographs, including monochrome and sepia references. Use trustworthy color evidence and the user's notes where available. Where color is unknown, make restrained choices consistent with the tonal evidence and flag material inferences in the caption. Keep the background neutral and unobtrusive so the sitter retains natural color and separation. Use monochrome only when explicitly requested.
 
 Default to a high-quality square 1:1 headshot. Center the head visually, with approximately equal clear space above, left and right. Lower space can hold neck, collar, shoulders and upper torso. Pull back to keep the silhouette, hair, headwear, shoulders and visible accessories within frame. Use soft formal studio light, a quiet neutral background, sharp facial detail, natural skin and hair, and subtle asymmetry. Where framing and exact margin symmetry compete, preserve the full silhouette and closest balanced margins. Follow explicit user overrides for framing, aspect ratio, lighting or background.
 
@@ -62,7 +64,7 @@ Use an available image-generation or editing tool that accepts reference images.
 
 ### 4. Review the portrait
 
-Compare the generated image with the main reference. Inspect apparent age, distinctive anatomy, gaze, expression, period details, crop, and photographic texture. Look for invented traits, overcorrection, generic beautification and material remnants such as stone skin or painted fabric. If there is a material mismatch, retry once with a focused correction and the original main reference. Compare the results and deliver the best usable portrait. If the tool returns a usable image without a viewable preview, disclose the visual review gap. If generation fails, return the tailored prompt and state the blocker.
+Compare the generated image with the main reference. Inspect apparent age, distinctive anatomy, gaze, expression, period details, crop, and photographic texture. For a color portrait, check that the sitter has natural, distinct skin, hair, eye, and clothing colors where visible, with a neutral background. A single sepia or gray tint does not satisfy the color brief. Look for invented traits, overcorrection, generic beautification and material remnants such as stone skin or painted fabric. If there is a material mismatch, retry once with a focused correction and the original main reference. Compare the results and deliver the best usable portrait. If the tool returns a usable image without a viewable preview, disclose the visual review gap. If generation fails, return the tailored prompt and state the blocker.
 
 For a delivered image, record the resolved aspect ratio in `constraints.aspect_ratio.value` as `[width, height]` using positive integer terms, with source `request` or `skill_default`. Set `evidence.image_dimensions` to an object with positive integer `width` and `height` measured from the final image by an image inspector or supplied by the generation tool for that actual output. Requested generation settings do not measure the result. Leave unavailable dimensions absent. Save the full caption as the temporary UTF-8 output file for the invocation record. Keep source images out of the invocation record.
 
