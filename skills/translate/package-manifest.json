@@ -4,7 +4,7 @@
   "name": "translate",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.69.1",
+  "stack_version": "0.70.0",
   "channel": "release",
   "dependencies": [
     {
@@ -86,7 +86,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "a6cb89a935f2eb97a818c3e8bac13e0b510f4a76d97e0179893b26cacc8ab0fb",
+      "sha256": "1ca1586c670565919e9c74c6303f4de07e2392bdfb46288aa46a74840c45d6fc",
       "mode": 420
     }
   }

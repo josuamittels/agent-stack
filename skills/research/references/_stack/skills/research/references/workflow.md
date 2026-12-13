@@ -1,7 +1,7 @@
 ---
 name: "research-workflow"
 description: "Fixed document structures, phase completion requirements, and Research handoff ownership."
-version: "3.1.0"
+version: "3.2.0"
 created: "2026-10-30"
 updated: "2026-12-13"
 author:
@@ -129,6 +129,6 @@ Methods describes the report's own work separately from procedures in included s
 | Outline | Seven-section contract, source/claim assignments, section context and word budgets, current argument plan and citation keys. |
 | Draft | Prescribed section headings, developed manuscript and Methods reference to the actual stack and skill versions. |
 | Review | Actual argument and citation reviews on current manuscript/pipeline hashes; critical/major issues resolved or an explicit blocked/provisional result. |
-| Final | Current compiled citations and cited inventory, requested exports with receipts and actual PDF page inspection. |
+| Final | Current compiled citations and cited inventory, requested exports with current receipts and mechanical PDF checks; layout is accepted from the bundled template. |
 
 Before assembly, numbered section files own prose; afterward draft.md is canonical. Reassembly with --replace deliberately replaces later edits. Preserve earlier dossier and argument revisions once consumed. Updating evidence, questions, appraisals, argument history or method provenance invalidates dependent review hashes and requires fresh acceptance, compilation and exports. Keep mechanical and semantic limits distinct.

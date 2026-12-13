@@ -358,7 +358,6 @@ def validate_project(project, stage, executable=None):
             require(matches[-1].get("pdf_template", {}).get("page_size") == "A4"
                     and len(matches[-1].get("template_inputs", [])) >= 2
                     and matches[-1].get("pdf_inspection", {}).get("page_size") == "A4", "Regenerate PDF with the bundled A4 template")
-            require(matches[-1].get("visual_review") == "complete" and matches[-1].get("visual_review_evidence"), f"Record actual rendered page review for {fmt}")
     return {"stage": stage, "outputs": [], "draft_sha256": file_hash(draft)}
 
 

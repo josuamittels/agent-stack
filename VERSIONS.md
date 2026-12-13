@@ -6,7 +6,7 @@ This file records the coordinated version of the Agent Stack and snapshots the v
 
 | Field | Value |
 | --- | --- |
-| Version | `0.69.1` |
+| Version | `0.70.0` |
 | Status | `experimental` |
 | Recorded | `2026-12-13` |
 | Release date | Not released |
@@ -96,12 +96,12 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Reference | `src/skills/research-literature/references/secondary-discovery.md` | `1.0.1` | `stable` |
 | Reference | `src/skills/research-literature/references/semantic-scholar-docs.md` | `1.0.0` | `stable` |
 | Discipline | `src/skills/research-literature/SKILL.md.tmpl` | `1.2.1` | `stable` |
-| Reference | `src/skills/research/references/artifacts.md` | `4.1.0` | `stable` |
-| Reference | `src/skills/research/references/cli.md` | `4.0.1` | `stable` |
+| Reference | `src/skills/research/references/artifacts.md` | `4.2.0` | `stable` |
+| Reference | `src/skills/research/references/cli.md` | `4.1.0` | `stable` |
 | Reference | `src/skills/research/references/csl/README.md` | `1.0.0` | `stable` |
-| Reference | `src/skills/research/references/export.md` | `2.0.1` | `stable` |
-| Reference | `src/skills/research/references/workflow.md` | `3.1.0` | `stable` |
-| Skill | `src/skills/research/SKILL.md.tmpl` | `4.1.0` | `stable` |
+| Reference | `src/skills/research/references/export.md` | `2.1.0` | `stable` |
+| Reference | `src/skills/research/references/workflow.md` | `3.2.0` | `stable` |
+| Skill | `src/skills/research/SKILL.md.tmpl` | `4.2.0` | `stable` |
 | Skill | `src/skills/setup-agent-stack/SKILL.md.tmpl` | `1.0.0` | `stable` |
 | Skill | `src/skills/setup-career-stack/SKILL.md.tmpl` | `2.0.1` | `stable` |
 | Skill | `src/skills/shape-product/SKILL.md.tmpl` | `0.1.0` | `experimental` |

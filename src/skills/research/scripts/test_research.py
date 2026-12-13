@@ -290,7 +290,7 @@ class HelperTests(unittest.TestCase):
 
     @unittest.skipUnless(shutil.which("pandoc"), "Pandoc required")
     @unittest.skipUnless(os.environ.get("RESEARCH_TEST_SOFFICE"), "Host-resolved LibreOffice required")
-    def test_final_requires_current_citations_and_reviewed_exports(self):
+    def test_final_accepts_current_pdf_without_visual_review(self):
         self.assembled()
         brief = load(self.project / "brief.json")
         brief["formats"] = ["pdf"]
@@ -302,10 +302,9 @@ class HelperTests(unittest.TestCase):
         self.call("validate", "--project", self.project, "--phase", "final", expected=1)
         font_args = ["--font-dir", os.environ["RESEARCH_TEST_FONT_DIR"]] if os.environ.get("RESEARCH_TEST_FONT_DIR") else []
         self.call("export", "--project", self.project, "--input", self.project / "report.md", "--format", "pdf", "--output", self.project / "output/report.pdf", "--soffice", os.environ["RESEARCH_TEST_SOFFICE"], *font_args)
-        self.call("validate", "--project", self.project, "--phase", "final", expected=1)
         register = load(self.project / "exports.json")
-        register["exports"][0].update(visual_review="complete", visual_review_evidence=["Unit fixture annotation; no research-quality claim"])
-        self.save("exports.json", register)
+        self.assertNotIn("visual_review", register["exports"][0])
+        self.assertNotIn("visual_review_evidence", register["exports"][0])
         self.call("validate", "--project", self.project, "--phase", "final")
         report = self.project / "report.md"
         report.write_text(report.read_text() + "\nA later change.\n")

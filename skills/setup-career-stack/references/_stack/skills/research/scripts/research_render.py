@@ -215,8 +215,7 @@ def export_document(args):
                "backend": backend, "pandoc_version": version, "features": original_counts,
                "assets": [str(p) for p in assets],
                "asset_inputs": [{"path": str(p), "sha256": file_hash(p)} for p in assets],
-               "asset_outputs": asset_outputs,
-               "visual_review": "pending" if args.format == "pdf" else "not_applicable"}
+               "asset_outputs": asset_outputs}
     if pdf_template:
         receipt["pdf_template"] = pdf_template
         receipt["template_inputs"] = [{"path": pdf_template[k], "sha256": pdf_template[k + "_sha256"]}

@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
+- Research produces requested PDFs from its configured A4 template and accepts formatting through mechanical export checks. Remove PDF viewing, page rendering and visual-review receipt gates while retaining citation, structure, font, geometry and input/output consistency checks.
+
 - Clarify affirmative framing in Academic Writing: open with the work's purpose, action or supported finding, and attach necessary disclaimers to that account. Preserve genuine negative findings and consequential limitations.
 
 - Research delegates source preparation to fresh-context workers: **the librarian** runs Research Literature, and **sherlock** runs source-specific Interrogate jobs. Use frozen inputs, isolated write destinations, rich on-disk evidence and compact returns. Research writes and revises arguments and the article itself, applying Write locally. Unsupported hosts use an explicitly recorded inline fallback.

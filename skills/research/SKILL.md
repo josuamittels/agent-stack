@@ -5,9 +5,9 @@ description: Produce source-grounded research reports and literature reviews
   deterministic citations, and Markdown or PDF output.
 license: MIT
 metadata:
-  version: 4.1.0
+  version: 4.2.0
   status: stable
-  stack-version: 0.69.1
+  stack-version: 0.70.0
   distribution: release
 ---
 

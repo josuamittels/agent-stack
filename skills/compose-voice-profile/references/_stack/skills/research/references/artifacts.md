@@ -1,7 +1,7 @@
 ---
 name: "research-artifacts"
 description: "Required project artifacts, JSON record fields, provenance, and completion states for repeatable Research runs."
-version: "4.1.0"
+version: "4.2.0"
 created: "2026-10-30"
 updated: "2026-12-13"
 author:
@@ -37,7 +37,7 @@ Read before completing records. Templates and helpers define schema version 1 fo
 | methods-provenance.json | Public source_url, actual stack_version and actual used skills with name, version, instruction_sha256 and nonempty uses. Init records Research; record-method adds actual uses, including local Write guidance; dossier sync imports Interrogate receipt versions. Worker aliases stay in delegation records, not in place of canonical skill names. |
 | argument-plan.json / outline.json | Reader knowledge, necessary context, main question, provisional contribution, ordered explanatory steps/gaps, and fixed article sections with purpose, sources/claims, inclusive word budget and neighboring context. These complement the written argument. |
 | argument-review.json / citation-review.json | Actual report reviews, draft and complete input hashes, checks, issues and manuscript-repair count. These are separate from argument-round critiques. |
-| exports.json | Conversion receipts, input/output/asset hashes, backend and PDF template/cover input hashes and actual PDF visual-review evidence. |
+| exports.json | Conversion receipts, input/output/asset hashes, backend, PDF template/cover/font input hashes and mechanical PDF inspection results. |
 
 ## Constraints and defaults
 

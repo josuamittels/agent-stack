@@ -1,7 +1,7 @@
 ---
 name: "research-cli"
 description: "Offline CLI inputs, outputs, dependency checks, replacement rules, and phase validation commands for Research."
-version: "4.0.1"
+version: "4.1.0"
 created: "2026-10-30"
 updated: "2026-12-13"
 author:
@@ -79,7 +79,7 @@ python src/skills/research/scripts/research.py citations --project /private/tmp/
 python src/skills/research/scripts/research.py validate --project /private/tmp/research-project --phase final
 ```
 
-Final validation also requires all requested exports. See [export requirements](export.md). PDF requires actual rendered page inspection and uses an explicit host-resolved bundled LibreOffice executable with the bundled A4 template. Missing dependencies remain unavailable, never silently replaced. Pandoc paths can use --pandoc. Citation styles use the bundled apa/apa7 or an explicit local CSL file.
+Final validation also requires all requested exports. See [export requirements](export.md). PDF uses an explicit host-resolved bundled LibreOffice executable with the bundled A4 template and mechanical export checks. Research accepts template-based formatting without opening or rendering the generated PDF. Missing dependencies remain unavailable, never silently replaced. Pandoc paths can use --pandoc. Citation styles use the bundled apa/apa7 or an explicit local CSL file.
 
 ## Commands and failure behavior
 
@@ -91,7 +91,9 @@ Pandoc citation keys are generated from source IDs. Use those exact keys in supp
 
 ## Explicit migration
 
-Research 4.x supports only md and pdf and defaults new projects to md. For a 3.x project with chat, latex or docx in brief.formats, preserve the old records, deliberately choose md or pdf, update both brief.formats and its requested_formats constraint with the actual request/default provenance, and refresh argument/review snapshots affected by the brief change. Do not silently relabel an explicitly requested legacy format as a new request. PDF exports need new template-bearing receipts and a fresh visual review. The previous --reference-doc styling override is replaced by the bundled A4 template and optional --pdf-metadata cover fields.
+Research 4.2 accepts PDFs through the configured template and mechanical checks. Existing visual_review and visual_review_evidence receipt fields are historical annotations and no longer gate delivery; preserve them when retaining an older receipt. New exports omit those fields. Current manuscript, output, asset, template, cover and font hashes remain required.
+
+Research 4.x supports only md and pdf and defaults new projects to md. For a 3.x project with chat, latex or docx in brief.formats, preserve the old records, deliberately choose md or pdf, update both brief.formats and its requested_formats constraint with the actual request/default provenance, and refresh argument/review snapshots affected by the brief change. Do not silently relabel an explicitly requested legacy format as a new request. PDF exports need current template-bearing receipts and mechanical checks. The previous --reference-doc styling override is replaced by the bundled A4 template and optional --pdf-metadata cover fields.
 
 For a Research 2.x or earlier project, create a new project rather than resetting its records. Preserve the old brief, source/search evidence and manuscript as provenance. Complete the broad questions.json, interrogate every included source into versioned dossiers, derive the appraisal cache and remap claims to item IDs. Write and critique actual argument drafts, record their snapshots, create methods provenance from actual used versions, and redistribute article prose into the seven section files. Requalify moved source records against the new paths, regenerate citation keys, assemble, review and export. Old report or search receipts do not certify new locations, dossiers or arguments.
 

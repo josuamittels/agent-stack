@@ -4,7 +4,7 @@
   "name": "productise",
   "version": "0.1.0",
   "status": "experimental",
-  "stack_version": "0.69.1",
+  "stack_version": "0.70.0",
   "channel": "release",
   "dependencies": [
     {
@@ -756,7 +756,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "0e539476d4c2ccc62bcfc3add83839dbcc87f0c65a59dff4c55bfb7e63cc2fdb",
+      "sha256": "827dcd17cc6a944a8f23c298831390382277deba1d2f22995c4023b573eea324",
       "mode": 420
     }
   }

@@ -4,7 +4,7 @@
   "name": "answer-interview",
   "version": "2.0.1",
   "status": "stable",
-  "stack_version": "0.69.1",
+  "stack_version": "0.70.0",
   "channel": "release",
   "dependencies": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "name": "research",
-      "version": "4.1.0",
+      "version": "4.2.0",
       "status": "stable"
     },
     {
@@ -82,8 +82,8 @@
     "src/evals/draft-cover-letter/rubric.json": "030b4e10fc8f72a8a81f65f61f336c58e48f6856677b6aacee6653b18d15c5af",
     "src/evals/interrogate/checks.py": "926d63aadd6a0a8c40b81f976b65b2350c74820407c9549eeeb7684de0d81afe",
     "src/evals/interrogate/rubric.json": "b6ebe93b10817140288f67e1b431c04611c4ffeb4ac21c160f47f55b29546458",
-    "src/evals/research/checks.py": "1c70561beaef22d1a9ec6d808b50aca911b8e26f5516ae6a55c5db1d5be7d707",
-    "src/evals/research/rubric.json": "de7fe845e64e435d5cf01f89d3cdade16efb02ade0ce275898bd04a659c2c35c",
+    "src/evals/research/checks.py": "afe07946b3263dd018d304e62bac20c86a834c1708d1235f9884fd614ba97ce6",
+    "src/evals/research/rubric.json": "d4a14f57da99f38ad8d388c62c88b619834f706647ca791f2496fe8ab202ca8e",
     "src/guidelines/languages/academia.md": "b3f60da289505446c49e88f71b04b30b3b2b715f54d25857e459856dace444e6",
     "src/guidelines/languages/dutch.md": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
     "src/guidelines/languages/english.md": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
@@ -152,22 +152,22 @@
     "src/skills/research-literature/templates/source.json": "1da2eb9069f4fc2b609b491010f8cfa43d6b62f86ff2adaccecfba80b8205b08",
     "src/skills/research-literature/templates/verification-record.json": "46c98f662a30ba62ca96c55aceb593c5348390e79a71a73e4fbc12077dec2452",
     "src/skills/research-literature/templates/verification.json": "55a0204ab3d5aa3ac1dac5c08d99114c991669875efc6a3a741dd5f3ee24d725",
-    "src/skills/research/SKILL.md.tmpl": "002b591abe01cfdfc88506f7bcb0b2bf3b1232b6213f3ed69fe9fa981397567b",
-    "src/skills/research/references/artifacts.md": "d46d94a68e26fa4abce49425e7725bbb32a861adaba70747aa568d9d3f2eed47",
-    "src/skills/research/references/cli.md": "96b76e250b0c4a8e35c138139ce2825ec7e797dc7acdb4b1a599458fa59631c6",
+    "src/skills/research/SKILL.md.tmpl": "aec27629a233a4c4620497256b103ce19830a1e6399e96aeadcbd6e97cd7f793",
+    "src/skills/research/references/artifacts.md": "5f0b0236505a6368a52e7098462bd1fdf155a5b517d160dc7195b3ee2d3818d6",
+    "src/skills/research/references/cli.md": "c821d810a2cc91aeecf05e8088ba40c70f62fa2bcfca537890b52fce455c274a",
     "src/skills/research/references/csl/README.md": "d7cd4d9ff92b95d7ca89ac4e461cb81f39d1bece470312e817c6434910ad2bbd",
     "src/skills/research/references/csl/apa.csl": "3917def5fc951b104d64216c3373096042368b9704ba269ca83c14ebaba889fc",
-    "src/skills/research/references/export.md": "f7a561c14e21b66306ba005ca89647aabd1d6c26a16d808ec798bcd145d6d407",
-    "src/skills/research/references/workflow.md": "ab364d25fb607199be6c3ca693f384165c8e701c4bc57e8c96cd335563d2f58c",
+    "src/skills/research/references/export.md": "56d5a90d3d13e3fc16e9a652894432caa2a9bf77a6c8c34e459556ea8ba00a47",
+    "src/skills/research/references/workflow.md": "b964ed56c4e3e68087bfd0224dde4061a1f6d4b1105c2db8c637f8ea3be81122",
     "src/skills/research/scripts/build_pdf_template.py": "1575ff173c41f427d38c290ebf04ba98c91afbbc11507493e9485fa5fb30cf34",
     "src/skills/research/scripts/complete.py": "b9897ebd5aa65e159d2f88b50160ce0f2ad29bbfbf059617090513d51bfe623d",
     "src/skills/research/scripts/research.py": "072c9ad670718ff7183dc67f2239efde29e7feee4ba4b533c90c4504a9537a2b",
     "src/skills/research/scripts/research_common.py": "fb651d42b2ccd38c7c33c2380947df8eae20ab84d1a71b7f036ca658cff71e94",
     "src/skills/research/scripts/research_pdf.py": "d277e8036e68ccfae06098d554bf00eb5076f4f84b4e39975e58e69fbdeb5040",
     "src/skills/research/scripts/research_pipeline.py": "4e6400e3422f618617d369f7a3592899012000ac4b78583c93dd2f2be670693f",
-    "src/skills/research/scripts/research_project.py": "456e5def9f567c990ba4ca8f1d86274da9f46fefc90caedb64aca3b5bddcc13e",
+    "src/skills/research/scripts/research_project.py": "efeefc53b742eef566ce82685ef8aea86b8b11e4fc733e14d20c422db2bb7430",
     "src/skills/research/scripts/research_references.py": "b27d5224c914d5ff42bb71eed80c19a881aed864bb99c16e75997910448ef63a",
-    "src/skills/research/scripts/research_render.py": "e9ba33b57b4484f831bfc7b642783c0a6326013a3ebef483b8343a1c8f5c0b45",
+    "src/skills/research/scripts/research_render.py": "40a2c72138a1c95ff84a71da3bf6d04046d080f88bc63055bc065e0a29e661d6",
     "src/skills/research/templates/appraisal.json": "d30bf972eb74b4f1cae9453343a599b0f6c22cd6b2ca62ed972685ac422fe1c0",
     "src/skills/research/templates/appraisals.json": "f221af0b27206a98236ad2ab37e59607343c615517ff8de32d5ac1f855809e4f",
     "src/skills/research/templates/argument-critique.json": "f996d92db3af703f8522d182b2eb9e4ed4f3b56329894003cef34fdd61cd06f1",
@@ -240,11 +240,11 @@
       "mode": 420
     },
     "references/_stack/evals/research/checks.py": {
-      "sha256": "1c70561beaef22d1a9ec6d808b50aca911b8e26f5516ae6a55c5db1d5be7d707",
+      "sha256": "afe07946b3263dd018d304e62bac20c86a834c1708d1235f9884fd614ba97ce6",
       "mode": 420
     },
     "references/_stack/evals/research/rubric.json": {
-      "sha256": "de7fe845e64e435d5cf01f89d3cdade16efb02ade0ce275898bd04a659c2c35c",
+      "sha256": "d4a14f57da99f38ad8d388c62c88b619834f706647ca791f2496fe8ab202ca8e",
       "mode": 420
     },
     "references/_stack/guidelines/languages/academia.md": {
@@ -520,15 +520,15 @@
       "mode": 420
     },
     "references/_stack/skills/research/instructions.md": {
-      "sha256": "33db82b01a684c8d230811ad128b029239c31f91ef3df8513a97f6450601ec6e",
+      "sha256": "f5fae0c00e4ab87a1d301eb34b44b2a2698435b727ce55079888257493591f19",
       "mode": 420
     },
     "references/_stack/skills/research/references/artifacts.md": {
-      "sha256": "c764f484dea53840f86362bcc7debfb5bf0ca8faaf17b72d95f5eafb9bc9b5f8",
+      "sha256": "11f47fd35ed3c8093a72b9827fc6b3ebb9c271b259b7e61899306dd03d5882dd",
       "mode": 420
     },
     "references/_stack/skills/research/references/cli.md": {
-      "sha256": "a6e7cb41e143539d0ae082f2b5853990589914cb15820de5ce8694c2df064fda",
+      "sha256": "1b5f1dcb98f0e5486ffb6dae89462c1c58d7b361b04b06de3d3e59611590ab33",
       "mode": 420
     },
     "references/_stack/skills/research/references/csl/apa.csl": {
@@ -540,11 +540,11 @@
       "mode": 420
     },
     "references/_stack/skills/research/references/export.md": {
-      "sha256": "dc8fc3a3c4f740f2674fe67782ebd6f6cc713dae2aa76419bcc80ab37dd10400",
+      "sha256": "7159f8e79105e5c4780809cf489eeae1493730f73e17df34b3a148c729343280",
       "mode": 420
     },
     "references/_stack/skills/research/references/workflow.md": {
-      "sha256": "ab364d25fb607199be6c3ca693f384165c8e701c4bc57e8c96cd335563d2f58c",
+      "sha256": "b964ed56c4e3e68087bfd0224dde4061a1f6d4b1105c2db8c637f8ea3be81122",
       "mode": 420
     },
     "references/_stack/skills/research/scripts/build_pdf_template.py": {
@@ -568,7 +568,7 @@
       "mode": 420
     },
     "references/_stack/skills/research/scripts/research_project.py": {
-      "sha256": "456e5def9f567c990ba4ca8f1d86274da9f46fefc90caedb64aca3b5bddcc13e",
+      "sha256": "efeefc53b742eef566ce82685ef8aea86b8b11e4fc733e14d20c422db2bb7430",
       "mode": 420
     },
     "references/_stack/skills/research/scripts/research_references.py": {
@@ -576,7 +576,7 @@
       "mode": 420
     },
     "references/_stack/skills/research/scripts/research_render.py": {
-      "sha256": "e9ba33b57b4484f831bfc7b642783c0a6326013a3ebef483b8343a1c8f5c0b45",
+      "sha256": "40a2c72138a1c95ff84a71da3bf6d04046d080f88bc63055bc065e0a29e661d6",
       "mode": 420
     },
     "references/_stack/skills/research/scripts/research.py": {
@@ -716,7 +716,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "adb935d12533b127a13bf04f0e6a80119d605b256dca36c10f59686ae83228a4",
+      "sha256": "3d96da99db77597f4bc73d858d48a970faf8184476cab9cdd9e6748bda753a1f",
       "mode": 420
     }
   }

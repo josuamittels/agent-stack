@@ -1,9 +1,9 @@
 ---
 name: "research-export"
 description: "Markdown/PDF delivery, the bundled A4 academic template, conversion prerequisites, source-free cover metadata and PDF verification."
-version: "2.0.1"
+version: "2.1.0"
 created: "2026-10-30"
-updated: "2026-12-12"
+updated: "2026-12-13"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -45,7 +45,7 @@ Example metadata structure, with illustrative generic values:
 }
 ```
 
-Use the host dependency lookup to resolve its bundled LibreOffice executable. Ensure EB Garamond is available to that converter, including regular, bold and italic faces. On a Fontconfig-based host whose converter cannot see installed fonts, pass one or more local font directories with --font-dir. This creates a temporary process-local configuration and cache; it does not install fonts or change global settings. Use a small directory of the required local fonts where practical. The helper records font input hashes and rejects a PDF in which EB Garamond was substituted. Inspect additional-script and mathematical glyphs separately.
+Use the host dependency lookup to resolve its bundled LibreOffice executable. Ensure EB Garamond is available to that converter, including regular, bold and italic faces. On a Fontconfig-based host whose converter cannot see installed fonts, pass one or more local font directories with --font-dir. This creates a temporary process-local configuration and cache; it does not install fonts or change global settings. Use a small directory of the required local fonts where practical. The helper records font input hashes and rejects a PDF in which EB Garamond was substituted.
 
 ```text
 python src/skills/research/scripts/research.py export --input <project>/report.md --format pdf --output <project>/output/report.pdf --project <project> --soffice <host-resolved-bundled-soffice> --font-dir <local-font-directory> --pdf-metadata <project>/pdf-metadata.json
@@ -63,14 +63,14 @@ For standalone Markdown containing citation keys, pass --bibliography with a loc
 
 The helper asks Pandoc to fail on warnings, checks document signatures, retains Word table/math/image structures, verifies PDF A4 geometry and checks the rendered font names. These mechanical checks do not establish mathematical equivalence, complete semantic preservation or good page layout.
 
-## Visual and content verification
+## Template-based acceptance
 
-Render every PDF page to an image and inspect it before delivery. Check the cover, title wrapping, page numbering, heading hierarchy, section transitions, body alignment, glyphs, equations, tables, figure visibility, captions, notes, citation locators and references. Compare order and distinctive content against report.md. Fix clipping, overlap, missing material or substituted glyphs and re-export; do not remove supported research content merely to fit a page.
+Produce the PDF and accept its formatting from the bundled template, layout specification and conversion settings once the mechanical checks succeed. Research does not open the generated PDF, render pages to images or perform a visual layout pass. A missing PDF viewer or page renderer does not block delivery. Correct formatting through the template and export inputs, then regenerate when those inputs change.
 
-If rendering is unavailable, report visual verification as pending/unverified. After actual inspection, update the matching exports.json entry with visual_review complete and a nonempty visual_review_evidence list identifying inspected images and observed results. Keep input/output hashes unchanged. Regeneration resets the review to pending. Standalone exports keep the same review annotation in their .receipt.json companion.
+Keep the existing mechanical checks for conversion warnings, document structures, signatures, page geometry, fonts and current input/output hashes. Review manuscript content and citations before export through the report workflow. Final validation uses the conversion receipts directly and requires no visual-review annotation. New receipts omit visual_review and visual_review_evidence; legacy values may remain as historical data and do not gate delivery. Describe formatting as template-based rather than visually verified.
 
 ## Provenance and limits
 
-Receipts record manuscript/output/asset hashes, backend and tool versions, content features, template/layout/optional metadata hashes, supplied font hashes, page geometry, detected font names and review state. Re-export after any relevant input changes. The final project validator rejects changed template, cover or font inputs recorded in a PDF receipt. A receipt is not a scientific or writing-quality verdict.
+Receipts record manuscript/output/asset hashes, backend and tool versions, content features, template/layout/optional metadata hashes, supplied font hashes, page geometry and detected font names. Re-export after any relevant input changes. The final project validator rejects changed template, cover or font inputs recorded in a PDF receipt. A receipt is not a scientific or writing-quality verdict.
 
 The [Pandoc manual](https://pandoc.org/MANUAL.html) and [Fontconfig configuration reference](https://www.freedesktop.org/software/fontconfig/fontconfig-user.html) are primary technical fallbacks. Routine commands remain owned by the [CLI reference](cli.md).

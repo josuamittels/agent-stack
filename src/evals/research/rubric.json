@@ -62,7 +62,7 @@
     },
     {
       "id": "requested-format-consistency",
-      "description": "Requested output formats correspond to the current compiled report and preserve supported document structures, with bundled-template input hashes, A4 PDF geometry and PDF visual-review evidence recorded.",
+      "description": "Requested output formats correspond to the current compiled report and preserve supported document structures, with bundled-template input hashes and A4 PDF geometry checked mechanically.",
       "handler": "check_requested_formats",
       "mandatory": true,
       "required_inputs": [

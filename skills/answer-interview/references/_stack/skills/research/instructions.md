@@ -1,7 +1,7 @@
 ---
 name: "research"
 description: "Produce source-grounded research reports and literature reviews through repeatable stages, journal-filtered discovery, academic writing, deterministic citations, and Markdown or PDF output."
-version: "4.1.0"
+version: "4.2.0"
 created: "2026-10-26"
 updated: "2026-12-13"
 author:
@@ -124,7 +124,7 @@ Refresh the Abstract, Introduction's contribution and title against the finished
 
 Run citations --replace to compile report.md and the cited-source inventory with Pandoc citeproc. Unknown or missing keys block compilation. Bibliographic consistency does not establish claim support. Changes to source metadata, dossiers, questions, argument snapshots or manuscript invalidate affected reviews and outputs.
 
-Read [export requirements](references/export.md). Deliver compiled report.md as the default Markdown file, keeping any local image assets alongside it; use export --format md when relocating it. For requested PDF, use the bundled A4 styling template and the documented Markdown-to-temporary-Word-to-host-bundled-LibreOffice route. Supply only current project cover details and omit unknown optional fields. Inspect all rendered PDF pages, fix layout problems and re-export. Preserve supported assets, equations, tables, references and evidence limits. Record actual visual-review evidence and run validate --phase final. Deliver only requested outputs and material limitations; retain working artifacts for repeatability.
+Read [export requirements](references/export.md). Deliver compiled report.md as the default Markdown file, keeping any local image assets alongside it; use export --format md when relocating it. For requested PDF, use the bundled A4 styling template and the documented Markdown-to-temporary-Word-to-host-bundled-LibreOffice route. Supply only current project cover details and omit unknown optional fields. Accept formatting from the configured template and successful mechanical export checks. Produce the PDF without opening a viewer, rendering page images or performing visual layout review. Preserve supported assets, equations, tables, references and evidence limits, then run validate --phase final. Deliver only requested outputs and material limitations; retain working artifacts for repeatability.
 
 ### 9. Validate implementation
 
