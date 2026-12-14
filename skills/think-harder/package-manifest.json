@@ -4,7 +4,7 @@
   "name": "think-harder",
   "version": "1.0.0",
   "status": "stable",
-  "stack_version": "0.74.0",
+  "stack_version": "0.75.0",
   "channel": "release",
   "dependencies": [
     {
@@ -41,7 +41,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "e3bffbffd150bd4c19e7cef598b00e0ffb64573273d6504a40b458cb167715e4",
+      "sha256": "babfc5455a53c799108f554fcaf8ac48280ffa413eeadb94b15c25e19e7c003f",
       "mode": 420
     }
   }

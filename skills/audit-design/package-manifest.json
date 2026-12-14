@@ -4,7 +4,7 @@
   "name": "audit-design",
   "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.74.0",
+  "stack_version": "0.75.0",
   "channel": "release",
   "dependencies": [
     {
@@ -431,7 +431,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "d63116cd14b7050ee544e4d4e4f5d92729834c7ca47dbdf1078405e1cc7551c3",
+      "sha256": "472ee835da2ac2ad68773c03ee517d32d1006e8aa34db3337c551d5f7dd9653b",
       "mode": 420
     }
   }

@@ -3,7 +3,7 @@ title: "Index Minecraft Modpack"
 ---
 # Index Minecraft Modpack
 
-> **Skill** · **experimental** · **v0.1.0** · updated 2026-12-14
+> **Skill** · **experimental** · **v0.2.0** · updated 2026-12-14
 
 Use this skill before extending an installed pack. It shows which mod defines a feature, how the pack changes it and where your code can integrate.
 
@@ -17,7 +17,19 @@ The skill inspects archives without running them. It can decompile selected clas
 
 ## Read the results
 
-Open `Survival-mod-index/README.md` beside the instance. Follow a mod link to find registry IDs, behavior, configuration keys, texture paths, world generation and integration examples. For a changed recipe, compare its packaged definition with the script that replaces it before relying on its ingredients.
+The skill creates `docs/` inside the instance unless you specify another output directory. For example, an instance with two mods might produce this layout.
+
+```text
+Survival/
+├── mods/
+└── docs/
+    ├── README.md
+    └── mods/
+        ├── create.md
+        └── farmersdelight.md
+```
+
+Open `Survival/docs/README.md` for the mod inventory, dependencies, conflicts and gaps in coverage. Follow a mod link to find registry IDs, behavior, configuration keys, texture paths, world generation and integration examples. For a changed recipe, compare its packaged definition with the script that replaces it before relying on its ingredients.
 
 For a list of images to produce, use [Create Minecraft Textures Spec](/capabilities/skills/create-minecraft-textures-spec).
 

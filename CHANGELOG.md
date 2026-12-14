@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
+- **Breaking change** for [Index Minecraft Modpack](src/skills/index-minecraft-modpack/SKILL.md.tmpl). The default index moves from `<instance>-mod-index/README.md` to `<instance>/docs/README.md`. Explicit output directories still work.
+
 - [Generate Historic Portrait](src/skills/generate-historic-portrait/SKILL.md.tmpl) renders the sitter in natural color by default, including from monochrome sources, with a neutral background. Request monochrome explicitly to retain that treatment.
 
 - Research produces requested PDFs from its configured A4 template and accepts formatting through mechanical export checks. Remove PDF viewing, page rendering and visual-review receipt gates while retaining citation, structure, font, geometry and input/output consistency checks.

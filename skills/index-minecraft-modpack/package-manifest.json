@@ -2,9 +2,9 @@
   "schema_version": 1,
   "catalog_sha256": "7333d0b2cde7eac89ecc486170ceb5d9073ca98c2b9d371312690e31eb71ae88",
   "name": "index-minecraft-modpack",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.74.0",
+  "stack_version": "0.75.0",
   "channel": "release",
   "dependencies": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "name": "index-minecraft-modpack",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "status": "experimental"
     },
     {
@@ -39,7 +39,7 @@
     "src/guidelines/languages/english.md": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
     "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
     "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
-    "src/skills/index-minecraft-modpack/SKILL.md.tmpl": "05047071daafd49bebf7180feefc18f00e2af43f7fad866729088da6ec328734",
+    "src/skills/index-minecraft-modpack/SKILL.md.tmpl": "e54ede15f9878e9990fa445bbeb501008da15ac55103631f388d6d4b6f4e02d3",
     "src/skills/spawn-evals/SKILL.md.tmpl": "5932b814b96da73947e7cb335a517b5092b09578cf1f369effe3ae36f2c8104a",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
     "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
@@ -93,7 +93,7 @@
       "mode": 420
     },
     "references/_stack/skills/index-minecraft-modpack/instructions.md": {
-      "sha256": "bbb571189e942672b040b88f8ebfb8fc2ccd4c2dc62c91b32b6e6e148f417a2e",
+      "sha256": "94d3d5071f447405176271dffc92a53c19027a7b82b06d5a008ffb6d1a479662",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/instructions.md": {
@@ -121,7 +121,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "7b523f3a51b01de72ba59b177850e3b460486ad26e37854f96cb60a2e32ce269",
+      "sha256": "830b64273de43be655965e908c144acd9e52c5ed7f688d0e03380a96de8bab20",
       "mode": 420
     }
   }

@@ -4,7 +4,7 @@
   "name": "generate-minecraft-textures",
   "version": "0.2.1",
   "status": "experimental",
-  "stack_version": "0.74.0",
+  "stack_version": "0.75.0",
   "channel": "release",
   "dependencies": [
     {
@@ -136,7 +136,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "2c00e5a8cd742e52ee00de1de38e7945450ce0d63b60512f50631163cf0bd79b",
+      "sha256": "039b189fddacc5e43d8cddc5eae310101d2a97f3c42f9d6d5cccea9697d67f68",
       "mode": 420
     }
   }

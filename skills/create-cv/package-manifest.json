@@ -4,7 +4,7 @@
   "name": "create-cv",
   "version": "2.0.1",
   "status": "stable",
-  "stack_version": "0.74.0",
+  "stack_version": "0.75.0",
   "channel": "release",
   "dependencies": [
     {
@@ -246,7 +246,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "a13758bf31e28274b90425415181927de25d00eb00de68cb17bfb710cae71f2d",
+      "sha256": "554270938349995771078c9ea6974f0f6b3e5df988791d52ab962c052420ccfe",
       "mode": 420
     }
   }
