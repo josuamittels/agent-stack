@@ -14,6 +14,7 @@ export default {
 	"create-docs": "Create Docs",
 	"create-guidelines": "Create Guidelines",
 	"create-skill": "Create Skill",
+	"index-minecraft-modpack": "Index Minecraft Modpack",
 	"create-minecraft-textures-spec": "Create Minecraft Textures Spec",
 	"generate-minecraft-textures": "Generate Minecraft Textures",
 	"generate-historic-portrait": "Generate Historic Portrait",

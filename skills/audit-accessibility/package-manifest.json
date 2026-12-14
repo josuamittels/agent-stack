@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "efd58e78d12343dc67b5964b98bed798cbada7c91dc2663046ee711cb7c6246b",
+  "catalog_sha256": "7333d0b2cde7eac89ecc486170ceb5d9073ca98c2b9d371312690e31eb71ae88",
   "name": "audit-accessibility",
   "version": "0.1.2",
   "status": "experimental",
-  "stack_version": "0.73.0",
+  "stack_version": "0.74.0",
   "channel": "release",
   "dependencies": [
     {
@@ -231,7 +231,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "f7f737fecda5f3cdc93078ab5b497ad6debdef6b1e0af6497ef90e2bd3f03755",
+      "sha256": "cbc391489186293bd5741244d6920be526f255f31c64671cd0411b17864f2fbf",
       "mode": 420
     }
   }

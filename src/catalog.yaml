@@ -680,6 +680,28 @@ skills:
       - Python >=3.10 for the aspect-ratio check
     fallback: Return a source-grounded copy-ready prompt when reference-capable
       image generation is unavailable.
+  index-minecraft-modpack:
+    visibility: public
+    required: [ask-user-question, think-harder]
+    conditional: [spawn-evals]
+    optional: []
+    routes: []
+    files:
+      - skills/index-minecraft-modpack/SKILL.md.tmpl
+    resources:
+      - guidelines/apps/minecraft/mod-development.md
+      - guidelines/apps/minecraft/resource-packs.md
+      - guidelines/coding/java.md
+      - guidelines/docs/reference.md
+      - guidelines/languages/academia.md
+      - guidelines/languages/english.md
+    evaluations: [index-minecraft-modpack]
+    hosts: [codex, claude-code, chatgpt-work]
+    requirements:
+      - Read access to the instance, archive inspection and web research
+      - Bytecode inspection or decompilation tools when needed
+      - Python >=3.10 for objective checks
+    fallback: Identify missing evidence and mark incomplete coverage.
   create-minecraft-textures-spec:
     visibility: public
     required:
@@ -1224,6 +1246,7 @@ skills:
       - create-guidelines
       - create-skill
       - generate-historic-portrait
+      - index-minecraft-modpack
       - create-minecraft-textures-spec
       - generate-minecraft-textures
       - mind-wandering

@@ -1,7 +1,7 @@
 ---
 name: skill-issue
 description: "Route an agent-stack request to an available skill, or a discipline for a small task or capability gap. Use at the start of a new task, when the requested outcome changes, or when deciding which stack capability fits."
-version: "1.4.0"
+version: "1.5.0"
 created: "2026-10-25"
 updated: "2026-12-14"
 author:
@@ -63,6 +63,7 @@ If any discipline is unavailable, perform it directly and report the fallback. C
 | Draft or revise a role-specific application or motivation letter: "write a cover letter", "draft an application letter", "make a cover letter PDF". | [draft-cover-letter](../draft-cover-letter/SKILL.md.tmpl) | Uses career context and the same shared career voice profile as Answer Interview; returns copy-ready text or a verified PDF while keeping QA in working storage. For a reusable career profile, use Compose Career Profile. |
 | Configure global skill routing after installation: "set up agent stack", "enable automatic skill routing", "configure global AGENTS.md or CLAUDE.md". | [/setup-agent-stack](../setup-agent-stack/SKILL.md.tmpl) | Preserves global instructions and adds an idempotent routing section for the selected host. Requires the installed router; does not install skills, maintain this repository's routing catalog, or initialize a career workspace. |
 | Set up a career application workspace: "organize my job search", "set up a career applications project", "create a system for job applications". | [setup-career-stack](../setup-career-stack/SKILL.md.tmpl) | Creates applications, references, staples, and working folders with routing instructions; builds career context and prepares staple CVs for distinct role families. For a profile alone, use Compose Career Profile. |
+| Document an installed Minecraft modpack for developers, trace mod behavior or identify integration points. | [index-minecraft-modpack](../index-minecraft-modpack/SKILL.md.tmpl) | Produces a version-checked Markdown reference. For a texture job list use Create Minecraft Textures Spec. |
 | Plan Minecraft textures, inventory a mod’s missing assets or produce an ordered texture spec. | [create-minecraft-textures-spec](../create-minecraft-textures-spec/SKILL.md.tmpl) | Returns a JSON plan with exact paths, sizes and dependencies. For rendered assets select the generator. |
 | Create a Minecraft resource pack, match a mod to a base pack or draw a single texture. | [generate-minecraft-textures](../generate-minecraft-textures/SKILL.md.tmpl) | Calls Create Minecraft Textures Spec automatically when a usable plan is missing. Gameplay code belongs to Build. |
 | Reconstruct a historical likeness: “turn this painting into a lifelike headshot”, “make this bust look like a real person”, “generate a portrait from this old photo”. | [generate-historic-portrait](../generate-historic-portrait/SKILL.md.tmpl) | Generates a new photographic reconstruction from an anchored likeness, with prompt-only support and conservative corrections for idealization. Archival restoration preserves the original photograph. |

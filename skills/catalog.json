@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stack_version": "0.73.0",
+  "stack_version": "0.74.0",
   "channel": "release",
   "skills": [
     "answer-interview",
@@ -23,6 +23,7 @@
     "draft-cover-letter",
     "generate-historic-portrait",
     "generate-minecraft-textures",
+    "index-minecraft-modpack",
     "interrogate",
     "mind-wandering",
     "pre-mortem",

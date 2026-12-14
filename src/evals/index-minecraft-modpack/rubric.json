@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "skill": "index-minecraft-modpack",
+  "checks": [{
+    "id": "installed-builds",
+    "description": "Each inventoried occurrence has one index link and a mod page identifying its installed build.",
+    "handler": "check_builds",
+    "mandatory": true,
+    "required_inputs": ["/outputs/README.md", "/evidence/mods"]
+  }]
+}

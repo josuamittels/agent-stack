@@ -84,6 +84,7 @@ flowchart LR
           brand_discovery["Brand Discovery"]
           audit_ux["Audit UX"]
           generate_historic_portrait["Generate Historic Portrait"]
+          index_minecraft_modpack["Index Minecraft Modpack"]
           create_minecraft_textures_spec["Create Minecraft Textures Spec"]
           generate_minecraft_textures["Generate Minecraft Textures"]
           design_shotgun["Design Shotgun"]
@@ -355,6 +356,11 @@ flowchart LR
     audit_design --> audit_ux
     audit_ux --> audit_accessibility
     audit_accessibility --> check_colour_contrast
+    index_minecraft_modpack -.- minecraft_mod_development
+    index_minecraft_modpack -.- minecraft_resource_packs
+    index_minecraft_modpack -.- docs
+    index_minecraft_modpack -.- english
+    index_minecraft_modpack --> has_objective_criteria
     create_minecraft_textures_spec -.- minecraft_resource_packs
     generate_minecraft_textures -.- minecraft_resource_packs
     generate_minecraft_textures -->|Spec missing or invalid| create_minecraft_textures_spec
@@ -438,7 +444,7 @@ flowchart LR
     class skill_issue,missing_information decision
     class has_objective_criteria decision
     class stack entry
-    class create_minecraft_textures_spec,generate_minecraft_textures,generate_historic_portrait,productise,shape_product,tech_spec_skill,build,audit_design,audit_ux,audit_accessibility,setup_agent_stack,create_guidelines,research,interrogate,translate,compose_voice_profile,compose_career_profile,answer_interview,create_cv,draft_cover_letter,setup_career_stack,create_skill,create_docs,ship skill
+    class index_minecraft_modpack,create_minecraft_textures_spec,generate_minecraft_textures,generate_historic_portrait,productise,shape_product,tech_spec_skill,build,audit_design,audit_ux,audit_accessibility,setup_agent_stack,create_guidelines,research,interrogate,translate,compose_voice_profile,compose_career_profile,answer_interview,create_cv,draft_cover_letter,setup_career_stack,create_skill,create_docs,ship skill
     class write method
     class analyse_ads,analyse_data,brand_discovery,business_plan,cleanse_data,create_image_ads,design_shotgun,design_system,investor_deck,launch_ads,market_research,polish_video,product_video,prototype,steal,research_web,scrape_web,manage_ads,image_tools,video_tools,visualise_data,brainstorm,fresh_eyes planned
     class data_visualisation,accessibility_report,ux_report,global_routing_template,host_targets,academia,english,german,dutch,french,cv_layout,typography,composition,colour,infographics,iconography,accessibility,sound,haptics,wireframes,motion,python,ts,sql,mermaid,changelog,git,versioning,openalex_docs,research_resources,interrogate_resources,literature_qualification,journal_selection,aesthetics,erim_journals,skill_template,reference_template,router_template,agents_template,voice_profile_template,career_profile_template,career_workspace_agents,professional_voice_profile,decision_log_template,interaction document;

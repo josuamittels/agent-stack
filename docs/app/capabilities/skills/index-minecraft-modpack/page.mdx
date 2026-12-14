@@ -1,0 +1,24 @@
+---
+title: "Index Minecraft Modpack"
+---
+# Index Minecraft Modpack
+
+> **Skill** · **experimental** · **v0.1.0** · updated 2026-12-14
+
+Use this skill before extending an installed pack. It shows which mod defines a feature, how the pack changes it and where your code can integrate.
+
+## Index an instance
+
+> Index the Minecraft instance in `./Survival`. Document every mod and trace which scripts change ore generation and crafting recipes.
+
+Give the agent read access to the instance, including `mods/`, configuration files and scripts. Specify a world or server profile if its settings matter. A launcher manifest alone cannot establish what the installed code does.
+
+The skill inspects archives without running them. It can decompile selected classes when data files leave a question open. It checks wiki and API guidance against the installed build and flags gaps that need runtime evidence.
+
+## Read the results
+
+Open `Survival-mod-index/README.md` beside the instance. Follow a mod link to find registry IDs, behavior, configuration keys, texture paths, world generation and integration examples. For a changed recipe, compare its packaged definition with the script that replaces it before relying on its ingredients.
+
+For a list of images to produce, use [Create Minecraft Textures Spec](/capabilities/skills/create-minecraft-textures-spec).
+
+[Canonical instructions](https://github.com/josuamittels/agent-stack/blob/main/src/skills/index-minecraft-modpack/SKILL.md.tmpl)

@@ -6,7 +6,7 @@ This file records the coordinated version of the Agent Stack and snapshots the v
 
 | Field | Value |
 | --- | --- |
-| Version | `0.73.0` |
+| Version | `0.74.0` |
 | Status | `experimental` |
 | Recorded | `2026-12-14` |
 | Release date | Not released |
@@ -74,6 +74,7 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Reference | `src/skills/create-docs/references/nextra-docs.md` | `0.2.0` | `experimental` |
 | Skill | `src/skills/create-docs/SKILL.md.tmpl` | `0.6.0` | `experimental` |
 | Skill | `src/skills/create-guidelines/SKILL.md.tmpl` | `0.6.0` | `experimental` |
+| Skill | `src/skills/index-minecraft-modpack/SKILL.md.tmpl` | `0.1.0` | `experimental` |
 | Skill | `src/skills/create-minecraft-textures-spec/SKILL.md.tmpl` | `0.1.0` | `experimental` |
 | Skill | `src/skills/create-skill/SKILL.md.tmpl` | `0.14.0` | `experimental` |
 | Skill | `src/skills/design/SKILL.md.tmpl` | `0.3.0` | `experimental` |
@@ -110,7 +111,7 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Skill | `src/skills/shape-product/SKILL.md.tmpl` | `0.1.0` | `experimental` |
 | Skill | `src/skills/ship/SKILL.md.tmpl` | `0.10.0` | `experimental` |
 | Discipline | `src/skills/show-me-your-work/SKILL.md.tmpl` | `0.2.0` | `experimental` |
-| Router | `src/skills/skill-issue/SKILL.md.tmpl` | `1.4.0` | `stable` |
+| Router | `src/skills/skill-issue/SKILL.md.tmpl` | `1.5.0` | `stable` |
 | Discipline | `src/skills/spawn-evals/SKILL.md.tmpl` | `1.0.1` | `stable` |
 | Skill | `src/skills/squish/SKILL.md.tmpl` | `0.2.0` | `draft` |
 | Skill | `src/skills/tech-spec/SKILL.md.tmpl` | `0.1.0` | `experimental` |

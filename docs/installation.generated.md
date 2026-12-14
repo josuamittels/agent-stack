@@ -249,6 +249,18 @@ Bundled dependencies: ask-user-question, create-minecraft-textures-spec, spawn-e
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Archive inspection and image decoding for project assets; Python >=3.10 for objective checks; Image inspection and raster editing or generation.
 
+## index-minecraft-modpack
+
+Status: eligible experimental candidate.
+
+Inspect an installed Minecraft instance and its mods, verify online references against local builds, and write a Markdown developer reference for extending or integrating with the pack.
+
+`npx skills add josuamittels/agent-stack --skill ask-user-question index-minecraft-modpack spawn-evals think-harder -a codex`
+
+Bundled dependencies: ask-user-question, spawn-evals, think-harder.
+
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Read access to the instance, archive inspection and web research; Bytecode inspection or decompilation tools when needed; Python >=3.10 for objective checks.
+
 ## interrogate
 
 Status: eligible experimental candidate.
