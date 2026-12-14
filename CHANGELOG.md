@@ -34,6 +34,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Added
 
+- [Create Minecraft Textures Spec](src/skills/create-minecraft-textures-spec/SKILL.md.tmpl) inventories project assets and includes a vanilla Java 1.21.1 catalog. [Generate Minecraft Textures](src/skills/generate-minecraft-textures/SKILL.md.tmpl) automatically requests a spec when needed and uses it to create packs, mod overlays or individual textures. Both skills are experimental.
+
 - Add experimental [Generate Historic Portrait](src/skills/generate-historic-portrait/SKILL.md.tmpl) to turn a painting, sculpture, or historic photograph into a source-grounded photographic headshot, with a copy-ready prompt option.
 
 - Add experimental [Interrogate](src/skills/interrogate/SKILL.md.tmpl) to prepare substantial question-led source dossiers with stable evidence items, original locations, access limits, critical appraisal and sealed input provenance.

@@ -1,0 +1,21 @@
+---
+title: "Generate Minecraft Textures"
+---
+# Generate Minecraft Textures
+
+> **Skill** · **experimental** · **v0.2.1** · updated 2026-12-14
+
+Use `$generate-minecraft-textures` with a concept, a base pack or a single asset brief. For example, ask “Match this pack’s weathered copper style for the missing machine faces in my mod.”
+
+- **New pack.** Share the game version, scope, resolution and visual examples.
+- **Mod support or edits.** Provide the base pack and matching mod files. The skill compares related textures and creates a higher-priority overlay by default. Request a direct edit to change the working pack.
+- **One texture.** Describe its use and style, and provide any known dimensions or model layout.
+
+If you omit `textures-spec.json`, the generator calls [Create Minecraft Textures Spec](/capabilities/skills/create-minecraft-textures-spec) automatically, including for a single image. It uses a valid supplied plan directly and returns incomplete plans for correction.
+
+You receive the pack or image files, applicable load order and verification results. Drawing requires a raster editing or image generation tool. In-game verification requires a matching client.
+
+## References
+
+- [Minecraft Resource Packs](/guidelines-and-references/guidelines/apps/minecraft/resource-packs)
+- [Canonical instructions](https://github.com/josuamittels/agent-stack/blob/main/src/skills/generate-minecraft-textures/SKILL.md.tmpl)

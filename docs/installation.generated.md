@@ -177,6 +177,18 @@ Bundled dependencies: ask-user-question, browse-skills, create-skill, pre-mortem
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present.
 
+## create-minecraft-textures-spec
+
+Status: eligible experimental candidate.
+
+Inspect Minecraft projects, mods and resource packs to produce an ordered JSON texture specification for generation, including exact paths, dimensions, consumers and dependencies.
+
+`npx skills add josuamittels/agent-stack --skill ask-user-question create-minecraft-textures-spec spawn-evals think-harder -a codex`
+
+Bundled dependencies: ask-user-question, spawn-evals, think-harder.
+
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Archive inspection and image decoding for project assets; Python >=3.10 for objective checks.
+
 ## create-skill
 
 Status: eligible experimental candidate.
@@ -224,6 +236,18 @@ Turn a supplied painting, statue, bust, or historical photograph into a photorea
 Bundled dependencies: ask-user-question, spawn-evals, think-harder.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Image inspection and reference-capable image generation for a rendered portrait; Python >=3.10 for the aspect-ratio check.
+
+## generate-minecraft-textures
+
+Status: eligible experimental candidate.
+
+Create a Minecraft resource pack from an art brief, extend or modify an existing pack in its own style, or generate a single game-ready texture for a user or calling skill.
+
+`npx skills add josuamittels/agent-stack --skill ask-user-question create-minecraft-textures-spec generate-minecraft-textures spawn-evals think-harder -a codex`
+
+Bundled dependencies: ask-user-question, create-minecraft-textures-spec, spawn-evals, think-harder.
+
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Archive inspection and image decoding for project assets; Python >=3.10 for objective checks; Image inspection and raster editing or generation.
 
 ## interrogate
 

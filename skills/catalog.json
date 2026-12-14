@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stack_version": "0.72.0",
+  "stack_version": "0.73.0",
   "channel": "release",
   "skills": [
     "answer-interview",
@@ -17,10 +17,12 @@
     "create-cv",
     "create-docs",
     "create-guidelines",
+    "create-minecraft-textures-spec",
     "create-skill",
     "design",
     "draft-cover-letter",
     "generate-historic-portrait",
+    "generate-minecraft-textures",
     "interrogate",
     "mind-wandering",
     "pre-mortem",

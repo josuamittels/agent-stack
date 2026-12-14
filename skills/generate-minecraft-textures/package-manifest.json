@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "catalog_sha256": "efd58e78d12343dc67b5964b98bed798cbada7c91dc2663046ee711cb7c6246b",
+  "name": "generate-minecraft-textures",
+  "version": "0.2.1",
+  "status": "experimental",
+  "stack_version": "0.73.0",
+  "channel": "release",
+  "dependencies": [
+    {
+      "name": "ask-user-question",
+      "version": "1.0.0",
+      "status": "stable"
+    },
+    {
+      "name": "create-minecraft-textures-spec",
+      "version": "0.1.0",
+      "status": "experimental"
+    },
+    {
+      "name": "generate-minecraft-textures",
+      "version": "0.2.1",
+      "status": "experimental"
+    },
+    {
+      "name": "spawn-evals",
+      "version": "1.0.1",
+      "status": "stable"
+    },
+    {
+      "name": "think-harder",
+      "version": "1.0.0",
+      "status": "stable"
+    }
+  ],
+  "source_sha256": {
+    "src/evals/create-minecraft-textures-spec/checks.py": "b56d93e3a4d6cf97687ba747b405d81b96366accc859091e1f0d7017058395e4",
+    "src/evals/create-minecraft-textures-spec/rubric.json": "69771eaddfd4c98503144f06f2352d3567005653dbd72e7963435a33ed69408e",
+    "src/evals/generate-minecraft-textures/checks.py": "2a4fc7c5e6e1c0b2f75a6636a25ad31b7dc59055fc136d44649689248f360b0a",
+    "src/evals/generate-minecraft-textures/rubric.json": "2f490032a893feb30a5abd58aa65f540f4a14e1f8bb4620af82d989ff3fecb01",
+    "src/guidelines/apps/minecraft/mod-development.md": "514a8ebae736141e5c157b5a42178ba29c14238d1aad96da34f9f6c88ff6415d",
+    "src/guidelines/apps/minecraft/resource-packs.md": "bceca5a9e00cb0211b2f9b685aa16dd62da1b2c4f24903bfac8af258326abf1a",
+    "src/guidelines/coding/java.md": "4effcce1a4ef5a7352f54c39422fff4e76aaecaac54f3ad670cf11ecf27de92c",
+    "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
+    "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
+    "src/skills/create-minecraft-textures-spec/SKILL.md.tmpl": "783afa0313d32d63c8944c9257a6a9ca3cc705d25f4ffe6a5503f48ddba474b9",
+    "src/skills/create-minecraft-textures-spec/references/java-1.21.1.json": "1f77f67f7166a563cf933f189eb5c27fc258dce270f240812b50432c1201b0d0",
+    "src/skills/create-minecraft-textures-spec/references/textures-spec.schema.json": "dacd88ffb910d481c189567891ca06b0fdd360600f98e730ac04dd7e0de34b6d",
+    "src/skills/generate-minecraft-textures/SKILL.md.tmpl": "5c617a307e870796894ce421cb99d0b69b58c1a683176aeab1389857227f40a7",
+    "src/skills/spawn-evals/SKILL.md.tmpl": "5932b814b96da73947e7cb335a517b5092b09578cf1f369effe3ae36f2c8104a",
+    "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
+    "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
+    "src/skills/spawn-evals/scripts/checklib.py": "2cca20c1b4544d6cbf34ff8ace8d60480883291af139064bc2723a1ebd33f709",
+    "src/skills/spawn-evals/scripts/runner.py": "d9198eb9bf7596851193801f8fa3bb1eacbc65878e63f398b6bc119f35310fb7",
+    "src/skills/think-harder/SKILL.md.tmpl": "be727f5f934e431ab6aebdedc70c0059c0020667d7d9732bd931f51490ae15c3"
+  },
+  "files": {
+    "LICENSE": {
+      "sha256": "cefec577d7399313b978e334d814d4bf6b3be3dbee1ea4fcf8ee2100be6b00c1",
+      "mode": 420
+    },
+    "references/_stack/evals/create-minecraft-textures-spec/checks.py": {
+      "sha256": "b56d93e3a4d6cf97687ba747b405d81b96366accc859091e1f0d7017058395e4",
+      "mode": 420
+    },
+    "references/_stack/evals/create-minecraft-textures-spec/rubric.json": {
+      "sha256": "69771eaddfd4c98503144f06f2352d3567005653dbd72e7963435a33ed69408e",
+      "mode": 420
+    },
+    "references/_stack/evals/generate-minecraft-textures/checks.py": {
+      "sha256": "2a4fc7c5e6e1c0b2f75a6636a25ad31b7dc59055fc136d44649689248f360b0a",
+      "mode": 420
+    },
+    "references/_stack/evals/generate-minecraft-textures/rubric.json": {
+      "sha256": "2f490032a893feb30a5abd58aa65f540f4a14e1f8bb4620af82d989ff3fecb01",
+      "mode": 420
+    },
+    "references/_stack/guidelines/apps/minecraft/mod-development.md": {
+      "sha256": "514a8ebae736141e5c157b5a42178ba29c14238d1aad96da34f9f6c88ff6415d",
+      "mode": 420
+    },
+    "references/_stack/guidelines/apps/minecraft/resource-packs.md": {
+      "sha256": "bceca5a9e00cb0211b2f9b685aa16dd62da1b2c4f24903bfac8af258326abf1a",
+      "mode": 420
+    },
+    "references/_stack/guidelines/coding/java.md": {
+      "sha256": "4effcce1a4ef5a7352f54c39422fff4e76aaecaac54f3ad670cf11ecf27de92c",
+      "mode": 420
+    },
+    "references/_stack/runtime/paths.py": {
+      "sha256": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
+      "mode": 420
+    },
+    "references/_stack/skills/ask-user-question/instructions.md": {
+      "sha256": "5fcb8961af7102a6960c92e40aeca5e63161b87e0477c937031524a48fc96b85",
+      "mode": 420
+    },
+    "references/_stack/skills/create-minecraft-textures-spec/instructions.md": {
+      "sha256": "21ef103dcb2637d8cb94a1ab4c3f87b8cacc7d2eb4d8e694889058e9392165a1",
+      "mode": 420
+    },
+    "references/_stack/skills/create-minecraft-textures-spec/references/java-1.21.1.json": {
+      "sha256": "1f77f67f7166a563cf933f189eb5c27fc258dce270f240812b50432c1201b0d0",
+      "mode": 420
+    },
+    "references/_stack/skills/create-minecraft-textures-spec/references/textures-spec.schema.json": {
+      "sha256": "dacd88ffb910d481c189567891ca06b0fdd360600f98e730ac04dd7e0de34b6d",
+      "mode": 420
+    },
+    "references/_stack/skills/generate-minecraft-textures/instructions.md": {
+      "sha256": "dda905183e2dfd3f5a3d6d3812032fc984e0c263601c7154620fdb385c891fab",
+      "mode": 420
+    },
+    "references/_stack/skills/spawn-evals/instructions.md": {
+      "sha256": "2eaa355d6c9c2be97ff43249bbdecd4b62ae03050b903abd84288a481998fac6",
+      "mode": 420
+    },
+    "references/_stack/skills/spawn-evals/references/package-setup.md": {
+      "sha256": "d8035003e8e092d712595f0abcb10a2f2c7ac684c3869cb08d8ec93961d65406",
+      "mode": 420
+    },
+    "references/_stack/skills/spawn-evals/references/runner.md": {
+      "sha256": "88f161aa98092aecff43e82cc59356f63bec8b5893a2837df67f1c9fccb8c885",
+      "mode": 420
+    },
+    "references/_stack/skills/spawn-evals/scripts/checklib.py": {
+      "sha256": "2cca20c1b4544d6cbf34ff8ace8d60480883291af139064bc2723a1ebd33f709",
+      "mode": 420
+    },
+    "references/_stack/skills/spawn-evals/scripts/runner.py": {
+      "sha256": "d9198eb9bf7596851193801f8fa3bb1eacbc65878e63f398b6bc119f35310fb7",
+      "mode": 420
+    },
+    "references/_stack/skills/think-harder/instructions.md": {
+      "sha256": "2e72b81a47cd6e26af8e5b061a2b21f8a8dee0944f760deeaa1a92baddbdf25b",
+      "mode": 420
+    },
+    "SKILL.md": {
+      "sha256": "044bb5c9f8b5cecc7f3533e946ef36a86c214ebdc6a709d9c00c91047d6f55ce",
+      "mode": 420
+    }
+  }
+}

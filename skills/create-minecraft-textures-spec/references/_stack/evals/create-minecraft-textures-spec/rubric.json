@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "skill": "create-minecraft-textures-spec",
+  "checks": [
+    {
+      "id": "ordered-texture-targets",
+      "description": "Each independently resolved output occurs once at the expected dimensions and follows all its dependencies.",
+      "handler": "check_targets",
+      "mandatory": true,
+      "required_inputs": ["/outputs/main", "/evidence/target_sizes"]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+---
+name: generate-minecraft-textures
+description: "Create a Minecraft resource pack from an art brief, extend or modify an existing pack in its own style, or generate a single game-ready texture for a user or calling skill."
+version: "0.2.1"
+created: "2026-12-14"
+updated: "2026-12-14"
+author:
+  - "Josua Mittelstaedt"
+references:
+  - "Mojang Studios"
+  - "Microsoft"
+type: "skill"
+status: "experimental"
+---
+
+# Generate Minecraft Textures
+
+Produce the texture files and integration resources needed for a new pack, a scoped change to an existing pack, or a single asset. Read the [Minecraft resource-pack guide](../../guidelines/apps/minecraft/resource-packs.md) before choosing paths, art constraints or pack structure. Consult its sections for the edition, asset family and renderer involved throughout production.
+
+## Inputs
+
+Accept the request, any supplied texture spec, project files, visual examples and caller instructions. Carry forward known versions, scope, resolution, destination and art direction. For a loose texture, include the caller's canvas, resource identity and intended use.
+
+### Default Procedures
+
+When task input is needed from the user, route the question through [ask-user-question](../ask-user-question/instructions.md) for preparation, delivery, and interpretation. First invoke [think-harder](../think-harder/instructions.md) when ambiguity, missing information, or competing interpretations may be resolved from context, relevant guidance, evidence, or a reasonable default. Skip Think Harder for direct permission or approval gates, explicitly requested interviews, and facts or preferences only the user can supply. Ask only about consequential unresolved items. Continue independent work and preserve approval requirements.
+
+If any discipline is unavailable, perform it directly and report the fallback. Carry unresolved constraints forward and do not invent answers or pretend the dependency ran.
+
+## Workflow
+
+### 1. Load the production plan
+
+If no spec is supplied, automatically invoke [Create Minecraft Textures Spec](../create-minecraft-textures-spec/instructions.md) before generating any textures. Pass the original request and all available inputs. This applies to every edition and version, including vanilla Java 1.21.1, and to single textures requested by another skill. For a detailed single-texture brief, have the spec skill produce a one-job plan.
+
+Reuse a supplied [texture specification](../create-minecraft-textures-spec/references/textures-spec.schema.json) if it matches the request and validates against the schema. If it is stale, incomplete or invalid, send it to the same skill for correction with the relevant inputs. Resume generation automatically using the returned `textures-spec.json`. Draw only resolved jobs. If the spec skill cannot resolve a target, report the missing evidence and leave that target blocked.
+
+**New pack.** Translate the concept and examples into palette, contrast, light direction, shapes and material detail. Establish representative assets early in the supplied order and use them as visual references for related jobs.
+
+**Extension or modification.** Compare actual pixels from the specified base-pack references at native scale. Identify material-specific differences in color ramps, outlines, detail density and highlights. Apply those traits while preserving the mod's recognizable forms and state differences.
+
+**Single texture.** Use the supplied purpose, style and layout. Return only the requested image and required companions.
+
+### 2. Make the textures
+
+Process jobs in order, respecting dependencies, output paths, formats, dimensions, alpha, layout and companion instructions. Use the job's style references and the shared art direction. Skip inherited and excluded targets. Report blocked targets and send contradictions back for spec correction before drawing affected assets.
+
+Use an available raster editor, image-generation tool or pixel drawing workflow appropriate to the brief. Work on the target grid for pixel art. For a painted pack, preserve brush scale and edge treatment across adjacent surfaces. Export each finished texture at the contracted dimensions with the required transparency, tint masks, UV islands or animation frames. Inspect the exported image at native scale beside its reference. Tile repeating surfaces in both axes, preview mapped faces on their geometry, and compare state variants or animation loops as applicable. Correct seams, halos, orientation errors and lost silhouettes before continuing.
+
+### 3. Integrate and verify
+
+For a new pack, build the target edition's folder or archive with its version-appropriate metadata at the root. For an add-on, deliver a higher-priority overlay containing the new or changed files and required declarations. Leave inherited resources in their source packs. For a requested direct edit, apply the scoped changes to the supplied working pack and preserve unrelated files. Follow the guide's distribution guidance before including third-party assets. For a loose asset, use the caller's destination and return its integration details directly.
+
+Reopen the delivered files or archive. Decode the images, measure their actual dimensions and check exact path case. Parse changed metadata and verify each changed reference resolves in the declared stack. Where a matching client is available, activate the pack in order, reload, inspect affected objects or states, and check the resource log. Report the client version and observed results, or the specific runtime check still open.
+
+For standalone validation, record planned texture paths and full pixel dimensions as a map in `constraints.texture_sizes.value`. Use the source `request` for caller-specified sizes or `skill_default` when matching the resolved asset layout. Supply `evidence.exported_sizes` as a map from case-sensitive relative paths to decoded [width, height] pairs measured from the delivery. Inventory only the scoped textures. If measurement could not finish, omit the evidence field and report the gap. A completed scan can show that a planned texture is missing.
+
+### 4. Validate implementation
+
+When invoked as a helper, return to the owning workflow without separate evaluation. For a skill with meaningful, deterministic, task-specific checks, invoke [Spawn Evals](../spawn-evals/instructions.md) once with a structured invocation record containing the original request, resolved constraints and their source, complete UTF-8 outputs, and machine-readable evidence. Its objective package in `src/evals/generate-minecraft-textures/` defines only those checks. Report PASS, FAIL, or NOT PASSED — UNVERIFIED with the failing or unavailable verification steps. Do not use model judges, sub-agents, qualitative assessments, weighted scores, or synthetic scenarios. If no package exists for an objectively checkable skill, report NOT PASSED — UNVERIFIED; do not create one during an ordinary skill invocation. If no meaningful objective check is possible for this skill, omit this entire validation section and all Spawn Evals references from the skill.
+
+## Output
+
+Return the installable pack, edited pack, overlay or individual texture. Include the paths or resource IDs, intended use, applicable versions and load order, scope covered, and remaining gaps. For a helper call, return the actual image, dimensions, required companion files and verification evidence to the owning skill. Keep working previews outside the runtime pack.

@@ -1,0 +1,19 @@
+---
+title: "Create Minecraft Textures Spec"
+---
+# Create Minecraft Textures Spec
+
+> **Skill** · **experimental** · **v0.1.0** · updated 2026-12-14
+
+Run `$create-minecraft-textures-spec` when you want to inspect a project before drawing. For example, ask “Which textures does my pack need for this mod? Give me the spec.”
+
+1. Supply the game version, mod files or project folder, and enabled packs in load order. Include the intended resolution and any style references.
+2. For vanilla Java 1.21.1 the skill uses a bundled index of 1,060 blocks and 1,333 items. Other versions and mods need matching assets or explicit technical details.
+3. Review `textures-spec.json`. Each image has one job with its path, size, layout, transparency, visual references and dependencies. The exceptions list explains which assets are inherited, excluded or blocked.
+
+Pass the file to [Generate Minecraft Textures](/capabilities/skills/generate-minecraft-textures) to draw the images.
+
+## References
+
+- [Minecraft Resource Packs](/guidelines-and-references/guidelines/apps/minecraft/resource-packs)
+- [Canonical instructions](https://github.com/josuamittels/agent-stack/blob/main/src/skills/create-minecraft-textures-spec/SKILL.md.tmpl)

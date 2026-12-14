@@ -680,6 +680,59 @@ skills:
       - Python >=3.10 for the aspect-ratio check
     fallback: Return a source-grounded copy-ready prompt when reference-capable
       image generation is unavailable.
+  create-minecraft-textures-spec:
+    visibility: public
+    required:
+      - ask-user-question
+      - think-harder
+    conditional:
+      - spawn-evals
+    optional: []
+    routes: []
+    files:
+      - skills/create-minecraft-textures-spec/SKILL.md.tmpl
+      - skills/create-minecraft-textures-spec/references/java-1.21.1.json
+      - skills/create-minecraft-textures-spec/references/textures-spec.schema.json
+    resources:
+      - guidelines/apps/minecraft/mod-development.md
+      - guidelines/apps/minecraft/resource-packs.md
+      - guidelines/coding/java.md
+    evaluations:
+      - create-minecraft-textures-spec
+    hosts:
+      - codex
+      - claude-code
+      - chatgpt-work
+    requirements:
+      - Archive inspection and image decoding for project assets
+      - Python >=3.10 for objective checks
+    fallback: Report missing tools or evidence and return only verified work.
+  generate-minecraft-textures:
+    visibility: public
+    required:
+      - ask-user-question
+      - think-harder
+    conditional:
+      - create-minecraft-textures-spec
+      - spawn-evals
+    optional: []
+    routes: []
+    files:
+      - skills/generate-minecraft-textures/SKILL.md.tmpl
+    resources:
+      - guidelines/apps/minecraft/mod-development.md
+      - guidelines/apps/minecraft/resource-packs.md
+      - guidelines/coding/java.md
+    evaluations:
+      - generate-minecraft-textures
+    hosts:
+      - codex
+      - claude-code
+      - chatgpt-work
+    requirements:
+      - Image inspection and raster editing or generation
+      - Python >=3.10 for objective checks
+    fallback: Report missing tools or evidence and return only verified work.
   interrogate:
     visibility: public
     required:
@@ -1171,6 +1224,8 @@ skills:
       - create-guidelines
       - create-skill
       - generate-historic-portrait
+      - create-minecraft-textures-spec
+      - generate-minecraft-textures
       - mind-wandering
       - write
       - pre-mortem
