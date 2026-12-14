@@ -4,7 +4,7 @@
   "name": "check-colour-contrast",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.76.0",
+  "stack_version": "0.76.1",
   "channel": "release",
   "dependencies": [
     {
@@ -56,7 +56,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "a64e93fe8854e732aeb5c326e471260ca4ea43117dcb57aea5d243608e0e3a73",
+      "sha256": "941bd819cbce830c9f6867e046c49414f71e07a8d77086a3dc30befa99b89691",
       "mode": 420
     }
   }

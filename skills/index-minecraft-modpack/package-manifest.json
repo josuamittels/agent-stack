@@ -2,9 +2,9 @@
   "schema_version": 1,
   "catalog_sha256": "5a5c85fc66d04307bcdc9b64af96325b7e99a78188aafd1500991c05c512685f",
   "name": "index-minecraft-modpack",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "status": "experimental",
-  "stack_version": "0.76.0",
+  "stack_version": "0.76.1",
   "channel": "release",
   "dependencies": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "name": "index-minecraft-modpack",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "status": "experimental"
     },
     {
@@ -39,7 +39,7 @@
     "src/guidelines/languages/english.md": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
     "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
     "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
-    "src/skills/index-minecraft-modpack/SKILL.md.tmpl": "34bd7c1d8828fa871554522549c0fc54e3e350859e9c773f85e9d78d9e384b3b",
+    "src/skills/index-minecraft-modpack/SKILL.md.tmpl": "58ea9795888cbc7c84b62bce4d7f17089c51a1612d6890504691243172717c11",
     "src/skills/index-minecraft-modpack/templates/README.md": "8113e4d3aa958c795fd0da3b09df40723e93c4efe96cf5aff1059d1e78351ade",
     "src/skills/index-minecraft-modpack/templates/archives.md": "5a0cc946b67bcdc12d62d1ab9ceb867e0d64cc43b3b590d78530a9a93e1db8f9",
     "src/skills/index-minecraft-modpack/templates/config.md": "90d0ab910eadef067735c962116207564c503b78f9c001ff71834ce4c724ade3",
@@ -98,7 +98,7 @@
       "mode": 420
     },
     "references/_stack/skills/index-minecraft-modpack/instructions.md": {
-      "sha256": "789998b61d9dcd571bd561b3d4f63301a82f97ecaf526ee4770b718d632ca130",
+      "sha256": "4f289f7d6a46f23d0bc0a5433e3b7a71db0c559f65d75915ec77a73fd541f4f7",
       "mode": 420
     },
     "references/_stack/skills/index-minecraft-modpack/templates/archives.md": {
@@ -146,7 +146,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "3ee9c506091493a08912f1ba0b3e874608b704b6476abe59f80750bc63d9ce7e",
+      "sha256": "06d8015a5d4b46e2e4f36586371bf063126787c0fa7bec99c7f767222ff0ad56",
       "mode": 420
     }
   }

@@ -4,7 +4,7 @@
   "name": "tech-spec",
   "version": "0.1.0",
   "status": "experimental",
-  "stack_version": "0.76.0",
+  "stack_version": "0.76.1",
   "channel": "release",
   "dependencies": [
     {
@@ -531,7 +531,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "e4437716031c3167c3ac4f48a9bacfeeaf4c7c9c55415157ceab02bf7c8a3c8a",
+      "sha256": "88dc9078b2845621426b4b34bd6f9da3d822661547499ab77106de8bfe415222",
       "mode": 420
     }
   }

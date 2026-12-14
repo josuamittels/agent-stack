@@ -4,7 +4,7 @@
   "name": "convert-colour",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.76.0",
+  "stack_version": "0.76.1",
   "channel": "release",
   "dependencies": [
     {
@@ -56,7 +56,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "c5436751fc1c348430ddaf98282b851c5bc034571422b29d2574f92096b154f4",
+      "sha256": "a0226d2ac4b384d55e7b96375935cc084be4b0b610f331f0251e07674f6e0d48",
       "mode": 420
     }
   }

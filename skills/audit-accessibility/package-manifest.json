@@ -4,7 +4,7 @@
   "name": "audit-accessibility",
   "version": "0.1.2",
   "status": "experimental",
-  "stack_version": "0.76.0",
+  "stack_version": "0.76.1",
   "channel": "release",
   "dependencies": [
     {
@@ -231,7 +231,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "8749423c33d8d548b8ced113065abde9222972c3f6bb4b5124379497f55748b0",
+      "sha256": "9c3ee50376b543291fa63cf7f3ce5ebf50ff05e5d4fb456b4d10300f926a2676",
       "mode": 420
     }
   }

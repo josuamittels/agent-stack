@@ -1,9 +1,9 @@
 ---
 name: index-minecraft-modpack
 description: "Inspect an installed Minecraft instance and its mods, verify online references against local builds, and write a Markdown developer reference for extending or integrating with the pack."
-version: "0.3.0"
+version: "0.3.1"
 created: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -51,9 +51,11 @@ Derive the page key from the lowercase ID. Replace runs outside `[a-z0-9_-]` wit
 
 ### Optional parallel investigation
 
-When host support and pack size justify it, delegate independent work by mod in bounded batches. Use **sherlock** for read-only local tracing and targeted decompilation in step 2. Use **the librarian** for version-specific source discovery in step 4. These are worker roles following the stack's Research naming convention. Do not start the article workflow.
+When host support and pack size justify it, delegate independent work by mod in bounded batches. Use **notch** for read-only code inspection and targeted decompilation in step 2. Use **steve** for version-specific online research in step 4.
 
-Give each worker a single ID, exact builds, target environment, relevant dependencies and a bounded question. Give the librarian public identifiers only. Apply the same safety and evidence rules to every worker. Have workers return findings, locators, conditions and gaps in context or isolated scratch space outside the output. Workers never write final pages or run evaluations. The coordinator reconciles cross-mod effects, verifies each external claim locally, writes in key order and validates once. Retry incomplete work inline. Use the same procedure inline when delegation is unavailable.
+Name a single worker `notch` or `steve`. When a role has multiple workers in a run, number all workers in that role in assignment order with uppercase Roman numerals starting at I. Count each role independently. For example, two inspectors and one researcher are `notch I`, `notch II` and `steve`. Two researchers are `steve I` and `steve II`. If the host restricts internal identifiers, retain these display names in assignments and reports.
+
+Give each worker a single ID, exact builds, target environment, relevant dependencies and a bounded question. Give each online researcher public identifiers only. Apply the same safety and evidence rules to every worker. Have workers return findings, locators, conditions and gaps in context or isolated scratch space outside the output. Workers never write final pages or run evaluations. The coordinator reconciles cross-mod effects, verifies each external claim locally, writes in key order and validates once. Retry incomplete work inline. Use the same procedure inline when delegation is unavailable.
 
 ### 2. Trace each installed build
 
