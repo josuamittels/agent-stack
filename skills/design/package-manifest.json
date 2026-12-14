@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "7333d0b2cde7eac89ecc486170ceb5d9073ca98c2b9d371312690e31eb71ae88",
+  "catalog_sha256": "5a5c85fc66d04307bcdc9b64af96325b7e99a78188aafd1500991c05c512685f",
   "name": "design",
   "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.75.0",
+  "stack_version": "0.76.0",
   "channel": "release",
   "dependencies": [
     {
@@ -506,7 +506,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "68173b424472c903b279b7d508532bc6495d3a8f83de04490d319dbacabbe02f",
+      "sha256": "3f428be43f73c42aab923788a5ed5410bf0eee2c3961f0d4f5c78ce0a13c44c6",
       "mode": 420
     }
   }

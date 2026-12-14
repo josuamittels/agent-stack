@@ -3,7 +3,7 @@ title: "Index Minecraft Modpack"
 ---
 # Index Minecraft Modpack
 
-> **Skill** · **experimental** · **v0.2.0** · updated 2026-12-14
+> **Skill** · **experimental** · **v0.3.0** · updated 2026-12-14
 
 Use this skill before extending an installed pack. It shows which mod defines a feature, how the pack changes it and where your code can integrate.
 
@@ -17,19 +17,30 @@ The skill inspects archives without running them. It can decompile selected clas
 
 ## Read the results
 
-The skill creates `docs/` inside the instance unless you specify another output directory. For example, an instance with two mods might produce this layout.
+The skill creates `docs/` inside the instance unless you specify a different output directory. An instance with two mod IDs produces six files.
 
 ```text
 Survival/
 ├── mods/
 └── docs/
     ├── README.md
-    └── mods/
+    ├── archives.md
+    ├── config.md
+    ├── pack-resolution.md
+    └── contents/
         ├── create.md
         └── farmersdelight.md
 ```
 
-Open `Survival/docs/README.md` for the mod inventory, dependencies, conflicts and gaps in coverage. Follow a mod link to find registry IDs, behavior, configuration keys, texture paths, world generation and integration examples. For a changed recipe, compare its packaged definition with the script that replaces it before relying on its ingredients.
+Open `Survival/docs/README.md` to check the environment, mod list, dependencies and coverage. Use `archives.md` to identify a binary by its hash, `config.md` to compare settings across profiles and `pack-resolution.md` to trace which change wins.
+
+## Extend a mod
+
+Open its page in `contents/`. Every page follows the same [developer template](https://github.com/josuamittels/agent-stack/blob/main/src/skills/index-minecraft-modpack/templates/mod.md). It covers behavior, dependencies, initialization, interactions, storage, networking and the full content catalog. Find a recipe ID in the catalog, check pack overrides, then follow the extension contract and integration walkthrough. The last sections distinguish proposed tests from observations and list evidence gaps.
+
+One mod ID gets one page even when several builds declare it. Check the identity table before using an example. A single archive can also provide several IDs. Earlier indexes may have separate mod and catalog folders. Update old links to point to `contents/`. The skill preserves conflicting files for review.
+
+When parallel work is available, **sherlock** can inspect the local build while **the librarian** finds version-specific sources. The coordinator checks claims against local files and writes the same pages in either mode.
 
 For a list of images to produce, use [Create Minecraft Textures Spec](/capabilities/skills/create-minecraft-textures-spec).
 

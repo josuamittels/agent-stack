@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "7333d0b2cde7eac89ecc486170ceb5d9073ca98c2b9d371312690e31eb71ae88",
+  "catalog_sha256": "5a5c85fc66d04307bcdc9b64af96325b7e99a78188aafd1500991c05c512685f",
   "name": "convert-colour",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.75.0",
+  "stack_version": "0.76.0",
   "channel": "release",
   "dependencies": [
     {
@@ -56,7 +56,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "7e13b622680b2fd0efbee18bcf253fbf2c63c45c3f556d4d2c31aabfe7256f94",
+      "sha256": "c5436751fc1c348430ddaf98282b851c5bc034571422b29d2574f92096b154f4",
       "mode": 420
     }
   }

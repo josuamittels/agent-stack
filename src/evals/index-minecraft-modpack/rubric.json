@@ -3,7 +3,7 @@
   "skill": "index-minecraft-modpack",
   "checks": [{
     "id": "installed-builds",
-    "description": "Each inventoried occurrence has one index link and a mod page identifying its installed build.",
+    "description": "The four pack pages and one contents page per ID match the template sections and table headers. Index links and build rows match the ordered scan.",
     "handler": "check_builds",
     "mandatory": true,
     "required_inputs": ["/outputs/README.md", "/evidence/mods"]

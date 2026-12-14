@@ -688,6 +688,11 @@ skills:
     routes: []
     files:
       - skills/index-minecraft-modpack/SKILL.md.tmpl
+      - skills/index-minecraft-modpack/templates/README.md
+      - skills/index-minecraft-modpack/templates/archives.md
+      - skills/index-minecraft-modpack/templates/config.md
+      - skills/index-minecraft-modpack/templates/mod.md
+      - skills/index-minecraft-modpack/templates/pack-resolution.md
     resources:
       - guidelines/apps/minecraft/mod-development.md
       - guidelines/apps/minecraft/resource-packs.md

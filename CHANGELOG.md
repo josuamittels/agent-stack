@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
+- **Breaking change** for [Index Minecraft Modpack](src/skills/index-minecraft-modpack/SKILL.md.tmpl). Each mod ID now has one templated page in `docs/contents/` with its full catalog. Four fixed pack pages cover navigation, archives, configuration and resolution. Update links that point into separate mod or catalog directories.
+
 - **Breaking change** for [Index Minecraft Modpack](src/skills/index-minecraft-modpack/SKILL.md.tmpl). The default index moves from `<instance>-mod-index/README.md` to `<instance>/docs/README.md`. Explicit output directories still work.
 
 - [Generate Historic Portrait](src/skills/generate-historic-portrait/SKILL.md.tmpl) renders the sitter in natural color by default, including from monochrome sources, with a neutral background. Request monochrome explicitly to retain that treatment.
