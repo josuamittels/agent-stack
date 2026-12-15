@@ -6,7 +6,7 @@ This file records the coordinated version of the Agent Stack and snapshots the v
 
 | Field | Value |
 | --- | --- |
-| Version | `0.83.0` |
+| Version | `0.83.1` |
 | Status | `experimental` |
 | Recorded | `2026-12-15` |
 | Release date | Not released |
@@ -108,7 +108,7 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Reference | `src/skills/research/references/export.md` | `2.1.0` | `stable` |
 | Reference | `src/skills/research/references/workflow.md` | `3.3.0` | `stable` |
 | Skill | `src/skills/research-market/SKILL.md.tmpl` | `0.3.0` | `experimental` |
-| Discipline | `src/skills/research-web/SKILL.md.tmpl` | `0.1.0` | `experimental` |
+| Discipline | `src/skills/research-web/SKILL.md.tmpl` | `0.1.1` | `experimental` |
 | Skill | `src/skills/research/SKILL.md.tmpl` | `4.3.0` | `stable` |
 | Skill | `src/skills/setup-agent-stack/SKILL.md.tmpl` | `1.0.0` | `stable` |
 | Skill | `src/skills/setup-career-stack/SKILL.md.tmpl` | `2.0.1` | `stable` |

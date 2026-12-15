@@ -4,7 +4,7 @@
   "name": "audit-ux",
   "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.83.0",
+  "stack_version": "0.83.1",
   "channel": "release",
   "dependencies": [
     {
@@ -251,7 +251,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "d43c9a8f854c9a763fef6ec2e6c9fdcfb67310af1e3ea6c26dc16fa0de7d1883",
+      "sha256": "bc6cd4917967f4c5bf088e1590f2fc586fa10d3a1b4b27c20679f1b666fbcee1",
       "mode": 420
     }
   }

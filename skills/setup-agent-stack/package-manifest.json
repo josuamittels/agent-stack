@@ -4,7 +4,7 @@
   "name": "setup-agent-stack",
   "version": "1.0.0",
   "status": "stable",
-  "stack_version": "0.83.0",
+  "stack_version": "0.83.1",
   "channel": "release",
   "dependencies": [
     {
@@ -116,7 +116,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "c722484139faa02b5349ab4e2236c8bf7a8aed3a2717cbf214df7848fbf7a70a",
+      "sha256": "11be6a672eed16ed2093b74eb31c069993e0575236b064e7b621b3c20e0e6d8e",
       "mode": 420
     }
   }

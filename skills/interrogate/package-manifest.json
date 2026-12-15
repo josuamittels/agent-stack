@@ -4,7 +4,7 @@
   "name": "interrogate",
   "version": "0.1.1",
   "status": "experimental",
-  "stack_version": "0.83.0",
+  "stack_version": "0.83.1",
   "channel": "release",
   "dependencies": [
     {
@@ -151,7 +151,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "b65394b21c6a7b12c78b2b8c40868e3fa60be827d066f16e448dd32a6daffd3e",
+      "sha256": "161b7bc6b222915efd9dbf31e27f47e645e2aaae4363eb7666443f1eb303b09a",
       "mode": 420
     }
   }

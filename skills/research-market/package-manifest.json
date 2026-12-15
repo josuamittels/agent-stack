@@ -4,7 +4,7 @@
   "name": "research-market",
   "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.83.0",
+  "stack_version": "0.83.1",
   "channel": "release",
   "dependencies": [
     {
@@ -34,7 +34,7 @@
     },
     {
       "name": "research-web",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "experimental"
     },
     {
@@ -94,7 +94,7 @@
     "src/skills/pre-mortem/SKILL.md.tmpl": "8d9b42b2417c1f00f361443d03a4b7765ba59cf59bd0262db8a5901e2e42eb24",
     "src/skills/research-market/SKILL.md.tmpl": "6ee26b5f86328aa13d4c63dbb59ead4f182196fa4add9b604c49070efbf45eb8",
     "src/skills/research-market/templates/market-report.md": "723067460c92c9116a1e635b8812754236c2b383cdc40cb3a64109e5653f530a",
-    "src/skills/research-web/SKILL.md.tmpl": "15879ce4f433d947313714e92f646b3a9c1ea005a32711804c8f590d0c2cb4c8",
+    "src/skills/research-web/SKILL.md.tmpl": "33f190494d224079557dad4c74897d9fff65ef9e395ffcb36b13db3798533e35",
     "src/skills/spawn-evals/SKILL.md.tmpl": "5932b814b96da73947e7cb335a517b5092b09578cf1f369effe3ae36f2c8104a",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
     "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
@@ -250,7 +250,7 @@
       "mode": 420
     },
     "references/_stack/skills/research-web/instructions.md": {
-      "sha256": "eacc9b924aa3447d7d0fba6e3e4862a936f063c2d8934a0e368c3e72f1b77dd2",
+      "sha256": "eec32125bd85441ba952d287a6597fe6f9c89a89f3ee6fb0d346b06528863c17",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/instructions.md": {
@@ -286,7 +286,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "71b16cd2c87340e4f6552c8dbee75b1a672668bfd930ecbddd0dc7db0b0cab61",
+      "sha256": "9b26f6d0f99fa4acd3ff01431ff823e7d325f7be2236be6e2869865f9e1e6268",
       "mode": 420
     }
   }

@@ -56,7 +56,7 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Added
 
-- [Research Web](src/skills/research-web/SKILL.md.tmpl) follows links to original evidence and tries new search angles when important questions remain. Research Market, Research, Create Skill, Create Guidelines and Browse Skills use it for public web searches.
+- [Research Web](src/skills/research-web/SKILL.md.tmpl) follows links to original evidence and explores new angles for open questions. When given a set of search angles, it stays within them and skips Mind Wandering. Research Market, Research, Create Skill, Create Guidelines and Browse Skills use it for public web searches.
 
 - [Research Market](src/skills/research-market/SKILL.md.tmpl) explores adjacent markets with Mind Wandering and brings competitor profiles, demand estimates and entry scenarios together in one Markdown report. Skill Issue now routes market studies to it.
 

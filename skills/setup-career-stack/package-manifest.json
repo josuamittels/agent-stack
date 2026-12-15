@@ -4,7 +4,7 @@
   "name": "setup-career-stack",
   "version": "2.0.1",
   "status": "stable",
-  "stack_version": "0.83.0",
+  "stack_version": "0.83.1",
   "channel": "release",
   "dependencies": [
     {
@@ -59,7 +59,7 @@
     },
     {
       "name": "research-web",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "experimental"
     },
     {
@@ -190,7 +190,7 @@
     "src/skills/research-literature/templates/source.json": "1da2eb9069f4fc2b609b491010f8cfa43d6b62f86ff2adaccecfba80b8205b08",
     "src/skills/research-literature/templates/verification-record.json": "46c98f662a30ba62ca96c55aceb593c5348390e79a71a73e4fbc12077dec2452",
     "src/skills/research-literature/templates/verification.json": "55a0204ab3d5aa3ac1dac5c08d99114c991669875efc6a3a741dd5f3ee24d725",
-    "src/skills/research-web/SKILL.md.tmpl": "15879ce4f433d947313714e92f646b3a9c1ea005a32711804c8f590d0c2cb4c8",
+    "src/skills/research-web/SKILL.md.tmpl": "33f190494d224079557dad4c74897d9fff65ef9e395ffcb36b13db3798533e35",
     "src/skills/research/SKILL.md.tmpl": "4591b6c31ad01488a42dd0a4b70ad41d6bdc154103aaa0758a8a04354644b565",
     "src/skills/research/references/artifacts.md": "5f0b0236505a6368a52e7098462bd1fdf155a5b517d160dc7195b3ee2d3818d6",
     "src/skills/research/references/cli.md": "c821d810a2cc91aeecf05e8088ba40c70f62fa2bcfca537890b52fce455c274a",
@@ -653,7 +653,7 @@
       "mode": 420
     },
     "references/_stack/skills/research-web/instructions.md": {
-      "sha256": "eacc9b924aa3447d7d0fba6e3e4862a936f063c2d8934a0e368c3e72f1b77dd2",
+      "sha256": "eec32125bd85441ba952d287a6597fe6f9c89a89f3ee6fb0d346b06528863c17",
       "mode": 420
     },
     "references/_stack/skills/research/instructions.md": {
@@ -861,7 +861,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "f01ed56db4b99a6778f47b151ad5a1aca7c849c94cf90da68693f9f84115de90",
+      "sha256": "18baa9141d9d5956d39637d9c89ef6d8ad9dd9c45e31fb80863885bca6fc04f7",
       "mode": 420
     }
   }

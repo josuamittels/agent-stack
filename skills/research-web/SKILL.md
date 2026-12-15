@@ -5,9 +5,9 @@ description: Investigate public web questions by opening results, tracing links
   checks, comparisons and non-academic discovery.
 license: MIT
 metadata:
-  version: 0.1.0
+  version: 0.1.1
   status: experimental
-  stack-version: 0.83.0
+  stack-version: 0.83.1
   distribution: release
 ---
 
