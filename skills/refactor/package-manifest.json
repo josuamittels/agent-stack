@@ -4,7 +4,7 @@
   "name": "refactor",
   "version": "0.4.0",
   "status": "experimental",
-  "stack_version": "0.81.0",
+  "stack_version": "0.81.1",
   "channel": "release",
   "dependencies": [
     {
@@ -731,7 +731,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "a9d2bb077a31dc057977655b724909c18b5f9eba30fec1d5596ace094bed6cbc",
+      "sha256": "092c6462b3e7b9838f387de05ee5d804b51e3747ca39d51beb06604f43faa135",
       "mode": 420
     }
   }

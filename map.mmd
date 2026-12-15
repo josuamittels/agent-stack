@@ -17,7 +17,7 @@ config:
 %% Skill Issue, Has Objective Criteria, and Missing Information are decision diamonds.
 %% Yellow process rectangles: disciplines and subprocesses. Yellow hexagons: conditional disciplines. Incoming guideline arrows are dashed; internal guideline connections are plain solid lines.
 %% Missing-information decisions route work through Think Harder and, if unresolved, Ask User Question.
-%% Skill categories that may invoke Spawn Evals route through the objective-criteria decision; Create Skill retains its package-preparation link.
+%% A subgraph arrow applies to every process of its main type. Templates and supporting documents do not count.
 %% Blue document and storage shapes: existing references and collections.
 %% Subgraphs group resources. Connections show organization or source references.
 %% Flow determines columns; prefer short, direct routes with few crossings and bends.
@@ -126,25 +126,15 @@ flowchart LR
     end
 
     skill_issue --> skills
+    skills --> write
+    skills --> has_objective_criteria
     skills --> missing_information
     missing_information --> think_harder
     think_harder --> ask_user_question
-    writing_skills --> has_objective_criteria
-    academics_data_skills --> has_objective_criteria
-    productise --> has_objective_criteria
-    engineering_skills --> has_objective_criteria
-    marketing_skills --> has_objective_criteria
     has_objective_criteria --> spawn_evals
-    create_skill --> has_objective_criteria
-    create_cv --> has_objective_criteria
-    draft_cover_letter --> has_objective_criteria
-    answer_interview --> has_objective_criteria
-    setup_career_stack --> has_objective_criteria
     setup_agent_stack -.- global_routing_template
     setup_agent_stack -.- host_targets
     setup_agent_stack -.- skill_issue
-    career_skills --> write
-    career_skills --> ask_user_question
     setup_career_stack --> compose_career_profile
     setup_career_stack --> create_cv
     setup_career_stack --> draft_cover_letter
@@ -184,11 +174,9 @@ flowchart LR
 
     research --> interrogate
     research --> mind_wandering
-    interrogate --> write
     interrogate -.- interrogate_resources
     research --> research_literature
     research --> think_deeper
-    research --> write
     research_literature -.- erim_journals
     research_literature -.- openalex_docs
     research_literature -.- journal_selection
@@ -297,10 +285,8 @@ flowchart LR
     productise --> shape_product
     productise --> tech_spec_skill
     productise --> build
-    productise --> write
     productise -.- productise_packet
     productise -.- productise_record
-    shape_product --> write
     shape_product --> think_deeper
     shape_product --> mind_wandering
     shape_product --> pre_mortem
@@ -328,11 +314,9 @@ flowchart LR
     answer_interview --> compose_voice_profile
     answer_interview --> compose_career_profile
     answer_interview --> draft_cover_letter
-    answer_interview --> write
     create_cv -.- cv_layout
     update_router -.- agents_template
     update_router -.- router_template
-    admin_skills --> write
     admin_skills --> research_web
     admin_skills --> browse_skills
     admin_skills --> think_deeper
@@ -342,13 +326,10 @@ flowchart LR
     update_changelog -.- versioning
     update_changelog -.- git
     docs -.- create_docs
-    create_docs --> write
     create_docs -.- mermaid
     create_docs -.- nextra_docs
     create_docs -.- docs_deployment
     create_docs -.- nextra_starter
-    quit_the_yap --> write
-    writing_skills --> write
     write -.- english
     write -.- academia
     write -.- dutch
@@ -363,20 +344,11 @@ flowchart LR
     index_minecraft_modpack -.- minecraft_resource_packs
     index_minecraft_modpack -.- docs
     index_minecraft_modpack -.- english
-    index_minecraft_modpack --> has_objective_criteria
     create_minecraft_textures_spec -.- minecraft_resource_packs
     generate_minecraft_textures -.- minecraft_resource_packs
     generate_minecraft_textures -->|Spec missing or invalid| create_minecraft_textures_spec
-    create_minecraft_textures_spec --> has_objective_criteria
-    generate_minecraft_skin --> has_objective_criteria
-    generate_minecraft_textures --> has_objective_criteria
-    generate_historic_portrait --> has_objective_criteria
-    audit_accessibility --> has_objective_criteria
     audit_accessibility -.- accessibility_report
     audit_ux -.- ux_report
-    audit_design --> write
-    audit_ux --> write
-    audit_accessibility --> write
     design_skills -.- aesthetics
     image_tools -.- aesthetics
     video_tools -.- aesthetics
@@ -396,20 +368,17 @@ flowchart LR
     design --> think_deeper
     design --> mind_wandering
     design --> pre_mortem
-    design --> write
     design --> translate
     design --> audit_design
     design -.- gamification
     build -.- gamification
     class gamification document
-    create_branding_guide --> has_objective_criteria
     create_branding_guide -.- brand_guide
     class create_branding_guide skill
     class brand_guide document
     design -.- design_handoff
     class design skill
     class design_handoff document
-    build --> write
     build --> ship
     build --> audit_design
     build -.- aesthetics
@@ -418,7 +387,6 @@ flowchart LR
     build -.- sql
     build -.- mermaid
     build -.- build_verification
-    tech_spec_skill --> write
     tech_spec_skill --> design
     tech_spec_skill -.- tech_spec
     tech_spec_skill -.- tech_spec_template
