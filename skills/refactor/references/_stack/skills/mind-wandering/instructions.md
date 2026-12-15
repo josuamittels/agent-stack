@@ -1,9 +1,9 @@
 ---
 name: "mind-wandering"
 description: "Open creative possibilities through playful association, reframing, changes of representation, and deliberate return. Use to explore unfamiliar directions, escape fixation, or develop an unusual idea while preserving the task's intent."
-version: "0.2.0"
+version: "0.3.0"
 created: "2026-10-27"
-updated: "2026-10-28"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -56,6 +56,8 @@ When task input is needed from the user, route the question through [ask-user-qu
 If any discipline is unavailable, perform it directly and report the fallback. Carry unresolved constraints forward and do not invent answers or pretend the dependency ran.
 
 ## Working rhythm
+
+Use [Write](../write/instructions.md) for finished prose. Choose Storytelling for narratives, Article for essays and Technical for concept plans.
 
 Orient, gather material, wander, return, and develop. Treat these as modes to revisit, not approval gates or a fixed sequence. Continue a productive line while it reveals something. Switch when the current approach repeats, conceals an important relationship, or closes possibilities prematurely.
 

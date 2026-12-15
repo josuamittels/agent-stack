@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "1956cd17509f042029ae45e80a2bb30cc91e0686ae3aabef971ed2fda0b4793c",
+  "catalog_sha256": "d671eb7d087efbdf4baf39d185df2617f1988ab322cebac636520bf2d9f55780",
   "name": "research-web",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.85.0",
+  "stack_version": "0.86.0",
   "channel": "release",
   "dependencies": [
     {
@@ -14,29 +14,39 @@
     },
     {
       "name": "mind-wandering",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "status": "experimental"
     },
     {
       "name": "research-web",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "status": "experimental"
     },
     {
       "name": "think-deeper",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "status": "stable"
     },
     {
       "name": "think-harder",
-      "version": "1.0.0",
+      "version": "1.1.0",
+      "status": "stable"
+    },
+    {
+      "name": "write",
+      "version": "2.4.0",
       "status": "stable"
     }
   ],
   "source_sha256": {
+    "src/guidelines/languages/academia.md": "4f18e52d61ddbe1664e566d08cda1208444d0902751b9275c2f2382c369070b3",
+    "src/guidelines/languages/dutch.md": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
+    "src/guidelines/languages/english.md": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
+    "src/guidelines/languages/french.md": "d636c417d3648038d04f73acb01ddef198de7a97db662b05133ccca52bebaeb2",
+    "src/guidelines/languages/german.md": "501388ee48fe3ffc805b23782e1067c8900e657a445aa11bc326f1dfb2fe0ce7",
     "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
     "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
-    "src/skills/mind-wandering/SKILL.md.tmpl": "481648bbb118eaa0641996b09988d8820e20a58d0def00676a36f239b9155aa0",
+    "src/skills/mind-wandering/SKILL.md.tmpl": "1fa5ac2b2eb8c748e2c518ca4398883bfa6de1a6ec083bdb4d4d1c54a7fc93dd",
     "src/skills/mind-wandering/references/agent-translation-human-creativity-techniques.md": "2f52476f9a6f0564a88cc01b3917d5248650b70ac0d3f51205dc8d23566203bc",
     "src/skills/mind-wandering/references/analogies-and-prompts.md": "19abb3a1557268a3a48638813fdc9600f0aab6a198e0ad2398436600230a271f",
     "src/skills/mind-wandering/references/attention-and-mind-wandering-creativity.md": "1654e222b338d2e5b63e57fe50db7a7322e745fbab784b3ad6b91970d48f8058",
@@ -45,13 +55,34 @@
     "src/skills/mind-wandering/references/generation-and-evaluation-research.md": "b8e7c1dfc831e6333a5a083f1b94813292d36f8952357074c061f33cbbca8a3f",
     "src/skills/mind-wandering/references/measuring-creativity.md": "16b609160b6eb851194d074fedb6f18e9d9cffc3618cbfe0baed1a0968409074",
     "src/skills/mind-wandering/references/research-incubation.md": "0173515d567219704de892cc22b3f07b42b2d62fdd733b16d715d53c46d16e18",
-    "src/skills/research-web/SKILL.md.tmpl": "33f190494d224079557dad4c74897d9fff65ef9e395ffcb36b13db3798533e35",
-    "src/skills/think-deeper/SKILL.md.tmpl": "c634bbbac5889fb7cce34a9e9325f77c954050664400154ed0f59f0b2471bedf",
-    "src/skills/think-harder/SKILL.md.tmpl": "be727f5f934e431ab6aebdedc70c0059c0020667d7d9732bd931f51490ae15c3"
+    "src/skills/research-web/SKILL.md.tmpl": "456c3308aad4abfe1d51fec419cb6ebac0213705f3c6dbc4ba0a0d98a97477ad",
+    "src/skills/think-deeper/SKILL.md.tmpl": "861f792abca3befe1f5f503656444eea012fde18e7a6378e1583c50de178f538",
+    "src/skills/think-harder/SKILL.md.tmpl": "6a74fa8fa3e2205230405ed6720faf1c852ffeb019214619d48e5749ebbaaf11",
+    "src/skills/write/SKILL.md.tmpl": "94fd2ca7a998066ff27b348c87a3e5336951be008c061e004bf4b7e3eee4cca2"
   },
   "files": {
     "LICENSE": {
       "sha256": "cefec577d7399313b978e334d814d4bf6b3be3dbee1ea4fcf8ee2100be6b00c1",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/academia.md": {
+      "sha256": "4f18e52d61ddbe1664e566d08cda1208444d0902751b9275c2f2382c369070b3",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/dutch.md": {
+      "sha256": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/english.md": {
+      "sha256": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/french.md": {
+      "sha256": "d636c417d3648038d04f73acb01ddef198de7a97db662b05133ccca52bebaeb2",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/german.md": {
+      "sha256": "501388ee48fe3ffc805b23782e1067c8900e657a445aa11bc326f1dfb2fe0ce7",
       "mode": 420
     },
     "references/_stack/runtime/paths.py": {
@@ -63,7 +94,7 @@
       "mode": 420
     },
     "references/_stack/skills/mind-wandering/instructions.md": {
-      "sha256": "6202f29e71fc67d9b9a47a04be6579f40f469fc69be76e665a2c573b8462b812",
+      "sha256": "9465587eb741815386a15b54a23f250a03566247143ae14863fdc3b11c4bdaa0",
       "mode": 420
     },
     "references/_stack/skills/mind-wandering/references/agent-translation-human-creativity-techniques.md": {
@@ -99,19 +130,23 @@
       "mode": 420
     },
     "references/_stack/skills/research-web/instructions.md": {
-      "sha256": "eec32125bd85441ba952d287a6597fe6f9c89a89f3ee6fb0d346b06528863c17",
+      "sha256": "180c2a6f5be816e2f36d1919a31b11d331988106d0896aba12ed6af6f03439b8",
       "mode": 420
     },
     "references/_stack/skills/think-deeper/instructions.md": {
-      "sha256": "94c9be353df6cc148730136f23aa360f0441616697217fea9923120e155b24e2",
+      "sha256": "0b7f20258b3235ebbf8c4a00bdb1452dea289103db50c51f388ae86aefdd69ac",
       "mode": 420
     },
     "references/_stack/skills/think-harder/instructions.md": {
-      "sha256": "2e72b81a47cd6e26af8e5b061a2b21f8a8dee0944f760deeaa1a92baddbdf25b",
+      "sha256": "56fa95145c1be14c143a00b58cb7421caad4d6476cc68aa90a284d9efe536095",
+      "mode": 420
+    },
+    "references/_stack/skills/write/instructions.md": {
+      "sha256": "4e65e6d5e5dc5981c1f644f2eb60830f4d6841cd876ccda70e76560f385900fb",
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "aad591d080e88cee62cc53ef1d2cc3e7fb86a3400a1df18b5c65dd6d7900763c",
+      "sha256": "153ade5eb3ae1b4b938fcbe9e5b6a7000bf18a9d394f406de9234d266b88526e",
       "mode": 420
     }
   }

@@ -5,9 +5,9 @@ description: Extract a brand's visual identity, voice and behavior from a
   Design, Build and design systems.
 license: MIT
 metadata:
-  version: 0.2.0
+  version: 0.3.0
   status: experimental
-  stack-version: 0.85.0
+  stack-version: 0.86.0
   distribution: release
 ---
 

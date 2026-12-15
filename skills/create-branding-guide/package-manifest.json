@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "1956cd17509f042029ae45e80a2bb30cc91e0686ae3aabef971ed2fda0b4793c",
+  "catalog_sha256": "d671eb7d087efbdf4baf39d185df2617f1988ab322cebac636520bf2d9f55780",
   "name": "create-branding-guide",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.85.0",
+  "stack_version": "0.86.0",
   "channel": "release",
   "dependencies": [
     {
@@ -14,33 +14,44 @@
     },
     {
       "name": "create-branding-guide",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "status": "experimental"
     },
     {
       "name": "spawn-evals",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "status": "stable"
     },
     {
       "name": "think-harder",
-      "version": "1.0.0",
+      "version": "1.1.0",
+      "status": "stable"
+    },
+    {
+      "name": "write",
+      "version": "2.4.0",
       "status": "stable"
     }
   ],
   "source_sha256": {
     "src/evals/create-branding-guide/checks.py": "7f380f8682ae01de3f088afa6fe3455387fabedffe4fabbbae8b7bd3b4220bc3",
     "src/evals/create-branding-guide/rubric.json": "e0872ff72bffba68b3774d82d05a7863539744381da4d8be3861fc85c5bf731f",
+    "src/guidelines/languages/academia.md": "4f18e52d61ddbe1664e566d08cda1208444d0902751b9275c2f2382c369070b3",
+    "src/guidelines/languages/dutch.md": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
+    "src/guidelines/languages/english.md": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
+    "src/guidelines/languages/french.md": "d636c417d3648038d04f73acb01ddef198de7a97db662b05133ccca52bebaeb2",
+    "src/guidelines/languages/german.md": "501388ee48fe3ffc805b23782e1067c8900e657a445aa11bc326f1dfb2fe0ce7",
     "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
     "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
-    "src/skills/create-branding-guide/SKILL.md.tmpl": "1c32356c9fe1ae2e40a60b939b55062e61690db1a127f0d0726b85c0c6d97190",
+    "src/skills/create-branding-guide/SKILL.md.tmpl": "2f0eb2f9ad3b16a84bcd095a59ad6f6d2017a57db15192c2aacd9d35bf9b246d",
     "src/skills/create-branding-guide/templates/BRAND.md": "cc005b9166a16e4973fb69277232441eafddc886b39f78964ea5b06d63267dd0",
-    "src/skills/spawn-evals/SKILL.md.tmpl": "5932b814b96da73947e7cb335a517b5092b09578cf1f369effe3ae36f2c8104a",
+    "src/skills/spawn-evals/SKILL.md.tmpl": "beb26a43391c960fd9137f2ef5e64bce2d2d1dda09466be3a29fac4a2fe8deb0",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
     "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
     "src/skills/spawn-evals/scripts/checklib.py": "2cca20c1b4544d6cbf34ff8ace8d60480883291af139064bc2723a1ebd33f709",
     "src/skills/spawn-evals/scripts/runner.py": "d9198eb9bf7596851193801f8fa3bb1eacbc65878e63f398b6bc119f35310fb7",
-    "src/skills/think-harder/SKILL.md.tmpl": "be727f5f934e431ab6aebdedc70c0059c0020667d7d9732bd931f51490ae15c3"
+    "src/skills/think-harder/SKILL.md.tmpl": "6a74fa8fa3e2205230405ed6720faf1c852ffeb019214619d48e5749ebbaaf11",
+    "src/skills/write/SKILL.md.tmpl": "94fd2ca7a998066ff27b348c87a3e5336951be008c061e004bf4b7e3eee4cca2"
   },
   "files": {
     "LICENSE": {
@@ -55,6 +66,26 @@
       "sha256": "e0872ff72bffba68b3774d82d05a7863539744381da4d8be3861fc85c5bf731f",
       "mode": 420
     },
+    "references/_stack/guidelines/languages/academia.md": {
+      "sha256": "4f18e52d61ddbe1664e566d08cda1208444d0902751b9275c2f2382c369070b3",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/dutch.md": {
+      "sha256": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/english.md": {
+      "sha256": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/french.md": {
+      "sha256": "d636c417d3648038d04f73acb01ddef198de7a97db662b05133ccca52bebaeb2",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/german.md": {
+      "sha256": "501388ee48fe3ffc805b23782e1067c8900e657a445aa11bc326f1dfb2fe0ce7",
+      "mode": 420
+    },
     "references/_stack/runtime/paths.py": {
       "sha256": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
       "mode": 420
@@ -64,7 +95,7 @@
       "mode": 420
     },
     "references/_stack/skills/create-branding-guide/instructions.md": {
-      "sha256": "b071dedc4500dfa22079da2a25e035038799318d402938b4b391add59f4e9438",
+      "sha256": "a520bdaf33c4f896bae0854a2aa0908c6d977a023b87738d561239d6a6175cbc",
       "mode": 420
     },
     "references/_stack/skills/create-branding-guide/templates/BRAND.md": {
@@ -72,7 +103,7 @@
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/instructions.md": {
-      "sha256": "2eaa355d6c9c2be97ff43249bbdecd4b62ae03050b903abd84288a481998fac6",
+      "sha256": "208ff83745ce00d076b9e8669e27b448cf176450121c0a64b3cc1882fe932d1b",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/references/package-setup.md": {
@@ -92,11 +123,15 @@
       "mode": 420
     },
     "references/_stack/skills/think-harder/instructions.md": {
-      "sha256": "2e72b81a47cd6e26af8e5b061a2b21f8a8dee0944f760deeaa1a92baddbdf25b",
+      "sha256": "56fa95145c1be14c143a00b58cb7421caad4d6476cc68aa90a284d9efe536095",
+      "mode": 420
+    },
+    "references/_stack/skills/write/instructions.md": {
+      "sha256": "4e65e6d5e5dc5981c1f644f2eb60830f4d6841cd876ccda70e76560f385900fb",
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "dfc0159114df91f2bd11249e80a2e537a856d14b4cfb0f9dbd0496e6dd9dffd8",
+      "sha256": "949c4d49de9ad3ca1362979277b52f91f38b38e27706b9822fe85a88566fa289",
       "mode": 420
     }
   }

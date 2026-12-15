@@ -1,9 +1,9 @@
 ---
 name: "design"
 description: "Plan visual UI/UX for a new feature, product, or redesign in its repository and design system. Resolve structure, aesthetics, interactions, content, and states into an implementable handoff before Build changes the interface."
-version: "0.3.0"
+version: "0.4.0"
 created: "2026-11-15"
-updated: "2026-12-10"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -49,6 +49,8 @@ When task input is needed from the user, route the question through [ask-user-qu
 If any discipline is unavailable, perform it directly and report the fallback. Carry unresolved constraints forward and do not invent answers or pretend the dependency ran.
 
 ## Workflow
+
+Use [Write](../write/instructions.md) in Technical style for the design rationale and implementation handoff. Follow the product voice for interface copy.
 
 Scale the work to the decisions still open. A local change can return a compact amendment to the existing design. A new product needs its primary journeys, shared structure, and visual system, with more detail on consequential or unfamiliar interactions. Reuse evidence and guidance already read in this task.
 

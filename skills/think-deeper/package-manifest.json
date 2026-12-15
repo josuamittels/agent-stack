@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "1956cd17509f042029ae45e80a2bb30cc91e0686ae3aabef971ed2fda0b4793c",
+  "catalog_sha256": "d671eb7d087efbdf4baf39d185df2617f1988ab322cebac636520bf2d9f55780",
   "name": "think-deeper",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.85.0",
+  "stack_version": "0.86.0",
   "channel": "release",
   "dependencies": [
     {
@@ -14,24 +14,55 @@
     },
     {
       "name": "think-deeper",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "status": "stable"
     },
     {
       "name": "think-harder",
-      "version": "1.0.0",
+      "version": "1.1.0",
+      "status": "stable"
+    },
+    {
+      "name": "write",
+      "version": "2.4.0",
       "status": "stable"
     }
   ],
   "source_sha256": {
+    "src/guidelines/languages/academia.md": "4f18e52d61ddbe1664e566d08cda1208444d0902751b9275c2f2382c369070b3",
+    "src/guidelines/languages/dutch.md": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
+    "src/guidelines/languages/english.md": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
+    "src/guidelines/languages/french.md": "d636c417d3648038d04f73acb01ddef198de7a97db662b05133ccca52bebaeb2",
+    "src/guidelines/languages/german.md": "501388ee48fe3ffc805b23782e1067c8900e657a445aa11bc326f1dfb2fe0ce7",
     "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
     "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
-    "src/skills/think-deeper/SKILL.md.tmpl": "c634bbbac5889fb7cce34a9e9325f77c954050664400154ed0f59f0b2471bedf",
-    "src/skills/think-harder/SKILL.md.tmpl": "be727f5f934e431ab6aebdedc70c0059c0020667d7d9732bd931f51490ae15c3"
+    "src/skills/think-deeper/SKILL.md.tmpl": "861f792abca3befe1f5f503656444eea012fde18e7a6378e1583c50de178f538",
+    "src/skills/think-harder/SKILL.md.tmpl": "6a74fa8fa3e2205230405ed6720faf1c852ffeb019214619d48e5749ebbaaf11",
+    "src/skills/write/SKILL.md.tmpl": "94fd2ca7a998066ff27b348c87a3e5336951be008c061e004bf4b7e3eee4cca2"
   },
   "files": {
     "LICENSE": {
       "sha256": "cefec577d7399313b978e334d814d4bf6b3be3dbee1ea4fcf8ee2100be6b00c1",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/academia.md": {
+      "sha256": "4f18e52d61ddbe1664e566d08cda1208444d0902751b9275c2f2382c369070b3",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/dutch.md": {
+      "sha256": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/english.md": {
+      "sha256": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/french.md": {
+      "sha256": "d636c417d3648038d04f73acb01ddef198de7a97db662b05133ccca52bebaeb2",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/german.md": {
+      "sha256": "501388ee48fe3ffc805b23782e1067c8900e657a445aa11bc326f1dfb2fe0ce7",
       "mode": 420
     },
     "references/_stack/runtime/paths.py": {
@@ -43,15 +74,19 @@
       "mode": 420
     },
     "references/_stack/skills/think-deeper/instructions.md": {
-      "sha256": "94c9be353df6cc148730136f23aa360f0441616697217fea9923120e155b24e2",
+      "sha256": "0b7f20258b3235ebbf8c4a00bdb1452dea289103db50c51f388ae86aefdd69ac",
       "mode": 420
     },
     "references/_stack/skills/think-harder/instructions.md": {
-      "sha256": "2e72b81a47cd6e26af8e5b061a2b21f8a8dee0944f760deeaa1a92baddbdf25b",
+      "sha256": "56fa95145c1be14c143a00b58cb7421caad4d6476cc68aa90a284d9efe536095",
+      "mode": 420
+    },
+    "references/_stack/skills/write/instructions.md": {
+      "sha256": "4e65e6d5e5dc5981c1f644f2eb60830f4d6841cd876ccda70e76560f385900fb",
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "14f2aba396d9d7bc09dbff522194af3f5bf51397ff1565354c2055c90ec003ea",
+      "sha256": "33842a8a51d58f19945087eaba930effa6024a8c7c47c8ffe310b39a2bdfd36c",
       "mode": 420
     }
   }

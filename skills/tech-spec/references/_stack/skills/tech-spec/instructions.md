@@ -1,9 +1,9 @@
 ---
 name: "tech-spec"
 description: "Translate a product pitch and shaped idea into a repository-aware technical specification and dependency-ordered implementation plan, covering behavior, design, architecture, data, operations, verification, and release."
-version: "0.1.0"
+version: "0.2.0"
 created: "2026-12-11"
-updated: "2026-12-11"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -88,7 +88,7 @@ For structural verification, maintain a traceability record in task context usin
 
 ### 6. Assemble and review the specification
 
-Apply [Write](../write/instructions.md) before composing the deliverable. Use the template to assemble one readable spec. Scale or merge sections according to the guideline, remove unused prompts, and preserve meaningful unknowns. Keep essential context in the document and link detailed authorities with their revision when known.
+Apply [Write](../write/instructions.md) in Technical style before composing the deliverable. Use the template to assemble one readable spec. Scale or merge sections according to the guideline, remove unused prompts, and preserve meaningful unknowns. Keep essential context in the document and link detailed authorities with their revision when known.
 
 Read the complete result as an implementer and an operator. Reconcile scope, requirements, experience states, diagrams, contracts, tasks, dependencies, verification, and recovery. Check every in-scope requirement has acceptance coverage and implementation responsibility. Explain justified enabling work. Record material risks, assumptions, and unresolved decisions with affected work and a resolution gate.
 

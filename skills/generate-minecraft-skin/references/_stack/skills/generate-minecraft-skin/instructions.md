@@ -1,7 +1,7 @@
 ---
 name: generate-minecraft-skin
 description: "Turn an idea, character description, picture or existing skin into an importable Minecraft player skin PNG for a specific edition, model and layer choice."
-version: "0.2.0"
+version: "0.3.0"
 created: "2026-12-15"
 updated: "2026-12-15"
 author:
@@ -35,6 +35,8 @@ When task input is needed from the user, route the question through [ask-user-qu
 If any discipline is unavailable, perform it directly and report the fallback. Carry unresolved constraints forward and do not invent answers or pretend the dependency ran.
 
 ## Workflow
+
+Use [Write](../write/instructions.md) in Technical style for import instructions and verification notes.
 
 ### 1. Choose the import target
 

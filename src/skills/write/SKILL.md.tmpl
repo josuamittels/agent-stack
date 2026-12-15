@@ -1,9 +1,9 @@
 ---
 name: write
 description: "Write, edit, and translate any prose people will read, including product interfaces, websites, documentation, articles, and messages. Apply when producing human-facing text, including within implementation tasks, to preserve meaning, fit the intended voice and audience, and remove formulaic AI phrasing."
-version: "2.3.0"
+version: "2.4.0"
 created: "2026-10-24"
-updated: "2026-12-12"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -44,6 +44,16 @@ Use the user's purpose, audience, output language, format, length, tone, brand g
 Default to clear language appropriate to the reader and medium. Do not impose a generic persona, forced friendliness, or an operator voice. A brief interface message needs different treatment from an essay.
 
 The user's direct instructions take priority over defaults. An explicit stylistic deviation overrides the relevant convention only. Continue to apply the remaining guidance. Stylistic permission does not authorize factual invention or misrepresentation.
+
+Choose the style for each part of the deliverable before drafting. Follow explicit user instructions and the owning workflow's more specific guidance.
+
+- Use Technical for audits, plans, specifications, documentation, reference profiles, decision records and implementation handoffs.
+- Use Absolute for concise findings, executive summaries and CV bullets. Retain material qualifications.
+- Use Academic for scholarly reports, literature reviews and research articles.
+- Use Article for public explainers and market analysis written for a general audience. Use Storytelling for narrative passages.
+- Use general conventions and the supplied voice for personal letters, interview answers, brand examples and interface copy. In translations, retain the source register unless the user requests a change.
+
+Apply these choices to authored prose only. Preserve verbatim evidence, templates, identifiers and machine-readable fields.
 
 ### 2. Read the required language guidance
 

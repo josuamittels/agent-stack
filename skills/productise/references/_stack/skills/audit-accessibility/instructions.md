@@ -1,9 +1,9 @@
 ---
 name: "audit-accessibility"
 description: "Audit a supplied interface, design, infographic, document, or media artifact against applicable accessibility standards. Fill a modular report.md with evidenced criterion outcomes, transparent scores, and prioritized remediation and verification actions."
-version: "0.1.2"
+version: "0.2.0"
 created: "2026-11-12"
-updated: "2026-11-14"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -83,7 +83,7 @@ Give unknowns verification actions with the input/environment/test needed. Separ
 
 Read and copy [templates/report.md](templates/report.md) for every invocation. Use a fresh audit directory at the requested destination, otherwise a writable project output location under `audits/accessibility/<artifact-slug>/<unique-run>/`. Preserve earlier reports. If persistent storage is unavailable, return the filled Markdown and state the saving limitation.
 
-Fill common sections, instantiate applicable modules, and remove unused modules, authoring notes, and placeholder rows. Adapt titles, narrative, tables, and depth to the artifact. Use [Write](../write/instructions.md) for the output language. Keep machine fields and criterion IDs stable across translations.
+Fill common sections, instantiate applicable modules, and remove unused modules, authoring notes, and placeholder rows. Adapt titles, narrative, tables, and depth to the artifact. Use [Write](../write/instructions.md) in Technical style for the output language. Keep machine fields and criterion IDs stable across translations.
 
 Save `audit.json` beside `report.md` using the rubric's data contract. It is the reproducible assessment register. Calculate the raw counts and two descriptive scores exactly as specified. Show denominators, critical/high barriers, and unknown scope beside the scores. Keep advisory outcomes separate. A zero denominator is not a perfect result. Never call the metrics percent compliance or use them to declare conformance.
 

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "1956cd17509f042029ae45e80a2bb30cc91e0686ae3aabef971ed2fda0b4793c",
+  "catalog_sha256": "d671eb7d087efbdf4baf39d185df2617f1988ab322cebac636520bf2d9f55780",
   "name": "audit-accessibility",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.85.0",
+  "stack_version": "0.86.0",
   "channel": "release",
   "dependencies": [
     {
@@ -14,27 +14,27 @@
     },
     {
       "name": "audit-accessibility",
-      "version": "0.1.2",
+      "version": "0.2.0",
       "status": "experimental"
     },
     {
       "name": "check-colour-contrast",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "status": "stable"
     },
     {
       "name": "spawn-evals",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "status": "stable"
     },
     {
       "name": "think-harder",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "status": "stable"
     },
     {
       "name": "write",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "status": "stable"
     }
   ],
@@ -64,18 +64,18 @@
     "src/guidelines/languages/german.md": "501388ee48fe3ffc805b23782e1067c8900e657a445aa11bc326f1dfb2fe0ce7",
     "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
     "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
-    "src/skills/audit-accessibility/SKILL.md.tmpl": "ae2af447e98561ed884127ac5256752a2a5f6f05f6eeea2c700fc5905e4ba19c",
+    "src/skills/audit-accessibility/SKILL.md.tmpl": "9b41a14ebdf906872527b6d8169f49c66c1dd5461e3a130f30d0ec1488bb5d68",
     "src/skills/audit-accessibility/references/rubric.md": "b27bd7b65c2d9da3032ae393bc61bd1ae59d661dcd6bcac9348d2ed8cb718608",
     "src/skills/audit-accessibility/templates/report.md": "a5c521be9b306a8de06e2c621eb1cb4bbb1700b17b0578ccc94fd19a22fdb780",
-    "src/skills/check-colour-contrast/SKILL.md.tmpl": "be0c848279a150205075641c8661cf7d75a280d69c8b7f065f366a19317e5529",
+    "src/skills/check-colour-contrast/SKILL.md.tmpl": "bf56e17ac0689fe6a33f8d0370bb9f953b36221f26bca6c71ffb0cd27b13c168",
     "src/skills/check-colour-contrast/scripts/check-colour-contrast.mjs": "5c6e7a443cd1fa3625bdc2020f1123279a6adec016ccdf68ffa18c26d190fc3c",
-    "src/skills/spawn-evals/SKILL.md.tmpl": "5932b814b96da73947e7cb335a517b5092b09578cf1f369effe3ae36f2c8104a",
+    "src/skills/spawn-evals/SKILL.md.tmpl": "beb26a43391c960fd9137f2ef5e64bce2d2d1dda09466be3a29fac4a2fe8deb0",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
     "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
     "src/skills/spawn-evals/scripts/checklib.py": "2cca20c1b4544d6cbf34ff8ace8d60480883291af139064bc2723a1ebd33f709",
     "src/skills/spawn-evals/scripts/runner.py": "d9198eb9bf7596851193801f8fa3bb1eacbc65878e63f398b6bc119f35310fb7",
-    "src/skills/think-harder/SKILL.md.tmpl": "be727f5f934e431ab6aebdedc70c0059c0020667d7d9732bd931f51490ae15c3",
-    "src/skills/write/SKILL.md.tmpl": "0c767c8cadae3af68bf48e14ddbea30695cd93304c28b94cd2a66e9426e9790c"
+    "src/skills/think-harder/SKILL.md.tmpl": "6a74fa8fa3e2205230405ed6720faf1c852ffeb019214619d48e5749ebbaaf11",
+    "src/skills/write/SKILL.md.tmpl": "94fd2ca7a998066ff27b348c87a3e5336951be008c061e004bf4b7e3eee4cca2"
   },
   "files": {
     "LICENSE": {
@@ -183,7 +183,7 @@
       "mode": 420
     },
     "references/_stack/skills/audit-accessibility/instructions.md": {
-      "sha256": "3cd1e801ba06374b4f9c447ecf657e8185337b4263795c7448816a6a35662eb9",
+      "sha256": "b6819d4bc7a5998913daeda585b0f0c6f24609e121451caf810b586e23017eed",
       "mode": 420
     },
     "references/_stack/skills/audit-accessibility/references/rubric.md": {
@@ -195,7 +195,7 @@
       "mode": 420
     },
     "references/_stack/skills/check-colour-contrast/instructions.md": {
-      "sha256": "5239b89b2b9e377f9dd0e938fde854ac7ba707bb13951d17fdefb9bac1a725ca",
+      "sha256": "473b7ef6242164b5131ea1cb905212f779f7d676e7280476e207d68fd220287b",
       "mode": 420
     },
     "references/_stack/skills/check-colour-contrast/scripts/check-colour-contrast.mjs": {
@@ -203,7 +203,7 @@
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/instructions.md": {
-      "sha256": "2eaa355d6c9c2be97ff43249bbdecd4b62ae03050b903abd84288a481998fac6",
+      "sha256": "208ff83745ce00d076b9e8669e27b448cf176450121c0a64b3cc1882fe932d1b",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/references/package-setup.md": {
@@ -223,15 +223,15 @@
       "mode": 420
     },
     "references/_stack/skills/think-harder/instructions.md": {
-      "sha256": "2e72b81a47cd6e26af8e5b061a2b21f8a8dee0944f760deeaa1a92baddbdf25b",
+      "sha256": "56fa95145c1be14c143a00b58cb7421caad4d6476cc68aa90a284d9efe536095",
       "mode": 420
     },
     "references/_stack/skills/write/instructions.md": {
-      "sha256": "a74029ea8d0e0c9613b0dc5e54d08d52d830f5477399d9478af7bfd0ec0cc2dc",
+      "sha256": "4e65e6d5e5dc5981c1f644f2eb60830f4d6841cd876ccda70e76560f385900fb",
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "71753f8859bc887c3c0cae52b53ac6c0bef1c7de2f58b4c5718589763ffe9838",
+      "sha256": "036e609444b38031791294c031c99f366ab7e1f26133ae512e727ed9a2d3d199",
       "mode": 420
     }
   }

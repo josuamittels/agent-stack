@@ -1,9 +1,9 @@
 ---
 name: "audit-ux"
 description: "Audit how well a supplied design, interface, or information artifact serves its users' jobs, needs, expectations, and tasks. Clarify unresolved customer context, include an accessibility sub-audit, and fill a modular UX report with evidence, prioritized improvements, and validation actions."
-version: "0.2.0"
+version: "0.3.0"
 created: "2026-11-12"
-updated: "2026-11-17"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -102,7 +102,7 @@ Separate repairs, design explorations, and verification/research actions. Give e
 
 Read and copy [templates/report.md](templates/report.md) for every invocation. Save a fresh `report.md` at the requested destination, otherwise under a writable project output path `audits/ux/<artifact-slug>/<unique-run>/`. Preserve older reports. Keep the accessibility helper's artifacts in the subfolder specified above. If saving is unavailable, return filled Markdown and disclose the limitation.
 
-Retain the common sections and only applicable modules, combining or adding sections for mixed and unanticipated formats. Remove authoring notes and placeholder rows. Apply [Write](../write/instructions.md) for the requested language and reader. Link the actual accessibility outputs, not their reusable templates.
+Retain the common sections and only applicable modules, combining or adding sections for mixed and unanticipated formats. Remove authoring notes and placeholder rows. Apply [Write](../write/instructions.md) in Technical style for the requested language and reader. Link the actual accessibility outputs, not their reusable templates.
 
 Before delivery, trace findings to user/tasks and evidence, check task/scope coverage, remove unsupported behavior claims, reconcile the accessibility handoff, and ensure the action list covers retained findings and material unknowns. Resolve customer questions before dependent conclusions or clearly mark a user-authorized provisional assessment. Do not declare usability validated from this inspection. Use an overall numeric UX score only when the user requests a defined rubric; keep judgments and evidence coverage explicit.
 

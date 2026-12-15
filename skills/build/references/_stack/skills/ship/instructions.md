@@ -1,9 +1,9 @@
 ---
 name: "ship"
 description: "Ship a reviewed change by following the target repository's release, changelog, test, and Git workflow. Use when asked to ship, release, push, or create or update a pull request."
-version: "0.10.0"
+version: "0.11.0"
 created: "2026-10-26"
-updated: "2026-11-13"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -47,6 +47,8 @@ When task input is needed from the user, route the question through [ask-user-qu
 If any discipline is unavailable, perform it directly and report the fallback. Carry unresolved constraints forward and do not invent answers or pretend the dependency ran.
 
 ## Workflow
+
+Use [Write](../write/instructions.md) in Technical style for delivery plans and pull request descriptions.
 
 ### 1. Establish the repository and delivery request
 

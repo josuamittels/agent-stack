@@ -6,7 +6,7 @@ This file records the coordinated version of the Agent Stack and snapshots the v
 
 | Field | Value |
 | --- | --- |
-| Version | `0.85.0` |
+| Version | `0.86.0` |
 | Status | `experimental` |
 | Recorded | `2026-12-15` |
 | Release date | Not released |
@@ -60,38 +60,38 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Reference | `src/guidelines/wireframes/reference.md` | `0.1.0` | `experimental` |
 | Skill | `src/skills/answer-interview/SKILL.md.tmpl` | `2.0.1` | `stable` |
 | Discipline | `src/skills/ask-user-question/SKILL.md.tmpl` | `1.0.0` | `stable` |
-| Skill | `src/skills/audit-accessibility/SKILL.md.tmpl` | `0.1.2` | `experimental` |
-| Skill | `src/skills/audit-design/SKILL.md.tmpl` | `0.3.0` | `experimental` |
-| Skill | `src/skills/audit-ux/SKILL.md.tmpl` | `0.2.0` | `experimental` |
-| Discipline | `src/skills/browse-skills/SKILL.md.tmpl` | `1.2.0` | `stable` |
-| Skill | `src/skills/build/SKILL.md.tmpl` | `0.3.0` | `experimental` |
-| Discipline | `src/skills/check-colour-contrast/SKILL.md.tmpl` | `1.1.0` | `stable` |
+| Skill | `src/skills/audit-accessibility/SKILL.md.tmpl` | `0.2.0` | `experimental` |
+| Skill | `src/skills/audit-design/SKILL.md.tmpl` | `0.4.0` | `experimental` |
+| Skill | `src/skills/audit-ux/SKILL.md.tmpl` | `0.3.0` | `experimental` |
+| Discipline | `src/skills/browse-skills/SKILL.md.tmpl` | `1.3.0` | `stable` |
+| Skill | `src/skills/build/SKILL.md.tmpl` | `0.4.0` | `experimental` |
+| Discipline | `src/skills/check-colour-contrast/SKILL.md.tmpl` | `1.2.0` | `stable` |
 | Skill | `src/skills/compose-career-profile/SKILL.md.tmpl` | `1.1.1` | `stable` |
 | Reference | `src/skills/compose-voice-profile/references/professional-voice-profile.md` | `2.0.0` | `stable` |
 | Skill | `src/skills/compose-voice-profile/SKILL.md.tmpl` | `1.1.0` | `stable` |
 | Discipline | `src/skills/convert-colour/SKILL.md.tmpl` | `1.1.0` | `stable` |
-| Skill | `src/skills/create-branding-guide/SKILL.md.tmpl` | `0.2.0` | `experimental` |
+| Skill | `src/skills/create-branding-guide/SKILL.md.tmpl` | `0.3.0` | `experimental` |
 | Skill | `src/skills/create-cv/SKILL.md.tmpl` | `2.0.1` | `stable` |
 | Reference | `src/skills/create-docs/references/nextra-docs.md` | `0.2.0` | `experimental` |
 | Skill | `src/skills/create-docs/SKILL.md.tmpl` | `0.6.0` | `experimental` |
 | Skill | `src/skills/create-guidelines/SKILL.md.tmpl` | `0.7.0` | `experimental` |
-| Skill | `src/skills/index-minecraft-modpack/SKILL.md.tmpl` | `1.0.0` | `stable` |
-| Skill | `src/skills/create-minecraft-textures-spec/SKILL.md.tmpl` | `1.0.0` | `stable` |
-| Skill | `src/skills/create-skill/SKILL.md.tmpl` | `0.15.0` | `experimental` |
-| Skill | `src/skills/design/SKILL.md.tmpl` | `0.3.0` | `experimental` |
-| Skill | `src/skills/discover-branding/SKILL.md.tmpl` | `0.1.0` | `experimental` |
+| Skill | `src/skills/index-minecraft-modpack/SKILL.md.tmpl` | `1.1.0` | `stable` |
+| Skill | `src/skills/create-minecraft-textures-spec/SKILL.md.tmpl` | `1.1.0` | `stable` |
+| Skill | `src/skills/create-skill/SKILL.md.tmpl` | `0.16.0` | `experimental` |
+| Skill | `src/skills/design/SKILL.md.tmpl` | `0.4.0` | `experimental` |
+| Skill | `src/skills/discover-branding/SKILL.md.tmpl` | `0.2.0` | `experimental` |
 | Skill | `src/skills/draft-cover-letter/SKILL.md.tmpl` | `2.0.1` | `stable` |
-| Skill | `src/skills/generate-historic-portrait/SKILL.md.tmpl` | `1.0.0` | `stable` |
-| Skill | `src/skills/generate-minecraft-skin/SKILL.md.tmpl` | `0.2.0` | `experimental` |
-| Skill | `src/skills/generate-minecraft-textures/SKILL.md.tmpl` | `1.0.0` | `stable` |
+| Skill | `src/skills/generate-historic-portrait/SKILL.md.tmpl` | `1.1.0` | `stable` |
+| Skill | `src/skills/generate-minecraft-skin/SKILL.md.tmpl` | `0.3.0` | `experimental` |
+| Skill | `src/skills/generate-minecraft-textures/SKILL.md.tmpl` | `1.1.0` | `stable` |
 | Reference | `src/skills/interrogate/references/dossier.md` | `0.1.0` | `experimental` |
 | Skill | `src/skills/interrogate/SKILL.md.tmpl` | `0.1.1` | `experimental` |
-| Discipline | `src/skills/mind-wandering/SKILL.md.tmpl` | `0.2.0` | `experimental` |
-| Discipline | `src/skills/pre-mortem/SKILL.md.tmpl` | `0.2.0` | `experimental` |
+| Discipline | `src/skills/mind-wandering/SKILL.md.tmpl` | `0.3.0` | `experimental` |
+| Discipline | `src/skills/pre-mortem/SKILL.md.tmpl` | `0.3.0` | `experimental` |
 | Skill | `src/skills/productise/SKILL.md.tmpl` | `0.1.0` | `experimental` |
 | Discipline | `src/skills/quit-the-yap/SKILL.md.tmpl` | `0.3.0` | `experimental` |
-| Skill | `src/skills/refactor/SKILL.md.tmpl` | `0.4.0` | `experimental` |
-| Discipline | `src/skills/release-agent-stack/SKILL.md.tmpl` | `1.0.0` | `stable` |
+| Skill | `src/skills/refactor/SKILL.md.tmpl` | `0.5.0` | `experimental` |
+| Discipline | `src/skills/release-agent-stack/SKILL.md.tmpl` | `1.1.0` | `stable` |
 | Reference | `src/skills/research-literature/references/arxiv-docs.md` | `1.0.0` | `stable` |
 | Reference | `src/skills/research-literature/references/crossref-docs.md` | `1.0.0` | `stable` |
 | Reference | `src/skills/research-literature/references/databases.md` | `1.0.1` | `stable` |
@@ -102,31 +102,31 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Reference | `src/skills/research-literature/references/qualification-gate.md` | `1.2.1` | `stable` |
 | Reference | `src/skills/research-literature/references/secondary-discovery.md` | `1.0.1` | `stable` |
 | Reference | `src/skills/research-literature/references/semantic-scholar-docs.md` | `1.0.0` | `stable` |
-| Discipline | `src/skills/research-literature/SKILL.md.tmpl` | `1.2.1` | `stable` |
+| Discipline | `src/skills/research-literature/SKILL.md.tmpl` | `1.3.0` | `stable` |
 | Reference | `src/skills/research/references/artifacts.md` | `4.2.0` | `stable` |
 | Reference | `src/skills/research/references/cli.md` | `4.1.0` | `stable` |
 | Reference | `src/skills/research/references/csl/README.md` | `1.0.0` | `stable` |
 | Reference | `src/skills/research/references/export.md` | `2.1.0` | `stable` |
 | Reference | `src/skills/research/references/workflow.md` | `3.3.0` | `stable` |
-| Skill | `src/skills/research-market/SKILL.md.tmpl` | `0.3.0` | `experimental` |
-| Discipline | `src/skills/research-web/SKILL.md.tmpl` | `0.1.1` | `experimental` |
+| Skill | `src/skills/research-market/SKILL.md.tmpl` | `0.4.0` | `experimental` |
+| Discipline | `src/skills/research-web/SKILL.md.tmpl` | `0.2.0` | `experimental` |
 | Skill | `src/skills/research/SKILL.md.tmpl` | `4.3.0` | `stable` |
-| Skill | `src/skills/setup-agent-stack/SKILL.md.tmpl` | `1.0.0` | `stable` |
-| Skill | `src/skills/setup-career-stack/SKILL.md.tmpl` | `2.0.1` | `stable` |
+| Skill | `src/skills/setup-agent-stack/SKILL.md.tmpl` | `1.1.0` | `stable` |
+| Skill | `src/skills/setup-career-stack/SKILL.md.tmpl` | `2.1.0` | `stable` |
 | Skill | `src/skills/shape-product/SKILL.md.tmpl` | `0.1.0` | `experimental` |
-| Skill | `src/skills/ship/SKILL.md.tmpl` | `0.10.0` | `experimental` |
-| Discipline | `src/skills/show-me-your-work/SKILL.md.tmpl` | `0.2.0` | `experimental` |
+| Skill | `src/skills/ship/SKILL.md.tmpl` | `0.11.0` | `experimental` |
+| Discipline | `src/skills/show-me-your-work/SKILL.md.tmpl` | `0.3.0` | `experimental` |
 | Router | `src/skills/skill-issue/SKILL.md.tmpl` | `1.10.0` | `stable` |
-| Discipline | `src/skills/spawn-evals/SKILL.md.tmpl` | `1.0.1` | `stable` |
+| Discipline | `src/skills/spawn-evals/SKILL.md.tmpl` | `1.1.0` | `stable` |
 | Skill | `src/skills/squish/SKILL.md.tmpl` | `0.2.0` | `draft` |
-| Skill | `src/skills/tech-spec/SKILL.md.tmpl` | `0.1.0` | `experimental` |
-| Discipline | `src/skills/think-deeper/SKILL.md.tmpl` | `1.0.0` | `stable` |
-| Discipline | `src/skills/think-harder/SKILL.md.tmpl` | `1.0.0` | `stable` |
+| Skill | `src/skills/tech-spec/SKILL.md.tmpl` | `0.2.0` | `experimental` |
+| Discipline | `src/skills/think-deeper/SKILL.md.tmpl` | `1.1.0` | `stable` |
+| Discipline | `src/skills/think-harder/SKILL.md.tmpl` | `1.1.0` | `stable` |
 | Skill | `src/skills/translate/SKILL.md.tmpl` | `1.1.0` | `stable` |
-| Discipline | `src/skills/update-changelog/SKILL.md.tmpl` | `1.0.0` | `stable` |
-| Discipline | `src/skills/update-map/SKILL.md.tmpl` | `0.3.0` | `experimental` |
-| Discipline | `src/skills/update-router/SKILL.md.tmpl` | `1.0.0` | `stable` |
-| Discipline | `src/skills/write/SKILL.md.tmpl` | `2.3.0` | `stable` |
+| Discipline | `src/skills/update-changelog/SKILL.md.tmpl` | `1.1.0` | `stable` |
+| Discipline | `src/skills/update-map/SKILL.md.tmpl` | `0.4.0` | `experimental` |
+| Discipline | `src/skills/update-router/SKILL.md.tmpl` | `1.1.0` | `stable` |
+| Discipline | `src/skills/write/SKILL.md.tmpl` | `2.4.0` | `stable` |
 
 ## Versioning and maintenance
 

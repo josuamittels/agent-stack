@@ -1,7 +1,7 @@
 ---
 name: browse-skills
 description: "Find and inspect related public skills for inspiration through GetEdge and original source repositories. Use when in need of comparable methods, skills, agent orchestration, conventions, or failure-handling approaches."
-version: "1.2.0"
+version: "1.3.0"
 created: "2026-10-25"
 updated: "2026-12-15"
 author:
@@ -40,6 +40,8 @@ When task input is needed from the user, route the question through [ask-user-qu
 If any discipline is unavailable, perform it directly and report the fallback. Carry unresolved constraints forward and do not invent answers or pretend the dependency ran.
 
 ## Workflow
+
+Use [Write](../write/instructions.md) in Technical style for the research record and comparison notes.
 
 Spawn a subagent called `Edgar` on a `lower-capability` model suited to straighforward research and extraction with `moderate` reasoning effort where supported, to perform this discipline. After spawning the subagent, suspend the caller's work until the subagent completes or requests necessary input; use the hosts blocking wait or completion notification when available, and avoid repeated status polling. Do not spawn further subagents until handoff. Kill Edgar after workflow completion and handoff to the caller.
 

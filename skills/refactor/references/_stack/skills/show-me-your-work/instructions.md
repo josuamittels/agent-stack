@@ -1,9 +1,9 @@
 ---
 name: "show-me-your-work"
 description: "Keep an evidence-linked decision log for long-running, multi-phase, or unattended work, then audit it before handoff."
-version: "0.2.0"
+version: "0.3.0"
 created: "2026-10-27"
-updated: "2026-10-28"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -41,6 +41,8 @@ When task input is needed from the user, route the question through [ask-user-qu
 If any discipline is unavailable, perform it directly and report the fallback. Carry unresolved constraints forward and do not invent answers or pretend the dependency ran.
 
 ## Workflow
+
+Use [Write](../write/instructions.md) in Technical style for decision logs and handoff notes.
 
 ### 1. Decide whether a log will help
 

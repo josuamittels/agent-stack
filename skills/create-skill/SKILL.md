@@ -5,9 +5,9 @@ description: Create new skills and disciplines, or propose and implement
   checks only when a skill has meaningful script-verifiable criteria.
 license: MIT
 metadata:
-  version: 0.15.0
+  version: 0.16.0
   status: experimental
-  stack-version: 0.85.0
+  stack-version: 0.86.0
   distribution: release
 ---
 

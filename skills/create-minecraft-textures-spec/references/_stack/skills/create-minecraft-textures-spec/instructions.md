@@ -1,7 +1,7 @@
 ---
 name: create-minecraft-textures-spec
 description: "Inspect Minecraft projects, mods and resource packs to produce an ordered JSON texture specification for generation, including exact paths, dimensions, consumers and dependencies."
-version: "1.0.0"
+version: "1.1.0"
 created: "2026-12-14"
 updated: "2026-12-15"
 author:
@@ -28,6 +28,8 @@ When task input is needed from the user, route the question through [ask-user-qu
 If any discipline is unavailable, perform it directly and report the fallback. Carry unresolved constraints forward and do not invent answers or pretend the dependency ran.
 
 ## Workflow
+
+Use [Write](../write/instructions.md) in Technical style for production instructions and explanatory notes. Preserve the specification schema.
 
 ### 1. Identify the effective resources
 

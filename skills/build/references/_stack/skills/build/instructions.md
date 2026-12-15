@@ -1,9 +1,9 @@
 ---
 name: build
 description: "Implement, repair, and refactor software, apps, and interfaces with project-aware structure, comment-free code, risk-based tests, rendered UI inspection, and independent subagent review. Use when working software or code changes are the requested outcome."
-version: "0.3.0"
+version: "0.4.0"
 created: "2026-11-13"
-updated: "2026-12-10"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -44,6 +44,8 @@ When task input is needed from the user, route the question through [ask-user-qu
 If any discipline is unavailable, perform it directly and report the fallback. Carry unresolved constraints forward and do not invent answers or pretend the dependency ran.
 
 ## Workflow
+
+Use [Write](../write/instructions.md) in Technical style for implementation plans and documentation.
 
 ### 1. Inspect the project and establish the contract
 

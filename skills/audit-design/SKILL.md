@@ -6,9 +6,9 @@ description: Coordinate a design audit through Audit UX and its accessibility
   prioritized improvement plan for the supplied design.
 license: MIT
 metadata:
-  version: 0.3.0
+  version: 0.4.0
   status: experimental
-  stack-version: 0.85.0
+  stack-version: 0.86.0
   distribution: release
 ---
 

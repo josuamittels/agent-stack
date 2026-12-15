@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "1956cd17509f042029ae45e80a2bb30cc91e0686ae3aabef971ed2fda0b4793c",
+  "catalog_sha256": "d671eb7d087efbdf4baf39d185df2617f1988ab322cebac636520bf2d9f55780",
   "name": "quit-the-yap",
   "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.85.0",
+  "stack_version": "0.86.0",
   "channel": "release",
   "dependencies": [
     {
@@ -19,12 +19,12 @@
     },
     {
       "name": "think-harder",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "status": "stable"
     },
     {
       "name": "write",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "status": "stable"
     }
   ],
@@ -37,8 +37,8 @@
     "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
     "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
     "src/skills/quit-the-yap/SKILL.md.tmpl": "61ddb600b85ff383f2b1ca25da92570467ebda70e9ef6332ef776df494e1d936",
-    "src/skills/think-harder/SKILL.md.tmpl": "be727f5f934e431ab6aebdedc70c0059c0020667d7d9732bd931f51490ae15c3",
-    "src/skills/write/SKILL.md.tmpl": "0c767c8cadae3af68bf48e14ddbea30695cd93304c28b94cd2a66e9426e9790c"
+    "src/skills/think-harder/SKILL.md.tmpl": "6a74fa8fa3e2205230405ed6720faf1c852ffeb019214619d48e5749ebbaaf11",
+    "src/skills/write/SKILL.md.tmpl": "94fd2ca7a998066ff27b348c87a3e5336951be008c061e004bf4b7e3eee4cca2"
   },
   "files": {
     "LICENSE": {
@@ -78,15 +78,15 @@
       "mode": 420
     },
     "references/_stack/skills/think-harder/instructions.md": {
-      "sha256": "2e72b81a47cd6e26af8e5b061a2b21f8a8dee0944f760deeaa1a92baddbdf25b",
+      "sha256": "56fa95145c1be14c143a00b58cb7421caad4d6476cc68aa90a284d9efe536095",
       "mode": 420
     },
     "references/_stack/skills/write/instructions.md": {
-      "sha256": "a74029ea8d0e0c9613b0dc5e54d08d52d830f5477399d9478af7bfd0ec0cc2dc",
+      "sha256": "4e65e6d5e5dc5981c1f644f2eb60830f4d6841cd876ccda70e76560f385900fb",
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "9071312a75eb15037a5bcaa9968bce70e7d17c7095c094dba392408bc592521d",
+      "sha256": "3ae8e470bdada7a96773de7b0b7253ea213c73354a2330f4ffe808432d08c8c4",
       "mode": 420
     }
   }

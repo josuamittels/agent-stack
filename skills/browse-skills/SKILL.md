@@ -6,9 +6,9 @@ description: Find and inspect related public skills for inspiration through
   approaches.
 license: MIT
 metadata:
-  version: 1.2.0
+  version: 1.3.0
   status: stable
-  stack-version: 0.85.0
+  stack-version: 0.86.0
   distribution: release
 ---
 

@@ -1,9 +1,9 @@
 ---
 name: spawn-evals
 description: "Prepare and run deterministic, objective checks for completed skill outputs without qualitative assessment or agent delegation."
-version: "1.0.1"
+version: "1.1.0"
 created: "2026-10-25"
-updated: "2026-12-12"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -31,6 +31,8 @@ For package preparation, require the completed target skill, its intended uses, 
 Each resolved constraint must include its value and provenance: `request` or `skill_default`. Explicit request bounds take precedence over skill defaults. The skill supplies normalized values it already used; the checker does not infer arbitrary limits from prose.
 
 ## Workflow
+
+Use [Write](../write/SKILL.md.tmpl) in Absolute style for evaluation summaries. Preserve verdicts and checker output.
 
 ### Prepare a package after skill authoring
 

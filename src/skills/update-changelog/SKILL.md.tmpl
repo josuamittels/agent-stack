@@ -1,7 +1,7 @@
 ---
 name: "update-changelog"
 description: "Create, update, or prepare a repository changelog from verified changes. Use when the user asks to record changes, maintain CHANGELOG.md, or prepare a changelog release section."
-version: "1.0.0"
+version: "1.1.0"
 created: "2026-10-25"
 updated: "2026-12-15"
 author:
@@ -40,6 +40,8 @@ When task input is needed from the user, route the question through [ask-user-qu
 If any discipline is unavailable, perform it directly and report the fallback. Carry unresolved constraints forward and do not invent answers or pretend the dependency ran.
 
 ## Workflow
+
+Use [Write](../write/SKILL.md.tmpl) in Technical style for changelog entries, following the repository's existing format.
 
 ### 1. Establish the file and change scope
 

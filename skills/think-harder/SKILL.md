@@ -4,9 +4,9 @@ description: Resolve missing information and ambiguity from task context,
   relevant caller guidelines, evidence, and reasonable defaults.
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   status: stable
-  stack-version: 0.85.0
+  stack-version: 0.86.0
   distribution: release
 ---
 

@@ -1,9 +1,9 @@
 ---
 name: "setup-career-stack"
 description: "Initialize a project workspace for managing job applications, career context, reusable CVs, and application materials. Use when setting up a fresh career application system or organizing a new job-search project."
-version: "2.0.1"
+version: "2.1.0"
 created: "2026-11-04"
-updated: "2026-11-05"
+updated: "2026-12-15"
 author:
   - "Josua J. Mittelstaedt"
 references: []
@@ -55,6 +55,8 @@ When task input is needed from the user, route the question through [ask-user-qu
 If any discipline is unavailable, perform it directly and report the fallback. Carry unresolved constraints forward and do not invent answers or pretend the dependency ran.
 
 ## Workflow
+
+Use [Write](../write/instructions.md) in Technical style for workspace instructions. Keep profile and application prose in the supplied voice.
 
 ### 1. Select and prepare the project root
 

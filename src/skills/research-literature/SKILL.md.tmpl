@@ -1,9 +1,9 @@
 ---
 name: "research-literature"
 description: "Search journal-filtered scholarly databases, cross-reference work identities and citation links, and return source-linked records, abstracts, and a caller-ready search receipt."
-version: "1.2.1"
+version: "1.3.0"
 created: "2026-10-25"
-updated: "2026-12-12"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -67,6 +67,8 @@ When task input is needed from the user, route the question through [ask-user-qu
 If any discipline is unavailable, perform it directly and report the fallback. Carry unresolved constraints forward and do not invent answers or pretend the dependency ran.
 
 ## Workflow
+
+Use [Write](../write/SKILL.md.tmpl) in Absolute style for short relevance notes. Use Academic for literature reviews and scholarly synthesis. Preserve source abstracts and citations.
 
 ### 1. Frame the search
 

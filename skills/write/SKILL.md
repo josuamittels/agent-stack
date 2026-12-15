@@ -7,9 +7,9 @@ description: Write, edit, and translate any prose people will read, including
   phrasing.
 license: MIT
 metadata:
-  version: 2.3.0
+  version: 2.4.0
   status: stable
-  stack-version: 0.85.0
+  stack-version: 0.86.0
   distribution: release
 ---
 

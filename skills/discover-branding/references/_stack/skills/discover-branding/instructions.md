@@ -1,7 +1,7 @@
 ---
 name: discover-branding
 description: "Co-create a new brand from scratch through founder dialogue, market research and contrasting visual and verbal directions. Choose a direction together and turn it into BRAND.md."
-version: "0.1.0"
+version: "0.2.0"
 created: "2026-12-15"
 updated: "2026-12-15"
 author:
@@ -37,6 +37,8 @@ When task input is needed from the user, route the question through [ask-user-qu
 If any discipline is unavailable, perform it directly and report the fallback. Carry unresolved constraints forward and do not invent answers or pretend the dependency ran.
 
 ## Workflow
+
+Use [Write](../write/instructions.md) in Technical style for the discovery report, positioning rationale and brand guidance. Preserve interview quotes.
 
 ### 1. Start a conversation
 

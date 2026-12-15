@@ -1,9 +1,9 @@
 ---
 name: think-harder
 description: "Resolve missing information and ambiguity from task context, relevant caller guidelines, evidence, and reasonable defaults."
-version: "1.0.0"
+version: "1.1.0"
 created: "2026-10-25"
-updated: "2026-10-31"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -41,6 +41,8 @@ The caller invokes this discipline before [ask-user-question](../ask-user-questi
 If any discipline is unavailable, perform it directly and report the fallback. Carry unresolved constraints forward and do not invent answers or pretend the dependency ran.
 
 ## Workflow
+
+Use [Write](../write/SKILL.md.tmpl) in Absolute style for reader-facing decision briefs. Skip this step during Write's own clarification process.
 
 Spawn a subagent called `Aristotle` on a model suited to complex thinking and reflection with `high` reasoning effort where supported, to perform this discipline. After spawning the subagent, suspend the caller's work until the subagent completes or requests necessary input; use the hosts blocking wait or completion notification when available, and avoid repeated status polling. Do not spawn further subagents until handoff. Kill Aristotle after workflow completion and handoff to the caller.
 

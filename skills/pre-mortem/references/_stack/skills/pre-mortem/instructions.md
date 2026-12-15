@@ -1,9 +1,9 @@
 ---
 name: "pre-mortem"
 description: "Find concrete failure paths in an adjustable, consequential plan before commitment by imagining it has failed and working backward."
-version: "0.2.0"
+version: "0.3.0"
 created: "2026-10-25"
-updated: "2026-10-28"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -44,6 +44,8 @@ When task input is needed from the user, route the question through [ask-user-qu
 If any discipline is unavailable, perform it directly and report the fallback. Carry unresolved constraints forward and do not invent answers or pretend the dependency ran.
 
 ## Workflow
+
+Use [Write](../write/instructions.md) in Technical style for the risk report, mitigations and contingency plan.
 
 ### 1. Confirm the plan can be examined
 

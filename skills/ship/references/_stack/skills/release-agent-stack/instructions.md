@@ -1,7 +1,7 @@
 ---
 name: "release-agent-stack"
 description: "Apply Agent Stack repository release rules to VERSIONS.md, the component inventory, lifecycle delivery gate, and capability discovery files. Invoke only when the Agent Stack identity markers match."
-version: "1.0.0"
+version: "1.1.0"
 created: "2026-10-26"
 updated: "2026-12-15"
 author:
@@ -39,6 +39,8 @@ When task input is needed from the user, route the question through [ask-user-qu
 If any discipline is unavailable, perform it directly and report the fallback. Carry unresolved constraints forward and do not invent answers or pretend the dependency ran.
 
 ## Workflow
+
+Use [Write](../write/instructions.md) in Technical style for release records and verification reports.
 
 ### 1. Confirm identity and current release record
 

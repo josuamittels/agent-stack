@@ -27,9 +27,9 @@ Status: eligible stable candidate.
 
 Prepare, deliver, and interpret any task question for the user, including direct permission gates. Use Think Harder first only when context, evidence, or a reasonable default might resolve the gap.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question think-harder write -a codex`
 
-Bundled dependencies: think-harder.
+Bundled dependencies: think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present.
 
@@ -75,9 +75,9 @@ Status: eligible stable candidate.
 
 Find and inspect related public skills for inspiration through GetEdge and original source repositories. Use when in need of comparable methods, skills, agent orchestration, conventions, or failure-handling approaches.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question browse-skills mind-wandering research-web think-deeper think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question browse-skills mind-wandering research-web think-deeper think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, mind-wandering, research-web, think-deeper, think-harder.
+Bundled dependencies: ask-user-question, mind-wandering, research-web, think-deeper, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Web search and page-reading tools.
 
@@ -99,9 +99,9 @@ Status: eligible stable candidate.
 
 Calculate the WCAG contrast ratio for two opaque hex, RGB, or HSL colors and interpret the result.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question check-colour-contrast think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question check-colour-contrast think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, think-harder.
+Bundled dependencies: ask-user-question, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present.
 
@@ -135,9 +135,9 @@ Status: eligible stable candidate.
 
 Convert a color value between hex, RGB, HSL, HSV, CMYK, Lab, LCH, and Display P3 with the standalone script.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question convert-colour think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question convert-colour think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, think-harder.
+Bundled dependencies: ask-user-question, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present.
 
@@ -147,9 +147,9 @@ Status: eligible experimental candidate.
 
 Extract a brand's visual identity, voice and behavior from a website or existing guidelines into a reusable Markdown brand guide for Design, Build and design systems.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question create-branding-guide spawn-evals think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question create-branding-guide spawn-evals think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, spawn-evals, think-harder.
+Bundled dependencies: ask-user-question, spawn-evals, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Access to brand materials or a website; Python >=3.10 for objective checks.
 
@@ -195,9 +195,9 @@ Status: eligible stable candidate.
 
 Inspect Minecraft projects, mods and resource packs to produce an ordered JSON texture specification for generation, including exact paths, dimensions, consumers and dependencies.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question create-minecraft-textures-spec spawn-evals think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question create-minecraft-textures-spec spawn-evals think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, spawn-evals, think-harder.
+Bundled dependencies: ask-user-question, spawn-evals, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Archive inspection and image decoding for project assets; Python >=3.10 for objective checks.
 
@@ -255,9 +255,9 @@ Status: eligible stable candidate.
 
 Turn a supplied painting, statue, bust, or historical photograph into a photorealistic headshot of the depicted person. Use for source-grounded historical portrait reconstruction and reconstruction prompts.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question generate-historic-portrait spawn-evals think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question generate-historic-portrait spawn-evals think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, spawn-evals, think-harder.
+Bundled dependencies: ask-user-question, spawn-evals, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Image inspection and reference-capable image generation for a rendered portrait; Python >=3.10 for the aspect-ratio check.
 
@@ -267,9 +267,9 @@ Status: eligible experimental candidate.
 
 Turn an idea, character description, picture or existing skin into an importable Minecraft player skin PNG for a specific edition, model and layer choice.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question generate-minecraft-skin spawn-evals think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question generate-minecraft-skin spawn-evals think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, spawn-evals, think-harder.
+Bundled dependencies: ask-user-question, spawn-evals, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Pixel editing and image inspection; Python >=3.10 with Pillow >=10.1 and FreeType for 3D previews and objective checks.
 
@@ -279,9 +279,9 @@ Status: eligible stable candidate.
 
 Create a Minecraft resource pack from an art brief, extend or modify an existing pack in its own style, or generate a single game-ready texture for a user or calling skill.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question create-minecraft-textures-spec generate-minecraft-textures spawn-evals think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question create-minecraft-textures-spec generate-minecraft-textures spawn-evals think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, create-minecraft-textures-spec, spawn-evals, think-harder.
+Bundled dependencies: ask-user-question, create-minecraft-textures-spec, spawn-evals, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Archive inspection and image decoding for project assets; Python >=3.10 for objective checks; Image inspection and raster editing or generation; Pillow for decorated surface checks and previews.
 
@@ -291,9 +291,9 @@ Status: eligible stable candidate.
 
 Inspect an installed Minecraft instance and its mods, verify online references against local builds, and write a Markdown developer reference for extending or integrating with the pack.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question index-minecraft-modpack spawn-evals think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question index-minecraft-modpack spawn-evals think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, spawn-evals, think-harder.
+Bundled dependencies: ask-user-question, spawn-evals, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Read access to the instance, archive inspection and web research; Matching source or a trusted decompiler, bytecode tools and private local storage; Python >=3.10 for objective checks.
 
@@ -315,9 +315,9 @@ Status: eligible experimental candidate.
 
 Open creative possibilities through playful association, reframing, changes of representation, and deliberate return. Use to explore unfamiliar directions, escape fixation, or develop an unusual idea while preserving the task's intent.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question mind-wandering think-deeper think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question mind-wandering think-deeper think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, think-deeper, think-harder.
+Bundled dependencies: ask-user-question, think-deeper, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present.
 
@@ -327,9 +327,9 @@ Status: eligible experimental candidate.
 
 Find concrete failure paths in an adjustable, consequential plan before commitment by imagining it has failed and working backward.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question pre-mortem think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question pre-mortem think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, think-harder.
+Bundled dependencies: ask-user-question, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present.
 
@@ -387,9 +387,9 @@ Status: eligible stable candidate.
 
 Search journal-filtered scholarly databases, cross-reference work identities and citation links, and return source-linked records, abstracts, and a caller-ready search receipt.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question research-literature think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question research-literature think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, think-harder.
+Bundled dependencies: ask-user-question, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; web/API access for retrieval; optional OPENALEX_API_KEY.
 
@@ -411,9 +411,9 @@ Status: eligible experimental candidate.
 
 Investigate public web questions by opening results, tracing links to original evidence and searching again when gaps matter. Use for fact checks, comparisons and non-academic discovery.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question mind-wandering research-web think-deeper think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question mind-wandering research-web think-deeper think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, mind-wandering, think-deeper, think-harder.
+Bundled dependencies: ask-user-question, mind-wandering, think-deeper, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Web search and page-reading tools.
 
@@ -423,9 +423,9 @@ Status: eligible stable candidate.
 
 Configure global Codex or Claude Code instructions to route tasks through installed Agent Stack skills. Use after installation to enable automatic routing or refresh its existing setup.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question setup-agent-stack skill-issue spawn-evals think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question setup-agent-stack skill-issue spawn-evals think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, skill-issue, spawn-evals, think-harder.
+Bundled dependencies: ask-user-question, skill-issue, spawn-evals, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Node.js >=22.20; Python >=3.10 for objective checks; Installed public skill-issue entry for the selected host; Write access to the selected host's global instruction file.
 
@@ -471,9 +471,9 @@ Status: eligible experimental candidate.
 
 Keep an evidence-linked decision log for long-running, multi-phase, or unattended work, then audit it before handoff.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question show-me-your-work think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question show-me-your-work think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, think-harder.
+Bundled dependencies: ask-user-question, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present.
 
@@ -483,9 +483,9 @@ Status: eligible stable candidate.
 
 Route an agent-stack request to an available skill, or a discipline for a small task or capability gap. Use at the start of a new task, when the requested outcome changes, or when deciding which stack capability fits.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question skill-issue think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question skill-issue think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, think-harder.
+Bundled dependencies: ask-user-question, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present.
 
@@ -495,9 +495,9 @@ Status: eligible stable candidate.
 
 Prepare and run deterministic, objective checks for completed skill outputs without qualitative assessment or agent delegation.
 
-`npx skills add josuamittels/agent-stack --skill spawn-evals -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question spawn-evals think-harder write -a codex`
 
-Bundled dependencies: none.
+Bundled dependencies: ask-user-question, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present.
 
@@ -519,9 +519,9 @@ Status: eligible stable candidate.
 
 Deepen a substantive, well-scoped task with professional methods, primary inputs, suitable tools, and an independent check without enlarging its goal.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question think-deeper think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question think-deeper think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, think-harder.
+Bundled dependencies: ask-user-question, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present.
 
@@ -531,9 +531,9 @@ Status: eligible stable candidate.
 
 Resolve missing information and ambiguity from task context, relevant caller guidelines, evidence, and reasonable defaults.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question think-harder -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question think-harder write -a codex`
 
-Bundled dependencies: ask-user-question.
+Bundled dependencies: ask-user-question, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present.
 
@@ -555,9 +555,9 @@ Status: eligible stable candidate.
 
 Create, update, or prepare a repository changelog from verified changes. Use when the user asks to record changes, maintain CHANGELOG.md, or prepare a changelog release section.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question think-harder update-changelog -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question think-harder update-changelog write -a codex`
 
-Bundled dependencies: ask-user-question, think-harder.
+Bundled dependencies: ask-user-question, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present.
 

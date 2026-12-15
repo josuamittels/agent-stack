@@ -5,9 +5,9 @@ description: Initialize a project workspace for managing job applications,
   fresh career application system or organizing a new job-search project.
 license: MIT
 metadata:
-  version: 2.0.1
+  version: 2.1.0
   status: stable
-  stack-version: 0.85.0
+  stack-version: 0.86.0
   distribution: release
 ---
 

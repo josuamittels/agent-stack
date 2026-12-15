@@ -214,6 +214,7 @@ skills:
   browse-skills:
     visibility: public
     required:
+      - write
       - ask-user-question
       - think-harder
     conditional: [research-web]
@@ -235,6 +236,7 @@ skills:
   check-colour-contrast:
     visibility: public
     required:
+      - write
       - ask-user-question
       - think-harder
     conditional: []
@@ -283,6 +285,7 @@ skills:
   create-branding-guide:
     visibility: public
     required:
+      - write
       - ask-user-question
       - think-harder
     conditional:
@@ -390,6 +393,7 @@ skills:
   discover-branding:
     visibility: public
     required:
+      - write
       - ask-user-question
       - think-harder
       - mind-wandering
@@ -458,6 +462,7 @@ skills:
   setup-agent-stack:
     visibility: public
     required:
+      - write
       - ask-user-question
       - think-harder
       - skill-issue
@@ -486,6 +491,7 @@ skills:
   setup-career-stack:
     visibility: public
     required:
+      - write
       - ask-user-question
       - compose-career-profile
       - create-cv
@@ -712,6 +718,7 @@ skills:
   generate-historic-portrait:
     visibility: public
     required:
+      - write
       - ask-user-question
       - think-harder
     conditional:
@@ -734,7 +741,7 @@ skills:
       image generation is unavailable.
   index-minecraft-modpack:
     visibility: public
-    required: [ask-user-question, think-harder]
+    required: [write, ask-user-question, think-harder]
     conditional: [spawn-evals]
     optional: []
     routes: []
@@ -762,6 +769,7 @@ skills:
   create-minecraft-textures-spec:
     visibility: public
     required:
+      - write
       - ask-user-question
       - think-harder
     conditional:
@@ -789,6 +797,7 @@ skills:
   generate-minecraft-skin:
     visibility: public
     required:
+      - write
       - ask-user-question
       - think-harder
     conditional:
@@ -812,6 +821,7 @@ skills:
   generate-minecraft-textures:
     visibility: public
     required:
+      - write
       - ask-user-question
       - think-harder
     conditional:
@@ -868,6 +878,7 @@ skills:
   mind-wandering:
     visibility: public
     required:
+      - write
       - ask-user-question
       - think-deeper
       - think-harder
@@ -924,6 +935,7 @@ skills:
   pre-mortem:
     visibility: public
     required:
+      - write
       - ask-user-question
       - think-harder
     conditional: []
@@ -997,6 +1009,7 @@ skills:
   release-agent-stack:
     visibility: internal
     required:
+      - write
       - ask-user-question
       - create-docs
       - ship
@@ -1070,6 +1083,7 @@ skills:
   refactor:
     visibility: public
     required:
+      - write
       - ask-user-question
       - think-harder
       - think-deeper
@@ -1176,7 +1190,7 @@ skills:
       invocation is unavailable; report unavailable required tools.
   research-web:
     visibility: public
-    required: [ask-user-question, think-harder]
+    required: [write, ask-user-question, think-harder]
     conditional: [mind-wandering]
     optional: []
     routes: []
@@ -1214,6 +1228,7 @@ skills:
   research-literature:
     visibility: public
     required:
+      - write
       - ask-user-question
       - think-harder
     conditional: []
@@ -1297,6 +1312,7 @@ skills:
   ship:
     visibility: public
     required:
+      - write
       - ask-user-question
       - think-harder
       - update-changelog
@@ -1323,6 +1339,7 @@ skills:
   show-me-your-work:
     visibility: public
     required:
+      - write
       - ask-user-question
       - think-harder
     conditional: []
@@ -1401,7 +1418,7 @@ skills:
       invocation is unavailable; report unavailable required tools.
   spawn-evals:
     visibility: public
-    required: []
+    required: [write]
     conditional: []
     optional: []
     routes: []
@@ -1454,6 +1471,7 @@ skills:
   think-deeper:
     visibility: public
     required:
+      - write
       - ask-user-question
       - think-harder
     conditional: []
@@ -1475,6 +1493,7 @@ skills:
   think-harder:
     visibility: public
     required:
+      - write
       - ask-user-question
     conditional: []
     optional: []
@@ -1517,6 +1536,7 @@ skills:
   update-changelog:
     visibility: public
     required:
+      - write
       - ask-user-question
       - think-harder
     conditional: []
@@ -1541,6 +1561,7 @@ skills:
   update-map:
     visibility: internal
     required:
+      - write
       - ask-user-question
       - release-agent-stack
       - think-harder
@@ -1564,6 +1585,7 @@ skills:
   update-router:
     visibility: internal
     required:
+      - write
       - ask-user-question
       - skill-issue
       - think-harder

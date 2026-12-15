@@ -291,9 +291,10 @@ test("undeclared Markdown and Python runtime dependencies fail", (t) => {
   const root = fixture(t),
     file = path.join(root, "src/catalog.yaml"),
     c = parse(fs.readFileSync(file, "utf8"));
-  c.skills.translate.required = c.skills.translate.required.filter(
-    (n) => n !== "write",
-  );
+  // Remove both paths so Think Harder cannot supply Write transitively.
+  for (const name of ["translate", "think-harder"]) {
+    c.skills[name].required = c.skills[name].required.filter((n) => n !== "write");
+  }
   fs.writeFileSync(file, stringify(c));
   assert.throws(
     () => buildSkill(load(root), "translate", { preview: true }),

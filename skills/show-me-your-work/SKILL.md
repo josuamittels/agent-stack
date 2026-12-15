@@ -4,9 +4,9 @@ description: Keep an evidence-linked decision log for long-running, multi-phase,
   or unattended work, then audit it before handoff.
 license: MIT
 metadata:
-  version: 0.2.0
+  version: 0.3.0
   status: experimental
-  stack-version: 0.85.0
+  stack-version: 0.86.0
   distribution: release
 ---
 

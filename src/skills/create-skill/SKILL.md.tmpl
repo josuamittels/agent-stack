@@ -1,7 +1,7 @@
 ---
 name: create-skill
 description: "Create new skills and disciplines, or propose and implement approved improvements to existing ones in the agent stack. Prepare objective checks only when a skill has meaningful script-verifiable criteria."
-version: "0.15.0"
+version: "0.16.0"
 created: "2026-10-25"
 updated: "2026-12-15"
 author:
@@ -54,6 +54,8 @@ When task input is needed from the user, route the question through [ask-user-qu
 If any discipline is unavailable, perform it directly and report the fallback. Carry unresolved constraints forward and do not invent answers or pretend the dependency ran.
 
 ## Workflow
+
+When a workflow produces a report, plan, document or other write-up, require [Write](../write/SKILL.md.tmpl) before drafting. Name the style for each deliverable and declare the dependency in the catalog.
 
 For new skills, follow steps 1A, 2, 3, 4A, 5A, 6, 7, 8.
 For skill revisions, follow steps 1B, 2, 3, 4B, 5B, 6, 7, 8.

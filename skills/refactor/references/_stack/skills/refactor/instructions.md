@@ -1,9 +1,9 @@
 ---
 name: "refactor"
 description: "Audit and refactor codebases and interacting component libraries. Plan code ownership, structure, duplication, legacy removal, and consistent implementation; migrate consumers in themed commits on refactor branches when requested."
-version: "0.4.0"
+version: "0.5.0"
 created: "2026-11-15"
-updated: "2026-11-17"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -41,6 +41,8 @@ When task input is needed from the user, route the question through [ask-user-qu
 If any discipline is unavailable, perform it directly and report the fallback. Carry unresolved constraints forward and do not invent answers or pretend the dependency ran.
 
 ## Workflow
+
+Use [Write](../write/instructions.md) in Technical style for the audit, master plan, decision records and migration notes.
 
 ### Coordination across domains
 

@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
+- Report, planning and documentation workflows now use Write with style defaults for each deliverable. You can override the defaults.
+
 - Create Minecraft Textures Spec, Generate Historic Portrait, Generate Minecraft Textures, Index Minecraft Modpack, Release Agent Stack, Update Changelog, Update Router and the Changelog and Academia guides are stable at 1.0.0. Browse Skills is stable at 1.2.0. Existing workflows and file formats are unchanged.
 
 - The [stack map](map.mmd) groups the two Minecraft guides under GAMES in GUIDELINES.
