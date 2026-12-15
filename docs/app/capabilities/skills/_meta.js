@@ -21,6 +21,7 @@ export default {
 	"generate-minecraft-textures": "Generate Minecraft Textures",
 	"generate-historic-portrait": "Generate Historic Portrait",
 	"research": "Research",
+	"research-market": "Research Market",
 	"interrogate": "Interrogate",
 	"shape-product": "Shape Product",
 	"productise": "Productise",

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "skill": "research-market",
+  "checks": [
+    {
+      "id": "player-coverage",
+      "description": "Each supplied player ID occurs once in the register and once as a profile heading, with no extra IDs.",
+      "handler": "player_coverage",
+      "mandatory": true,
+      "required_inputs": ["/outputs/main", "/evidence/player_ids"]
+    }
+  ]
+}

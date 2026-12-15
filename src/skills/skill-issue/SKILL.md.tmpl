@@ -1,7 +1,7 @@
 ---
 name: skill-issue
 description: "Route an agent-stack request to an available skill, or a discipline for a small task or capability gap. Use at the start of a new task, when the requested outcome changes, or when deciding which stack capability fits."
-version: "1.7.0"
+version: "1.8.0"
 created: "2026-10-25"
 updated: "2026-12-15"
 author:
@@ -70,6 +70,7 @@ If any discipline is unavailable, perform it directly and report the fallback. C
 | Create a Minecraft resource pack, match a mod to a base pack or draw a single texture. | [generate-minecraft-textures](../generate-minecraft-textures/SKILL.md.tmpl) | Calls Create Minecraft Textures Spec automatically when a usable plan is missing. Gameplay code belongs to Build. |
 | Reconstruct a historical likeness: “turn this painting into a lifelike headshot”, “make this bust look like a real person”, “generate a portrait from this old photo”. | [generate-historic-portrait](../generate-historic-portrait/SKILL.md.tmpl) | Generates a new photographic reconstruction from an anchored likeness, with prompt-only support and conservative corrections for idealization. Archival restoration preserves the original photograph. |
 | Prepare a supplied source for research: "interrogate this source", "extract evidence for these questions", "make a source dossier". | [interrogate](../interrogate/SKILL.md.tmpl) | Reads one source into a substantial question-led Markdown dossier with stable item citations, original locators, critical appraisal and access limits. Source discovery uses Research Literature or the owning workflow's web tools; cross-source arguments and final articles use Research. |
+| Research a market for strategy: "size this segment", "map competitors and underserved buyers", "assess market entry". | [research-market](../research-market/SKILL.md.tmpl) | Builds a market study with competitor profiles, financial scenarios and adjacent-market discovery. Use Research for a general evidence review. |
 | Produce a source-grounded report: "research this question", "write a research report", "synthesize the literature", "compare evidence", "research with stricter journals". | [research](../research/SKILL.md.tmpl) | Research expands a question realm with Mind Wandering, delegates discovery to the librarian and source preparation through Interrogate to sherlock workers, then writes and critiques the arguments and article itself using Write locally. Supports quick/light, normal and deep/thorough depth and Markdown (default) or PDF output. Mechanical checks do not establish scientific correctness. |
 | Translate or localize supplied text: "translate into Dutch", "make a German version", "localize these strings", "adapt this for French readers", requested transcreation or transliteration. | [translate](../translate/SKILL.md.tmpl) | Drafting original text in another language. Translate owns its required handoff to Write. |
 | Ship changes in a repository: "ship it", "release this", "push to main", "create or update a PR/MR". | [ship](../ship/SKILL.md.tmpl) | Follow the target repository's release, checks, and Git rules. Agent Stack's `VERSIONS.md` and lifecycle gate apply only after its identity markers match. A changelog-only task routes to Update Changelog. |

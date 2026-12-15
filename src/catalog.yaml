@@ -1145,6 +1145,29 @@ skills:
       - EB Garamond fonts available to the PDF converter
     fallback: Read bundled instructions in the current context when native
       invocation is unavailable; report unavailable required tools.
+  research-market:
+    visibility: public
+    required: [ask-user-question, think-harder, mind-wandering, think-deeper, pre-mortem, write, spawn-evals]
+    conditional: [interrogate]
+    optional: []
+    routes: []
+    files:
+      - skills/research-market/SKILL.md.tmpl
+      - skills/research-market/templates/market-report.md
+    resources:
+      - guidelines/languages/academia.md
+      - guidelines/product/jobs-to-be-done.md
+      - guidelines/product/vision.md
+      - guidelines/product/user-story.md
+      - guidelines/product/pitch.md
+      - guidelines/product/impact-scoring.md
+      - guidelines/product/stakeholder-management.md
+    evaluations: [research-market]
+    hosts: [codex, claude-code, chatgpt-work]
+    requirements:
+      - Web search and access to original sources
+      - Python >=3.10 for coverage checks
+    fallback: Use ordinary web search when Research Web is unavailable. Mark offline findings provisional.
   research-literature:
     visibility: public
     required:
@@ -1309,6 +1332,7 @@ skills:
       - pre-mortem
       - quit-the-yap
       - research
+      - research-market
       - research-literature
       - ship
       - show-me-your-work

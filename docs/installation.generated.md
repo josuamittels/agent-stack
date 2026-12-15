@@ -381,6 +381,18 @@ Bundled dependencies: ask-user-question, think-harder.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; web/API access for retrieval; optional OPENALEX_API_KEY.
 
+## research-market
+
+Status: eligible experimental candidate.
+
+Build or refresh a comprehensive Markdown market study for strategy, covering demand, size, competitors, entry economics, scenarios and underserved segments.
+
+`npx skills add josuamittels/agent-stack --skill ask-user-question interrogate mind-wandering pre-mortem research-market spawn-evals think-deeper think-harder write -a codex`
+
+Bundled dependencies: ask-user-question, interrogate, mind-wandering, pre-mortem, spawn-evals, think-deeper, think-harder, write.
+
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10; source material access through available host tools; Web search and access to original sources; Python >=3.10 for coverage checks.
+
 ## setup-agent-stack
 
 Status: eligible stable candidate.
