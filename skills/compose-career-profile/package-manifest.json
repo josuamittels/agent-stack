@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "9c69a20b160be3dc8124961bb0f2685ec03dd117c1478ac7235a6b30d2cfbd9a",
+  "catalog_sha256": "1956cd17509f042029ae45e80a2bb30cc91e0686ae3aabef971ed2fda0b4793c",
   "name": "compose-career-profile",
   "version": "1.1.1",
   "status": "stable",
-  "stack_version": "0.84.0",
+  "stack_version": "0.85.0",
   "channel": "release",
   "dependencies": [
     {
@@ -106,7 +106,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "af8aadf51966e8edf412667898e5c1ce5536da39fc5f39244ec0f10eb183c4ac",
+      "sha256": "52201d4a51baf4912918b6cd1af64841d030a1a637cf1d34c671ccd51c580b3c",
       "mode": 420
     }
   }

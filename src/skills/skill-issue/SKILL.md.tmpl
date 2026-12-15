@@ -1,7 +1,7 @@
 ---
 name: skill-issue
 description: "Route an agent-stack request to an available skill, or a discipline for a small task or capability gap. Use at the start of a new task, when the requested outcome changes, or when deciding which stack capability fits."
-version: "1.9.0"
+version: "1.10.0"
 created: "2026-10-25"
 updated: "2026-12-15"
 author:
@@ -51,6 +51,7 @@ If any discipline is unavailable, perform it directly and report the fallback. C
 | Generate or update repository documentation: "document this repo", "create docs", "build a documentation site", "update the configured docs website". | [create-docs](../create-docs/SKILL.md.tmpl) | Creates interlinked Markdown or a Nextra site under `docs/`, with configured publication when the request or project authorizes it. Inspects components, interfaces, workflows, and states. Reusable standards belong to Create Guidelines; small prose edits use Write. |
 | Create or revise reusable standards: "write our accessibility guidelines", "document conventions", "repair the Mermaid reference", "define best practices". | [create-guidelines](../create-guidelines/SKILL.md.tmpl) | Applying existing standards to one artifact. This routes to the authoring skill, never to a guideline file. |
 | Audit and refactor codebases and component libraries: "clean up this repo", "standardize components", "consolidate UI implementations", "organize translation resources", "remove legacy code". | [refactor](../refactor/SKILL.md.tmpl) | Produces an evidence-backed audit and master plan; coordinates domain agents, existing-contract consistency, resource organization and reference migration, component decisions, safe removal, refactor branches, Build implementation, and themed commits through Ship. Bounded features and defects use Build. |
+| Develop or reposition a brand: "help me find our identity", "build a brand from scratch". | [discover-branding](../discover-branding/SKILL.md.tmpl) | Explore customer evidence and creative directions with the user, then formalize the chosen identity. Use Create Branding Guide directly for an established identity. |
 | Document an existing brand from a website or guide: "extract our brand guidelines", "turn this site into BRAND.md". | [create-branding-guide](../create-branding-guide/SKILL.md.tmpl) | Captures visual rules, voice and assets. Use Design for an interface plan and Build for implementation. |
 | Plan the interface for a feature, product, or redesign: "design this feature", "plan the UI/UX", "design this product before building". | [design](../design/SKILL.md.tmpl) | Produces a repository-aware visual and interaction plan, exact copy, component mapping, and implementation handoff. Assessment uses Audit Design; application code uses Build, which calls Design before UI implementation. |
 | Coordinate a product from idea to approved implementation: "productise this idea", "shape, specify, then build", "take this product through planning and approval". | [productise](../productise/SKILL.md.tmpl) | Invokes Shape Product, then Tech Spec, presents executive decisions and the final implementation plan, waits for explicit user approval, and only then invokes Build. Product direction alone uses Shape Product; a technical plan alone uses Tech Spec. |

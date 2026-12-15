@@ -10,6 +10,7 @@ export default {
 	"answer-interview": "Answer Interview",
 	"create-branding-guide": "Create Branding Guide",
 	"create-cv": "Create CV",
+	"discover-branding": "Discover Branding",
 	"draft-cover-letter": "Draft Cover Letter",
 	"setup-career-stack": "Setup Career Stack",
 	"create-docs": "Create Docs",

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "9c69a20b160be3dc8124961bb0f2685ec03dd117c1478ac7235a6b30d2cfbd9a",
+  "catalog_sha256": "1956cd17509f042029ae45e80a2bb30cc91e0686ae3aabef971ed2fda0b4793c",
   "name": "interrogate",
   "version": "0.1.1",
   "status": "experimental",
-  "stack_version": "0.84.0",
+  "stack_version": "0.85.0",
   "channel": "release",
   "dependencies": [
     {
@@ -151,7 +151,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "01aa72126420f22ce0be666098813dba174780663c7624a952dd47d766995537",
+      "sha256": "4bc414464ed9c28bf0fb45f2f4e4bf7d2e2e2f1fd60d324b52172a23cfc78014",
       "mode": 420
     }
   }

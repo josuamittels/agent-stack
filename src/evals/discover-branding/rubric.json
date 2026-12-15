@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "skill": "discover-branding",
+  "checks": [
+    {
+      "id": "identity-handoff",
+      "description": "The selected direction and exact positioning sentence appear in the brief and in their respective guide sections.",
+      "handler": "check_identity",
+      "mandatory": true,
+      "required_inputs": ["/outputs/brief", "/outputs/main", "/evidence/direction", "/evidence/positioning"]
+    }
+  ]
+}

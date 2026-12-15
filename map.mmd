@@ -83,7 +83,7 @@ flowchart LR
           accessibility_report@{ shape: tag-doc, label: "Accessibility Report Template" }
           ux_report@{ shape: tag-doc, label: "UX Report Template" }
           audit_accessibility["Audit Accessibility"]
-          brand_discovery["Brand Discovery"]
+          discover_branding["Discover Branding"]
           audit_ux["Audit UX"]
           generate_historic_portrait["Generate Historic Portrait"]
           design_shotgun["Design Shotgun"]
@@ -362,8 +362,10 @@ flowchart LR
     design_skills -.- aesthetics
     image_tools -.- aesthetics
     video_tools -.- aesthetics
-    brand_discovery --> brainstorm
-    brand_discovery --> research_web
+    discover_branding --> mind_wandering
+    discover_branding --> research_market
+    discover_branding --> research_web
+    discover_branding --> create_branding_guide
     ship --> update_changelog
     ship --> release_agent_stack
     ship -.- git
@@ -384,7 +386,7 @@ flowchart LR
     build -.- gamification
     class gamification document
     create_branding_guide -.- brand_guide
-    class create_branding_guide skill
+    class discover_branding,create_branding_guide skill
     class brand_guide document
     design -.- design_handoff
     class design skill
@@ -433,7 +435,7 @@ flowchart LR
     class stack entry
     class index_minecraft_modpack,create_minecraft_textures_spec,generate_minecraft_skin,generate_minecraft_textures,generate_historic_portrait,productise,shape_product,tech_spec_skill,build,audit_design,audit_ux,audit_accessibility,setup_agent_stack,create_guidelines,research,research_market,interrogate,translate,compose_voice_profile,compose_career_profile,answer_interview,create_cv,draft_cover_letter,setup_career_stack,create_skill,create_docs,ship skill
     class write method
-    class analyse_ads,analyse_data,brand_discovery,business_plan,cleanse_data,create_image_ads,design_shotgun,design_system,investor_deck,launch_ads,polish_video,product_video,prototype,steal,scrape_web,manage_ads,image_tools,video_tools,visualise_data,brainstorm,fresh_eyes planned
+    class analyse_ads,analyse_data,business_plan,cleanse_data,create_image_ads,design_shotgun,design_system,investor_deck,launch_ads,polish_video,product_video,prototype,steal,scrape_web,manage_ads,image_tools,video_tools,visualise_data,brainstorm,fresh_eyes planned
     class data_visualisation,accessibility_report,ux_report,global_routing_template,host_targets,academia,english,german,dutch,french,cv_layout,typography,composition,colour,infographics,iconography,accessibility,sound,haptics,wireframes,motion,python,ts,sql,mermaid,changelog,git,versioning,openalex_docs,research_resources,interrogate_resources,literature_qualification,journal_selection,aesthetics,erim_journals,skill_template,reference_template,router_template,agents_template,voice_profile_template,career_profile_template,career_workspace_agents,professional_voice_profile,decision_log_template,interaction document;
     class design_system_guide planned
     class java,minecraft_mod_development,minecraft_resource_packs document

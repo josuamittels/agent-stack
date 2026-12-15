@@ -387,6 +387,35 @@ skills:
       - Python >=3.10 for Python helpers when present
     fallback: Read bundled instructions in the current context when native
       invocation is unavailable; report unavailable required tools.
+  discover-branding:
+    visibility: public
+    required:
+      - ask-user-question
+      - think-harder
+      - mind-wandering
+      - create-branding-guide
+    conditional:
+      - research-market
+      - research-web
+      - spawn-evals
+    optional: []
+    routes: []
+    files:
+      - skills/discover-branding/SKILL.md.tmpl
+      - skills/discover-branding/templates/workshop.md
+      - skills/discover-branding/templates/customer-research.md
+    resources: []
+    evaluations:
+      - discover-branding
+    hosts:
+      - codex
+      - claude-code
+      - chatgpt-work
+    requirements:
+      - User input or delegated decisions
+      - Web access for new market research
+      - Python >=3.10 for objective checks
+    fallback: Mark unsupported assumptions and return the decision brief if guide creation is unavailable.
   draft-cover-letter:
     visibility: public
     required:
@@ -1321,6 +1350,7 @@ skills:
     conditional: []
     optional: []
     routes:
+      - discover-branding
       - create-branding-guide
       - design
       - audit-accessibility

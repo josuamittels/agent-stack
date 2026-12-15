@@ -225,6 +225,18 @@ Bundled dependencies: ask-user-question, audit-accessibility, audit-design, audi
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Repository and design artifact inspection tools; Browser or platform viewer for rendered evidence when available; Web search and page-reading tools.
 
+## discover-branding
+
+Status: eligible experimental candidate.
+
+Co-create a new brand from scratch through founder dialogue, market research and contrasting visual and verbal directions. Choose a direction together and turn it into BRAND.md.
+
+`npx skills add josuamittels/agent-stack --skill ask-user-question create-branding-guide discover-branding interrogate mind-wandering pre-mortem research-market research-web spawn-evals think-deeper think-harder write -a codex`
+
+Bundled dependencies: ask-user-question, create-branding-guide, interrogate, mind-wandering, pre-mortem, research-market, research-web, spawn-evals, think-deeper, think-harder, write.
+
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Access to brand materials or a website; Python >=3.10 for objective checks; User input or delegated decisions; Web access for new market research; Python >=3.10; source material access through available host tools; Web search and access to original sources; Python >=3.10 for coverage checks; Web search and page-reading tools.
+
 ## draft-cover-letter
 
 Status: eligible stable candidate.
