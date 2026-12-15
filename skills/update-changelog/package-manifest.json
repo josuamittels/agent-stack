@@ -4,7 +4,7 @@
   "name": "update-changelog",
   "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.82.0",
+  "stack_version": "0.82.1",
   "channel": "release",
   "dependencies": [
     {
@@ -66,7 +66,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "02bc4bbeefb43f85e87a922b30b319f40d9a48124a3d628b1191b083b216ebb4",
+      "sha256": "40d112751cdc9c5b05586aed84755965f840bf433c4b7266b5bdeef4c042d278",
       "mode": 420
     }
   }

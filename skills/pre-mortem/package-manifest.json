@@ -4,7 +4,7 @@
   "name": "pre-mortem",
   "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.82.0",
+  "stack_version": "0.82.1",
   "channel": "release",
   "dependencies": [
     {
@@ -51,7 +51,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "a7164a869ff631348b46c9c3bd2cd3f9f492d6d72a4e28ae6e613554aa9de98b",
+      "sha256": "28831c68934480b56b0ae3ea1962dd5dbde74ca6c3ed7e67016d2a8d08b1aac9",
       "mode": 420
     }
   }

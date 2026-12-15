@@ -4,7 +4,7 @@
   "name": "answer-interview",
   "version": "2.0.1",
   "status": "stable",
-  "stack_version": "0.82.0",
+  "stack_version": "0.82.1",
   "channel": "release",
   "dependencies": [
     {
@@ -716,7 +716,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "d1170725631833a8c63ea3773c116b556c8f80118a86d9fe00c20ccb6e77a176",
+      "sha256": "6c2f51002bcd535c22fb5027d39a56ad7a6e7c4ec2c4a503917c78826f1c43ea",
       "mode": 420
     }
   }
