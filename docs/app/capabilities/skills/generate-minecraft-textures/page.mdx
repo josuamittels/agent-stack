@@ -3,7 +3,7 @@ title: "Generate Minecraft Textures"
 ---
 # Generate Minecraft Textures
 
-> **Skill** · **experimental** · **v0.2.1** · updated 2026-12-14
+> **Skill** · **experimental** · **v0.3.0** · updated 2026-12-15
 
 Use `$generate-minecraft-textures` with a concept, a base pack or a single asset brief. For example, ask “Match this pack’s weathered copper style for the missing machine faces in my mod.”
 
@@ -13,7 +13,18 @@ Use `$generate-minecraft-textures` with a concept, a base pack or a single asset
 
 If you omit `textures-spec.json`, the generator calls [Create Minecraft Textures Spec](/capabilities/skills/create-minecraft-textures-spec) automatically, including for a single image. It uses a valid supplied plan directly and returns incomplete plans for correction.
 
-You receive the pack or image files, applicable load order and verification results. Drawing requires a raster editing or image generation tool. In-game verification requires a matching client.
+## Workflow
+
+1. Resolve a version-2 texture specification. Older plans return to the spec skill for migration while preserving unrelated jobs.
+2. Finish hosts before their decorated derivatives. Draw deposits or coatings separately and preserve exact host pixels outside an independent binary mask; runtime overlays retain transparency outside that mask.
+3. Reopen the delivery and run the Pillow-based surface checker. It checks every physical frame and host binding, compares PNG sidecars, and writes native-grid neighbor and repeated-tile previews. Review those previews with the actual model, UV orientation and tint. Changed hosts invalidate previous derivative checks.
+4. Return the pack or image files, load order, reviewed bindings and frames, objective results, and any open visual or runtime checks. A numerical PNG pass does not establish in-game correctness.
+
+Drawing requires a raster editing or image generation tool. Decorated-surface checks require Python 3.10+ and Pillow. In-game verification requires a matching client.
+
+## Version and changes
+
+Version **0.3.0**, experimental. Adds host-preserving composition and per-frame/binding checks. Version-1 plans must be migrated through Create Minecraft Textures Spec. See the [stack changelog](https://github.com/josuamittels/agent-stack/blob/main/CHANGELOG.md).
 
 ## References
 

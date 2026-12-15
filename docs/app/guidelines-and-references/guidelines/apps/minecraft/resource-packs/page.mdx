@@ -4,11 +4,11 @@ title: Minecraft resource packs
 
 # Minecraft resource packs
 
-> **Reference** · **experimental** · **v0.1.0** · updated 2026-12-11
+> **Reference** · **experimental** · **v0.2.0** · updated 2026-12-15
 
 ## Overview
 
-Use this guide to understand, design, extend, review, and port Minecraft resource packs. It supplies technical contracts and art conventions for a future pack-production skill. Java Edition is the primary context, with a separate Bedrock section covering its different manifests, catalogs, geometry, and material system.
+Use this guide to understand, design, extend, review, and port Minecraft resource packs. It supplies technical contracts and art conventions for [Create Minecraft Textures Spec](/capabilities/skills/create-minecraft-textures-spec) and [Generate Minecraft Textures](/capabilities/skills/generate-minecraft-textures). Java Edition is the primary context, with a separate Bedrock section covering its different manifests, catalogs, geometry, and material system.
 
 ## Apply the guide
 
@@ -23,7 +23,7 @@ Use the resource inventory to account for supplied assets, intentional fallback,
 | Pack mechanics | Namespaces, path resolution, stack priority, merge exceptions, metadata, overlays, and filters. |
 | Asset coverage | Baselines, runtime and authoring dependency graphs, missingness, provenance, and effective providers. |
 | Texture and style systems | PNG/source formats, x16 through x512 tiers, UV density, memory, pixel clusters, palettes, tiling, and variants. |
-| Material families | Stone/ores, grass/dirt/tint, snowy states, wood, plants, leaves, fluids, glass, and technical blocks. |
+| Material families | Stone/ores, deposits and coatings, grass/dirt/tint, snowy states, wood, plants, leaves, fluids, glass, and technical blocks. |
 | Models and animation | Blockstates, multipart geometry, inheritance, UVs, culling, item definitions, transforms, and frame metadata. |
 | Other resources | Entity/equipment sheets, particles, environments, sounds, music, font providers, glyphs, localization, and UI states. |
 | Extended profiles | CTM, CIT, custom entities, emissive textures, shader material encodings, mod patches, and Bedrock contracts. |
@@ -37,7 +37,7 @@ The reference includes version-scoped JSON examples and lookup locations for exa
 
 ## Version and changes
 
-Version **0.1.0**, experimental. Introduces the resource-pack technical foundation. See the [stack changelog](https://github.com/josuamittels/agent-stack/blob/main/CHANGELOG.md) for recorded changes.
+Version **0.2.0**, experimental. Adds decorated-face contracts: resolve each host from the effective model, preserve exposed pixels exactly, and distinguish baked composites from runtime overlays. See the [stack changelog](https://github.com/josuamittels/agent-stack/blob/main/CHANGELOG.md) for recorded changes.
 
 ## References
 

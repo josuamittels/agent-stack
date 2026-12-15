@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "84c1713eb5eca79e7e2958ff7dd3d03eeb155ba67408b3925f169ff4a9e619e5",
+  "catalog_sha256": "969c81f4b718dcf36a105924223ec388652f54bc66352f4fc1e7a57658124c69",
   "name": "index-minecraft-modpack",
   "version": "0.4.0",
   "status": "experimental",
-  "stack_version": "0.80.0",
+  "stack_version": "0.81.0",
   "channel": "release",
   "dependencies": [
     {
@@ -32,7 +32,7 @@
     "src/evals/index-minecraft-modpack/checks.py": "e52c6dac5cd142dd2571ceafedaa7822bc3076b7fbaa586171eecd488932d8b2",
     "src/evals/index-minecraft-modpack/rubric.json": "4a263441d4c5697bd191506222c148832dc7c1fd15da1c825db2e39e74322933",
     "src/guidelines/apps/minecraft/mod-development.md": "514a8ebae736141e5c157b5a42178ba29c14238d1aad96da34f9f6c88ff6415d",
-    "src/guidelines/apps/minecraft/resource-packs.md": "bceca5a9e00cb0211b2f9b685aa16dd62da1b2c4f24903bfac8af258326abf1a",
+    "src/guidelines/apps/minecraft/resource-packs.md": "d29913a4cd54fe7fd193b2d2d1346ce7db881600ccb99162ffa6284ae0c328e0",
     "src/guidelines/coding/java.md": "4effcce1a4ef5a7352f54c39422fff4e76aaecaac54f3ad670cf11ecf27de92c",
     "src/guidelines/docs/reference.md": "ea6490707d335770a28f2f5fe9db140096c9e80dfd68e884ee5021fa1fc400f0",
     "src/guidelines/languages/academia.md": "b3f60da289505446c49e88f71b04b30b3b2b715f54d25857e459856dace444e6",
@@ -70,7 +70,7 @@
       "mode": 420
     },
     "references/_stack/guidelines/apps/minecraft/resource-packs.md": {
-      "sha256": "bceca5a9e00cb0211b2f9b685aa16dd62da1b2c4f24903bfac8af258326abf1a",
+      "sha256": "d29913a4cd54fe7fd193b2d2d1346ce7db881600ccb99162ffa6284ae0c328e0",
       "mode": 420
     },
     "references/_stack/guidelines/coding/java.md": {
@@ -146,7 +146,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "5f104aa3ae5ff2f648f361a81bb6a853d6a30aaa32540ed3a8f3f555e4d22d6c",
+      "sha256": "859e8648b02cfc70c33a9de554852125e5e275f77a54da89c7d615a10797c965",
       "mode": 420
     }
   }

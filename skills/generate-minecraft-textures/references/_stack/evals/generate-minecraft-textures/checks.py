@@ -11,7 +11,7 @@ def check_texture_sizes(record):
     expected = record["constraints"]["texture_sizes"]["value"]
     measured = record["evidence"]["exported_sizes"]
     status = "unverified"
-    if expected and valid_inventory(expected) and valid_inventory(measured):
+    if valid_inventory(expected) and valid_inventory(measured):
         status = "pass" if measured == expected else "fail"
     return {
         "status": status,
@@ -20,4 +20,29 @@ def check_texture_sizes(record):
         "observed": measured,
         "expected": expected,
         "evidence": ["/constraints/texture_sizes/value", "/evidence/exported_sizes"],
+    }
+
+
+def check_surface_coverage(record):
+    expected = record["evidence"]["surface_targets"]
+    results = record["evidence"]["surface_results"]
+    status = "unverified"
+    if isinstance(expected, dict) and isinstance(results, dict):
+        if any(isinstance(row, dict) and "error" in row for row in results.values()):
+            status = "fail"
+        elif not expected and not results:
+            status = "not_applicable"
+        elif expected.keys() == results.keys() and all(
+            isinstance(row, dict) and all(
+                type(row.get(key)) is int and row[key] > 0 for key in ("frames", "bindings")
+            ) for row in expected.values()
+        ):
+            status = "pass" if results == expected else "fail"
+    return {
+        "status": status,
+        "step": "Compare the surface checker's decoded frame and host coverage with the spec",
+        "aspect": "Decorated PNGs, exposed pixels and metadata",
+        "expected": expected,
+        "observed": results,
+        "evidence": ["/evidence/surface_targets", "/evidence/surface_results"],
     }

@@ -271,7 +271,7 @@ Create a Minecraft resource pack from an art brief, extend or modify an existing
 
 Bundled dependencies: ask-user-question, create-minecraft-textures-spec, spawn-evals, think-harder.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Archive inspection and image decoding for project assets; Python >=3.10 for objective checks; Image inspection and raster editing or generation.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Archive inspection and image decoding for project assets; Python >=3.10 for objective checks; Image inspection and raster editing or generation; Pillow for decorated surface checks and previews.
 
 ## index-minecraft-modpack
 

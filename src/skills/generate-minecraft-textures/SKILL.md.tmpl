@@ -1,9 +1,9 @@
 ---
 name: generate-minecraft-textures
 description: "Create a Minecraft resource pack from an art brief, extend or modify an existing pack in its own style, or generate a single game-ready texture for a user or calling skill."
-version: "0.2.1"
+version: "0.3.0"
 created: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -35,6 +35,8 @@ If no spec is supplied, automatically invoke [Create Minecraft Textures Spec](..
 
 Reuse a supplied [texture specification](../create-minecraft-textures-spec/references/textures-spec.schema.json) if it matches the request and validates against the schema. If it is stale, incomplete or invalid, send it to the same skill for correction with the relevant inputs. Resume generation automatically using the returned `textures-spec.json`. Draw only resolved jobs. If the spec skill cannot resolve a target, report the missing evidence and leave that target blocked.
 
+Send older plans through the spec skill to add version 2 composition records. Return any decorated face with a missing host, consumer binding or mask plan for correction. Preserve unrelated jobs during migration.
+
 **New pack.** Translate the concept and examples into palette, contrast, light direction, shapes and material detail. Establish representative assets early in the supplied order and use them as visual references for related jobs.
 
 **Extension or modification.** Compare actual pixels from the specified base-pack references at native scale. Identify material-specific differences in color ramps, outlines, detail density and highlights. Apply those traits while preserving the mod's recognizable forms and state differences.
@@ -47,13 +49,25 @@ Process jobs in order, respecting dependencies, output paths, formats, dimension
 
 Use an available raster editor, image-generation tool or pixel drawing workflow appropriate to the brief. Work on the target grid for pixel art. For a painted pack, preserve brush scale and edge treatment across adjacent surfaces. Export each finished texture at the contracted dimensions with the required transparency, tint masks, UV islands or animation frames. Inspect the exported image at native scale beside its reference. Tile repeating surfaces in both axes, preview mapped faces on their geometry, and compare state variants or animation loops as applicable. Correct seams, halos, orientation errors and lost silhouettes before continuing.
 
+### Compose deposits and coatings
+
+Use the guide's [decorated-face rules](../../guidelines/apps/minecraft/resource-packs.md#deposits-and-partial-coatings) for ores, nodes, nylium sides, vegetation and any partial covering. Finish and review changed hosts first. Once a base is accepted, refresh its snapshots and rebuild all affected baked derivatives from that final export. Recheck related overlays. If the host changes again, invalidate the previous checks and previews.
+
+Draw compatible foregrounds once per family on transparency at the target grid. Adapt the face layout to each binding. Save the independent mask as a black-and-white PNG matching the physical sheet, white for allowed artwork and black for exposed host. Keep shadows and highlights inside it. For baked faces, copy the exact host at matching coordinates in every frame and composite only the masked layer. For runtime overlays, export the deposit alone. Preserve the exposed perimeter even during crystal pulses.
+
 ### 3. Integrate and verify
 
 For a new pack, build the target edition's folder or archive with its version-appropriate metadata at the root. For an add-on, deliver a higher-priority overlay containing the new or changed files and required declarations. Leave inherited resources in their source packs. For a requested direct edit, apply the scoped changes to the supplied working pack and preserve unrelated files. Follow the guide's distribution guidance before including third-party assets. For a loose asset, use the caller's destination and return its integration details directly.
 
 Reopen the delivered files or archive. Decode the images, measure their actual dimensions and check exact path case. Parse changed metadata and verify each changed reference resolves in the declared stack. Where a matching client is available, activate the pack in order, reload, inspect affected objects or states, and check the resource log. Report the client version and observed results, or the specific runtime check still open.
 
+For decorated jobs, run [the surface checker](scripts/check_surfaces.py) with Python 3.10+ and Pillow, passing the spec file, reopened delivery root and separate review directory in that order. Extract archives to a clean root first. Place the independent masks and exact host snapshots at their planned review paths. Recheck their provenance against the effective pack or final host export. The checker compares decoded pixels and PNG metadata and writes native-grid previews. Correct failures and rerun. Missing evidence leaves the affected job unverified.
+
+Inspect each binding's previews at native scale and on the mapped model with its actual tint, UV orientation and [connected variants](../../guidelines/apps/minecraft/resource-packs.md#ctm-cit-and-entity-extensions). Review all faces and hosts with plain neighbors on four sides and in a repeated 3×3 grid. Include the quietest and brightest frames and the loop transition. Confirm each overlay's host in the effective model. Compare any external animation controller against the source. Record reviewed bindings, frames and unresolved exceptions with the missing evidence. Return this evidence even on helper calls.
+
 For standalone validation, record planned texture paths and full pixel dimensions as a map in `constraints.texture_sizes.value`. Use the source `request` for caller-specified sizes or `skill_default` when matching the resolved asset layout. Supply `evidence.exported_sizes` as a map from case-sensitive relative paths to decoded [width, height] pairs measured from the delivery. Inventory only the scoped textures. If measurement could not finish, omit the evidence field and report the gap. A completed scan can show that a planned texture is missing.
+
+Supply `evidence.surface_targets` keyed by decorated job path with planned `frames` (physical sheet cells) and `bindings` (binding count). Supply the checker's JSON as `evidence.surface_results`. Use two empty maps for an entirely independent set. Omit unavailable measurements. A numerical pass covers the PNG tests only. Report open model, visual or runtime checks separately.
 
 ### 4. Validate implementation
 

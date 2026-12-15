@@ -7,7 +7,20 @@
       "description": "Decoded texture paths and full pixel dimensions match the scoped delivery inventory.",
       "handler": "check_texture_sizes",
       "mandatory": true,
-      "required_inputs": ["/constraints/texture_sizes/value", "/evidence/exported_sizes"]
+      "required_inputs": [
+        "/constraints/texture_sizes/value",
+        "/evidence/exported_sizes"
+      ]
+    },
+    {
+      "id": "decorated-surfaces",
+      "description": "Every planned decorated sprite has a successful pixel and sidecar check covering all physical frames and host bindings.",
+      "handler": "check_surface_coverage",
+      "mandatory": true,
+      "required_inputs": [
+        "/evidence/surface_targets",
+        "/evidence/surface_results"
+      ]
     }
   ]
 }

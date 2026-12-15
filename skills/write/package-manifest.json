@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "84c1713eb5eca79e7e2958ff7dd3d03eeb155ba67408b3925f169ff4a9e619e5",
+  "catalog_sha256": "969c81f4b718dcf36a105924223ec388652f54bc66352f4fc1e7a57658124c69",
   "name": "write",
   "version": "2.3.0",
   "status": "stable",
-  "stack_version": "0.80.0",
+  "stack_version": "0.81.0",
   "channel": "release",
   "dependencies": [
     {
@@ -76,7 +76,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "4263af8b148a2683d6157ca1ba949fd66dcabd845fb1ea3ba921fe4626ba3964",
+      "sha256": "7519302f395d8ade297496908e47537f634f74e7d8c1715251b694b9adc5f448",
       "mode": 420
     }
   }

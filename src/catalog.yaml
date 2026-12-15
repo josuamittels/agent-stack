@@ -792,6 +792,7 @@ skills:
     routes: []
     files:
       - skills/generate-minecraft-textures/SKILL.md.tmpl
+      - skills/generate-minecraft-textures/scripts/check_surfaces.py
     resources:
       - guidelines/apps/minecraft/mod-development.md
       - guidelines/apps/minecraft/resource-packs.md
@@ -804,6 +805,7 @@ skills:
       - chatgpt-work
     requirements:
       - Image inspection and raster editing or generation
+      - Pillow for decorated surface checks and previews
       - Python >=3.10 for objective checks
     fallback: Report missing tools or evidence and return only verified work.
   interrogate:

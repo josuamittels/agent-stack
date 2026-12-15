@@ -5,9 +5,9 @@ description: Inspect Minecraft projects, mods and resource packs to produce an
   dimensions, consumers and dependencies.
 license: MIT
 metadata:
-  version: 0.1.0
+  version: 0.2.0
   status: experimental
-  stack-version: 0.80.0
+  stack-version: 0.81.0
   distribution: release
 ---
 

@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
+- **Breaking:** Minecraft texture specifications now use schema version 2 with explicit composition records for deposits and coatings. Create Minecraft Textures Spec resolves each face’s host and preserves frame metadata; Generate Minecraft Textures migrates older plans, keeps exposed host pixels unchanged, and checks every planned frame and host binding with native-grid previews. Surface checks require Pillow.
+
 - [Generate Minecraft Skin](src/skills/generate-minecraft-skin/SKILL.md.tmpl) now shows a three-angle 3D preview with every export and checks each panel against the final skin PNG.
 
 - [Index Minecraft Modpack](src/skills/index-minecraft-modpack/SKILL.md.tmpl) retains local source under `docs/decompiled/`, checks build and source hashes before reuse and links to the implementation. Resource references point to original archives and effective pack overrides.

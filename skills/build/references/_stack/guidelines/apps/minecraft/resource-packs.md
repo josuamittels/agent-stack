@@ -1,9 +1,9 @@
 ---
 name: "minecraft-resource-packs"
 description: "Use when designing, creating, extending, integrating, reviewing, or porting Minecraft resource packs. Explains resource resolution, asset dependencies, formats, models, textures, sound, typography, UI, art direction, and edition-specific compatibility."
-version: "0.1.0"
+version: "0.2.0"
 created: "2026-12-11"
-updated: "2026-12-11"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -352,6 +352,21 @@ Maintain editable host material and mineral layers or masks. Each exported ore c
 Stone, deepslate, netherrack, tuff, granite, and other hosts remain separate families. Related names do not prove image sharing. Polished, brick, cracked, mossy, chiseled, pillar, stair, slab, and wall forms can reuse runtime textures or use separate art. Their actual model references decide which.
 
 For custom layered ore geometry, separate faces can share a host texture and a mineral overlay, but this changes the model and can introduce coplanar flicker, extra faces, and culling problems. It is an alternative representation with its own performance and appearance contract, not an automatic benefit of PNG transparency.
+
+### Deposits and partial coatings
+
+A decorated face has two inputs. The **host** supplies the exposed surface at its original coordinates. The **foreground** supplies the deposit, growth or coating, including any contact shadow and highlight. Matching the host palette alone can shift a vein, crack or grain at the boundary. Keep an independent foreground mask for each frame. Define it from the artwork before compositing. A difference image derived from the finished export would conceal accidental changes to the host.
+
+Read the effective model first. Trace the face through its parent, texture variables, atlas, pack overlays and applicable connected-texture rules in the active profile. A particle slot or adjacent face can suggest a material without establishing the visible host. For a baked ore with no explicit host, reconcile the original face with ore tags and world-generation replacement targets. A tag that admits several rocks cannot identify the precise image by itself. Record conflicts and unresolved alternatives.
+
+| Representation | Authoring and runtime contract | Export invariant |
+| --- | --- | --- |
+| Baked face | Composite the transparent artwork over the verified final host on the same pixel grid. Preserve every exposed edge and keep the host stationary across deposit frames. | The face is opaque. Every unmasked pixel equals the corresponding host pixel in all channels. |
+| Runtime overlay | The model supplies the host separately for each applicable face and state. Export only the transparent foreground. | Every unmasked pixel has zero alpha. Each consuming face still binds its intended host. |
+
+Treat each host, UV orientation and connected tile as a separate binding. Reuse a foreground when its shape and layout fit. One baked sprite cannot represent incompatible backgrounds at the same coordinates. Resolve the selection rule or flag that conflict. A changed host invalidates baked descendants even when the game never links their files. Recheck overlays against the new host too.
+
+For example, the Java 1.21.1 crimson nylium model selects netherrack on the bottom, a separate side image and a full top. Apply the partial-coating check to exposed netherrack on the side. The bottom remains a direct reference. For a grass side overlay, the model supplies the grass side base beneath the tinted growth. Apply the same distinction to moss, vegetation, snow edges and mineral nodes.
 
 ### Dirt, grass, snow, and ground covers
 

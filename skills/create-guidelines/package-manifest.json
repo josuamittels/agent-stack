@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "84c1713eb5eca79e7e2958ff7dd3d03eeb155ba67408b3925f169ff4a9e619e5",
+  "catalog_sha256": "969c81f4b718dcf36a105924223ec388652f54bc66352f4fc1e7a57658124c69",
   "name": "create-guidelines",
   "version": "0.6.0",
   "status": "experimental",
-  "stack_version": "0.80.0",
+  "stack_version": "0.81.0",
   "channel": "release",
   "dependencies": [
     {
@@ -70,7 +70,7 @@
     "src/guidelines/aesthetics/sound.md": "46876912b70b2471aac0c6d205004eb0180b2c1d033756c2915de3b8ad908336",
     "src/guidelines/aesthetics/typography.md": "fa8fef312c52c98ab32ef86df6f573fd9f0a03fa3bfc62e4f5537a23e06a1136",
     "src/guidelines/apps/minecraft/mod-development.md": "514a8ebae736141e5c157b5a42178ba29c14238d1aad96da34f9f6c88ff6415d",
-    "src/guidelines/apps/minecraft/resource-packs.md": "bceca5a9e00cb0211b2f9b685aa16dd62da1b2c4f24903bfac8af258326abf1a",
+    "src/guidelines/apps/minecraft/resource-packs.md": "d29913a4cd54fe7fd193b2d2d1346ce7db881600ccb99162ffa6284ae0c328e0",
     "src/guidelines/changelog/reference.md": "c7fee9a580459c563c88a31f0b7f82b4a0750eb9f3830d122a30c5dc1e529ad6",
     "src/guidelines/coding/java.md": "4effcce1a4ef5a7352f54c39422fff4e76aaecaac54f3ad670cf11ecf27de92c",
     "src/guidelines/coding/mermaid.md": "67fdfb1d306f164230836b4b5063fd30f03be50acc51ff97a107a36b4feb9a06",
@@ -184,7 +184,7 @@
       "mode": 420
     },
     "references/_stack/guidelines/apps/minecraft/resource-packs.md": {
-      "sha256": "bceca5a9e00cb0211b2f9b685aa16dd62da1b2c4f24903bfac8af258326abf1a",
+      "sha256": "d29913a4cd54fe7fd193b2d2d1346ce7db881600ccb99162ffa6284ae0c328e0",
       "mode": 420
     },
     "references/_stack/guidelines/changelog/reference.md": {
@@ -356,7 +356,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "25672780b4830cdbd5c3394fd5f675f561bdf5cd0996261fa9e780eac70f1d96",
+      "sha256": "756a882ce7bfe193d89bf5d185a8f7ddbcfea84b349ceae17dc5e3b7d32ead27",
       "mode": 420
     }
   }
