@@ -4,7 +4,7 @@
   "name": "design",
   "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.81.3",
+  "stack_version": "0.81.4",
   "channel": "release",
   "dependencies": [
     {
@@ -506,7 +506,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "34489a5ea796afb743d7097dd3ee215309336ec3c7955ce38aed64d9086c5101",
+      "sha256": "9383d1cc59cc6acca3633e4ab4e990ae0a2f010173f29078a7b80e6389b99472",
       "mode": 420
     }
   }

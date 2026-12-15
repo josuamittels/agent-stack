@@ -4,7 +4,7 @@
   "name": "compose-voice-profile",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.81.3",
+  "stack_version": "0.81.4",
   "channel": "release",
   "dependencies": [
     {
@@ -606,7 +606,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "21f0a02a53a6f8a7fbc4d6fa1e19bdddbf6e259d9987ff97ddf511f7b7025cc4",
+      "sha256": "b4d44fdf5835a56411a54a4135e2e11b79bb0af0a9101772a80153d24e8ec282",
       "mode": 420
     }
   }

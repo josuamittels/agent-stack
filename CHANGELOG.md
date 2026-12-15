@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
+- Removed the line between Minecraft Resource Packs and Minecraft Mod Development from the [stack map](map.mmd).
+
 - The [stack map](map.mmd) shows Java as a reference for Minecraft Mod Development and removes the link from Minecraft Resource Packs to Java.
 
 - The [stack map](map.mmd) groups the four Minecraft skills under GAMES and leaves the arrow from Generate Minecraft Textures to Create Minecraft Textures Spec unlabeled.

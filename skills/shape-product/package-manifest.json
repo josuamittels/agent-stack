@@ -4,7 +4,7 @@
   "name": "shape-product",
   "version": "0.1.0",
   "status": "experimental",
-  "stack_version": "0.81.3",
+  "stack_version": "0.81.4",
   "channel": "release",
   "dependencies": [
     {
@@ -371,7 +371,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "7e7a5b17350adaced8271e90b6f74ce2b927e05422d5c7ec9b0fe3ccce5d5e0d",
+      "sha256": "72327eb6b639b9a90f9d66c26c3ebb043922e0dd601852e06eb5a31a8a2fff6c",
       "mode": 420
     }
   }

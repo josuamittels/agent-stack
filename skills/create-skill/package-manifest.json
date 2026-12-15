@@ -4,7 +4,7 @@
   "name": "create-skill",
   "version": "0.14.0",
   "status": "experimental",
-  "stack_version": "0.81.3",
+  "stack_version": "0.81.4",
   "channel": "release",
   "dependencies": [
     {
@@ -356,7 +356,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "ea206b36fd2feada193d5b313c73a39ca9cc2579ac992a56bef83a97b7aaacf5",
+      "sha256": "6177349823cdac029848d60ee511f9ca11e7a56b59d37c14b087abda3eccabc8",
       "mode": 420
     }
   }

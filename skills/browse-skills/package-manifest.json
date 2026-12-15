@@ -4,7 +4,7 @@
   "name": "browse-skills",
   "version": "1.1.0",
   "status": "experimental",
-  "stack_version": "0.81.3",
+  "stack_version": "0.81.4",
   "channel": "release",
   "dependencies": [
     {
@@ -51,7 +51,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "5f1d0f9510f07835853c5cb8fb12aade80bee1c9aed977ec0edfa5e022371baa",
+      "sha256": "a6354ae363829c55588e964196487c0cad674d7c6fc068197b8ae4abfb717fdf",
       "mode": 420
     }
   }
