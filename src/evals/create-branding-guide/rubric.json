@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "create-branding-guide",
+  "checks": [
+    {
+      "id": "guide-contract",
+      "description": "All brand sections occur in template order and token rows resolve to registered sources and same-type, acyclic values.",
+      "handler": "check_guide",
+      "mandatory": true,
+      "required_inputs": [
+        "/outputs/main"
+      ]
+    },
+    {
+      "id": "asset-inventory",
+      "description": "Relative sources links and asset registrations match the supplied disk inventory.",
+      "handler": "check_sources",
+      "mandatory": true,
+      "required_inputs": [
+        "/outputs/main",
+        "/evidence/source_files"
+      ]
+    }
+  ]
+}

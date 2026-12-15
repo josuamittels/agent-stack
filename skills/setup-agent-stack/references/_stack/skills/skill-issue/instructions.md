@@ -15,6 +15,7 @@ Choose the smallest sufficient installed capability for the user’s outcome. Ho
 - **compose-career-profile** (stable): Build a detailed, evidence-grounded career profile from a person's documents and staged interview answers. Use as reusable context for applications and career materials.
 - **compose-voice-profile** (stable): Compose a detailed, evidence-backed brand or author voice profile from user direction, research, guides, writing samples, visual references, and market context. Use when the user wants a reusable voice profile or tone-of-voice guide.
 - **convert-colour** (stable): Convert a color value between hex, RGB, HSL, HSV, CMYK, Lab, LCH, and Display P3 with the standalone script.
+- **create-branding-guide** (experimental): Extract a brand's visual identity, voice and behavior from a website or existing guidelines into a reusable Markdown brand guide for Design, Build and design systems.
 - **create-cv** (stable): Create evidence-backed, role-tailored CV content and a PDF in a defined EB Garamond layout from a professional career profile and target.
 - **create-docs** (experimental): Create evidence-grounded documentation in root/docs for people who use a repository's product or resources. Explain its structure, components, and supported use; do not default to contributor or maintainer manuals.
 - **create-guidelines** (experimental): Create or revise reusable guideline documents. Use to define domain standards, conventions, tool usage, or best practices, or to repair a guideline defect found while evaluating a skill.

@@ -141,6 +141,18 @@ Bundled dependencies: ask-user-question, think-harder.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present.
 
+## create-branding-guide
+
+Status: eligible experimental candidate.
+
+Extract a brand's visual identity, voice and behavior from a website or existing guidelines into a reusable Markdown brand guide for Design, Build and design systems.
+
+`npx skills add josuamittels/agent-stack --skill ask-user-question create-branding-guide spawn-evals think-harder -a codex`
+
+Bundled dependencies: ask-user-question, spawn-evals, think-harder.
+
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Access to brand materials or a website; Python >=3.10 for objective checks.
+
 ## create-cv
 
 Status: eligible stable candidate.

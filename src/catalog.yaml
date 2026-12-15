@@ -280,6 +280,29 @@ skills:
       - Python >=3.10 for Python helpers when present
     fallback: Read bundled instructions in the current context when native
       invocation is unavailable; report unavailable required tools.
+  create-branding-guide:
+    visibility: public
+    required:
+      - ask-user-question
+      - think-harder
+    conditional:
+      - spawn-evals
+    optional: []
+    routes: []
+    files:
+      - skills/create-branding-guide/SKILL.md.tmpl
+      - skills/create-branding-guide/templates/BRAND.md
+    resources: []
+    evaluations:
+      - create-branding-guide
+    hosts:
+      - codex
+      - claude-code
+      - chatgpt-work
+    requirements:
+      - Access to brand materials or a website
+      - Python >=3.10 for objective checks
+    fallback: Identify missing source material and mark unsupported decisions as unknown.
   create-cv:
     visibility: public
     required:
@@ -1259,6 +1282,7 @@ skills:
     conditional: []
     optional: []
     routes:
+      - create-branding-guide
       - design
       - audit-accessibility
       - audit-design

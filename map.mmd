@@ -75,6 +75,8 @@ flowchart LR
       end
 
       subgraph design_skills [DESIGN]
+          create_branding_guide["Create Branding Guide"]
+          brand_guide@{ shape: tag-doc, label: "BRAND.md" }
           design["Design"]
           design_handoff@{ shape: tag-doc, label: "Design Handoff" }
           audit_design["Audit Design"]
@@ -400,6 +402,10 @@ flowchart LR
     design -.- gamification
     build -.- gamification
     class gamification document
+    create_branding_guide --> has_objective_criteria
+    create_branding_guide -.- brand_guide
+    class create_branding_guide skill
+    class brand_guide document
     design -.- design_handoff
     class design skill
     class design_handoff document

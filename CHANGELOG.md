@@ -44,6 +44,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Added
 
+- [Create Branding Guide](src/skills/create-branding-guide/SKILL.md.tmpl) turns websites and brand materials into `BRAND.md` with voice guidance, visual rules, design tokens and links to bundled assets.
+
 - [Generate Minecraft Skin](src/skills/generate-minecraft-skin/SKILL.md.tmpl) turns a picture or idea into a flat or layered player PNG and preview. Format checks cover the selected edition, model, layers and separate cape artwork.
 
 - [Index Minecraft Modpack](src/skills/index-minecraft-modpack/SKILL.md.tmpl) creates a Markdown developer reference for an installed pack. It traces mod behavior and overrides, then checks online guidance against each installed build.
