@@ -4,7 +4,7 @@
   "name": "skill-issue",
   "version": "1.7.0",
   "status": "stable",
-  "stack_version": "0.81.2",
+  "stack_version": "0.81.3",
   "channel": "release",
   "dependencies": [
     {
@@ -51,7 +51,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "1df52c3d99f58bb8579de3f06a07ba1c11864ba94e16aa96a9f6000da4ef789f",
+      "sha256": "69f4817190f7e5e0c3fc413efc101f9a378922ddc3319376827fcd42b8e84826",
       "mode": 420
     }
   }

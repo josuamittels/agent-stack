@@ -4,7 +4,7 @@
   "name": "create-docs",
   "version": "0.6.0",
   "status": "experimental",
-  "stack_version": "0.81.2",
+  "stack_version": "0.81.3",
   "channel": "release",
   "dependencies": [
     {
@@ -431,7 +431,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "c107ee18332f155356ee5de11a527b366232f36fe789f07913f4306a869931c0",
+      "sha256": "bdca86a6cd1d348321d77e141a04379dbe855d20400431d898287f9aa7c1d3be",
       "mode": 420
     }
   }

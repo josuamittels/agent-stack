@@ -302,9 +302,8 @@ flowchart LR
     create_guidelines -.- minecraft_mod_development
     create_guidelines -.- minecraft_resource_packs
     minecraft_resource_packs -.- minecraft_mod_development
-    minecraft_resource_packs -.- java
     create_guidelines -.- java
-    minecraft_mod_development --- java
+    minecraft_mod_development -.- java
     create_guidelines -.- reference_template
     compose_voice_profile -.- voice_profile_template
     compose_career_profile -.- career_profile_template

@@ -6,7 +6,7 @@ This file records the coordinated version of the Agent Stack and snapshots the v
 
 | Field | Value |
 | --- | --- |
-| Version | `0.81.2` |
+| Version | `0.81.3` |
 | Status | `experimental` |
 | Recorded | `2026-12-15` |
 | Release date | Not released |

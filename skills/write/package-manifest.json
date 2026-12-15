@@ -4,7 +4,7 @@
   "name": "write",
   "version": "2.3.0",
   "status": "stable",
-  "stack_version": "0.81.2",
+  "stack_version": "0.81.3",
   "channel": "release",
   "dependencies": [
     {
@@ -76,7 +76,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "70914a868dc400e6b52f1fc09aa349a780683cb9f50acc01f48a9c886e649b92",
+      "sha256": "58455969dba1a18a11109394563d6b05a280db3bb05b44eb8b529f1afed12f7c",
       "mode": 420
     }
   }
