@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
+- The [stack map](map.mmd) groups the four Minecraft skills under GAMES and leaves the arrow from Generate Minecraft Textures to Create Minecraft Textures Spec unlabeled.
+
 - The [stack map](map.mmd) now shows shared arrows from SKILLS to Write, Has Objective Criteria and Missing Information.
 
 - **Breaking:** Minecraft texture specifications now use schema version 2 with explicit composition records for deposits and coatings. Create Minecraft Textures Spec resolves each face’s host and preserves frame metadata; Generate Minecraft Textures migrates older plans, keeps exposed host pixels unchanged, and checks every planned frame and host binding with native-grid previews. Surface checks require Pillow.

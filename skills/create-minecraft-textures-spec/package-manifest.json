@@ -4,7 +4,7 @@
   "name": "create-minecraft-textures-spec",
   "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.81.1",
+  "stack_version": "0.81.2",
   "channel": "release",
   "dependencies": [
     {
@@ -116,7 +116,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "07e059bf918e57a4b3d6c91f7ffa63ba12f52dcc6525f39993f039936e9f9612",
+      "sha256": "6173aac126a0cb57692ec4d4199734d9914dc7c8c34ec1740bb89cd1ff324a37",
       "mode": 420
     }
   }

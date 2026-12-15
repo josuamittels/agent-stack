@@ -4,7 +4,7 @@
   "name": "quit-the-yap",
   "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.81.1",
+  "stack_version": "0.81.2",
   "channel": "release",
   "dependencies": [
     {
@@ -86,7 +86,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "eb99022d12c4184df271bd93bcaecf0a64f9a5ebfb0163c6977c61dce2c58e22",
+      "sha256": "7035f09afc7d77b87032575e9e93a38d677baa5b94dc44ddcae4f54b8ba6418b",
       "mode": 420
     }
   }

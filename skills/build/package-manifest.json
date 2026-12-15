@@ -4,7 +4,7 @@
   "name": "build",
   "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.81.1",
+  "stack_version": "0.81.2",
   "channel": "release",
   "dependencies": [
     {
@@ -681,7 +681,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "e1d58aed96d195bac396e7fe2ea4fa127e86c2c3af5974d8d15aa12cd294cc77",
+      "sha256": "324fe6d57591fccdc22f20de54dba5cc7ca1e599011254ebb3990550e4709b54",
       "mode": 420
     }
   }
