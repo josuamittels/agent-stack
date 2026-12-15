@@ -187,6 +187,9 @@ flowchart LR
     research_literature -.- literature_qualification
     steal --> scrape_web
     research_market --> research_web
+    research --> research_web
+    browse_skills --> research_web
+    research_web --> mind_wandering
     research_market --> mind_wandering
     research_market --> interrogate
     research_market --> think_deeper
@@ -424,13 +427,13 @@ flowchart LR
     style coding_guides fill:#FFFFFF
     style tech_guides fill:#FFFFFF
     style research_guides fill:#FFFFFF
-    class spawn_evals,ask_user_question,think_harder,think_deeper,mind_wandering,pre_mortem,browse_skills,update_changelog,quit_the_yap,update_map,update_router,release_agent_stack,research_literature,convert_colour,check_colour_contrast,creative_moves,show_me_your_work method;
+    class spawn_evals,ask_user_question,think_harder,think_deeper,mind_wandering,pre_mortem,browse_skills,update_changelog,quit_the_yap,update_map,update_router,release_agent_stack,research_web,research_literature,convert_colour,check_colour_contrast,creative_moves,show_me_your_work method;
     class skill_issue,missing_information decision
     class has_objective_criteria decision
     class stack entry
     class index_minecraft_modpack,create_minecraft_textures_spec,generate_minecraft_skin,generate_minecraft_textures,generate_historic_portrait,productise,shape_product,tech_spec_skill,build,audit_design,audit_ux,audit_accessibility,setup_agent_stack,create_guidelines,research,research_market,interrogate,translate,compose_voice_profile,compose_career_profile,answer_interview,create_cv,draft_cover_letter,setup_career_stack,create_skill,create_docs,ship skill
     class write method
-    class analyse_ads,analyse_data,brand_discovery,business_plan,cleanse_data,create_image_ads,design_shotgun,design_system,investor_deck,launch_ads,polish_video,product_video,prototype,steal,research_web,scrape_web,manage_ads,image_tools,video_tools,visualise_data,brainstorm,fresh_eyes planned
+    class analyse_ads,analyse_data,brand_discovery,business_plan,cleanse_data,create_image_ads,design_shotgun,design_system,investor_deck,launch_ads,polish_video,product_video,prototype,steal,scrape_web,manage_ads,image_tools,video_tools,visualise_data,brainstorm,fresh_eyes planned
     class data_visualisation,accessibility_report,ux_report,global_routing_template,host_targets,academia,english,german,dutch,french,cv_layout,typography,composition,colour,infographics,iconography,accessibility,sound,haptics,wireframes,motion,python,ts,sql,mermaid,changelog,git,versioning,openalex_docs,research_resources,interrogate_resources,literature_qualification,journal_selection,aesthetics,erim_journals,skill_template,reference_template,router_template,agents_template,voice_profile_template,career_profile_template,career_workspace_agents,professional_voice_profile,decision_log_template,interaction document;
     class design_system_guide planned
     class java,minecraft_mod_development,minecraft_resource_packs document

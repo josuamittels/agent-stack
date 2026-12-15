@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "3661cf9ab55a3ae66a2e3ae93217397fb92c59e2ab5f9aeb0d18a0371dfc0936",
+  "catalog_sha256": "9c69a20b160be3dc8124961bb0f2685ec03dd117c1478ac7235a6b30d2cfbd9a",
   "name": "pre-mortem",
   "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.82.1",
+  "stack_version": "0.83.0",
   "channel": "release",
   "dependencies": [
     {
@@ -51,7 +51,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "28831c68934480b56b0ae3ea1962dd5dbde74ca6c3ed7e67016d2a8d08b1aac9",
+      "sha256": "cbbf68c381e9576d9838b9a6aa93c89690cf095c0f0c610488b8b17b313d75a9",
       "mode": 420
     }
   }

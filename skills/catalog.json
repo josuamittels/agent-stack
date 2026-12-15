@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stack_version": "0.82.1",
+  "stack_version": "0.83.0",
   "channel": "release",
   "skills": [
     "answer-interview",
@@ -35,6 +35,7 @@
     "research",
     "research-literature",
     "research-market",
+    "research-web",
     "setup-agent-stack",
     "setup-career-stack",
     "shape-product",

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "3661cf9ab55a3ae66a2e3ae93217397fb92c59e2ab5f9aeb0d18a0371dfc0936",
+  "catalog_sha256": "9c69a20b160be3dc8124961bb0f2685ec03dd117c1478ac7235a6b30d2cfbd9a",
   "name": "design",
   "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.82.1",
+  "stack_version": "0.83.0",
   "channel": "release",
   "dependencies": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "browse-skills",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "status": "experimental"
     },
     {
@@ -39,12 +39,12 @@
     },
     {
       "name": "create-guidelines",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "status": "experimental"
     },
     {
       "name": "create-skill",
-      "version": "0.14.0",
+      "version": "0.15.0",
       "status": "experimental"
     },
     {
@@ -60,6 +60,11 @@
     {
       "name": "pre-mortem",
       "version": "0.2.0",
+      "status": "experimental"
+    },
+    {
+      "name": "research-web",
+      "version": "0.1.0",
       "status": "experimental"
     },
     {
@@ -141,13 +146,13 @@
     "src/skills/audit-ux/SKILL.md.tmpl": "ce1e9a1dadb1f6055d44637ba126ea653ac8b2c295ad6eb306c8e52fa2e369cb",
     "src/skills/audit-ux/references/review-lenses.md": "111c0d3cf11049eb8cba7850d6514f1e8b839516105c3df83f736493d6b910c5",
     "src/skills/audit-ux/templates/report.md": "3685034a45ffacf7e8005b03b4d311437c6a638a4b2aed3226b8db3882e32e88",
-    "src/skills/browse-skills/SKILL.md.tmpl": "b309faed29740c25e8e21b61c799f9b7a93749965544e85e88311ff96a164d7b",
+    "src/skills/browse-skills/SKILL.md.tmpl": "9195d7981c42e2afb3a6e78e7b7e4112e36e08abc1bbf1c9e68579365fd05001",
     "src/skills/check-colour-contrast/SKILL.md.tmpl": "be0c848279a150205075641c8661cf7d75a280d69c8b7f065f366a19317e5529",
     "src/skills/check-colour-contrast/scripts/check-colour-contrast.mjs": "5c6e7a443cd1fa3625bdc2020f1123279a6adec016ccdf68ffa18c26d190fc3c",
-    "src/skills/create-guidelines/SKILL.md.tmpl": "28ceaa92336b587ca4fba7867f4b79cab48c050e71d3fab54ecd5eaa0b3580bc",
+    "src/skills/create-guidelines/SKILL.md.tmpl": "cc6f85be97cf5be57194c6d307a505ad91c63317e95fa61aa4c57237efcdfb5e",
     "src/skills/create-guidelines/references/repair-handoffs.md": "f2cf2ead20f71ef18c79a290c40632f2a4700b926a5f92fc8c86d29242e44fd6",
     "src/skills/create-guidelines/templates/reference.md": "14a6e13ea648fe94a084e9a664cbb769d221b375dbe04de5b44ba3aae154d2ac",
-    "src/skills/create-skill/SKILL.md.tmpl": "02b1dd7174f2746771a01fabf48cefa7d76d9d3a95eec24fcbf8c84d71ee1269",
+    "src/skills/create-skill/SKILL.md.tmpl": "b0266810e59a9663a4053cd02c905f98ddb875e6bd709dcdd3491356e6e75b26",
     "src/skills/create-skill/references/authoring.md": "5d1f5029c740f20f583e64fbcdb7853f596b916f78635ed1511c2f5e0479555f",
     "src/skills/create-skill/templates/SKILL.md.tmpl": "d05822adb21a27579af3c4680c47c8ab9afb597cb94051ce6163b28d34c77216",
     "src/skills/design/SKILL.md.tmpl": "abb63e709dcfbe4c20ddda2681d3314ca1784f79dd56fcf13153fefdadc8410b",
@@ -162,6 +167,7 @@
     "src/skills/mind-wandering/references/measuring-creativity.md": "16b609160b6eb851194d074fedb6f18e9d9cffc3618cbfe0baed1a0968409074",
     "src/skills/mind-wandering/references/research-incubation.md": "0173515d567219704de892cc22b3f07b42b2d62fdd733b16d715d53c46d16e18",
     "src/skills/pre-mortem/SKILL.md.tmpl": "8d9b42b2417c1f00f361443d03a4b7765ba59cf59bd0262db8a5901e2e42eb24",
+    "src/skills/research-web/SKILL.md.tmpl": "15879ce4f433d947313714e92f646b3a9c1ea005a32711804c8f590d0c2cb4c8",
     "src/skills/spawn-evals/SKILL.md.tmpl": "5932b814b96da73947e7cb335a517b5092b09578cf1f369effe3ae36f2c8104a",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
     "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
@@ -386,7 +392,7 @@
       "mode": 420
     },
     "references/_stack/skills/browse-skills/instructions.md": {
-      "sha256": "513802a5c193e397a0aa4ee930cbfe5c74259500c568de4b8f2c58044017d9c6",
+      "sha256": "f381409c53ff3ce390fa08082590c7979c822e6c3fdd1dad5001d8a937015715",
       "mode": 420
     },
     "references/_stack/skills/check-colour-contrast/instructions.md": {
@@ -398,7 +404,7 @@
       "mode": 420
     },
     "references/_stack/skills/create-guidelines/instructions.md": {
-      "sha256": "f479006e0532ab0a7732c1357df5da8dfbef7ae0665d4046bc7696314b486593",
+      "sha256": "22d9abcea68b674c3fee22d5026c289a4a7ea1622c1b6b8d8510577c62efd0d0",
       "mode": 420
     },
     "references/_stack/skills/create-guidelines/references/repair-handoffs.md": {
@@ -410,7 +416,7 @@
       "mode": 420
     },
     "references/_stack/skills/create-skill/instructions.md": {
-      "sha256": "e6d00228c9c86f0b0897d3d0a7b3996f9113338f169e0abae9f00c84cd41ae98",
+      "sha256": "e0046d2f5bff41bea43dff0ab45bf15357554da9f0160d81f9ec43029bffff01",
       "mode": 420
     },
     "references/_stack/skills/create-skill/references/authoring.md": {
@@ -469,6 +475,10 @@
       "sha256": "1df008a53ce9227acb43f0b0e165cba37ed0b471f72ce9413c1b1f9770ec410f",
       "mode": 420
     },
+    "references/_stack/skills/research-web/instructions.md": {
+      "sha256": "eacc9b924aa3447d7d0fba6e3e4862a936f063c2d8934a0e368c3e72f1b77dd2",
+      "mode": 420
+    },
     "references/_stack/skills/spawn-evals/instructions.md": {
       "sha256": "2eaa355d6c9c2be97ff43249bbdecd4b62ae03050b903abd84288a481998fac6",
       "mode": 420
@@ -506,7 +516,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "1be2aba5bf8edcea81bf18e2be8e09ec147fdf40ddf1015d0973f62c10cdf48c",
+      "sha256": "07beeb67a740b0ce3d24ad6416fc965d14a439e368bb72895168b6f79cada70e",
       "mode": 420
     }
   }

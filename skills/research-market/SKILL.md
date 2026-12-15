@@ -5,9 +5,9 @@ description: Build or refresh a comprehensive Markdown market study for
   underserved segments.
 license: MIT
 metadata:
-  version: 0.2.0
+  version: 0.3.0
   status: experimental
-  stack-version: 0.82.1
+  stack-version: 0.83.0
   distribution: release
 ---
 

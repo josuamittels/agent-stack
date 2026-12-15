@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "3661cf9ab55a3ae66a2e3ae93217397fb92c59e2ab5f9aeb0d18a0371dfc0936",
+  "catalog_sha256": "9c69a20b160be3dc8124961bb0f2685ec03dd117c1478ac7235a6b30d2cfbd9a",
   "name": "create-skill",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "status": "experimental",
-  "stack_version": "0.82.1",
+  "stack_version": "0.83.0",
   "channel": "release",
   "dependencies": [
     {
@@ -14,22 +14,32 @@
     },
     {
       "name": "browse-skills",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "status": "experimental"
     },
     {
       "name": "create-guidelines",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "status": "experimental"
     },
     {
       "name": "create-skill",
-      "version": "0.14.0",
+      "version": "0.15.0",
+      "status": "experimental"
+    },
+    {
+      "name": "mind-wandering",
+      "version": "0.2.0",
       "status": "experimental"
     },
     {
       "name": "pre-mortem",
       "version": "0.2.0",
+      "status": "experimental"
+    },
+    {
+      "name": "research-web",
+      "version": "0.1.0",
       "status": "experimental"
     },
     {
@@ -97,14 +107,24 @@
     "src/guidelines/wireframes/reference.md": "5ff02c838abc24a14b7c70731509e6ba1149d4b6984efcecef9d2a7cfdd90b8b",
     "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
     "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
-    "src/skills/browse-skills/SKILL.md.tmpl": "b309faed29740c25e8e21b61c799f9b7a93749965544e85e88311ff96a164d7b",
-    "src/skills/create-guidelines/SKILL.md.tmpl": "28ceaa92336b587ca4fba7867f4b79cab48c050e71d3fab54ecd5eaa0b3580bc",
+    "src/skills/browse-skills/SKILL.md.tmpl": "9195d7981c42e2afb3a6e78e7b7e4112e36e08abc1bbf1c9e68579365fd05001",
+    "src/skills/create-guidelines/SKILL.md.tmpl": "cc6f85be97cf5be57194c6d307a505ad91c63317e95fa61aa4c57237efcdfb5e",
     "src/skills/create-guidelines/references/repair-handoffs.md": "f2cf2ead20f71ef18c79a290c40632f2a4700b926a5f92fc8c86d29242e44fd6",
     "src/skills/create-guidelines/templates/reference.md": "14a6e13ea648fe94a084e9a664cbb769d221b375dbe04de5b44ba3aae154d2ac",
-    "src/skills/create-skill/SKILL.md.tmpl": "02b1dd7174f2746771a01fabf48cefa7d76d9d3a95eec24fcbf8c84d71ee1269",
+    "src/skills/create-skill/SKILL.md.tmpl": "b0266810e59a9663a4053cd02c905f98ddb875e6bd709dcdd3491356e6e75b26",
     "src/skills/create-skill/references/authoring.md": "5d1f5029c740f20f583e64fbcdb7853f596b916f78635ed1511c2f5e0479555f",
     "src/skills/create-skill/templates/SKILL.md.tmpl": "d05822adb21a27579af3c4680c47c8ab9afb597cb94051ce6163b28d34c77216",
+    "src/skills/mind-wandering/SKILL.md.tmpl": "481648bbb118eaa0641996b09988d8820e20a58d0def00676a36f239b9155aa0",
+    "src/skills/mind-wandering/references/agent-translation-human-creativity-techniques.md": "2f52476f9a6f0564a88cc01b3917d5248650b70ac0d3f51205dc8d23566203bc",
+    "src/skills/mind-wandering/references/analogies-and-prompts.md": "19abb3a1557268a3a48638813fdc9600f0aab6a198e0ad2398436600230a271f",
+    "src/skills/mind-wandering/references/attention-and-mind-wandering-creativity.md": "1654e222b338d2e5b63e57fe50db7a7322e745fbab784b3ad6b91970d48f8058",
+    "src/skills/mind-wandering/references/changing-representations.md": "5ff23452f5793f62f3d94f06797b3daedb30cae20d5558c5ebb1149f01118884",
+    "src/skills/mind-wandering/references/creative-moves.md": "324d94dbaad047828a9ac34a0e4aff39f1310b0399c7a612d0bc87732f4cd012",
+    "src/skills/mind-wandering/references/generation-and-evaluation-research.md": "b8e7c1dfc831e6333a5a083f1b94813292d36f8952357074c061f33cbbca8a3f",
+    "src/skills/mind-wandering/references/measuring-creativity.md": "16b609160b6eb851194d074fedb6f18e9d9cffc3618cbfe0baed1a0968409074",
+    "src/skills/mind-wandering/references/research-incubation.md": "0173515d567219704de892cc22b3f07b42b2d62fdd733b16d715d53c46d16e18",
     "src/skills/pre-mortem/SKILL.md.tmpl": "8d9b42b2417c1f00f361443d03a4b7765ba59cf59bd0262db8a5901e2e42eb24",
+    "src/skills/research-web/SKILL.md.tmpl": "15879ce4f433d947313714e92f646b3a9c1ea005a32711804c8f590d0c2cb4c8",
     "src/skills/spawn-evals/SKILL.md.tmpl": "5932b814b96da73947e7cb335a517b5092b09578cf1f369effe3ae36f2c8104a",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
     "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
@@ -292,11 +312,11 @@
       "mode": 420
     },
     "references/_stack/skills/browse-skills/instructions.md": {
-      "sha256": "513802a5c193e397a0aa4ee930cbfe5c74259500c568de4b8f2c58044017d9c6",
+      "sha256": "f381409c53ff3ce390fa08082590c7979c822e6c3fdd1dad5001d8a937015715",
       "mode": 420
     },
     "references/_stack/skills/create-guidelines/instructions.md": {
-      "sha256": "f479006e0532ab0a7732c1357df5da8dfbef7ae0665d4046bc7696314b486593",
+      "sha256": "22d9abcea68b674c3fee22d5026c289a4a7ea1622c1b6b8d8510577c62efd0d0",
       "mode": 420
     },
     "references/_stack/skills/create-guidelines/references/repair-handoffs.md": {
@@ -308,7 +328,7 @@
       "mode": 420
     },
     "references/_stack/skills/create-skill/instructions.md": {
-      "sha256": "e6d00228c9c86f0b0897d3d0a7b3996f9113338f169e0abae9f00c84cd41ae98",
+      "sha256": "e0046d2f5bff41bea43dff0ab45bf15357554da9f0160d81f9ec43029bffff01",
       "mode": 420
     },
     "references/_stack/skills/create-skill/references/authoring.md": {
@@ -319,8 +339,48 @@
       "sha256": "d05822adb21a27579af3c4680c47c8ab9afb597cb94051ce6163b28d34c77216",
       "mode": 420
     },
+    "references/_stack/skills/mind-wandering/instructions.md": {
+      "sha256": "6202f29e71fc67d9b9a47a04be6579f40f469fc69be76e665a2c573b8462b812",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/agent-translation-human-creativity-techniques.md": {
+      "sha256": "2f52476f9a6f0564a88cc01b3917d5248650b70ac0d3f51205dc8d23566203bc",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/analogies-and-prompts.md": {
+      "sha256": "19abb3a1557268a3a48638813fdc9600f0aab6a198e0ad2398436600230a271f",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/attention-and-mind-wandering-creativity.md": {
+      "sha256": "1654e222b338d2e5b63e57fe50db7a7322e745fbab784b3ad6b91970d48f8058",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/changing-representations.md": {
+      "sha256": "5ff23452f5793f62f3d94f06797b3daedb30cae20d5558c5ebb1149f01118884",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/creative-moves.md": {
+      "sha256": "324d94dbaad047828a9ac34a0e4aff39f1310b0399c7a612d0bc87732f4cd012",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/generation-and-evaluation-research.md": {
+      "sha256": "b8e7c1dfc831e6333a5a083f1b94813292d36f8952357074c061f33cbbca8a3f",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/measuring-creativity.md": {
+      "sha256": "16b609160b6eb851194d074fedb6f18e9d9cffc3618cbfe0baed1a0968409074",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/research-incubation.md": {
+      "sha256": "0173515d567219704de892cc22b3f07b42b2d62fdd733b16d715d53c46d16e18",
+      "mode": 420
+    },
     "references/_stack/skills/pre-mortem/instructions.md": {
       "sha256": "1df008a53ce9227acb43f0b0e165cba37ed0b471f72ce9413c1b1f9770ec410f",
+      "mode": 420
+    },
+    "references/_stack/skills/research-web/instructions.md": {
+      "sha256": "eacc9b924aa3447d7d0fba6e3e4862a936f063c2d8934a0e368c3e72f1b77dd2",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/instructions.md": {
@@ -356,7 +416,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "1a0c5d28e2577044b3a6f23dac9bcf9925796b361de524d0d72b0eea7597dc06",
+      "sha256": "15a9526add220bbbfaa46b9f41dd32d8da2feaf8ea1fe4a785cfd70a556630c1",
       "mode": 420
     }
   }

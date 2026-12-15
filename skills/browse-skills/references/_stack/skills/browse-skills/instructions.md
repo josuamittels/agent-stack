@@ -1,9 +1,9 @@
 ---
 name: browse-skills
 description: "Find and inspect related public skills for inspiration through GetEdge and original source repositories. Use when in need of comparable methods, skills, agent orchestration, conventions, or failure-handling approaches."
-version: "1.1.0"
+version: "1.2.0"
 created: "2026-10-25"
-updated: "2026-10-28"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -54,6 +54,8 @@ Inspect `div#browse > .cards > .card > .card-link` and follow relevant `href` va
 Note: Results load through JavaScript. When static extraction is empty, use a rendered browser or public data endpoints observed from the current page. Distinguish an empty result set from content that has not loaded or a failed request. Do not invent endpoints. If the design category misses relevant sources, broaden to another relevant category or public source search and record the change. Follow discovery listings to original sources rather than treating summaries as inspected evidence.
 
 Select all candidates likely to contribute a distinct useful approach to the brief. Deduplicate forks and copied skills by their canonical source and substantive content. Inspect an independently changed fork only when its differences contribute something relevant, and identify those differences. Stop when the questions have sufficient coverage and further candidates repeat the same methods or no longer address the contract. Do not impose a source quota or expand into unrelated topics to fill one.
+
+When broadening to general web search, apply [Research Web](../research-web/instructions.md) inline as Edgar. Follow listings to the original repository and check the actual instructions. Preserve the discovery record below.
 
 ### 2. Inspect original instructions
 

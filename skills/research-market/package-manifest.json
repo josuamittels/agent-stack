@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "3661cf9ab55a3ae66a2e3ae93217397fb92c59e2ab5f9aeb0d18a0371dfc0936",
+  "catalog_sha256": "9c69a20b160be3dc8124961bb0f2685ec03dd117c1478ac7235a6b30d2cfbd9a",
   "name": "research-market",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.82.1",
+  "stack_version": "0.83.0",
   "channel": "release",
   "dependencies": [
     {
@@ -29,7 +29,12 @@
     },
     {
       "name": "research-market",
-      "version": "0.2.0",
+      "version": "0.3.0",
+      "status": "experimental"
+    },
+    {
+      "name": "research-web",
+      "version": "0.1.0",
       "status": "experimental"
     },
     {
@@ -87,8 +92,9 @@
     "src/skills/mind-wandering/references/measuring-creativity.md": "16b609160b6eb851194d074fedb6f18e9d9cffc3618cbfe0baed1a0968409074",
     "src/skills/mind-wandering/references/research-incubation.md": "0173515d567219704de892cc22b3f07b42b2d62fdd733b16d715d53c46d16e18",
     "src/skills/pre-mortem/SKILL.md.tmpl": "8d9b42b2417c1f00f361443d03a4b7765ba59cf59bd0262db8a5901e2e42eb24",
-    "src/skills/research-market/SKILL.md.tmpl": "d57bb73d61601ffdbcafd0230478cabdd862c240035ae03a6f30319f0145a4f5",
+    "src/skills/research-market/SKILL.md.tmpl": "6ee26b5f86328aa13d4c63dbb59ead4f182196fa4add9b604c49070efbf45eb8",
     "src/skills/research-market/templates/market-report.md": "723067460c92c9116a1e635b8812754236c2b383cdc40cb3a64109e5653f530a",
+    "src/skills/research-web/SKILL.md.tmpl": "15879ce4f433d947313714e92f646b3a9c1ea005a32711804c8f590d0c2cb4c8",
     "src/skills/spawn-evals/SKILL.md.tmpl": "5932b814b96da73947e7cb335a517b5092b09578cf1f369effe3ae36f2c8104a",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
     "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
@@ -236,11 +242,15 @@
       "mode": 420
     },
     "references/_stack/skills/research-market/instructions.md": {
-      "sha256": "1ce20c0e5ed5592e5c3bb0e6a1d0ddaca3813a7b300a2aa1ec35b7ef6e024163",
+      "sha256": "e017155e193e7b2540739223d7c7aef94e45c4bb94c5e20a9811369f54951538",
       "mode": 420
     },
     "references/_stack/skills/research-market/templates/market-report.md": {
       "sha256": "723067460c92c9116a1e635b8812754236c2b383cdc40cb3a64109e5653f530a",
+      "mode": 420
+    },
+    "references/_stack/skills/research-web/instructions.md": {
+      "sha256": "eacc9b924aa3447d7d0fba6e3e4862a936f063c2d8934a0e368c3e72f1b77dd2",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/instructions.md": {
@@ -276,7 +286,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "3a0f6dfa26ba00bf55e78a51410adb837325753f2579b3fecb1bf1158f3015bc",
+      "sha256": "71b16cd2c87340e4f6552c8dbee75b1a672668bfd930ecbddd0dc7db0b0cab61",
       "mode": 420
     }
   }

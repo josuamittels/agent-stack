@@ -216,7 +216,7 @@ skills:
     required:
       - ask-user-question
       - think-harder
-    conditional: []
+    conditional: [research-web]
     optional: []
     routes: []
     files:
@@ -589,7 +589,7 @@ skills:
       - pre-mortem
       - think-deeper
       - think-harder
-    conditional: []
+    conditional: [research-web]
     optional: []
     routes: []
     files:
@@ -659,7 +659,7 @@ skills:
       - spawn-evals
       - think-deeper
       - think-harder
-    conditional: []
+    conditional: [research-web]
     optional: []
     routes: []
     files:
@@ -1084,7 +1084,7 @@ skills:
       - spawn-evals
       - think-deeper
       - think-harder
-    conditional: []
+    conditional: [research-web]
     optional: []
     routes: []
     files:
@@ -1145,10 +1145,24 @@ skills:
       - EB Garamond fonts available to the PDF converter
     fallback: Read bundled instructions in the current context when native
       invocation is unavailable; report unavailable required tools.
+  research-web:
+    visibility: public
+    required: [ask-user-question, think-harder]
+    conditional: [mind-wandering]
+    optional: []
+    routes: []
+    files:
+      - skills/research-web/SKILL.md.tmpl
+    resources: []
+    evaluations: []
+    hosts: [codex, claude-code, chatgpt-work]
+    requirements:
+      - Web search and page-reading tools
+    fallback: Work inline when delegation is unavailable. Disclose missing live access.
   research-market:
     visibility: public
     required: [ask-user-question, think-harder, mind-wandering, think-deeper, pre-mortem, write, spawn-evals]
-    conditional: [interrogate]
+    conditional: [interrogate, research-web]
     optional: []
     routes: []
     files:
@@ -1333,6 +1347,7 @@ skills:
       - quit-the-yap
       - research
       - research-market
+      - research-web
       - research-literature
       - ship
       - show-me-your-work

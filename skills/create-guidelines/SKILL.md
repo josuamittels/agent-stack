@@ -5,9 +5,9 @@ description: Create or revise reusable guideline documents. Use to define domain
   guideline defect found while evaluating a skill.
 license: MIT
 metadata:
-  version: 0.6.0
+  version: 0.7.0
   status: experimental
-  stack-version: 0.82.1
+  stack-version: 0.83.0
   distribution: release
 ---
 

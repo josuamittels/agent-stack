@@ -9,6 +9,7 @@ export default {
 	"quit-the-yap": "Quit The Yap",
 	"release-agent-stack": "Release Agent Stack",
 	"research-literature": "Research Literature",
+	"research-web": "Research Web",
 	"show-me-your-work": "Show Me Your Work",
 	"spawn-evals": "Spawn Evals",
 	"think-deeper": "Think Deeper",

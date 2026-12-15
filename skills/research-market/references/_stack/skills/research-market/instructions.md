@@ -1,7 +1,7 @@
 ---
 name: "research-market"
 description: "Build or refresh a comprehensive Markdown market study for strategy, covering demand, size, competitors, entry economics, scenarios and underserved segments."
-version: "0.2.0"
+version: "0.3.0"
 created: "2026-12-15"
 updated: "2026-12-15"
 author:
@@ -52,7 +52,7 @@ Turn promising connections into searches. For each, name the related market, the
 
 ### 2. Build the evidence base
 
-Invoke the `research-web` discipline for discovery, original page retrieval and verification in every round. Resolve it by name when installed. If unavailable, use ordinary web search and open original pages, documents and datasets directly. Report the fallback. If live access fails, use accessible evidence, identify stale or missing coverage and mark the report provisional.
+Invoke [Research Web](../research-web/instructions.md) for discovery, original page retrieval and verification. Group related questions for one web goblin and pass the initial Mind Wandering leads, prior findings and remaining gaps. Reuse its follow-up searches across rounds. If unavailable, use ordinary web search and open original pages, documents and datasets directly. Report the fallback. If live access fails, use accessible evidence, identify stale or missing coverage and mark the report provisional.
 
 Run the selected searches alongside the core market queries. If results keep pointing to the same vendors, leave demand unexplained or reveal an unexpected buyer alternative, return to Mind Wandering with that evidence. Stop expanding when new leads repeat or no longer affect the decision. Verify transferability before using an analogy. Count adjacent sales only when evidence supports a revised boundary and reconcile overlaps.
 
