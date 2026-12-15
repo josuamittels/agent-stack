@@ -4,7 +4,7 @@
   "name": "mind-wandering",
   "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.83.1",
+  "stack_version": "0.84.0",
   "channel": "release",
   "dependencies": [
     {
@@ -101,7 +101,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "713f3cff3e7c69a866d8ca73c3e411e82a12ac28ee0d012940725bb332994d5d",
+      "sha256": "d3e939233f12701cea78b8d0740be160283c776010969de0955a8766a2245b4e",
       "mode": 420
     }
   }

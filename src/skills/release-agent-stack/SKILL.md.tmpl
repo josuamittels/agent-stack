@@ -1,14 +1,14 @@
 ---
 name: "release-agent-stack"
 description: "Apply Agent Stack repository release rules to VERSIONS.md, the component inventory, lifecycle delivery gate, and capability discovery files. Invoke only when the Agent Stack identity markers match."
-version: "0.8.0"
+version: "1.0.0"
 created: "2026-10-26"
-updated: "2026-11-13"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references: []
 type: "discipline"
-status: "experimental"
+status: "stable"
 ---
 
 # Release Agent Stack

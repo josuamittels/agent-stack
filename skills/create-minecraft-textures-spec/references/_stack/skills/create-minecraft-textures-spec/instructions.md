@@ -1,7 +1,7 @@
 ---
 name: create-minecraft-textures-spec
 description: "Inspect Minecraft projects, mods and resource packs to produce an ordered JSON texture specification for generation, including exact paths, dimensions, consumers and dependencies."
-version: "0.2.0"
+version: "1.0.0"
 created: "2026-12-14"
 updated: "2026-12-15"
 author:
@@ -10,7 +10,7 @@ references:
   - "Mojang Studios"
   - "NeoForged"
 type: "skill"
-status: "experimental"
+status: "stable"
 ---
 
 # Create Minecraft Textures Spec

@@ -4,7 +4,7 @@
   "name": "skill-issue",
   "version": "1.9.0",
   "status": "stable",
-  "stack_version": "0.83.1",
+  "stack_version": "0.84.0",
   "channel": "release",
   "dependencies": [
     {
@@ -43,7 +43,7 @@
       "mode": 420
     },
     "references/_stack/skills/skill-issue/instructions.md": {
-      "sha256": "61dd77686f7fc782b4a117a10505eabd662b830ce9d28d141174af9dc9c2de9c",
+      "sha256": "efa42e5657386139a9c85474901dcb4abe22db2fff9d5a909672bed43944b7b1",
       "mode": 420
     },
     "references/_stack/skills/think-harder/instructions.md": {
@@ -51,7 +51,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "02c60c2852cb9f44cffdf95e713dc17fdff30925517883825f75cc08d64983c2",
+      "sha256": "b05fd812df2fd875209bd3707a23c4b4b033cd5dafe12758f3d98fafb42c32a6",
       "mode": 420
     }
   }

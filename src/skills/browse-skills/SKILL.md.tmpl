@@ -10,7 +10,7 @@ references:
   - "Vercel"
   - "Edge"
 type: "discipline"
-status: "experimental"
+status: "stable"
 ---
 
 # Browse Skills

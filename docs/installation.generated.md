@@ -71,7 +71,7 @@ Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10
 
 ## browse-skills
 
-Status: eligible experimental candidate.
+Status: eligible stable candidate.
 
 Find and inspect related public skills for inspiration through GetEdge and original source repositories. Use when in need of comparable methods, skills, agent orchestration, conventions, or failure-handling approaches.
 
@@ -191,7 +191,7 @@ Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10
 
 ## create-minecraft-textures-spec
 
-Status: eligible experimental candidate.
+Status: eligible stable candidate.
 
 Inspect Minecraft projects, mods and resource packs to produce an ordered JSON texture specification for generation, including exact paths, dimensions, consumers and dependencies.
 
@@ -239,7 +239,7 @@ Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10
 
 ## generate-historic-portrait
 
-Status: eligible experimental candidate.
+Status: eligible stable candidate.
 
 Turn a supplied painting, statue, bust, or historical photograph into a photorealistic headshot of the depicted person. Use for source-grounded historical portrait reconstruction and reconstruction prompts.
 
@@ -263,7 +263,7 @@ Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10
 
 ## generate-minecraft-textures
 
-Status: eligible experimental candidate.
+Status: eligible stable candidate.
 
 Create a Minecraft resource pack from an art brief, extend or modify an existing pack in its own style, or generate a single game-ready texture for a user or calling skill.
 
@@ -275,7 +275,7 @@ Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10
 
 ## index-minecraft-modpack
 
-Status: eligible experimental candidate.
+Status: eligible stable candidate.
 
 Inspect an installed Minecraft instance and its mods, verify online references against local builds, and write a Markdown developer reference for extending or integrating with the pack.
 
@@ -539,7 +539,7 @@ Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10
 
 ## update-changelog
 
-Status: eligible experimental candidate.
+Status: eligible stable candidate.
 
 Create, update, or prepare a repository changelog from verified changes. Use when the user asks to record changes, maintain CHANGELOG.md, or prepare a changelog release section.
 

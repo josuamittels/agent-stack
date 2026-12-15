@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
+- Create Minecraft Textures Spec, Generate Historic Portrait, Generate Minecraft Textures, Index Minecraft Modpack, Release Agent Stack, Update Changelog, Update Router and the Changelog and Academia guides are stable at 1.0.0. Browse Skills is stable at 1.2.0. Existing workflows and file formats are unchanged.
+
 - The [stack map](map.mmd) groups the two Minecraft guides under GAMES in GUIDELINES.
 
 - Removed the line between Minecraft Resource Packs and Minecraft Mod Development from the [stack map](map.mmd).

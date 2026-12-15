@@ -4,7 +4,7 @@
   "name": "tech-spec",
   "version": "0.1.0",
   "status": "experimental",
-  "stack_version": "0.83.1",
+  "stack_version": "0.84.0",
   "channel": "release",
   "dependencies": [
     {
@@ -30,7 +30,7 @@
     {
       "name": "browse-skills",
       "version": "1.2.0",
-      "status": "experimental"
+      "status": "stable"
     },
     {
       "name": "check-colour-contrast",
@@ -120,7 +120,7 @@
     "src/guidelines/aesthetics/typography.md": "fa8fef312c52c98ab32ef86df6f573fd9f0a03fa3bfc62e4f5537a23e06a1136",
     "src/guidelines/apps/minecraft/mod-development.md": "514a8ebae736141e5c157b5a42178ba29c14238d1aad96da34f9f6c88ff6415d",
     "src/guidelines/apps/minecraft/resource-packs.md": "d29913a4cd54fe7fd193b2d2d1346ce7db881600ccb99162ffa6284ae0c328e0",
-    "src/guidelines/changelog/reference.md": "c7fee9a580459c563c88a31f0b7f82b4a0750eb9f3830d122a30c5dc1e529ad6",
+    "src/guidelines/changelog/reference.md": "dbb7c71f040edf6a0cbf8a5b01df31c671b3fee93a37c5d87c02aac6773b7baa",
     "src/guidelines/coding/java.md": "4effcce1a4ef5a7352f54c39422fff4e76aaecaac54f3ad670cf11ecf27de92c",
     "src/guidelines/coding/mermaid.md": "67fdfb1d306f164230836b4b5063fd30f03be50acc51ff97a107a36b4feb9a06",
     "src/guidelines/coding/python.md": "b09b59fa6e05cc0557352227af9a8e170a1749377845659a1bbd27582e6d3aa0",
@@ -131,7 +131,7 @@
     "src/guidelines/engineering/tech-spec.md": "b6245b2ae749f388c27cc64221bbc922fab1d482421a203efa9beaff91b7b5d4",
     "src/guidelines/gamification/reference.md": "9a3c5c1a6eb7462e368522ab40a4d230e8494446ae19fc50668036ee3b3ca130",
     "src/guidelines/git/reference.md": "21e842c8d30793d0f7d444d73563e572f779fd62d6cb45f27c1660dfbd0d16d5",
-    "src/guidelines/languages/academia.md": "b3f60da289505446c49e88f71b04b30b3b2b715f54d25857e459856dace444e6",
+    "src/guidelines/languages/academia.md": "4f18e52d61ddbe1664e566d08cda1208444d0902751b9275c2f2382c369070b3",
     "src/guidelines/languages/dutch.md": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
     "src/guidelines/languages/english.md": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
     "src/guidelines/languages/french.md": "d636c417d3648038d04f73acb01ddef198de7a97db662b05133ccca52bebaeb2",
@@ -153,7 +153,7 @@
     "src/skills/audit-ux/SKILL.md.tmpl": "ce1e9a1dadb1f6055d44637ba126ea653ac8b2c295ad6eb306c8e52fa2e369cb",
     "src/skills/audit-ux/references/review-lenses.md": "111c0d3cf11049eb8cba7850d6514f1e8b839516105c3df83f736493d6b910c5",
     "src/skills/audit-ux/templates/report.md": "3685034a45ffacf7e8005b03b4d311437c6a638a4b2aed3226b8db3882e32e88",
-    "src/skills/browse-skills/SKILL.md.tmpl": "9195d7981c42e2afb3a6e78e7b7e4112e36e08abc1bbf1c9e68579365fd05001",
+    "src/skills/browse-skills/SKILL.md.tmpl": "5a7df9963a472839f8e8b2bb69660208805efe5dfd917b44df07cf683c4b0183",
     "src/skills/check-colour-contrast/SKILL.md.tmpl": "be0c848279a150205075641c8661cf7d75a280d69c8b7f065f366a19317e5529",
     "src/skills/check-colour-contrast/scripts/check-colour-contrast.mjs": "5c6e7a443cd1fa3625bdc2020f1123279a6adec016ccdf68ffa18c26d190fc3c",
     "src/skills/create-guidelines/SKILL.md.tmpl": "cc6f85be97cf5be57194c6d307a505ad91c63317e95fa61aa4c57237efcdfb5e",
@@ -277,7 +277,7 @@
       "mode": 420
     },
     "references/_stack/guidelines/changelog/reference.md": {
-      "sha256": "c7fee9a580459c563c88a31f0b7f82b4a0750eb9f3830d122a30c5dc1e529ad6",
+      "sha256": "dbb7c71f040edf6a0cbf8a5b01df31c671b3fee93a37c5d87c02aac6773b7baa",
       "mode": 420
     },
     "references/_stack/guidelines/coding/java.md": {
@@ -321,7 +321,7 @@
       "mode": 420
     },
     "references/_stack/guidelines/languages/academia.md": {
-      "sha256": "b3f60da289505446c49e88f71b04b30b3b2b715f54d25857e459856dace444e6",
+      "sha256": "4f18e52d61ddbe1664e566d08cda1208444d0902751b9275c2f2382c369070b3",
       "mode": 420
     },
     "references/_stack/guidelines/languages/dutch.md": {
@@ -409,7 +409,7 @@
       "mode": 420
     },
     "references/_stack/skills/browse-skills/instructions.md": {
-      "sha256": "f381409c53ff3ce390fa08082590c7979c822e6c3fdd1dad5001d8a937015715",
+      "sha256": "90ff21e3f942696ecaf0ad88172d6211fdc61f7179e4bb96688732e43804dc9a",
       "mode": 420
     },
     "references/_stack/skills/check-colour-contrast/instructions.md": {
@@ -541,7 +541,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "941221229bc2de739f8284e5e025cbfaf70d3ec600acf134693f8916898b29dd",
+      "sha256": "7d6b1062c377f846f43c09dd607e884eb5c1698c4731653bc989b44b4136899c",
       "mode": 420
     }
   }

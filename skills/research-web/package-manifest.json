@@ -4,7 +4,7 @@
   "name": "research-web",
   "version": "0.1.1",
   "status": "experimental",
-  "stack_version": "0.83.1",
+  "stack_version": "0.84.0",
   "channel": "release",
   "dependencies": [
     {
@@ -111,7 +111,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "9a7b97c6eea92dfde6c479d0d731ca04dce988cb3219a05f8d72368a1a157c1c",
+      "sha256": "4c6aadd01ec413ba36c2cdd02a5213bc2a7724215679c3ea55b7b1ba0def8f5c",
       "mode": 420
     }
   }

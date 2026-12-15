@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stack_version": "0.83.1",
+  "stack_version": "0.84.0",
   "channel": "release",
   "skills": [
     "answer-interview",

@@ -4,7 +4,7 @@
   "name": "create-branding-guide",
   "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.83.1",
+  "stack_version": "0.84.0",
   "channel": "release",
   "dependencies": [
     {
@@ -96,7 +96,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "7596a09c4129735a6c6cff7c204d485b21b5c55d96575609b40e3079a971e77a",
+      "sha256": "9a423c2667f3a6b4652139505b62989c66720089ee1be581710e9c3995123607",
       "mode": 420
     }
   }

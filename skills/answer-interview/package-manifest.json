@@ -4,7 +4,7 @@
   "name": "answer-interview",
   "version": "2.0.1",
   "status": "stable",
-  "stack_version": "0.83.1",
+  "stack_version": "0.84.0",
   "channel": "release",
   "dependencies": [
     {
@@ -89,7 +89,7 @@
     "src/evals/interrogate/rubric.json": "b6ebe93b10817140288f67e1b431c04611c4ffeb4ac21c160f47f55b29546458",
     "src/evals/research/checks.py": "afe07946b3263dd018d304e62bac20c86a834c1708d1235f9884fd614ba97ce6",
     "src/evals/research/rubric.json": "d4a14f57da99f38ad8d388c62c88b619834f706647ca791f2496fe8ab202ca8e",
-    "src/guidelines/languages/academia.md": "b3f60da289505446c49e88f71b04b30b3b2b715f54d25857e459856dace444e6",
+    "src/guidelines/languages/academia.md": "4f18e52d61ddbe1664e566d08cda1208444d0902751b9275c2f2382c369070b3",
     "src/guidelines/languages/dutch.md": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
     "src/guidelines/languages/english.md": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
     "src/guidelines/languages/french.md": "d636c417d3648038d04f73acb01ddef198de7a97db662b05133ccca52bebaeb2",
@@ -254,7 +254,7 @@
       "mode": 420
     },
     "references/_stack/guidelines/languages/academia.md": {
-      "sha256": "b3f60da289505446c49e88f71b04b30b3b2b715f54d25857e459856dace444e6",
+      "sha256": "4f18e52d61ddbe1664e566d08cda1208444d0902751b9275c2f2382c369070b3",
       "mode": 420
     },
     "references/_stack/guidelines/languages/dutch.md": {
@@ -726,7 +726,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "045ac14db4d4c0945f05f5b48387f28d80e4b9d7f8c88ed5dec04b85411980b8",
+      "sha256": "5444876973369c59917b9491923b74e9d2b105c1d3455f88bf5bfd01a1b6bc32",
       "mode": 420
     }
   }

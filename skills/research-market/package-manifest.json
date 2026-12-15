@@ -4,7 +4,7 @@
   "name": "research-market",
   "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.83.1",
+  "stack_version": "0.84.0",
   "channel": "release",
   "dependencies": [
     {
@@ -63,7 +63,7 @@
     "src/evals/interrogate/rubric.json": "b6ebe93b10817140288f67e1b431c04611c4ffeb4ac21c160f47f55b29546458",
     "src/evals/research-market/checks.py": "d921cea7de1f6ca2df87d248a7335f7649358580b17f12d3af3677d2d351a892",
     "src/evals/research-market/rubric.json": "ba90696716a9bbca8a68109dfe5acabb2cffcdce23854f6cbfde875f7aed1701",
-    "src/guidelines/languages/academia.md": "b3f60da289505446c49e88f71b04b30b3b2b715f54d25857e459856dace444e6",
+    "src/guidelines/languages/academia.md": "4f18e52d61ddbe1664e566d08cda1208444d0902751b9275c2f2382c369070b3",
     "src/guidelines/languages/dutch.md": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
     "src/guidelines/languages/english.md": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
     "src/guidelines/languages/french.md": "d636c417d3648038d04f73acb01ddef198de7a97db662b05133ccca52bebaeb2",
@@ -126,7 +126,7 @@
       "mode": 420
     },
     "references/_stack/guidelines/languages/academia.md": {
-      "sha256": "b3f60da289505446c49e88f71b04b30b3b2b715f54d25857e459856dace444e6",
+      "sha256": "4f18e52d61ddbe1664e566d08cda1208444d0902751b9275c2f2382c369070b3",
       "mode": 420
     },
     "references/_stack/guidelines/languages/dutch.md": {
@@ -286,7 +286,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "9b26f6d0f99fa4acd3ff01431ff823e7d325f7be2236be6e2869865f9e1e6268",
+      "sha256": "dcac6b2e950f84cd28b4ef4a7a665cf37135ea7e2ce3bdda11475223b5a486ab",
       "mode": 420
     }
   }

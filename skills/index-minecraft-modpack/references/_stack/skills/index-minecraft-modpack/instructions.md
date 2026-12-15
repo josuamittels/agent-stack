@@ -1,7 +1,7 @@
 ---
 name: index-minecraft-modpack
 description: "Inspect an installed Minecraft instance and its mods, verify online references against local builds, and write a Markdown developer reference for extending or integrating with the pack."
-version: "0.4.0"
+version: "1.0.0"
 created: "2026-12-14"
 updated: "2026-12-15"
 author:
@@ -13,7 +13,7 @@ references:
   - "CraftTweaker"
   - "Vineflower"
 type: "skill"
-status: "experimental"
+status: "stable"
 ---
 
 # Index Minecraft Modpack

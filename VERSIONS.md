@@ -6,7 +6,7 @@ This file records the coordinated version of the Agent Stack and snapshots the v
 
 | Field | Value |
 | --- | --- |
-| Version | `0.83.1` |
+| Version | `0.84.0` |
 | Status | `experimental` |
 | Recorded | `2026-12-15` |
 | Release date | Not released |
@@ -34,7 +34,7 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Reference | `src/guidelines/aesthetics/typography.md` | `0.3.0` | `experimental` |
 | Reference | `src/guidelines/apps/minecraft/mod-development.md` | `0.2.1` | `experimental` |
 | Reference | `src/guidelines/apps/minecraft/resource-packs.md` | `0.2.0` | `experimental` |
-| Reference | `src/guidelines/changelog/reference.md` | `0.1.0` | `experimental` |
+| Reference | `src/guidelines/changelog/reference.md` | `1.0.0` | `stable` |
 | Reference | `src/guidelines/coding/java.md` | `0.1.0` | `experimental` |
 | Reference | `src/guidelines/coding/mermaid.md` | `0.3.0` | `experimental` |
 | Reference | `src/guidelines/coding/python.md` | `0.1.0` | `experimental` |
@@ -45,7 +45,7 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Reference | `src/guidelines/engineering/tech-spec.md` | `0.1.0` | `experimental` |
 | Reference | `src/guidelines/gamification/reference.md` | `0.1.0` | `experimental` |
 | Reference | `src/guidelines/git/reference.md` | `0.1.0` | `experimental` |
-| Reference | `src/guidelines/languages/academia.md` | `0.1.1` | `experimental` |
+| Reference | `src/guidelines/languages/academia.md` | `1.0.0` | `stable` |
 | Reference | `src/guidelines/languages/dutch.md` | `1.1.0` | `stable` |
 | Reference | `src/guidelines/languages/english.md` | `1.3.0` | `stable` |
 | Reference | `src/guidelines/languages/french.md` | `1.1.0` | `stable` |
@@ -63,7 +63,7 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Skill | `src/skills/audit-accessibility/SKILL.md.tmpl` | `0.1.2` | `experimental` |
 | Skill | `src/skills/audit-design/SKILL.md.tmpl` | `0.3.0` | `experimental` |
 | Skill | `src/skills/audit-ux/SKILL.md.tmpl` | `0.2.0` | `experimental` |
-| Discipline | `src/skills/browse-skills/SKILL.md.tmpl` | `1.2.0` | `experimental` |
+| Discipline | `src/skills/browse-skills/SKILL.md.tmpl` | `1.2.0` | `stable` |
 | Skill | `src/skills/build/SKILL.md.tmpl` | `0.3.0` | `experimental` |
 | Discipline | `src/skills/check-colour-contrast/SKILL.md.tmpl` | `1.1.0` | `stable` |
 | Skill | `src/skills/compose-career-profile/SKILL.md.tmpl` | `1.1.1` | `stable` |
@@ -75,14 +75,14 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Reference | `src/skills/create-docs/references/nextra-docs.md` | `0.2.0` | `experimental` |
 | Skill | `src/skills/create-docs/SKILL.md.tmpl` | `0.6.0` | `experimental` |
 | Skill | `src/skills/create-guidelines/SKILL.md.tmpl` | `0.7.0` | `experimental` |
-| Skill | `src/skills/index-minecraft-modpack/SKILL.md.tmpl` | `0.4.0` | `experimental` |
-| Skill | `src/skills/create-minecraft-textures-spec/SKILL.md.tmpl` | `0.2.0` | `experimental` |
+| Skill | `src/skills/index-minecraft-modpack/SKILL.md.tmpl` | `1.0.0` | `stable` |
+| Skill | `src/skills/create-minecraft-textures-spec/SKILL.md.tmpl` | `1.0.0` | `stable` |
 | Skill | `src/skills/create-skill/SKILL.md.tmpl` | `0.15.0` | `experimental` |
 | Skill | `src/skills/design/SKILL.md.tmpl` | `0.3.0` | `experimental` |
 | Skill | `src/skills/draft-cover-letter/SKILL.md.tmpl` | `2.0.1` | `stable` |
-| Skill | `src/skills/generate-historic-portrait/SKILL.md.tmpl` | `0.2.0` | `experimental` |
+| Skill | `src/skills/generate-historic-portrait/SKILL.md.tmpl` | `1.0.0` | `stable` |
 | Skill | `src/skills/generate-minecraft-skin/SKILL.md.tmpl` | `0.2.0` | `experimental` |
-| Skill | `src/skills/generate-minecraft-textures/SKILL.md.tmpl` | `0.3.0` | `experimental` |
+| Skill | `src/skills/generate-minecraft-textures/SKILL.md.tmpl` | `1.0.0` | `stable` |
 | Reference | `src/skills/interrogate/references/dossier.md` | `0.1.0` | `experimental` |
 | Skill | `src/skills/interrogate/SKILL.md.tmpl` | `0.1.1` | `experimental` |
 | Discipline | `src/skills/mind-wandering/SKILL.md.tmpl` | `0.2.0` | `experimental` |
@@ -90,7 +90,7 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Skill | `src/skills/productise/SKILL.md.tmpl` | `0.1.0` | `experimental` |
 | Discipline | `src/skills/quit-the-yap/SKILL.md.tmpl` | `0.3.0` | `experimental` |
 | Skill | `src/skills/refactor/SKILL.md.tmpl` | `0.4.0` | `experimental` |
-| Discipline | `src/skills/release-agent-stack/SKILL.md.tmpl` | `0.8.0` | `experimental` |
+| Discipline | `src/skills/release-agent-stack/SKILL.md.tmpl` | `1.0.0` | `stable` |
 | Reference | `src/skills/research-literature/references/arxiv-docs.md` | `1.0.0` | `stable` |
 | Reference | `src/skills/research-literature/references/crossref-docs.md` | `1.0.0` | `stable` |
 | Reference | `src/skills/research-literature/references/databases.md` | `1.0.1` | `stable` |
@@ -122,9 +122,9 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Discipline | `src/skills/think-deeper/SKILL.md.tmpl` | `1.0.0` | `stable` |
 | Discipline | `src/skills/think-harder/SKILL.md.tmpl` | `1.0.0` | `stable` |
 | Skill | `src/skills/translate/SKILL.md.tmpl` | `1.1.0` | `stable` |
-| Discipline | `src/skills/update-changelog/SKILL.md.tmpl` | `0.3.0` | `experimental` |
+| Discipline | `src/skills/update-changelog/SKILL.md.tmpl` | `1.0.0` | `stable` |
 | Discipline | `src/skills/update-map/SKILL.md.tmpl` | `0.3.0` | `experimental` |
-| Discipline | `src/skills/update-router/SKILL.md.tmpl` | `0.2.0` | `experimental` |
+| Discipline | `src/skills/update-router/SKILL.md.tmpl` | `1.0.0` | `stable` |
 | Discipline | `src/skills/write/SKILL.md.tmpl` | `2.3.0` | `stable` |
 
 ## Versioning and maintenance

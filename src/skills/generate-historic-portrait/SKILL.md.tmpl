@@ -1,9 +1,9 @@
 ---
 name: "generate-historic-portrait"
 description: "Turn a supplied painting, statue, bust, or historical photograph into a photorealistic headshot of the depicted person. Use for source-grounded historical portrait reconstruction and reconstruction prompts."
-version: "0.2.0"
+version: "1.0.0"
 created: "2026-12-13"
-updated: "2026-12-13"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -11,7 +11,7 @@ references:
   - "The Metropolitan Museum of Art"
   - "National Gallery of Art"
 type: "skill"
-status: "experimental"
+status: "stable"
 ---
 
 # Generate Historic Portrait

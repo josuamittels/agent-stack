@@ -1,7 +1,7 @@
 ---
 name: generate-minecraft-textures
 description: "Create a Minecraft resource pack from an art brief, extend or modify an existing pack in its own style, or generate a single game-ready texture for a user or calling skill."
-version: "0.3.0"
+version: "1.0.0"
 created: "2026-12-14"
 updated: "2026-12-15"
 author:
@@ -10,7 +10,7 @@ references:
   - "Mojang Studios"
   - "Microsoft"
 type: "skill"
-status: "experimental"
+status: "stable"
 ---
 
 # Generate Minecraft Textures

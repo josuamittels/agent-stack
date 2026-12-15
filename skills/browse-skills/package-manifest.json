@@ -3,8 +3,8 @@
   "catalog_sha256": "9c69a20b160be3dc8124961bb0f2685ec03dd117c1478ac7235a6b30d2cfbd9a",
   "name": "browse-skills",
   "version": "1.2.0",
-  "status": "experimental",
-  "stack_version": "0.83.1",
+  "status": "stable",
+  "stack_version": "0.84.0",
   "channel": "release",
   "dependencies": [
     {
@@ -15,7 +15,7 @@
     {
       "name": "browse-skills",
       "version": "1.2.0",
-      "status": "experimental"
+      "status": "stable"
     },
     {
       "name": "mind-wandering",
@@ -41,7 +41,7 @@
   "source_sha256": {
     "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
     "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
-    "src/skills/browse-skills/SKILL.md.tmpl": "9195d7981c42e2afb3a6e78e7b7e4112e36e08abc1bbf1c9e68579365fd05001",
+    "src/skills/browse-skills/SKILL.md.tmpl": "5a7df9963a472839f8e8b2bb69660208805efe5dfd917b44df07cf683c4b0183",
     "src/skills/mind-wandering/SKILL.md.tmpl": "481648bbb118eaa0641996b09988d8820e20a58d0def00676a36f239b9155aa0",
     "src/skills/mind-wandering/references/agent-translation-human-creativity-techniques.md": "2f52476f9a6f0564a88cc01b3917d5248650b70ac0d3f51205dc8d23566203bc",
     "src/skills/mind-wandering/references/analogies-and-prompts.md": "19abb3a1557268a3a48638813fdc9600f0aab6a198e0ad2398436600230a271f",
@@ -69,7 +69,7 @@
       "mode": 420
     },
     "references/_stack/skills/browse-skills/instructions.md": {
-      "sha256": "f381409c53ff3ce390fa08082590c7979c822e6c3fdd1dad5001d8a937015715",
+      "sha256": "90ff21e3f942696ecaf0ad88172d6211fdc61f7179e4bb96688732e43804dc9a",
       "mode": 420
     },
     "references/_stack/skills/mind-wandering/instructions.md": {
@@ -121,7 +121,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "cd7f8734995038e9dda9a0ea20b45fae9995cefbe6e6bbf5a4d514e42a6d78b7",
+      "sha256": "981f7c4e6bf31cf9fdbff4e29424be4b723179b897256143b0375c6a8a0799c1",
       "mode": 420
     }
   }

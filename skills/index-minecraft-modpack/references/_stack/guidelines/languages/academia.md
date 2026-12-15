@@ -1,9 +1,9 @@
 ---
 name: "academia"
 description: "Shared academic-writing reference for framing, argument, scientific storytelling, manuscript architecture, explanation, evidence, citation, genre adaptation and revision in any language. Read with the output language's general conventions and academic additions."
-version: "0.1.1"
+version: "1.0.0"
 created: "2026-12-12"
-updated: "2026-12-13"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -18,7 +18,7 @@ references:
   - "Konrad Kording"
   - "American Statistical Association"
 type: "reference"
-status: "experimental"
+status: "stable"
 ---
 
 # Academic Writing – Best Practices

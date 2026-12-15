@@ -6,7 +6,7 @@ license: MIT
 metadata:
   version: 1.0.0
   status: stable
-  stack-version: 0.83.1
+  stack-version: 0.84.0
   distribution: release
 ---
 

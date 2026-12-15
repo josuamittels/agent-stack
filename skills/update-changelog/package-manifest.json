@@ -2,9 +2,9 @@
   "schema_version": 1,
   "catalog_sha256": "9c69a20b160be3dc8124961bb0f2685ec03dd117c1478ac7235a6b30d2cfbd9a",
   "name": "update-changelog",
-  "version": "0.3.0",
-  "status": "experimental",
-  "stack_version": "0.83.1",
+  "version": "1.0.0",
+  "status": "stable",
+  "stack_version": "0.84.0",
   "channel": "release",
   "dependencies": [
     {
@@ -19,18 +19,18 @@
     },
     {
       "name": "update-changelog",
-      "version": "0.3.0",
-      "status": "experimental"
+      "version": "1.0.0",
+      "status": "stable"
     }
   ],
   "source_sha256": {
-    "src/guidelines/changelog/reference.md": "c7fee9a580459c563c88a31f0b7f82b4a0750eb9f3830d122a30c5dc1e529ad6",
+    "src/guidelines/changelog/reference.md": "dbb7c71f040edf6a0cbf8a5b01df31c671b3fee93a37c5d87c02aac6773b7baa",
     "src/guidelines/git/reference.md": "21e842c8d30793d0f7d444d73563e572f779fd62d6cb45f27c1660dfbd0d16d5",
     "src/guidelines/versioning/reference.md": "4e76c4eaa71c379a57ca1598227e2ffba316d06e527315b7dc0d3f8b62a88f67",
     "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
     "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
     "src/skills/think-harder/SKILL.md.tmpl": "be727f5f934e431ab6aebdedc70c0059c0020667d7d9732bd931f51490ae15c3",
-    "src/skills/update-changelog/SKILL.md.tmpl": "43e8ef4b135404031c6db2a2c1022404bb3828013731698ca476d75b6acbe862"
+    "src/skills/update-changelog/SKILL.md.tmpl": "a8a480c1414a81d7484fced9f5b74b2e91cad5a89242a2b8fa89bf264de53168"
   },
   "files": {
     "LICENSE": {
@@ -38,7 +38,7 @@
       "mode": 420
     },
     "references/_stack/guidelines/changelog/reference.md": {
-      "sha256": "c7fee9a580459c563c88a31f0b7f82b4a0750eb9f3830d122a30c5dc1e529ad6",
+      "sha256": "dbb7c71f040edf6a0cbf8a5b01df31c671b3fee93a37c5d87c02aac6773b7baa",
       "mode": 420
     },
     "references/_stack/guidelines/git/reference.md": {
@@ -62,11 +62,11 @@
       "mode": 420
     },
     "references/_stack/skills/update-changelog/instructions.md": {
-      "sha256": "92552d9d9dd532acef0d72198d6136ad4368a5241d8b56447263dbeb34b5e8bb",
+      "sha256": "477a6b2b3900d9ce50d16bb9bf640e8f12bfc056ccb10f2758785fe8321533aa",
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "8073fae42c49554bef684c8471f5c7df1da213aa46c389cdf39168286f5a1dd9",
+      "sha256": "7718fc900d5f77edf6668079a94c8e0f8f6c865a2d69d516e29de5083bb59cbb",
       "mode": 420
     }
   }

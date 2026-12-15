@@ -4,7 +4,7 @@
   "name": "setup-agent-stack",
   "version": "1.0.0",
   "status": "stable",
-  "stack_version": "0.83.1",
+  "stack_version": "0.84.0",
   "channel": "release",
   "dependencies": [
     {
@@ -88,7 +88,7 @@
       "mode": 420
     },
     "references/_stack/skills/skill-issue/instructions.md": {
-      "sha256": "61dd77686f7fc782b4a117a10505eabd662b830ce9d28d141174af9dc9c2de9c",
+      "sha256": "efa42e5657386139a9c85474901dcb4abe22db2fff9d5a909672bed43944b7b1",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/instructions.md": {
@@ -116,7 +116,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "11be6a672eed16ed2093b74eb31c069993e0575236b064e7b621b3c20e0e6d8e",
+      "sha256": "7f9d8fb5bf9f025038a36c8ea6925ebe7b03c9bddbbb07c7ca9e53b11331311f",
       "mode": 420
     }
   }

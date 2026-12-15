@@ -5,9 +5,9 @@ description: Inspect an installed Minecraft instance and its mods, verify online
   extending or integrating with the pack.
 license: MIT
 metadata:
-  version: 0.4.0
-  status: experimental
-  stack-version: 0.83.1
+  version: 1.0.0
+  status: stable
+  stack-version: 0.84.0
   distribution: release
 ---
 

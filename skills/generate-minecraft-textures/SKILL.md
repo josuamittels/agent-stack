@@ -5,9 +5,9 @@ description: Create a Minecraft resource pack from an art brief, extend or
   texture for a user or calling skill.
 license: MIT
 metadata:
-  version: 0.3.0
-  status: experimental
-  stack-version: 0.83.1
+  version: 1.0.0
+  status: stable
+  stack-version: 0.84.0
   distribution: release
 ---
 

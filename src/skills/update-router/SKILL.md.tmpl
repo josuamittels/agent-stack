@@ -1,16 +1,16 @@
 ---
 name: update-router
 description: "Synchronize skill-issue's route catalog and the root AGENTS.md entry section with the actual skills, disciplines, and stack map. Use after a capability is added, changed, moved, or removed, or when discovery instructions are stale."
-version: "0.2.0"
+version: "1.0.0"
 created: "2026-10-25"
-updated: "2026-10-28"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
   - "Garry Tan"
   - "OpenAI"
 type: "discipline"
-status: "experimental"
+status: "stable"
 ---
 
 # Update Router

@@ -5,9 +5,9 @@ description: Create, update, or prepare a repository changelog from verified
   prepare a changelog release section.
 license: MIT
 metadata:
-  version: 0.3.0
-  status: experimental
-  stack-version: 0.83.1
+  version: 1.0.0
+  status: stable
+  stack-version: 0.84.0
   distribution: release
 ---
 
