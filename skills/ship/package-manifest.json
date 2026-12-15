@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "829a36f769f8648f8a46b8e2f798437cdf6daa17bc65a9098d13f26299c6dc21",
+  "catalog_sha256": "cc83621b10c1fd218f350919f722196c9d5bcd4b8ee81460bd4192da86b20b04",
   "name": "ship",
   "version": "0.10.0",
   "status": "experimental",
-  "stack_version": "0.78.0",
+  "stack_version": "0.79.0",
   "channel": "release",
   "dependencies": [
     {
@@ -506,7 +506,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "28c2578038a2fd90ad591dc38bf10482a274ee0ce1ea62d1ed29c4bcd2124355",
+      "sha256": "f19b3490f20c917ed46b476122845160c3e1a1792bb5ff0ba8eaf414e0d3651d",
       "mode": 420
     }
   }

@@ -247,7 +247,7 @@ Turn an idea, character description, picture or existing skin into an importable
 
 Bundled dependencies: ask-user-question, spawn-evals, think-harder.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Pixel editing and image inspection; Python >=3.10 with Pillow for objective checks.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Pixel editing and image inspection; Python >=3.10 with Pillow >=10.1 and FreeType for 3D previews and objective checks.
 
 ## generate-minecraft-textures
 

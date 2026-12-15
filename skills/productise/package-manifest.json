@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "829a36f769f8648f8a46b8e2f798437cdf6daa17bc65a9098d13f26299c6dc21",
+  "catalog_sha256": "cc83621b10c1fd218f350919f722196c9d5bcd4b8ee81460bd4192da86b20b04",
   "name": "productise",
   "version": "0.1.0",
   "status": "experimental",
-  "stack_version": "0.78.0",
+  "stack_version": "0.79.0",
   "channel": "release",
   "dependencies": [
     {
@@ -756,7 +756,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "61593a770f190bd858040df8568a5cae1df5b14f03ec615ae78e525982c1f66b",
+      "sha256": "1e7ecbd3e123e23aedf72d912293122b08f93568461ae8617bf1e6cf50eed79d",
       "mode": 420
     }
   }

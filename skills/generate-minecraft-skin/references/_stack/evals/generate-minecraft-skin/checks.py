@@ -119,3 +119,40 @@ def check_skin(record):
 def check_cape(record):
     return result(record, inspect_cape, "Standalone cape",
                   "Only when requested, 64×32 with both panels visible and clear padding")
+
+
+def inspect_preview(files, c):
+    from pathlib import Path
+    from runpy import run_path
+    from PIL import Image
+
+    if "preview" not in files:
+        return "fail", "Missing preview PNG"
+    if type(c["layered"]) is not bool or c["model"] not in ("classic", "slim"):
+        return "unverified", "Missing model or layer choice"
+    script = Path(__file__).resolve().parents[2] / "skills/generate-minecraft-skin/scripts/render_preview.py"
+    if not script.is_file():
+        return "unverified", "Renderer unavailable"
+    render = run_path(str(script))["render"]
+    source = io.BytesIO(base64.b64decode(files["skin"], validate=True))
+    expected = render(source, c["model"], c["layered"])
+    data = io.BytesIO(base64.b64decode(files["preview"], validate=True))
+    with Image.open(data, formats=["PNG"]) as image:
+        if image.size != expected.size or image.n_frames != 1:
+            return "fail", {"size": image.size, "frames": image.n_frames}
+        actual = image.convert("RGBA")
+    expected = expected.convert("RGBA")
+    width = expected.width // 3
+    mismatches = []
+    for i, view in enumerate(("front base", "front three-quarter", "rear three-quarter")):
+        region = (i * width, 0, (i + 1) * width, expected.height)
+        if actual.crop(region).tobytes() != expected.crop(region).tobytes():
+            mismatches.append(view)
+    return ("fail" if mismatches else "pass"), {"mismatched_views": mismatches}
+
+
+def check_preview(record):
+    item = result(record, inspect_preview, "Three-angle 3D preview",
+                  "All three panels match the exported skin, arm model and layer choice")
+    item["step"] = "Render the final skin again and compare each panel pixel by pixel"
+    return item

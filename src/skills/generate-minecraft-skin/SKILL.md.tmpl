@@ -1,7 +1,7 @@
 ---
 name: generate-minecraft-skin
 description: "Turn an idea, character description, picture or existing skin into an importable Minecraft player skin PNG for a specific edition, model and layer choice."
-version: "0.1.0"
+version: "0.2.0"
 created: "2026-12-15"
 updated: "2026-12-15"
 author:
@@ -18,7 +18,7 @@ status: "experimental"
 
 ## Scope
 
-Create a player skin and a preview for the user to judge. For resource-pack assets use `generate-minecraft-textures`.
+Create a player skin and an inline three-angle 3D preview for the user to judge. For resource-pack assets use `generate-minecraft-textures`.
 
 ### Boundaries
 
@@ -70,9 +70,15 @@ For a cape motif on clothing, paint the jacket or torso back and explain its fix
 
 ### 3. Inspect the export
 
-Save a single-frame 8-bit RGBA PNG. Reopen it and assemble enlarged nearest-neighbor front and back views from the actual face crops. Place the wearer's right on the viewer's left in front view. Mirror legacy limbs, composite matching overlays and inspect side seams, undersides and slim wrists. Correct mapping errors and regenerate views.
+Save a single-frame 8-bit RGBA PNG. For every exported skin, run the [3D renderer](scripts/render_preview.py) on that exact file. Use Python 3.10+ and Pillow 10.1+ with FreeType. From the repository root, adapt the paths, model (classic or slim) and layer choice (layered or flat) in this command.
 
-For each skin, prepare a UTF-8 JSON output named `atlas` in output_files with keys `skin` and, only for separate art, `cape`. Store the complete base64 of each final PNG as its value. Use Pillow in the checker environment. Record constraints with source for `edition` (java or bedrock), `version` (current or Java release number), `width` (64 or 128), `model` (classic or slim), `layered`, `legacy` and `cape` (booleans for the last three). Set legacy for the short layout and cape only for separate standard art. Use unsupported version strings verbatim for unverified targets.
+```sh
+python src/skills/generate-minecraft-skin/scripts/render_preview.py skin.png skin-preview.png --model classic --layers layered
+```
+
+Keep each preview separate from the import file. Inspect the straight-on base, front three-quarter and rear three-quarter panels. The last two show the final skin with the requested layers. Flat skins stay flat in all three views. Check the seams, wrists, mirrored legacy limbs and visible raised details. Inspect hidden faces on the atlas. After any edit, regenerate the preview from the final PNG. If rendering fails, repair the dependency or input and retry. Report any remaining gap and keep the preview requirement open.
+
+For each skin, prepare a UTF-8 JSON output named `atlas` in output_files with keys `skin`, `preview` and, only for separate art, `cape`. Store the complete base64 of each final PNG as its value. Run the checker in the same Python environment as the renderer. Record constraints with source for `edition` (java or bedrock), `version` (current or Java release number), `width` (64 or 128), `model` (classic or slim), `layered`, `legacy` and `cape` (booleans for the last three). Set legacy for the short layout and cape only for separate standard art. Use unsupported version strings verbatim for unverified targets.
 
 ### 4. Validate implementation
 
@@ -80,4 +86,4 @@ When invoked as a helper, return to the owning workflow without separate evaluat
 
 ## Output
 
-Link the import PNG, separate preview and any requested cape art. State target, dimensions, model to select, layers, assumptions and verification limits. Give the relevant import steps. Leave likeness, style and aesthetic acceptance to the user.
+Always show each three-panel preview inline next to its import PNG link, including when returning work to a caller. On text-only hosts attach or link the comparison image. Link any requested cape art separately. State target, dimensions, model to select, layers, assumptions and verification limits. Give the relevant import steps. Leave likeness, style and aesthetic acceptance to the user.

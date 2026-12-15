@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "829a36f769f8648f8a46b8e2f798437cdf6daa17bc65a9098d13f26299c6dc21",
+  "catalog_sha256": "cc83621b10c1fd218f350919f722196c9d5bcd4b8ee81460bd4192da86b20b04",
   "name": "create-docs",
   "version": "0.6.0",
   "status": "experimental",
-  "stack_version": "0.78.0",
+  "stack_version": "0.79.0",
   "channel": "release",
   "dependencies": [
     {
@@ -431,7 +431,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "a25aa19eff8d4b2a2dfa153ece22be7e404b8126215f9bd03eac38f2d36d2c9b",
+      "sha256": "cce5b06fa9e29b5992f03d30a000a9b6e9792bdfd9bb1bbf9f2285a9c6177ee6",
       "mode": 420
     }
   }

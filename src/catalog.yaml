@@ -745,6 +745,7 @@ skills:
     routes: []
     files:
       - skills/generate-minecraft-skin/SKILL.md.tmpl
+      - skills/generate-minecraft-skin/scripts/render_preview.py
     resources: []
     evaluations:
       - generate-minecraft-skin
@@ -754,7 +755,7 @@ skills:
       - chatgpt-work
     requirements:
       - Pixel editing and image inspection
-      - Python >=3.10 with Pillow for objective checks
+      - Python >=3.10 with Pillow >=10.1 and FreeType for 3D previews and objective checks
     fallback: Report unavailable PNG checks and any unverified target.
   generate-minecraft-textures:
     visibility: public

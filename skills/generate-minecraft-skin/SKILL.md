@@ -5,9 +5,9 @@ description: Turn an idea, character description, picture or existing skin into
   layer choice.
 license: MIT
 metadata:
-  version: 0.1.0
+  version: 0.2.0
   status: experimental
-  stack-version: 0.78.0
+  stack-version: 0.79.0
   distribution: release
 ---
 
