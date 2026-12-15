@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "b285981db19fcd5c5413b57590a53f9c27a2701a1459ecc846052905373a6ab1",
+  "catalog_sha256": "829a36f769f8648f8a46b8e2f798437cdf6daa17bc65a9098d13f26299c6dc21",
   "name": "skill-issue",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "status": "stable",
-  "stack_version": "0.77.0",
+  "stack_version": "0.78.0",
   "channel": "release",
   "dependencies": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "name": "skill-issue",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "status": "stable"
     },
     {
@@ -26,7 +26,7 @@
   "source_sha256": {
     "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
     "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
-    "src/skills/skill-issue/SKILL.md.tmpl": "9264bedab57516cc7afb553764d6e9b66655c3cf99aabf901e6abc2ff6ba0d84",
+    "src/skills/skill-issue/SKILL.md.tmpl": "a0fa9327e052a5626085081ced1baf933fe03e1d018c4f61268dddd75679d17c",
     "src/skills/think-harder/SKILL.md.tmpl": "be727f5f934e431ab6aebdedc70c0059c0020667d7d9732bd931f51490ae15c3"
   },
   "files": {
@@ -43,7 +43,7 @@
       "mode": 420
     },
     "references/_stack/skills/skill-issue/instructions.md": {
-      "sha256": "dfcecc4cd6af154b94d4ff416f6fad02f37bd48e249b70b49680e8686fc56b54",
+      "sha256": "75ff04094591efd578feeacd3466e95feecdb31f382d01f78c3ab7d74f3976ea",
       "mode": 420
     },
     "references/_stack/skills/think-harder/instructions.md": {
@@ -51,7 +51,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "97b7bedd6a5e00812a00d38a871b5f7795edb722f680247ac2081c5b04ca1148",
+      "sha256": "125589a7a1dd5c7e697f7b77e70ebcc344891d30b04eec9e01cbbdae7b16030e",
       "mode": 420
     }
   }

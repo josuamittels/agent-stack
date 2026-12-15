@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "b285981db19fcd5c5413b57590a53f9c27a2701a1459ecc846052905373a6ab1",
+  "catalog_sha256": "829a36f769f8648f8a46b8e2f798437cdf6daa17bc65a9098d13f26299c6dc21",
   "name": "audit-design",
   "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.77.0",
+  "stack_version": "0.78.0",
   "channel": "release",
   "dependencies": [
     {
@@ -431,7 +431,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "815ea19f36e065c48f2bb99bc605ab6fab61b7c7b05d40fb00b74e6f2ed04b67",
+      "sha256": "a14ea6f2c6356c719e45ab93c73d263210e3c6d9cb5a19a3d9614ecf391749f5",
       "mode": 420
     }
   }

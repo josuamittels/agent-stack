@@ -1,0 +1,22 @@
+---
+title: "Generate Minecraft Skin"
+---
+# Generate Minecraft Skin
+
+> **Skill** · **experimental** · **v0.1.0** · updated 2026-12-15
+
+Give `$generate-minecraft-skin` a picture, an existing skin or a description. Try “Turn this sketch into a slim Java skin. Give me a flat version and one with a raised hood.”
+
+## Choose the target
+
+By default you get a layered 64×64 PNG for current Java with classic arms. Specify the edition, version and arm model when they matter. Java before 1.8 uses mirrored limbs and only the head has an outer layer. Java 1.8 supports full overlays and 1.9 adds partial transparency. For current Bedrock devices that support importing skins, you can request 128×128.
+
+## Use the files
+
+Import the skin PNG and choose the matching classic or slim model. Use the separate front and back preview to judge the design. A raised layer follows the player model. Separate cape artwork requires a compatible renderer and does not unlock a cape on your account.
+
+Format checks require Python 3.10 or later with Pillow. They inspect the PNG, mapped regions and transparency. You decide whether the result captures your idea.
+
+For blocks, items and resource packs, use [Generate Minecraft Textures](/capabilities/skills/generate-minecraft-textures).
+
+[Canonical instructions](https://github.com/josuamittels/agent-stack/blob/main/src/skills/generate-minecraft-skin/SKILL.md.tmpl)

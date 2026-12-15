@@ -1,9 +1,9 @@
 ---
 name: skill-issue
 description: "Route an agent-stack request to an available skill, or a discipline for a small task or capability gap. Use at the start of a new task, when the requested outcome changes, or when deciding which stack capability fits."
-version: "1.5.0"
+version: "1.6.0"
 created: "2026-10-25"
-updated: "2026-12-14"
+updated: "2026-12-15"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -65,6 +65,7 @@ If any discipline is unavailable, perform it directly and report the fallback. C
 | Set up a career application workspace: "organize my job search", "set up a career applications project", "create a system for job applications". | [setup-career-stack](../setup-career-stack/SKILL.md.tmpl) | Creates applications, references, staples, and working folders with routing instructions; builds career context and prepares staple CVs for distinct role families. For a profile alone, use Compose Career Profile. |
 | Document an installed Minecraft modpack for developers, trace mod behavior or identify integration points. | [index-minecraft-modpack](../index-minecraft-modpack/SKILL.md.tmpl) | Produces a version-checked Markdown reference. For a texture job list use Create Minecraft Textures Spec. |
 | Plan Minecraft textures, inventory a mod’s missing assets or produce an ordered texture spec. | [create-minecraft-textures-spec](../create-minecraft-textures-spec/SKILL.md.tmpl) | Returns a JSON plan with exact paths, sizes and dependencies. For rendered assets select the generator. |
+| Turn a picture or idea into a Minecraft player skin, including flat or layered variants. | [generate-minecraft-skin](../generate-minecraft-skin/SKILL.md.tmpl) | Exports player PNGs. Use Generate Minecraft Textures for resource packs. |
 | Create a Minecraft resource pack, match a mod to a base pack or draw a single texture. | [generate-minecraft-textures](../generate-minecraft-textures/SKILL.md.tmpl) | Calls Create Minecraft Textures Spec automatically when a usable plan is missing. Gameplay code belongs to Build. |
 | Reconstruct a historical likeness: “turn this painting into a lifelike headshot”, “make this bust look like a real person”, “generate a portrait from this old photo”. | [generate-historic-portrait](../generate-historic-portrait/SKILL.md.tmpl) | Generates a new photographic reconstruction from an anchored likeness, with prompt-only support and conservative corrections for idealization. Archival restoration preserves the original photograph. |
 | Prepare a supplied source for research: "interrogate this source", "extract evidence for these questions", "make a source dossier". | [interrogate](../interrogate/SKILL.md.tmpl) | Reads one source into a substantial question-led Markdown dossier with stable item citations, original locators, critical appraisal and access limits. Source discovery uses Research Literature or the owning workflow's web tools; cross-source arguments and final articles use Research. |

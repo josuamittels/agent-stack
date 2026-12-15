@@ -237,6 +237,18 @@ Bundled dependencies: ask-user-question, spawn-evals, think-harder.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Image inspection and reference-capable image generation for a rendered portrait; Python >=3.10 for the aspect-ratio check.
 
+## generate-minecraft-skin
+
+Status: eligible experimental candidate.
+
+Turn an idea, character description, picture or existing skin into an importable Minecraft player skin PNG for a specific edition, model and layer choice.
+
+`npx skills add josuamittels/agent-stack --skill ask-user-question generate-minecraft-skin spawn-evals think-harder -a codex`
+
+Bundled dependencies: ask-user-question, spawn-evals, think-harder.
+
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Pixel editing and image inspection; Python >=3.10 with Pillow for objective checks.
+
 ## generate-minecraft-textures
 
 Status: eligible experimental candidate.

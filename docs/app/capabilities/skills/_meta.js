@@ -16,6 +16,7 @@ export default {
 	"create-skill": "Create Skill",
 	"index-minecraft-modpack": "Index Minecraft Modpack",
 	"create-minecraft-textures-spec": "Create Minecraft Textures Spec",
+	"generate-minecraft-skin": "Generate Minecraft Skin",
 	"generate-minecraft-textures": "Generate Minecraft Textures",
 	"generate-historic-portrait": "Generate Historic Portrait",
 	"research": "Research",

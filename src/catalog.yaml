@@ -734,6 +734,28 @@ skills:
       - Archive inspection and image decoding for project assets
       - Python >=3.10 for objective checks
     fallback: Report missing tools or evidence and return only verified work.
+  generate-minecraft-skin:
+    visibility: public
+    required:
+      - ask-user-question
+      - think-harder
+    conditional:
+      - spawn-evals
+    optional: []
+    routes: []
+    files:
+      - skills/generate-minecraft-skin/SKILL.md.tmpl
+    resources: []
+    evaluations:
+      - generate-minecraft-skin
+    hosts:
+      - codex
+      - claude-code
+      - chatgpt-work
+    requirements:
+      - Pixel editing and image inspection
+      - Python >=3.10 with Pillow for objective checks
+    fallback: Report unavailable PNG checks and any unverified target.
   generate-minecraft-textures:
     visibility: public
     required:
@@ -1253,6 +1275,7 @@ skills:
       - generate-historic-portrait
       - index-minecraft-modpack
       - create-minecraft-textures-spec
+      - generate-minecraft-skin
       - generate-minecraft-textures
       - mind-wandering
       - write

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "skill": "generate-minecraft-skin",
+  "checks": [
+    {
+      "id": "skin-layout",
+      "description": "Check release, dimensions, PNG encoding, arm geometry, opaque base, padding and permitted overlay alpha.",
+      "handler": "check_skin",
+      "mandatory": true,
+      "required_inputs": ["/outputs/atlas", "/constraints/edition/value", "/constraints/version/value", "/constraints/model/value", "/constraints/width/value", "/constraints/legacy/value", "/constraints/layered/value"]
+    },
+    {
+      "id": "cape-layout",
+      "description": "Check separate cape selection, PNG format, panel coverage and padding.",
+      "handler": "check_cape",
+      "mandatory": true,
+      "required_inputs": ["/outputs/atlas", "/constraints/cape/value"]
+    }
+  ]
+}
