@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Changed
 
+- [Index Minecraft Modpack](src/skills/index-minecraft-modpack/SKILL.md.tmpl) retains local source under `docs/decompiled/`, checks build and source hashes before reuse and links to the implementation. Resource references point to original archives and effective pack overrides.
+
 - [Index Minecraft Modpack](src/skills/index-minecraft-modpack/SKILL.md.tmpl) names code inspectors `notch` and online researchers `steve`. Multiple workers in a role get Roman numerals starting at I.
 
 - **Breaking change** for [Index Minecraft Modpack](src/skills/index-minecraft-modpack/SKILL.md.tmpl). Each mod ID now has one templated page in `docs/contents/` with its full catalog. Four fixed pack pages cover navigation, archives, configuration and resolution. Update links that point into separate mod or catalog directories.

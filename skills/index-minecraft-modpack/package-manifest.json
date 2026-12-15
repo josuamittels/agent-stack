@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "5a5c85fc66d04307bcdc9b64af96325b7e99a78188aafd1500991c05c512685f",
+  "catalog_sha256": "b285981db19fcd5c5413b57590a53f9c27a2701a1459ecc846052905373a6ab1",
   "name": "index-minecraft-modpack",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "status": "experimental",
-  "stack_version": "0.76.1",
+  "stack_version": "0.77.0",
   "channel": "release",
   "dependencies": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "name": "index-minecraft-modpack",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "status": "experimental"
     },
     {
@@ -29,8 +29,8 @@
     }
   ],
   "source_sha256": {
-    "src/evals/index-minecraft-modpack/checks.py": "896f9a42be608c46efd34588c6f1ec1d7eca12bde37b1341ae34ffa252fbc301",
-    "src/evals/index-minecraft-modpack/rubric.json": "27ec2e63341c1f02861962d97caf5fa7c7c3b2a3a1b2a2835ee6b665f186cc54",
+    "src/evals/index-minecraft-modpack/checks.py": "e52c6dac5cd142dd2571ceafedaa7822bc3076b7fbaa586171eecd488932d8b2",
+    "src/evals/index-minecraft-modpack/rubric.json": "4a263441d4c5697bd191506222c148832dc7c1fd15da1c825db2e39e74322933",
     "src/guidelines/apps/minecraft/mod-development.md": "514a8ebae736141e5c157b5a42178ba29c14238d1aad96da34f9f6c88ff6415d",
     "src/guidelines/apps/minecraft/resource-packs.md": "bceca5a9e00cb0211b2f9b685aa16dd62da1b2c4f24903bfac8af258326abf1a",
     "src/guidelines/coding/java.md": "4effcce1a4ef5a7352f54c39422fff4e76aaecaac54f3ad670cf11ecf27de92c",
@@ -39,11 +39,11 @@
     "src/guidelines/languages/english.md": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
     "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
     "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
-    "src/skills/index-minecraft-modpack/SKILL.md.tmpl": "58ea9795888cbc7c84b62bce4d7f17089c51a1612d6890504691243172717c11",
+    "src/skills/index-minecraft-modpack/SKILL.md.tmpl": "866395595209e129ae7903f20549d885ef74acaaef0257176efc2b6dda0b2a78",
     "src/skills/index-minecraft-modpack/templates/README.md": "8113e4d3aa958c795fd0da3b09df40723e93c4efe96cf5aff1059d1e78351ade",
     "src/skills/index-minecraft-modpack/templates/archives.md": "5a0cc946b67bcdc12d62d1ab9ceb867e0d64cc43b3b590d78530a9a93e1db8f9",
     "src/skills/index-minecraft-modpack/templates/config.md": "90d0ab910eadef067735c962116207564c503b78f9c001ff71834ce4c724ade3",
-    "src/skills/index-minecraft-modpack/templates/mod.md": "3b5c332752891cdd68cc19c7f28bd26d11c7735864fa9e382de2de4fd1286663",
+    "src/skills/index-minecraft-modpack/templates/mod.md": "ed304f8f8af7d9d8d8645fb8c90ce48038a4e5374bf51ac45cb8871963314895",
     "src/skills/index-minecraft-modpack/templates/pack-resolution.md": "f5cef05995c87a6d82081fc207d43c077500fd915a39bb0e44a179940c6520a2",
     "src/skills/spawn-evals/SKILL.md.tmpl": "5932b814b96da73947e7cb335a517b5092b09578cf1f369effe3ae36f2c8104a",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
@@ -58,11 +58,11 @@
       "mode": 420
     },
     "references/_stack/evals/index-minecraft-modpack/checks.py": {
-      "sha256": "896f9a42be608c46efd34588c6f1ec1d7eca12bde37b1341ae34ffa252fbc301",
+      "sha256": "e52c6dac5cd142dd2571ceafedaa7822bc3076b7fbaa586171eecd488932d8b2",
       "mode": 420
     },
     "references/_stack/evals/index-minecraft-modpack/rubric.json": {
-      "sha256": "27ec2e63341c1f02861962d97caf5fa7c7c3b2a3a1b2a2835ee6b665f186cc54",
+      "sha256": "4a263441d4c5697bd191506222c148832dc7c1fd15da1c825db2e39e74322933",
       "mode": 420
     },
     "references/_stack/guidelines/apps/minecraft/mod-development.md": {
@@ -98,7 +98,7 @@
       "mode": 420
     },
     "references/_stack/skills/index-minecraft-modpack/instructions.md": {
-      "sha256": "4f289f7d6a46f23d0bc0a5433e3b7a71db0c559f65d75915ec77a73fd541f4f7",
+      "sha256": "25eca7b51e0c8727c1e0377509b48773ad06382742988a2796909499892c395d",
       "mode": 420
     },
     "references/_stack/skills/index-minecraft-modpack/templates/archives.md": {
@@ -110,7 +110,7 @@
       "mode": 420
     },
     "references/_stack/skills/index-minecraft-modpack/templates/mod.md": {
-      "sha256": "3b5c332752891cdd68cc19c7f28bd26d11c7735864fa9e382de2de4fd1286663",
+      "sha256": "ed304f8f8af7d9d8d8645fb8c90ce48038a4e5374bf51ac45cb8871963314895",
       "mode": 420
     },
     "references/_stack/skills/index-minecraft-modpack/templates/pack-resolution.md": {
@@ -146,7 +146,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "06d8015a5d4b46e2e4f36586371bf063126787c0fa7bec99c7f767222ff0ad56",
+      "sha256": "513f850ceedeeaba7806070bf93139daf79fe51dca48db28bdf8b1cc318dd054",
       "mode": 420
     }
   }

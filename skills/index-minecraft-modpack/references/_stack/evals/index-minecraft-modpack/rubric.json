@@ -7,5 +7,11 @@
     "handler": "check_builds",
     "mandatory": true,
     "required_inputs": ["/outputs/README.md", "/evidence/mods"]
+  }, {
+    "id": "retained-source",
+    "description": "Each retained manifest identifies the scanned build at the expected cache path and lists the independently hashed source files. Skipped occurrences supply a reason.",
+    "handler": "check_cache",
+    "mandatory": true,
+    "required_inputs": ["/evidence/mods"]
   }]
 }

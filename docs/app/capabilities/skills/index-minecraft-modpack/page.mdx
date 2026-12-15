@@ -3,7 +3,7 @@ title: "Index Minecraft Modpack"
 ---
 # Index Minecraft Modpack
 
-> **Skill** · **experimental** · **v0.3.1** · updated 2026-12-15
+> **Skill** · **experimental** · **v0.4.0** · updated 2026-12-15
 
 Use this skill before extending an installed pack. It shows which mod defines a feature, how the pack changes it and where your code can integrate.
 
@@ -13,11 +13,11 @@ Use this skill before extending an installed pack. It shows which mod defines a 
 
 Give the agent read access to the instance, including `mods/`, configuration files and scripts. Specify a world or server profile if its settings matter. A launcher manifest alone cannot establish what the installed code does.
 
-The skill inspects archives without running them. It can decompile selected classes when data files leave a question open. It checks wiki and API guidance against the installed build and flags gaps that need runtime evidence.
+The skill inspects archives without running them. It keeps verified matching source or decompiles the installed code where permitted. It checks wiki and API guidance against the installed build and flags gaps that need runtime evidence.
 
 ## Read the results
 
-The skill creates `docs/` inside the instance unless you specify a different output directory. An instance with two mod IDs produces six files.
+The skill creates `docs/` inside the instance unless you specify a different output directory. Two mod IDs produce six Markdown files plus a private source cache when code is available.
 
 ```text
 Survival/
@@ -27,12 +27,28 @@ Survival/
     ├── archives.md
     ├── config.md
     ├── pack-resolution.md
-    └── contents/
-        ├── create.md
-        └── farmersdelight.md
+    ├── .gitignore
+    ├── contents/
+    │   ├── create.md
+    │   └── farmersdelight.md
+    └── decompiled/
+        ├── create/
+        │   ├── manifest.json
+        │   └── src/
+        └── farmersdelight/
+            ├── manifest.json
+            └── src/
 ```
 
 Open `Survival/docs/README.md` to check the environment, mod list, dependencies and coverage. Use `archives.md` to identify a binary by its hash, `config.md` to compare settings across profiles and `pack-resolution.md` to trace which change wins.
+
+## Reuse local code
+
+Follow a class link from a mod page to inspect its implementation. Check `manifest.json` for the JAR hash, source origin, decompiler, mappings and recovery gaps. Multiple builds of one ID use separate hash directories. A later run checks those inputs and the cached files before reusing them. Configuration changes alone leave the code cache intact.
+
+Keep `decompiled/` private. The skill excludes it from Git. Omit it from shared exports too. A missing tool or restricted source may leave gaps. The mod page records these alongside available evidence.
+
+Resources stay in the Minecraft instance. For example, `mods/example.jar!/assets/example/textures/block/machine.png` identifies an entry inside a JAR. The page also identifies any resource pack that replaces it.
 
 ## Extend a mod
 

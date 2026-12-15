@@ -7,6 +7,12 @@
 | Mod ID | Version | SHA-256 | Archive chain | Game and loader | Side and status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 
+## Source access
+
+<!-- Link verified source files beside implementation claims throughout this page. Identify original versus reconstructed symbols and gaps. -->
+| Build and origin | Manifest and source links | Tool and mappings | Coverage or reason unavailable |
+| --- | --- | --- | --- |
+
 ## Purpose and behavior
 
 <!-- Explain the user-visible change, an end-to-end operation, preconditions, inputs, state transitions, formulas, units, timing, outputs, failure paths and differences from vanilla. -->
@@ -61,7 +67,7 @@
 
 ## Assets and data files
 
-<!-- Trace model inheritance and renderer lookups to texture paths. Include animation, atlas, sound, shader, language, UI and remaining data entries. Account for generated or missing resources. -->
+<!-- Trace model inheritance and renderer lookups to texture paths. Include animation, atlas, sound, shader, language, UI and remaining data entries. Cite original archive entries and effective instance paths in place. Account for generated or missing resources. -->
 | Resource ID and kind | Archive entry | Consumer and reference chain | Effective path or provider | Override and evidence |
 | --- | --- | --- | --- | --- |
 

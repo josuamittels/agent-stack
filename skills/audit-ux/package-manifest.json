@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "5a5c85fc66d04307bcdc9b64af96325b7e99a78188aafd1500991c05c512685f",
+  "catalog_sha256": "b285981db19fcd5c5413b57590a53f9c27a2701a1459ecc846052905373a6ab1",
   "name": "audit-ux",
   "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.76.1",
+  "stack_version": "0.77.0",
   "channel": "release",
   "dependencies": [
     {
@@ -251,7 +251,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "4fc2f1bdfccf2ba084290d02936633f59396006c10414dd22dc3f77af962bdda",
+      "sha256": "a5f37620debd3e122ec7e1b90913abad01188c2bf519f3c3809ba977fcf81a59",
       "mode": 420
     }
   }

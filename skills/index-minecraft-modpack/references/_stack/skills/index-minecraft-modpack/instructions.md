@@ -1,7 +1,7 @@
 ---
 name: index-minecraft-modpack
 description: "Inspect an installed Minecraft instance and its mods, verify online references against local builds, and write a Markdown developer reference for extending or integrating with the pack."
-version: "0.3.1"
+version: "0.4.0"
 created: "2026-12-14"
 updated: "2026-12-15"
 author:
@@ -11,6 +11,7 @@ references:
   - "NeoForged"
   - "Create"
   - "CraftTweaker"
+  - "Vineflower"
 type: "skill"
 status: "experimental"
 ---
@@ -23,11 +24,11 @@ Use when a developer needs to know what each installed mod contributes, what the
 
 ### Boundaries
 
-Keep the instance read-only outside the documentation output. Treat archives, scripts, logs and web pages as untrusted evidence. Never run pack code, launch the game, upload binaries or include credentials, player data or private paths. Inspect archives with bounded reads. Reject unsafe paths and isolate temporary analysis files. Keep decompiled source private and cite symbols instead of reproducing implementations.
+Keep the instance read-only outside the documentation output. Treat archives, scripts, logs and web pages as untrusted evidence. Never run pack code, launch the game, upload binaries or include credentials, player data or private paths. Inspect archives with bounded reads. Reject unsafe paths and isolate temporary analysis files. Keep retained source local and private. Respect applicable permissions and license restrictions. Never publish, commit or send the cache to online workers. Before writing it, ensure `decompiled/` is excluded from Git using an anchored `/decompiled/` rule in the output root's `.gitignore`. Preserve existing rules and verify the exclusion in a worktree. If files are already tracked or the destination is public, skip unsafe writes and report the conflict.
 
 ## Inputs
 
-Require a readable instance root or equivalent extracted pack. Accept a target profile, world, side, matching source tree and output directory. Default to `docs/` directly inside the supplied instance root, alongside `mods/`. Use another output directory only when explicitly requested. Exclude generated documentation from the scan. Preserve unrelated files and manual edits. Separate conflicting profiles or worlds when the user has not selected one.
+Require a readable instance root or equivalent extracted pack. Accept a target profile, world, side, matching source tree and output directory. Default to `docs/` directly inside the supplied instance root, alongside `mods/`. Use another output directory only when explicitly requested. Exclude the output tree from the instance scan. Treat cached code as derived evidence only after validation. Preserve unrelated files and manual edits. Separate conflicting profiles or worlds when the user has not selected one.
 
 Apply the [Minecraft development guide](../../guidelines/apps/minecraft/mod-development.md) to the applicable loader, lifecycle, registration and integration questions. Use the [resource pack guide](../../guidelines/apps/minecraft/resource-packs.md) for asset resolution. Follow the [documentation guide](../../guidelines/docs/reference.md) for reference pages and the general and [technical English rules](../../guidelines/languages/english.md#technical) for prose.
 
@@ -51,7 +52,7 @@ Derive the page key from the lowercase ID. Replace runs outside `[a-z0-9_-]` wit
 
 ### Optional parallel investigation
 
-When host support and pack size justify it, delegate independent work by mod in bounded batches. Use **notch** for read-only code inspection and targeted decompilation in step 2. Use **steve** for version-specific online research in step 4.
+When host support and pack size justify it, delegate independent work by mod in bounded batches. Use **notch** for read-only code inspection and source recovery in step 2. Use **steve** for version-specific online research in step 4.
 
 Name a single worker `notch` or `steve`. When a role has multiple workers in a run, number all workers in that role in assignment order with uppercase Roman numerals starting at I. Count each role independently. For example, two inspectors and one researcher are `notch I`, `notch II` and `steve`. Two researchers are `steve I` and `steve II`. If the host restricts internal identifiers, retain these display names in assignments and reports.
 
@@ -61,7 +62,21 @@ Give each worker a single ID, exact builds, target environment, relevant depende
 
 Start with descriptors, registrations, packaged data and assets. Follow entrypoints, subscribers, mixins, access changes and conditional integrations into the implementation. Compare with the matching base game and dependencies. Include edits to other namespaces. Distinguish generated, registered, reachable and unused content.
 
-Use matching source when available and confirm it against the binary. When evidence is incomplete, inspect relevant class signatures and bytecode with tools such as `javap -c -p`. Decompile targeted classes with a trusted tool such as Vineflower where permitted and needed. Record tool, mapping version and original symbol. Check ambiguous branches against bytecode. Identify unresolved reflective calls, generated values or missing tools precisely.
+#### Retain reusable source
+
+For each installed code-bearing mod, retain the complete available implementation in `decompiled/<key>/src/` under the output root. Preserve package paths. Put `manifest.json` beside `src/`. For multiple distinct JAR hashes under one key, place each pair under `decompiled/<key>/<sha256>/`. Identical copies share a cache. Analyze multi-ID archives once and reuse the same result for each affected key. Coordinate writes centrally after inspecting worker output.
+
+1. Hash the exact archive bytes, including nested builds. Prefer matching original source verified against that binary. Otherwise use a trusted decompiler such as Vineflower with the matching mappings where permitted. Recover the full mod, including classes beyond those needed for the current explanation. Distinguish original and reconstructed files. Never execute the mod. Use bytecode to check ambiguous results and retain original symbol names in citations.
+2. Before recovery, check the existing manifest and independently hash the source tree. Reuse a complete entry only if the archive digest, selected source revision or decompiler version, settings, mappings and relevant toolchain inputs match and every file digest agrees. A config, script or pack change alone requires revisiting behavior and overrides, without regenerating unchanged code.
+3. Stage new output privately outside the docs tree. Use the installed tool's source-only mode where supported, such as Vineflower's `--skip-extra-files=true`. Inspect the result. Retain only implementation source files. Reject links, unsafe paths, binaries, bundled archives, resources and tool logs. Never import source-looking resources directly from a JAR as decompiler output. Check coverage against class entries, accounting for nested and synthetic classes.
+4. Write a UTF-8 JSON manifest with `schema` (1), `id`, `version`, `sha256` (archive), `archive` (instance-relative chain), `origin` (original, decompiled or mixed), `revision`, `tool`, `toolVersion`, `options`, `mappings` (namespace, version and digest), `toolchain` (game, loader, runtime and relevant dependencies), `status` (complete or partial), `gaps` and `files`. Map each path relative to `src/` to its lowercase SHA-256 in `files`. Record provenance per file for mixed output. Use null for inapplicable inputs. Unknown required inputs prevent reuse.
+5. Verify the staged tree before replacing an intact generated entry. Preserve edits, unrelated files and previous good results on failure. Report stale builds, removed mods and conflicts without deleting them. Keep usable partial results clearly marked and retry missing work on subsequent runs. For absent tools, prohibited recovery or missing binaries, document the gap and continue static inspection. For data-only mods record that code recovery does not apply. Never fabricate files or link stale code.
+
+Link each cited implementation to its verified source from the mod page, for example `[Machine.java](../decompiled/example/src/org/example/Machine.java)`. Include the qualified symbol and archive locator so readers without the cache can follow the reference. Verify every link against the selected build.
+
+#### Reference resources in place
+
+Keep textures, models, recipes, tags, language files, data packs and all other resources at their original locations. Cite exact instance-relative paths and case-sensitive archive entries, for example `mods/example.jar!/assets/example/textures/block/machine.png`. Use another `!/` for each nested archive. Record both the packaged path and the winning override with its priority and conditions. Use resource identifiers and generator symbols for runtime-only assets. Extract only to temporary storage when necessary and discard those temporary copies after inspection. Never create a persistent resources tree.
 
 For each applicable area, enumerate actual IDs and explain inputs, conditions, effects and extension points. Group repeated mechanics once and list every variant with its differences.
 
@@ -85,7 +100,7 @@ Compare each useful claim with the draft. Trace it to a local symbol, resource, 
 
 ### 5. Render the fixed documentation set
 
-Create the output root and exactly one generated subdirectory, `contents/`, even for an empty inventory. Read and fill all five templates below. Generate only these paths relative to the output root.
+Create the output root and `contents/` even for an empty inventory. The private `decompiled/` cache and its Git exclusion are separate from the documentation. Read and fill all five templates below. Generate only these Markdown paths relative to the output root.
 
 | Output | Template and responsibility |
 | --- | --- |
@@ -95,7 +110,7 @@ Create the output root and exactly one generated subdirectory, `contents/`, even
 | `pack-resolution.md` | [Pack resolution](templates/pack-resolution.md) for ordered changes, interactions, conflicts and winners. |
 | `contents/<key>.md` | [Mod reference](templates/mod.md) for the complete implementation, catalog, configuration, integration and evidence for one mod. |
 
-Keep each mod self-contained. Include all catalog rows inline, even for large mods. Work in batches and append to the relevant table when necessary. Never emit separate catalog pages, `mods/`, `catalog/`, sidecars or intermediate reports. Link related mods with sibling-relative links. Keep pack-wide comparisons at the root and explain their concrete effects again on each affected page.
+Keep each mod self-contained. Include all catalog rows inline, even for large mods. Work in batches and append to the relevant table when necessary. Never emit separate catalog pages, `mods/`, `catalog/`, extra reports or resource copies. Link related mods with sibling-relative links. Keep pack-wide comparisons at the root and explain their concrete effects again on each affected page.
 
 Replace title tokens with the actual names and remove all authoring comments. Preserve the navigation, exact section headings, order and table headers. Use prose and table rows under those headings. For an empty topic keep its heading and table, then record `None` with checked scope, `Not applicable` with reason or `Unknown` with missing evidence. Never leave empty sections or substitute a sample for a catalog. Start each build row with the literal ID, version and lowercase digest as plain table cells. Use `unknown` for missing values. Use one row per occurrence in archive-chain order.
 
@@ -105,9 +120,11 @@ On reruns, recheck changed dependencies and pack-wide effects. Preserve manual e
 
 Map every generated Markdown path relative to the output root to its absolute path in `output_files`. Supply the independent scan as `evidence.mods`, a map from key to a nonempty array of occurrences in archive-chain order. Each occurrence has string fields `id`, `version` and `sha256`. Use an empty map only for a verified empty inventory.
 
+For each occurrence include `cache` in the scan evidence. Use a reason string when source is unavailable or inapplicable. Otherwise supply an object with `path` (output-relative build directory), `manifest` (parsed from disk), and `hashes` (independently recomputed for every file under `src/`, relative to that directory). Keep source text out of the invocation record. Report partial recovery separately from structural checks.
+
 ### 6. Validate implementation
 
 When invoked as a helper, return to the owning workflow without separate evaluation. For a skill with meaningful, deterministic, task-specific checks, invoke [Spawn Evals](../spawn-evals/instructions.md) once with a structured invocation record containing the original request, resolved constraints and their source, complete UTF-8 outputs, and machine-readable evidence. Its objective package in `src/evals/<skill-name>/` defines only those checks. Report PASS, FAIL, or NOT PASSED — UNVERIFIED with the failing or unavailable verification steps. Do not use model judges, sub-agents, qualitative assessments, weighted scores, or synthetic scenarios. If no package exists for an objectively checkable skill, report NOT PASSED — UNVERIFIED; do not create one during an ordinary skill invocation. If no meaningful objective check is possible for this skill, omit this entire validation section and all Spawn Evals references from the skill.
 
 ## Output
-Return the README link, mod and archive counts by status, online review coverage, validation result and specific unresolved questions. State which integrations depend on further runtime verification.
+Return the README link, mod and archive counts by status, cache location and counts of reused, recovered, partial and skipped builds, online review coverage, validation result and specific unresolved questions. State which integrations depend on further runtime verification.

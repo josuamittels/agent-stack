@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "5a5c85fc66d04307bcdc9b64af96325b7e99a78188aafd1500991c05c512685f",
+  "catalog_sha256": "b285981db19fcd5c5413b57590a53f9c27a2701a1459ecc846052905373a6ab1",
   "name": "research",
   "version": "4.2.0",
   "status": "stable",
-  "stack_version": "0.76.1",
+  "stack_version": "0.77.0",
   "channel": "release",
   "dependencies": [
     {
@@ -576,7 +576,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "dfcc39e224a7dd5eb3cdf146e99f89a8fed81ba83d1f8f363e7ba444ab3c0fbe",
+      "sha256": "1bff9db6698866ad4dbc0a484c781b7b9757eee299c29ec774604f2595262462",
       "mode": 420
     }
   }

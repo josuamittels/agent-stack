@@ -704,7 +704,7 @@ skills:
     hosts: [codex, claude-code, chatgpt-work]
     requirements:
       - Read access to the instance, archive inspection and web research
-      - Bytecode inspection or decompilation tools when needed
+      - Matching source or a trusted decompiler, bytecode tools and private local storage
       - Python >=3.10 for objective checks
     fallback: Identify missing evidence and mark incomplete coverage.
   create-minecraft-textures-spec:

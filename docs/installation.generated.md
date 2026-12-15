@@ -259,7 +259,7 @@ Inspect an installed Minecraft instance and its mods, verify online references a
 
 Bundled dependencies: ask-user-question, spawn-evals, think-harder.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Read access to the instance, archive inspection and web research; Bytecode inspection or decompilation tools when needed; Python >=3.10 for objective checks.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Read access to the instance, archive inspection and web research; Matching source or a trusted decompiler, bytecode tools and private local storage; Python >=3.10 for objective checks.
 
 ## interrogate
 

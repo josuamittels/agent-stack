@@ -99,3 +99,58 @@ def check_builds(record):
                 issues.append(f"{path} build rows differ from scanned IDs, versions or hashes")
     return dict(result, status="fail" if issues else "pass",
                 observed={"distinct_mods": len(mods), "issues": issues})
+
+
+def check_cache(record):
+    result = {
+        "step": "Compare local source manifests with the build scan and independent source hashes",
+        "aspect": "Build isolation, source identity and file integrity",
+        "status": "unverified",
+        "expected": "Each retained build has a matching manifest and verified source inventory",
+        "observed": "Missing cache evidence",
+        "evidence": ["/evidence/mods"],
+    }
+    mods = record["evidence"]["mods"]
+    if not isinstance(mods, dict):
+        return result
+    issues, skipped, retained = [], [], []
+    for key, builds in mods.items():
+        if not isinstance(builds, list) or not builds or not all(
+            isinstance(b, dict) and isinstance(b.get("sha256"), str) for b in builds
+        ):
+            return result
+        hashes = {b["sha256"] for b in builds if b["sha256"] != "unknown"}
+        for build in builds:
+            cache = build.get("cache")
+            if isinstance(cache, str) and cache.strip():
+                skipped.append(key)
+                continue
+            if not isinstance(cache, dict) or not isinstance(cache.get("hashes"), dict):
+                return result
+            base = f"decompiled/{key}"
+            if len(hashes) > 1:
+                base += "/" + build["sha256"]
+            manifest = cache.get("manifest")
+            if not isinstance(manifest, dict):
+                return result
+            retained.append(base)
+            if cache.get("path") != base or not re.fullmatch("[0-9a-f]{64}", build["sha256"]):
+                issues.append(f"{key} invalid build directory or archive digest")
+            required = {"archive", "revision", "tool", "toolVersion", "options",
+                        "mappings", "toolchain", "gaps"}
+            if (manifest.get("schema") != 1 or not required.issubset(manifest)
+                    or manifest.get("origin") not in ("original", "decompiled", "mixed")
+                    or manifest.get("status") not in ("complete", "partial")
+                    or any(manifest.get(f) != build.get(f) for f in FIELDS)):
+                issues.append(f"{base} incomplete or mismatched manifest")
+            scanned = cache["hashes"]
+            if not scanned or scanned != manifest.get("files"):
+                issues.append(f"{base} source file set or digests differ")
+            for path, digest in scanned.items():
+                if (any(part in ("", ".", "..") for part in path.split("/"))
+                        or "\\" in path or ":" in path or not isinstance(digest, str)
+                        or not re.fullmatch("[0-9a-f]{64}", digest)):
+                    issues.append(f"{base} invalid source path or hash")
+                    break
+    return dict(result, status="fail" if issues else "pass",
+                observed={"retained": retained, "skipped": skipped, "issues": issues})
