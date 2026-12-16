@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "6415271207371fe6faa4b69442526debcfae7685c76e0c83edc90121bb22921d",
+  "catalog_sha256": "247f8c3d45a8aa2948a5b626c7b83ef172291e0487e3b0db690ceba0c3ffd9bd",
   "name": "discover-branding",
   "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.90.0",
+  "stack_version": "0.91.0",
   "channel": "release",
   "dependencies": [
     {
@@ -341,7 +341,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "f0d90e4c29cecfd7ee17b5030ac674259d4fd4bcea244d9c8799250c10447f20",
+      "sha256": "3a0547f57f8f367765edddac89f1e4ec24e46c2daaf6b18c3c5eb42972cda440",
       "mode": 420
     }
   }

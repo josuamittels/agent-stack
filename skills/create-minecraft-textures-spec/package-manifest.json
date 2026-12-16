@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "6415271207371fe6faa4b69442526debcfae7685c76e0c83edc90121bb22921d",
+  "catalog_sha256": "247f8c3d45a8aa2948a5b626c7b83ef172291e0487e3b0db690ceba0c3ffd9bd",
   "name": "create-minecraft-textures-spec",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.90.0",
+  "stack_version": "0.91.0",
   "channel": "release",
   "dependencies": [
     {
@@ -151,7 +151,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "8e43687812637b8dfd4a6695fe5a6e541faccf5b257f2105319f9da810066031",
+      "sha256": "d3d5b0553281a43e08dce4859daf9127a6368c6bc8dbca43dd00ed25389591fb",
       "mode": 420
     }
   }

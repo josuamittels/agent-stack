@@ -192,6 +192,38 @@ skills:
       - Python >=3.10 for Python helpers when present
     fallback: Read bundled instructions in the current context when native
       invocation is unavailable; report unavailable required tools.
+  build-minecraft-mod:
+    visibility: public
+    required: [ask-user-question, think-harder, write, build-game]
+    conditional: [generate-minecraft-textures, spawn-evals]
+    optional: []
+    routes: []
+    files: [skills/build-minecraft-mod/SKILL.md.tmpl]
+    resources:
+      - guidelines/apps/minecraft/mod-development.md
+      - guidelines/apps/minecraft/resource-packs.md
+      - guidelines/coding/java.md
+    evaluations: [build-minecraft-mod]
+    hosts: [codex, claude-code, chatgpt-work]
+    requirements: [Compatible JDK and mod toolchain, Minecraft test instances, Python >=3.10 for validation]
+    fallback: Report unavailable packaged runtime checks per target and any missing texture evidence.
+  build-game:
+    visibility: public
+    required: [ask-user-question, think-harder, write, design-game, build]
+    conditional: []
+    optional: []
+    routes: []
+    files: [skills/build-game/SKILL.md.tmpl]
+    resources:
+      - guidelines/gamification/reference.md
+      - guidelines/coding/typescript.md
+      - guidelines/coding/python.md
+      - guidelines/coding/java.md
+      - guidelines/coding/sql.md
+    evaluations: []
+    hosts: [codex, claude-code, chatgpt-work]
+    requirements: [Project toolchain and target runtime for gameplay verification]
+    fallback: Complete available checks and identify missing runtime and review evidence.
   build:
     visibility: public
     required:
@@ -1091,6 +1123,35 @@ skills:
       - Python >=3.10 for Python helpers when present
     fallback: Read bundled instructions in the current context when native
       invocation is unavailable; report unavailable required tools.
+  design-game:
+    visibility: public
+    required: [ask-user-question, think-harder, mind-wandering, think-deeper, pre-mortem, write]
+    conditional: []
+    optional: []
+    routes: []
+    files: [skills/design-game/SKILL.md.tmpl]
+    resources:
+      - guidelines/gamification/reference.md
+      - guidelines/aesthetics/interaction.md
+      - guidelines/aesthetics/reference.md
+      - guidelines/aesthetics/accessibility.md
+      - guidelines/aesthetics/typography.md
+      - guidelines/aesthetics/composition.md
+      - guidelines/aesthetics/colour.md
+      - guidelines/aesthetics/motion.md
+      - guidelines/aesthetics/iconography.md
+      - guidelines/aesthetics/infographics.md
+      - guidelines/aesthetics/references/composition/space-relationships.svg
+      - guidelines/aesthetics/references/composition/grid-structures.svg
+      - guidelines/aesthetics/references/iconography/construction.svg
+      - guidelines/coding/mermaid.md
+      - guidelines/aesthetics/sound.md
+      - guidelines/aesthetics/haptics.md
+      - guidelines/aesthetics/references/apple-human-interface-guidelines/fundamentals/design-principles.md
+    evaluations: []
+    hosts: [codex, claude-code, chatgpt-work]
+    requirements: [Read access to supplied context and a writable Markdown destination]
+    fallback: Mark missing context and return the plan inline if file writing is unavailable.
   design:
     visibility: public
     required:
@@ -1435,6 +1496,9 @@ skills:
       - ask-user-question
       - browse-skills
       - build
+      - build-game
+      - build-minecraft-mod
+      - design-game
       - check-colour-contrast
       - compose-voice-profile
       - convert-colour

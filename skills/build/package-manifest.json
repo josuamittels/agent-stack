@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "6415271207371fe6faa4b69442526debcfae7685c76e0c83edc90121bb22921d",
+  "catalog_sha256": "247f8c3d45a8aa2948a5b626c7b83ef172291e0487e3b0db690ceba0c3ffd9bd",
   "name": "build",
   "version": "0.4.0",
   "status": "experimental",
-  "stack_version": "0.90.0",
+  "stack_version": "0.91.0",
   "channel": "release",
   "dependencies": [
     {
@@ -94,7 +94,7 @@
     },
     {
       "name": "skill-issue",
-      "version": "1.12.1",
+      "version": "1.13.0",
       "status": "stable"
     },
     {
@@ -237,7 +237,7 @@
     "src/skills/release-agent-stack/SKILL.md.tmpl": "a5f0ca5d5d92625549f59bc54aa894063ff3d2ed357584a840b801c249ed8009",
     "src/skills/research-web/SKILL.md.tmpl": "456c3308aad4abfe1d51fec419cb6ebac0213705f3c6dbc4ba0a0d98a97477ad",
     "src/skills/ship/SKILL.md.tmpl": "cfbaff776d491a7eb03d7632c498e26b92d35fd65ba7e0c60b3a99ee46dccb1a",
-    "src/skills/skill-issue/SKILL.md.tmpl": "993bb16e02218856007b065e57a3b4b9531fc61c0ce168b6da440f293cb2fadc",
+    "src/skills/skill-issue/SKILL.md.tmpl": "8f619cea68ed993fd0c0d03325af352fc774105ddde3f7f26a92ad6caa92c7d2",
     "src/skills/spawn-evals/SKILL.md.tmpl": "beb26a43391c960fd9137f2ef5e64bce2d2d1dda09466be3a29fac4a2fe8deb0",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
     "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
@@ -652,7 +652,7 @@
       "mode": 420
     },
     "references/_stack/skills/skill-issue/instructions.md": {
-      "sha256": "6fc2ffa797801f8470d23d51ed32a43293c3563d3c979342931e88874edcd449",
+      "sha256": "28207ba77f2d486066575753f2b139bb3feaf0f12f01693b3b82d5cfc65c27fb",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/instructions.md": {
@@ -716,7 +716,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "da29270a22f0b6f8a6ec05de8c63ece3f960cc2d5a65e2548c9153458ccdb7bc",
+      "sha256": "aa5151bdca51db0ec0fcd9b6cf9735688ec6209d8d151c808ce1aa2cdab35298",
       "mode": 420
     }
   }

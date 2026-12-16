@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "skill": "create-minecraft-textures-spec",
+  "checks": [
+    {
+      "id": "ordered-texture-targets",
+      "description": "Each independently resolved output occurs once at the expected dimensions and follows all its dependencies. Decorated jobs cover all consumers, use whole frames and depend on redrawn hosts.",
+      "handler": "check_targets",
+      "mandatory": true,
+      "required_inputs": ["/outputs/main", "/evidence/target_sizes"]
+    }
+  ]
+}

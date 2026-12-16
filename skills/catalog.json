@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stack_version": "0.90.0",
+  "stack_version": "0.91.0",
   "channel": "release",
   "skills": [
     "animate-svg",
@@ -11,6 +11,8 @@
     "audit-ux",
     "browse-skills",
     "build",
+    "build-game",
+    "build-minecraft-mod",
     "check-colour-contrast",
     "compose-career-profile",
     "compose-voice-profile",
@@ -22,6 +24,7 @@
     "create-minecraft-textures-spec",
     "create-skill",
     "design",
+    "design-game",
     "discover-branding",
     "draft-cover-letter",
     "generate-historic-portrait",

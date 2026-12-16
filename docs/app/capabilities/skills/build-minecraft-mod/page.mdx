@@ -1,0 +1,23 @@
+---
+title: "Build Minecraft Mod"
+---
+
+# Build Minecraft Mod
+
+> **Skill** · **experimental** · **v0.1.0** · updated 2026-12-16
+
+Build a Minecraft Java Edition mod and check its JAR against the requested loader and game version.
+
+Supply the Minecraft version, loader and version, installation sides and dependencies, or share a project that records them. Include your texture style guide, pack references or existing art.
+
+## Example
+
+> Add a lantern with three brightness states to this Fabric project. Follow the supplied copper texture guide and check that the state survives a world reload.
+
+## How it works
+
+[Build Game](/capabilities/skills/build-game) implements the feature for the selected toolchain. [Generate Minecraft Textures](/capabilities/skills/generate-minecraft-textures) handles new artwork and its state variants. The workflow inspects the packaged resources and tests the installable JAR in matching disposable profiles.
+
+## What you get
+
+Look for the JAR, installation instructions and results for each tested client or server. The checker compares recorded mod IDs, versions, loader, side and file hashes. In-game checks cover the feature and its appearance. Unavailable launches remain unverified.

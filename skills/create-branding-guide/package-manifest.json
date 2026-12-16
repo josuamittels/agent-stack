@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "6415271207371fe6faa4b69442526debcfae7685c76e0c83edc90121bb22921d",
+  "catalog_sha256": "247f8c3d45a8aa2948a5b626c7b83ef172291e0487e3b0db690ceba0c3ffd9bd",
   "name": "create-branding-guide",
   "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.90.0",
+  "stack_version": "0.91.0",
   "channel": "release",
   "dependencies": [
     {
@@ -131,7 +131,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "80d19b8b83c7a789ad90e8f31c41d6e273abde0224cb160df90b2475988cf657",
+      "sha256": "4ae582ae7368606aebff5ac7f14f000c5357fd1590cc3143c9b0a1e50950ffcb",
       "mode": 420
     }
   }

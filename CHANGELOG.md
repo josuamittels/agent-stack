@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Added
 
+- Design Game, Build Game and Build Minecraft Mod take a game from a design document to playable software or a tested Java Edition mod.
+
 - Record Evidence maps existing sites and apps in Markdown. Shape Product and the design, UX and accessibility audits share the page inventory.
 
 ### Changed

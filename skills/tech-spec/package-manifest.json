@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "6415271207371fe6faa4b69442526debcfae7685c76e0c83edc90121bb22921d",
+  "catalog_sha256": "247f8c3d45a8aa2948a5b626c7b83ef172291e0487e3b0db690ceba0c3ffd9bd",
   "name": "tech-spec",
   "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.90.0",
+  "stack_version": "0.91.0",
   "channel": "release",
   "dependencies": [
     {
@@ -566,7 +566,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "ca1e57d96aee86e10b3bfc1976144649cd55b5450f350444a9da616cae19437a",
+      "sha256": "a9ab82b5b9c6d50db817a5dd53c5283a5e257468e5a0b943147069064ca37f56",
       "mode": 420
     }
   }

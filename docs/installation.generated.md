@@ -105,6 +105,30 @@ Bundled dependencies: ask-user-question, audit-accessibility, audit-design, audi
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Python >=3.10 for objective Python source checks; Project language toolchain and declared checks; Browser or platform runtime for interface verification; Subagent support for independent review when permitted; Repository and design artifact inspection tools; Browser or platform viewer for rendered evidence when available; Python >=3.10 for standalone checks; Browser, app viewer or supplied screen evidence; Web search and page-reading tools.
 
+## build-game
+
+Status: eligible experimental candidate.
+
+Build, extend or repair a playable game or mod from a concept, design document, assets or existing project. Use for game implementation, engine selection, gameplay tests and runtime verification.
+
+`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-design audit-ux browse-skills build build-game check-colour-contrast create-docs create-guidelines create-skill design design-game mind-wandering pre-mortem record-evidence research-web ship skill-issue spawn-evals think-deeper think-harder translate update-changelog write -a codex`
+
+Bundled dependencies: ask-user-question, audit-accessibility, audit-design, audit-ux, browse-skills, build, check-colour-contrast, create-docs, create-guidelines, create-skill, design, design-game, mind-wandering, pre-mortem, record-evidence, release-agent-stack, research-web, ship, skill-issue, spawn-evals, think-deeper, think-harder, translate, update-changelog, update-map, update-router, write.
+
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Python >=3.10 for objective Python source checks; Project language toolchain and declared checks; Browser or platform runtime for interface verification; Subagent support for independent review when permitted; Project toolchain and target runtime for gameplay verification; Repository and design artifact inspection tools; Browser or platform viewer for rendered evidence when available; Read access to supplied context and a writable Markdown destination; Python >=3.10 for standalone checks; Browser, app viewer or supplied screen evidence; Web search and page-reading tools.
+
+## build-minecraft-mod
+
+Status: eligible experimental candidate.
+
+Build, extend, port or repair a Minecraft Java Edition mod. Coordinate Build Game and Minecraft texture generation, then verify the packaged JAR on the requested Minecraft version, loader and sides.
+
+`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-design audit-ux browse-skills build build-game build-minecraft-mod check-colour-contrast create-docs create-guidelines create-minecraft-textures-spec create-skill design design-game generate-minecraft-textures mind-wandering pre-mortem record-evidence research-web ship skill-issue spawn-evals think-deeper think-harder translate update-changelog write -a codex`
+
+Bundled dependencies: ask-user-question, audit-accessibility, audit-design, audit-ux, browse-skills, build, build-game, check-colour-contrast, create-docs, create-guidelines, create-minecraft-textures-spec, create-skill, design, design-game, generate-minecraft-textures, mind-wandering, pre-mortem, record-evidence, release-agent-stack, research-web, ship, skill-issue, spawn-evals, think-deeper, think-harder, translate, update-changelog, update-map, update-router, write.
+
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Python >=3.10 for objective Python source checks; Project language toolchain and declared checks; Browser or platform runtime for interface verification; Subagent support for independent review when permitted; Project toolchain and target runtime for gameplay verification; Compatible JDK and mod toolchain; Minecraft test instances; Python >=3.10 for validation; Archive inspection and image decoding for project assets; Python >=3.10 for objective checks; Repository and design artifact inspection tools; Browser or platform viewer for rendered evidence when available; Read access to supplied context and a writable Markdown destination; Image inspection and raster editing or generation; Pillow for decorated surface checks and previews; Python >=3.10 for standalone checks; Browser, app viewer or supplied screen evidence; Web search and page-reading tools.
+
 ## check-colour-contrast
 
 Status: eligible stable candidate.
@@ -236,6 +260,18 @@ Plan visual UI/UX for a new feature, product, or redesign in its repository and 
 Bundled dependencies: ask-user-question, audit-accessibility, audit-design, audit-ux, browse-skills, check-colour-contrast, create-guidelines, create-skill, mind-wandering, pre-mortem, record-evidence, research-web, spawn-evals, think-deeper, think-harder, translate, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Repository and design artifact inspection tools; Browser or platform viewer for rendered evidence when available; Python >=3.10 for standalone checks; Browser, app viewer or supplied screen evidence; Web search and page-reading tools.
+
+## design-game
+
+Status: eligible experimental candidate.
+
+Plan the player experience, story, mechanics, progression, content and balance for a new game, an existing game or a mod. Use for a Markdown game design document before implementation.
+
+`npx skills add josuamittels/agent-stack --skill ask-user-question design-game mind-wandering pre-mortem think-deeper think-harder write -a codex`
+
+Bundled dependencies: ask-user-question, mind-wandering, pre-mortem, think-deeper, think-harder, write.
+
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Read access to supplied context and a writable Markdown destination.
 
 ## discover-branding
 

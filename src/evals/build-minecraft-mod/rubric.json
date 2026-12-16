@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "skill": "build-minecraft-mod",
+  "checks": [
+    {
+      "id": "installed-mod-targets",
+      "description": "Each required installation matches its exact Minecraft, loader, mod identity, versions and side, and the installed SHA-256 matches the distributable.",
+      "handler": "check_targets",
+      "mandatory": true,
+      "required_inputs": ["/constraints/targets/value", "/evidence/runs"]
+    }
+  ]
+}
