@@ -4,7 +4,7 @@
   "name": "shape-product",
   "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.88.0",
+  "stack_version": "0.89.0",
   "channel": "release",
   "dependencies": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "create-sitemap",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "status": "experimental"
     },
     {
@@ -71,8 +71,8 @@
   "source_sha256": {
     "src/evals/audit-accessibility/checks.py": "955165889cc3f4e2e8b2a203194d933d062045b96f175cec0c29146ee4676c89",
     "src/evals/audit-accessibility/rubric.json": "9d1d2ec0d9383add5b6b29e63bb50302e0bfd3e3a566f504baef9fcdb081b8ba",
-    "src/evals/create-sitemap/checks.py": "471f0953a77c64f4d679e01b05f117eaff722fec9a1fc2721fd56ff2c5b8e16a",
-    "src/evals/create-sitemap/rubric.json": "09964f4a405f97ac2a54a4cab5a0f68fbdb0e290efb5cd7dc2610d03e990a37c",
+    "src/evals/create-sitemap/checks.py": "32f469df9ea051ad262e0767911658a142b52da8f1defce18b10a612c16eb5ba",
+    "src/evals/create-sitemap/rubric.json": "ea63027a4169ddfdc4401127fa348072dd6d207e1839ca4a1bbb7f53274702c9",
     "src/guidelines/aesthetics/accessibility.md": "0f006685f74b05b7042eb1d04bc4a7a5d6e0c65fd6834c857246117148470907",
     "src/guidelines/aesthetics/colour.md": "e735caa6f46e3950d2a7fc8a2ebe763c31258fc005627f17fea7289c00b6e8a5",
     "src/guidelines/aesthetics/composition.md": "fdf0b5956ecfbe767354af9d8df6816d04bdb53fcd97fc1656c25d8a4a880e1a",
@@ -110,8 +110,8 @@
     "src/skills/audit-ux/templates/report.md": "3685034a45ffacf7e8005b03b4d311437c6a638a4b2aed3226b8db3882e32e88",
     "src/skills/check-colour-contrast/SKILL.md.tmpl": "bf56e17ac0689fe6a33f8d0370bb9f953b36221f26bca6c71ffb0cd27b13c168",
     "src/skills/check-colour-contrast/scripts/check-colour-contrast.mjs": "5c6e7a443cd1fa3625bdc2020f1123279a6adec016ccdf68ffa18c26d190fc3c",
-    "src/skills/create-sitemap/SKILL.md.tmpl": "3671c724b8748fbf54fcbcc8b32b2d81d18cd6479857dc62261b62b74a5d1fae",
-    "src/skills/create-sitemap/templates/SITEMAP.md": "946f950957467e0aaf40b32b2ca824ebea9bb6e9a66b02c75f7cad2fa505b645",
+    "src/skills/create-sitemap/SKILL.md.tmpl": "b17c7b54a13e366f29fa0636b505ca5887bab63e8e32672694ed2f47419eb57c",
+    "src/skills/create-sitemap/templates/SITEMAP.md": "b27afbdf1ea8eeb178e0ca56629027d979db94e3e634414501b58f72a5aa7c44",
     "src/skills/mind-wandering/SKILL.md.tmpl": "1fa5ac2b2eb8c748e2c518ca4398883bfa6de1a6ec083bdb4d4d1c54a7fc93dd",
     "src/skills/mind-wandering/references/agent-translation-human-creativity-techniques.md": "2f52476f9a6f0564a88cc01b3917d5248650b70ac0d3f51205dc8d23566203bc",
     "src/skills/mind-wandering/references/analogies-and-prompts.md": "19abb3a1557268a3a48638813fdc9600f0aab6a198e0ad2398436600230a271f",
@@ -148,11 +148,11 @@
       "mode": 420
     },
     "references/_stack/evals/create-sitemap/checks.py": {
-      "sha256": "471f0953a77c64f4d679e01b05f117eaff722fec9a1fc2721fd56ff2c5b8e16a",
+      "sha256": "32f469df9ea051ad262e0767911658a142b52da8f1defce18b10a612c16eb5ba",
       "mode": 420
     },
     "references/_stack/evals/create-sitemap/rubric.json": {
-      "sha256": "09964f4a405f97ac2a54a4cab5a0f68fbdb0e290efb5cd7dc2610d03e990a37c",
+      "sha256": "ea63027a4169ddfdc4401127fa348072dd6d207e1839ca4a1bbb7f53274702c9",
       "mode": 420
     },
     "references/_stack/guidelines/aesthetics/accessibility.md": {
@@ -304,11 +304,11 @@
       "mode": 420
     },
     "references/_stack/skills/create-sitemap/instructions.md": {
-      "sha256": "6b925189a63d14e619d027cb47622d33e800437a7d7767a1c019099418189eff",
+      "sha256": "40f66fd08cd15f56e559df8549820526172a6e8be45b7a073c3a34c5c13bb59e",
       "mode": 420
     },
     "references/_stack/skills/create-sitemap/templates/SITEMAP.md": {
-      "sha256": "946f950957467e0aaf40b32b2ca824ebea9bb6e9a66b02c75f7cad2fa505b645",
+      "sha256": "b27afbdf1ea8eeb178e0ca56629027d979db94e3e634414501b58f72a5aa7c44",
       "mode": 420
     },
     "references/_stack/skills/mind-wandering/instructions.md": {
@@ -396,7 +396,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "193fc3e0f27a22be7ca5b04af377f39dfdd2cffcf3fe5619919905d3e3d16952",
+      "sha256": "363caab4ec87be37d497c75ca8afbcabe4b6f090a1081af71c0f462818bf7c98",
       "mode": 420
     }
   }

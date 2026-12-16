@@ -5,9 +5,9 @@ description: Map an existing website, web app or native app in Markdown. Use for
   product purpose.
 license: MIT
 metadata:
-  version: 0.1.0
+  version: 0.2.0
   status: experimental
-  stack-version: 0.88.0
+  stack-version: 0.89.0
   distribution: release
 ---
 

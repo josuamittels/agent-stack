@@ -8,7 +8,7 @@ license: MIT
 metadata:
   version: 1.3.0
   status: stable
-  stack-version: 0.88.0
+  stack-version: 0.89.0
   distribution: release
 ---
 

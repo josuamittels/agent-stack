@@ -4,7 +4,7 @@
   "name": "discover-branding",
   "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.88.0",
+  "stack_version": "0.89.0",
   "channel": "release",
   "dependencies": [
     {
@@ -341,7 +341,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "dba55fa8ea89de388df53ed6bce56230fa543560b17fe90e37bd26a54cd9c311",
+      "sha256": "82426f1365f0c61abb0cfe2a32106efef1f43f3c67715f009c4cbeaf1b3df4c8",
       "mode": 420
     }
   }

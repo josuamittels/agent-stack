@@ -4,7 +4,7 @@
   "name": "index-minecraft-modpack",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.88.0",
+  "stack_version": "0.89.0",
   "channel": "release",
   "dependencies": [
     {
@@ -171,7 +171,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "602735ea1372bc15fffdd3be09c112648d4f7d9751b4815f6fc0b66177be97e9",
+      "sha256": "407a9358789998a537785339fd2aca93322dd31e8dd8e574a08324bb015687ec",
       "mode": 420
     }
   }

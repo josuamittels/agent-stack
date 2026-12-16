@@ -4,7 +4,7 @@
   "name": "generate-minecraft-skin",
   "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.88.0",
+  "stack_version": "0.89.0",
   "channel": "release",
   "dependencies": [
     {
@@ -131,7 +131,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "53db9e6eaaf165481541385a441717544b6d731a4eef5a1ec1e5e7204c62c645",
+      "sha256": "6fd580773d0d3b1d2c144b6ba2493ecee2e65a48048e8b0774f50e47dd142c58",
       "mode": 420
     }
   }

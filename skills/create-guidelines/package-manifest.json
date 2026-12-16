@@ -4,7 +4,7 @@
   "name": "create-guidelines",
   "version": "0.7.0",
   "status": "experimental",
-  "stack_version": "0.88.0",
+  "stack_version": "0.89.0",
   "channel": "release",
   "dependencies": [
     {
@@ -416,7 +416,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "6966c0aa8295a5b6e47c8b23ea4e1aca58c14a4baeb48e148406dc7b9d000610",
+      "sha256": "a64fc810f355b5e2045c0cd102cf46cadccb2772fc7b540572144cc22c474138",
       "mode": 420
     }
   }

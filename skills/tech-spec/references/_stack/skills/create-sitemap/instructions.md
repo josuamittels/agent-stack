@@ -1,7 +1,7 @@
 ---
 name: create-sitemap
 description: "Map an existing website, web app or native app in Markdown. Use for page inventories, screen connections, visual structure, interactions and product purpose."
-version: "0.1.0"
+version: "0.2.0"
 created: "2026-12-16"
 updated: "2026-12-16"
 author:
@@ -47,22 +47,32 @@ Treat a distinct destination or independently meaningful task step as a page eve
 
 Assign unique IDs such as P001, P002 and P1000. Save the discovered IDs as evidence before drafting. For each transition record source, trigger, conditions, result and destination. Check Back separately from parent navigation.
 
-### 2. Document each page
+### 2. Capture and compare screens
+
+Create `sources/` beside `SITEMAP.md`. Store all evidence there, including the inventory, screenshots, recordings, supplied images and supporting extracts. Copy only authorized, sanitized material. Leave originals untouched. Use unique, URL-safe filenames based on the page ID, view and state.
+
+Capture every accessible page in its representative state. For web pages, repeat discovery and capture at mobile, tablet and desktop sizes. Use requested sizes or default to 390 × 844, 768 × 1024 and 1440 × 900 CSS pixels respectively. Record actual dimensions, input mode and whether the device was emulated. For native apps capture each in-scope screen on its platform. Wait for content to settle. Capture additional states when needed to show a difference. Reuse an existing image only after confirming the page, build, role, state and view match.
+
+Keep role, data and starting state consistent. Repeat safe tasks across views and compare available actions, navigation paths, required steps, inputs, validation and outcomes. Add newly discovered destinations to the inventory. For each page describe what users can do differently and link the relevant captures or interaction records. For example, distinguish a filter behind an extra tap from a missing filter. Report “No functional differences observed” only for the tasks and views actually compared. Identify untested comparisons and why. Keep optional design notes separate.
+
+### 3. Document each page
 
 Apply [Write](../write/instructions.md) in Technical style. Fill [the Markdown template](templates/SITEMAP.md). Replace prompts and repeat the page block for every inventory ID. Use a level-two heading containing only the ID and link to it with a lowercase fragment as in the template. Include each page once in the index. Use those links throughout the map. Label external exits and unknown targets explicitly.
+
+Embed each screenshot in its page section with descriptive alt text and a relative Markdown path under `sources/`. Link other evidence the same way. For each missing view, replace the image with “Unavailable” and a specific reason, including blocked access, unsafe capture or source-only inspection. Never synthesize missing views.
 
 Record every visible control and discoverable interaction, including options inside menus, validation rules, disabled actions and non-navigation effects. Trace relevant loading, empty, populated, error, success and restricted states. Describe shared controls once and identify their scope in both directions.
 
 Cite a screen, route and action sequence, recording timestamp, file location or supplied brief near each claim. Distinguish observed, source-defined, reported, inferred and unknown information. Static images establish appearance only. Code alone cannot verify rendering. Label strategic interpretations and explain their basis. A prominent button alone cannot establish business intent or user demand.
 
-### 3. Reconcile the map
+### 4. Reconcile the map
 
-Match each outgoing transition to its destination’s ways in, including shared routes. Trace the main journeys in both directions, check loops, unreachable pages and dead ends, and explain discrepancies. Compare the index with the original inventory. Preserve genuine gaps. Pass the caller the map, relevant page IDs and limitations. Leave evaluation and product decisions to the caller.
+Match each outgoing transition to its destination’s ways in, including shared routes. Trace the main journeys in both directions, check loops, unreachable pages and dead ends, and explain discrepancies. Compare the index with the original inventory. Open every local evidence link from the saved report. Confirm the file is readable, sanitized and matches its page and view. Check for missing views and functional comparisons. Preserve genuine gaps. Pass the caller the map, relevant page IDs and limitations. Leave evaluation and product decisions to the caller.
 
-### 4. Validate implementation
+### 5. Validate implementation
 
 When invoked as a helper, return to the owning workflow without separate evaluation. For a skill with meaningful, deterministic, task-specific checks, invoke [Spawn Evals](../spawn-evals/instructions.md) once with a structured invocation record containing the original request, resolved constraints and their source, complete UTF-8 outputs, and machine-readable evidence. Its objective package in `src/evals/create-sitemap/` defines only those checks. Report PASS, FAIL, or NOT PASSED — UNVERIFIED with the failing or unavailable verification steps. Do not use model judges, sub-agents, qualitative assessments, weighted scores, or synthetic scenarios. If no package exists for an objectively checkable skill, report NOT PASSED — UNVERIFIED; do not create one during an ordinary skill invocation. If no meaningful objective check is possible for this skill, omit this entire validation section and all Spawn Evals references from the skill.
 
 ## Output
 
-Save `SITEMAP.md` in the requested location or a fresh product-specific output folder. Return Markdown inline if saving is unavailable. For standalone checks supply the full document as `outputs.main` and the inventory as `evidence.page_ids` (an array of IDs).
+Save `SITEMAP.md` in the requested location or a fresh product-specific output folder. Deliver the report and its sibling `sources/` together. Save `sources/inventory.json` with the page IDs and a `views` object keyed by ID. Map each required view (mobile, tablet and desktop for web, platform names for native) to its relative image path or null for a documented gap. If saving is unavailable, return Markdown inline and disclose missing files without broken links. For standalone checks supply the full document as `outputs.main` and the inventory as `evidence.page_ids` (an array of IDs). Supply the view map as `evidence.views` and the relative paths of verified files as `evidence.files`.

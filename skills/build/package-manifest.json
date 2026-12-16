@@ -4,7 +4,7 @@
   "name": "build",
   "version": "0.4.0",
   "status": "experimental",
-  "stack_version": "0.88.0",
+  "stack_version": "0.89.0",
   "channel": "release",
   "dependencies": [
     {
@@ -54,7 +54,7 @@
     },
     {
       "name": "create-sitemap",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "status": "experimental"
     },
     {
@@ -145,8 +145,8 @@
     "src/evals/build/rubric.json": "b012f2ad83283c56539e0ce519ed90b539810da9486087ecfb0c41ca8b40f1cb",
     "src/evals/create-docs/checks.py": "8c9e51b583a1430d504f642ebd1541d8ce73999c85376f77cd0c6078339660c3",
     "src/evals/create-docs/rubric.json": "226da47f0db0f452d3a7ac24a780a2dbb751c21e4f7b26e97c56f19893e384c2",
-    "src/evals/create-sitemap/checks.py": "471f0953a77c64f4d679e01b05f117eaff722fec9a1fc2721fd56ff2c5b8e16a",
-    "src/evals/create-sitemap/rubric.json": "09964f4a405f97ac2a54a4cab5a0f68fbdb0e290efb5cd7dc2610d03e990a37c",
+    "src/evals/create-sitemap/checks.py": "32f469df9ea051ad262e0767911658a142b52da8f1defce18b10a612c16eb5ba",
+    "src/evals/create-sitemap/rubric.json": "ea63027a4169ddfdc4401127fa348072dd6d207e1839ca4a1bbb7f53274702c9",
     "src/guidelines/aesthetics/accessibility.md": "0f006685f74b05b7042eb1d04bc4a7a5d6e0c65fd6834c857246117148470907",
     "src/guidelines/aesthetics/colour.md": "e735caa6f46e3950d2a7fc8a2ebe763c31258fc005627f17fea7289c00b6e8a5",
     "src/guidelines/aesthetics/composition.md": "fdf0b5956ecfbe767354af9d8df6816d04bdb53fcd97fc1656c25d8a4a880e1a",
@@ -217,8 +217,8 @@
     "src/skills/create-guidelines/SKILL.md.tmpl": "cc6f85be97cf5be57194c6d307a505ad91c63317e95fa61aa4c57237efcdfb5e",
     "src/skills/create-guidelines/references/repair-handoffs.md": "f2cf2ead20f71ef18c79a290c40632f2a4700b926a5f92fc8c86d29242e44fd6",
     "src/skills/create-guidelines/templates/reference.md": "14a6e13ea648fe94a084e9a664cbb769d221b375dbe04de5b44ba3aae154d2ac",
-    "src/skills/create-sitemap/SKILL.md.tmpl": "3671c724b8748fbf54fcbcc8b32b2d81d18cd6479857dc62261b62b74a5d1fae",
-    "src/skills/create-sitemap/templates/SITEMAP.md": "946f950957467e0aaf40b32b2ca824ebea9bb6e9a66b02c75f7cad2fa505b645",
+    "src/skills/create-sitemap/SKILL.md.tmpl": "b17c7b54a13e366f29fa0636b505ca5887bab63e8e32672694ed2f47419eb57c",
+    "src/skills/create-sitemap/templates/SITEMAP.md": "b27afbdf1ea8eeb178e0ca56629027d979db94e3e634414501b58f72a5aa7c44",
     "src/skills/create-skill/SKILL.md.tmpl": "b08b8e087e75a767728bfdf1c37daa331823fe0a651cfc5b8ccdbd8210094df6",
     "src/skills/create-skill/references/authoring.md": "5d1f5029c740f20f583e64fbcdb7853f596b916f78635ed1511c2f5e0479555f",
     "src/skills/create-skill/templates/SKILL.md.tmpl": "d05822adb21a27579af3c4680c47c8ab9afb597cb94051ce6163b28d34c77216",
@@ -284,11 +284,11 @@
       "mode": 420
     },
     "references/_stack/evals/create-sitemap/checks.py": {
-      "sha256": "471f0953a77c64f4d679e01b05f117eaff722fec9a1fc2721fd56ff2c5b8e16a",
+      "sha256": "32f469df9ea051ad262e0767911658a142b52da8f1defce18b10a612c16eb5ba",
       "mode": 420
     },
     "references/_stack/evals/create-sitemap/rubric.json": {
-      "sha256": "09964f4a405f97ac2a54a4cab5a0f68fbdb0e290efb5cd7dc2610d03e990a37c",
+      "sha256": "ea63027a4169ddfdc4401127fa348072dd6d207e1839ca4a1bbb7f53274702c9",
       "mode": 420
     },
     "references/_stack/guidelines/aesthetics/accessibility.md": {
@@ -572,11 +572,11 @@
       "mode": 420
     },
     "references/_stack/skills/create-sitemap/instructions.md": {
-      "sha256": "6b925189a63d14e619d027cb47622d33e800437a7d7767a1c019099418189eff",
+      "sha256": "40f66fd08cd15f56e559df8549820526172a6e8be45b7a073c3a34c5c13bb59e",
       "mode": 420
     },
     "references/_stack/skills/create-sitemap/templates/SITEMAP.md": {
-      "sha256": "946f950957467e0aaf40b32b2ca824ebea9bb6e9a66b02c75f7cad2fa505b645",
+      "sha256": "b27afbdf1ea8eeb178e0ca56629027d979db94e3e634414501b58f72a5aa7c44",
       "mode": 420
     },
     "references/_stack/skills/create-skill/instructions.md": {
@@ -716,7 +716,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "4dc9c6d19757b513771f8c5ea7561abf6910f1f3cf5a21139fd5a9e2056dfb60",
+      "sha256": "9cbe9681a499da9d2b4d6961518a2016f5f94c1aed44110ab81076b573c8a6f1",
       "mode": 420
     }
   }

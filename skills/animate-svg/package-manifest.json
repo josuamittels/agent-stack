@@ -4,7 +4,7 @@
   "name": "animate-svg",
   "version": "0.1.0",
   "status": "experimental",
-  "stack_version": "0.88.0",
+  "stack_version": "0.89.0",
   "channel": "release",
   "dependencies": [
     {
@@ -206,7 +206,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "fdcd2e9edd6bc56c5c381b3e498c50a22ceb5c7002c768aecbc7ab3c832c2b55",
+      "sha256": "eb0d27d9d703840f1c227ddf4484664ef347d9deba7db0ef800e32feda043468",
       "mode": 420
     }
   }

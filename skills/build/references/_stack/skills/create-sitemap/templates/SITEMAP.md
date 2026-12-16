@@ -2,6 +2,8 @@
 
 [Version/build, inspection date, platforms and viewports, roles, locale, starting points, scope, coverage and exclusions. Explain grouping and sampling.]
 
+[Page inventory](sources/inventory.json)
+
 ## Product and journeys
 
 [Who comes here, what triggers a visit, what they work with, how those objects change, and what counts as success. Separate stated goals from hypotheses and cite evidence.]
@@ -25,6 +27,18 @@
 ### [Page name]
 
 **Identity and evidence** — [Route pattern, aliases or native location, representative instance, role, viewport, inspected states and evidence locators. Flag unavailable facts inline.]
+
+[Repeat for each actual view. For native apps use platform names. Replace missing images with the view name, Unavailable and the reason.]
+
+![P001 mobile — page name and state](sources/P001-mobile.png)
+
+![P001 tablet — page name and state](sources/P001-tablet.png)
+
+![P001 desktop — page name and state](sources/P001-desktop.png)
+
+**Functional differences** — [Compare the same tasks across views. Name affected views, actions, steps and results. Cite evidence. State when no differences were observed or comparison was incomplete.]
+
+**Design notes** — [Optional visual differences in layout, hierarchy or styling.]
 
 **Purpose** — [Who arrives with what need and prior context? What do they decide, learn or change? What signals success? Explain the page’s contribution to the wider journey and product goal, evidence for that interpretation and what remains uncertain.]
 

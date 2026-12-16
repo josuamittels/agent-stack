@@ -4,7 +4,7 @@ title: Create Sitemap
 
 # Create Sitemap
 
-> **Skill** · **experimental** · **v0.1.0** · updated 2026-12-16
+> **Skill** · **experimental** · **v0.2.0** · updated 2026-12-16
 
 Give Create Sitemap a website, a running app or evidence such as screenshots and recordings. You can limit the map to a role or journey.
 
@@ -14,9 +14,15 @@ Give Create Sitemap a website, a running app or evidence such as screenshots and
 
 Open `SITEMAP.md` and follow the page links from the journey table. Each section explains why someone arrives, what draws their attention, which options they have and what changes after each action. A checkout step can have its own section even when the URL stays the same.
 
+Each web page includes mobile, tablet and desktop screenshots. The default viewport sizes are 390 × 844, 768 × 1024 and 1440 × 900 CSS pixels. You can specify other sizes. Native apps get screenshots for the platforms in scope.
+
+Read **Functional differences** to see whether a task takes extra steps, changes its outcome or becomes unavailable. For example, a mobile menu might add a tap before you can edit an address. Optional design notes cover visual changes. The report marks missing views and untested comparisons.
+
 The map distinguishes observed behavior from inferred purpose. A screenshot can show a Save button. To establish where Save leads or whether the address persists, the skill needs evidence of the interaction. Blocked pages and untested actions remain visible as gaps.
 
 ## Reuse the evidence
+
+Keep the `sources/` folder beside `SITEMAP.md` when you move or share the report. It contains the screenshots, page inventory and all other saved evidence.
 
 [Shape Product](/capabilities/skills/shape-product), [Audit Design](/capabilities/skills/audit-design), [Audit UX](/capabilities/skills/audit-ux) and [Audit Accessibility](/capabilities/skills/audit-accessibility) use the map for existing products. Supply a current map to carry page IDs into another review.
 

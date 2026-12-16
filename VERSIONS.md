@@ -6,7 +6,7 @@ This file records the coordinated version of the Agent Stack and snapshots the v
 
 | Field | Value |
 | --- | --- |
-| Version | `0.88.0` |
+| Version | `0.89.0` |
 | Status | `experimental` |
 | Recorded | `2026-12-16` |
 | Release date | Not released |
@@ -78,7 +78,7 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Skill | `src/skills/create-guidelines/SKILL.md.tmpl` | `0.7.0` | `experimental` |
 | Skill | `src/skills/index-minecraft-modpack/SKILL.md.tmpl` | `1.1.0` | `stable` |
 | Skill | `src/skills/create-minecraft-textures-spec/SKILL.md.tmpl` | `1.1.0` | `stable` |
-| Skill | `src/skills/create-sitemap/SKILL.md.tmpl` | `0.1.0` | `experimental` |
+| Skill | `src/skills/create-sitemap/SKILL.md.tmpl` | `0.2.0` | `experimental` |
 | Skill | `src/skills/create-skill/SKILL.md.tmpl` | `0.16.0` | `experimental` |
 | Skill | `src/skills/design/SKILL.md.tmpl` | `0.4.0` | `experimental` |
 | Skill | `src/skills/discover-branding/SKILL.md.tmpl` | `0.2.0` | `experimental` |

@@ -2,9 +2,9 @@
   "schema_version": 1,
   "catalog_sha256": "31b6efebb1b6ef7613f13c3580e649fc1f91d7c8432969e3dbc8296c0a0c5127",
   "name": "create-sitemap",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.88.0",
+  "stack_version": "0.89.0",
   "channel": "release",
   "dependencies": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "name": "create-sitemap",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "status": "experimental"
     },
     {
@@ -34,8 +34,8 @@
     }
   ],
   "source_sha256": {
-    "src/evals/create-sitemap/checks.py": "471f0953a77c64f4d679e01b05f117eaff722fec9a1fc2721fd56ff2c5b8e16a",
-    "src/evals/create-sitemap/rubric.json": "09964f4a405f97ac2a54a4cab5a0f68fbdb0e290efb5cd7dc2610d03e990a37c",
+    "src/evals/create-sitemap/checks.py": "32f469df9ea051ad262e0767911658a142b52da8f1defce18b10a612c16eb5ba",
+    "src/evals/create-sitemap/rubric.json": "ea63027a4169ddfdc4401127fa348072dd6d207e1839ca4a1bbb7f53274702c9",
     "src/guidelines/languages/academia.md": "4f18e52d61ddbe1664e566d08cda1208444d0902751b9275c2f2382c369070b3",
     "src/guidelines/languages/dutch.md": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
     "src/guidelines/languages/english.md": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
@@ -43,8 +43,8 @@
     "src/guidelines/languages/german.md": "501388ee48fe3ffc805b23782e1067c8900e657a445aa11bc326f1dfb2fe0ce7",
     "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
     "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
-    "src/skills/create-sitemap/SKILL.md.tmpl": "3671c724b8748fbf54fcbcc8b32b2d81d18cd6479857dc62261b62b74a5d1fae",
-    "src/skills/create-sitemap/templates/SITEMAP.md": "946f950957467e0aaf40b32b2ca824ebea9bb6e9a66b02c75f7cad2fa505b645",
+    "src/skills/create-sitemap/SKILL.md.tmpl": "b17c7b54a13e366f29fa0636b505ca5887bab63e8e32672694ed2f47419eb57c",
+    "src/skills/create-sitemap/templates/SITEMAP.md": "b27afbdf1ea8eeb178e0ca56629027d979db94e3e634414501b58f72a5aa7c44",
     "src/skills/spawn-evals/SKILL.md.tmpl": "beb26a43391c960fd9137f2ef5e64bce2d2d1dda09466be3a29fac4a2fe8deb0",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
     "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
@@ -59,11 +59,11 @@
       "mode": 420
     },
     "references/_stack/evals/create-sitemap/checks.py": {
-      "sha256": "471f0953a77c64f4d679e01b05f117eaff722fec9a1fc2721fd56ff2c5b8e16a",
+      "sha256": "32f469df9ea051ad262e0767911658a142b52da8f1defce18b10a612c16eb5ba",
       "mode": 420
     },
     "references/_stack/evals/create-sitemap/rubric.json": {
-      "sha256": "09964f4a405f97ac2a54a4cab5a0f68fbdb0e290efb5cd7dc2610d03e990a37c",
+      "sha256": "ea63027a4169ddfdc4401127fa348072dd6d207e1839ca4a1bbb7f53274702c9",
       "mode": 420
     },
     "references/_stack/guidelines/languages/academia.md": {
@@ -95,11 +95,11 @@
       "mode": 420
     },
     "references/_stack/skills/create-sitemap/instructions.md": {
-      "sha256": "6b925189a63d14e619d027cb47622d33e800437a7d7767a1c019099418189eff",
+      "sha256": "40f66fd08cd15f56e559df8549820526172a6e8be45b7a073c3a34c5c13bb59e",
       "mode": 420
     },
     "references/_stack/skills/create-sitemap/templates/SITEMAP.md": {
-      "sha256": "946f950957467e0aaf40b32b2ca824ebea9bb6e9a66b02c75f7cad2fa505b645",
+      "sha256": "b27afbdf1ea8eeb178e0ca56629027d979db94e3e634414501b58f72a5aa7c44",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/instructions.md": {
@@ -131,7 +131,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "980367fb3f00c191bf51161707aed4ba22daf3556ab3dbcffff85710f4e73a48",
+      "sha256": "d6c8572b517d1fc55d5932bfac15f07843ccf1e41df7a2e0f1b2162acf46eec3",
       "mode": 420
     }
   }
