@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stack_version": "0.86.0",
+  "stack_version": "0.87.0",
   "channel": "release",
   "skills": [
     "answer-interview",
@@ -19,6 +19,7 @@
     "create-docs",
     "create-guidelines",
     "create-minecraft-textures-spec",
+    "create-sitemap",
     "create-skill",
     "design",
     "discover-branding",

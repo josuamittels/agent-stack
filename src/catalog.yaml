@@ -10,6 +10,7 @@ skills:
       - think-harder
       - write
     conditional:
+      - create-sitemap
       - check-colour-contrast
       - spawn-evals
     optional: []
@@ -58,6 +59,7 @@ skills:
       - write
       - audit-ux
     conditional:
+      - create-sitemap
       - create-guidelines
     optional: []
     routes: []
@@ -101,7 +103,8 @@ skills:
       - think-harder
       - write
       - audit-accessibility
-    conditional: []
+    conditional:
+      - create-sitemap
     optional: []
     routes: []
     files:
@@ -683,6 +686,30 @@ skills:
       - Python >=3.10 for Python helpers when present
     fallback: Read bundled instructions in the current context when native
       invocation is unavailable; report unavailable required tools.
+  create-sitemap:
+    visibility: public
+    required:
+      - ask-user-question
+      - think-harder
+      - write
+    conditional:
+      - spawn-evals
+    optional: []
+    routes: []
+    files:
+      - skills/create-sitemap/SKILL.md.tmpl
+      - skills/create-sitemap/templates/SITEMAP.md
+    resources: []
+    evaluations:
+      - create-sitemap
+    hosts:
+      - codex
+      - claude-code
+      - chatgpt-work
+    requirements:
+      - Python >=3.10 for standalone checks
+      - Browser, app viewer or supplied screen evidence
+    fallback: Apply bundled instructions and mark unavailable views and interactions.
   create-skill:
     visibility: public
     required:
@@ -1280,6 +1307,7 @@ skills:
     required:
       - write
     conditional:
+      - create-sitemap
       - ask-user-question
       - think-harder
       - think-deeper
@@ -1382,6 +1410,7 @@ skills:
       - convert-colour
       - create-docs
       - create-guidelines
+      - create-sitemap
       - create-skill
       - generate-historic-portrait
       - index-minecraft-modpack

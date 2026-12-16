@@ -6,9 +6,9 @@ description: Audit a supplied interface, design, infographic, document, or media
   remediation and verification actions.
 license: MIT
 metadata:
-  version: 0.2.0
+  version: 0.3.0
   status: experimental
-  stack-version: 0.86.0
+  stack-version: 0.87.0
   distribution: release
 ---
 

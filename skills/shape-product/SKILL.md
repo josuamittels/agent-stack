@@ -6,9 +6,9 @@ description: Turn an idea, feature request, business case, or unclear problem
   discovery, reframing, deferral, or no build.
 license: MIT
 metadata:
-  version: 0.1.0
+  version: 0.2.0
   status: experimental
-  stack-version: 0.86.0
+  stack-version: 0.87.0
   distribution: release
 ---
 

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "d671eb7d087efbdf4baf39d185df2617f1988ab322cebac636520bf2d9f55780",
+  "catalog_sha256": "18f5acb12ce251642bbfad711da34a162b8b7fad389873a854d3fea67585a758",
   "name": "audit-accessibility",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.86.0",
+  "stack_version": "0.87.0",
   "channel": "release",
   "dependencies": [
     {
@@ -14,13 +14,18 @@
     },
     {
       "name": "audit-accessibility",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "status": "experimental"
     },
     {
       "name": "check-colour-contrast",
       "version": "1.2.0",
       "status": "stable"
+    },
+    {
+      "name": "create-sitemap",
+      "version": "0.1.0",
+      "status": "experimental"
     },
     {
       "name": "spawn-evals",
@@ -41,6 +46,8 @@
   "source_sha256": {
     "src/evals/audit-accessibility/checks.py": "955165889cc3f4e2e8b2a203194d933d062045b96f175cec0c29146ee4676c89",
     "src/evals/audit-accessibility/rubric.json": "9d1d2ec0d9383add5b6b29e63bb50302e0bfd3e3a566f504baef9fcdb081b8ba",
+    "src/evals/create-sitemap/checks.py": "471f0953a77c64f4d679e01b05f117eaff722fec9a1fc2721fd56ff2c5b8e16a",
+    "src/evals/create-sitemap/rubric.json": "09964f4a405f97ac2a54a4cab5a0f68fbdb0e290efb5cd7dc2610d03e990a37c",
     "src/guidelines/aesthetics/accessibility.md": "0f006685f74b05b7042eb1d04bc4a7a5d6e0c65fd6834c857246117148470907",
     "src/guidelines/aesthetics/colour.md": "e735caa6f46e3950d2a7fc8a2ebe763c31258fc005627f17fea7289c00b6e8a5",
     "src/guidelines/aesthetics/composition.md": "fdf0b5956ecfbe767354af9d8df6816d04bdb53fcd97fc1656c25d8a4a880e1a",
@@ -64,11 +71,13 @@
     "src/guidelines/languages/german.md": "501388ee48fe3ffc805b23782e1067c8900e657a445aa11bc326f1dfb2fe0ce7",
     "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
     "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
-    "src/skills/audit-accessibility/SKILL.md.tmpl": "9b41a14ebdf906872527b6d8169f49c66c1dd5461e3a130f30d0ec1488bb5d68",
+    "src/skills/audit-accessibility/SKILL.md.tmpl": "6097455b67657384788741bdd37c1e1db51e6bd12c0b024ff29743e3e6fd1876",
     "src/skills/audit-accessibility/references/rubric.md": "b27bd7b65c2d9da3032ae393bc61bd1ae59d661dcd6bcac9348d2ed8cb718608",
     "src/skills/audit-accessibility/templates/report.md": "a5c521be9b306a8de06e2c621eb1cb4bbb1700b17b0578ccc94fd19a22fdb780",
     "src/skills/check-colour-contrast/SKILL.md.tmpl": "bf56e17ac0689fe6a33f8d0370bb9f953b36221f26bca6c71ffb0cd27b13c168",
     "src/skills/check-colour-contrast/scripts/check-colour-contrast.mjs": "5c6e7a443cd1fa3625bdc2020f1123279a6adec016ccdf68ffa18c26d190fc3c",
+    "src/skills/create-sitemap/SKILL.md.tmpl": "3671c724b8748fbf54fcbcc8b32b2d81d18cd6479857dc62261b62b74a5d1fae",
+    "src/skills/create-sitemap/templates/SITEMAP.md": "946f950957467e0aaf40b32b2ca824ebea9bb6e9a66b02c75f7cad2fa505b645",
     "src/skills/spawn-evals/SKILL.md.tmpl": "beb26a43391c960fd9137f2ef5e64bce2d2d1dda09466be3a29fac4a2fe8deb0",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
     "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
@@ -88,6 +97,14 @@
     },
     "references/_stack/evals/audit-accessibility/rubric.json": {
       "sha256": "9d1d2ec0d9383add5b6b29e63bb50302e0bfd3e3a566f504baef9fcdb081b8ba",
+      "mode": 420
+    },
+    "references/_stack/evals/create-sitemap/checks.py": {
+      "sha256": "471f0953a77c64f4d679e01b05f117eaff722fec9a1fc2721fd56ff2c5b8e16a",
+      "mode": 420
+    },
+    "references/_stack/evals/create-sitemap/rubric.json": {
+      "sha256": "09964f4a405f97ac2a54a4cab5a0f68fbdb0e290efb5cd7dc2610d03e990a37c",
       "mode": 420
     },
     "references/_stack/guidelines/aesthetics/accessibility.md": {
@@ -183,7 +200,7 @@
       "mode": 420
     },
     "references/_stack/skills/audit-accessibility/instructions.md": {
-      "sha256": "b6819d4bc7a5998913daeda585b0f0c6f24609e121451caf810b586e23017eed",
+      "sha256": "2ec9f1d7163ba26e8fe651b21efc124f79d9d98663735360a8130a2b7ecbf00a",
       "mode": 420
     },
     "references/_stack/skills/audit-accessibility/references/rubric.md": {
@@ -200,6 +217,14 @@
     },
     "references/_stack/skills/check-colour-contrast/scripts/check-colour-contrast.mjs": {
       "sha256": "5c6e7a443cd1fa3625bdc2020f1123279a6adec016ccdf68ffa18c26d190fc3c",
+      "mode": 420
+    },
+    "references/_stack/skills/create-sitemap/instructions.md": {
+      "sha256": "6b925189a63d14e619d027cb47622d33e800437a7d7767a1c019099418189eff",
+      "mode": 420
+    },
+    "references/_stack/skills/create-sitemap/templates/SITEMAP.md": {
+      "sha256": "946f950957467e0aaf40b32b2ca824ebea9bb6e9a66b02c75f7cad2fa505b645",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/instructions.md": {
@@ -231,7 +256,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "036e609444b38031791294c031c99f366ab7e1f26133ae512e727ed9a2d3d199",
+      "sha256": "a9d5cf142dc3053d62f95c05b0c892978fd0005d914f9dbf93879bcfa9f001c8",
       "mode": 420
     }
   }

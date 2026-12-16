@@ -7,9 +7,9 @@ description: Audit how well a supplied design, interface, or information
   actions.
 license: MIT
 metadata:
-  version: 0.3.0
+  version: 0.4.0
   status: experimental
-  stack-version: 0.86.0
+  stack-version: 0.87.0
   distribution: release
 ---
 

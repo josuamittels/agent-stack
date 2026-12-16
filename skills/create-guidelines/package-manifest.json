@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "d671eb7d087efbdf4baf39d185df2617f1988ab322cebac636520bf2d9f55780",
+  "catalog_sha256": "18f5acb12ce251642bbfad711da34a162b8b7fad389873a854d3fea67585a758",
   "name": "create-guidelines",
   "version": "0.7.0",
   "status": "experimental",
-  "stack_version": "0.86.0",
+  "stack_version": "0.87.0",
   "channel": "release",
   "dependencies": [
     {
@@ -416,7 +416,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "6c5ebf934d43fd9d9a7eb6b81d144f64c80341a6c8ba5b210177f727c4da25f4",
+      "sha256": "223666cec0bc9592efa5671ee7c510587ccec24a7154fc870a76bc5039653630",
       "mode": 420
     }
   }

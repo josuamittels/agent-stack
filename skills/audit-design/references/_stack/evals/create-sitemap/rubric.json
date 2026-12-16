@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "skill": "create-sitemap",
+  "checks": [
+    {
+      "id": "page-coverage",
+      "description": "Each inventory ID has exactly one page section and all Markdown page references resolve to the matching ID.",
+      "handler": "check_pages",
+      "mandatory": true,
+      "required_inputs": ["/outputs/main", "/evidence/page_ids"]
+    }
+  ]
+}

@@ -39,11 +39,11 @@ Status: eligible experimental candidate.
 
 Audit a supplied interface, design, infographic, document, or media artifact against applicable accessibility standards. Fill a modular report.md with evidenced criterion outcomes, transparent scores, and prioritized remediation and verification actions.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility check-colour-contrast spawn-evals think-harder write -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility check-colour-contrast create-sitemap spawn-evals think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, check-colour-contrast, spawn-evals, think-harder, write.
+Bundled dependencies: ask-user-question, check-colour-contrast, create-sitemap, spawn-evals, think-harder, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Python >=3.10 for standalone checks; Browser, app viewer or supplied screen evidence.
 
 ## audit-design
 
@@ -51,11 +51,11 @@ Status: eligible experimental candidate.
 
 Coordinate a design audit through Audit UX and its accessibility sub-audit, then add a deep aesthetic critique of intent, composition, coherence, craft, expression, and restraint. Return linked reports and one prioritized improvement plan for the supplied design.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-design audit-ux browse-skills check-colour-contrast create-guidelines create-skill mind-wandering pre-mortem research-web spawn-evals think-deeper think-harder write -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-design audit-ux browse-skills check-colour-contrast create-guidelines create-sitemap create-skill mind-wandering pre-mortem research-web spawn-evals think-deeper think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, audit-accessibility, audit-ux, browse-skills, check-colour-contrast, create-guidelines, create-skill, mind-wandering, pre-mortem, research-web, spawn-evals, think-deeper, think-harder, write.
+Bundled dependencies: ask-user-question, audit-accessibility, audit-ux, browse-skills, check-colour-contrast, create-guidelines, create-sitemap, create-skill, mind-wandering, pre-mortem, research-web, spawn-evals, think-deeper, think-harder, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Web search and page-reading tools.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Python >=3.10 for standalone checks; Browser, app viewer or supplied screen evidence; Web search and page-reading tools.
 
 ## audit-ux
 
@@ -63,11 +63,11 @@ Status: eligible experimental candidate.
 
 Audit how well a supplied design, interface, or information artifact serves its users' jobs, needs, expectations, and tasks. Clarify unresolved customer context, include an accessibility sub-audit, and fill a modular UX report with evidence, prioritized improvements, and validation actions.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-ux check-colour-contrast spawn-evals think-harder write -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-ux check-colour-contrast create-sitemap spawn-evals think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, audit-accessibility, check-colour-contrast, spawn-evals, think-harder, write.
+Bundled dependencies: ask-user-question, audit-accessibility, check-colour-contrast, create-sitemap, spawn-evals, think-harder, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Python >=3.10 for standalone checks; Browser, app viewer or supplied screen evidence.
 
 ## browse-skills
 
@@ -87,11 +87,11 @@ Status: eligible experimental candidate.
 
 Implement, repair, and refactor software, apps, and interfaces with project-aware structure, comment-free code, risk-based tests, rendered UI inspection, and independent subagent review. Use when working software or code changes are the requested outcome.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-design audit-ux browse-skills build check-colour-contrast create-docs create-guidelines create-skill design mind-wandering pre-mortem research-web ship skill-issue spawn-evals think-deeper think-harder translate update-changelog write -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-design audit-ux browse-skills build check-colour-contrast create-docs create-guidelines create-sitemap create-skill design mind-wandering pre-mortem research-web ship skill-issue spawn-evals think-deeper think-harder translate update-changelog write -a codex`
 
-Bundled dependencies: ask-user-question, audit-accessibility, audit-design, audit-ux, browse-skills, check-colour-contrast, create-docs, create-guidelines, create-skill, design, mind-wandering, pre-mortem, release-agent-stack, research-web, ship, skill-issue, spawn-evals, think-deeper, think-harder, translate, update-changelog, update-map, update-router, write.
+Bundled dependencies: ask-user-question, audit-accessibility, audit-design, audit-ux, browse-skills, check-colour-contrast, create-docs, create-guidelines, create-sitemap, create-skill, design, mind-wandering, pre-mortem, release-agent-stack, research-web, ship, skill-issue, spawn-evals, think-deeper, think-harder, translate, update-changelog, update-map, update-router, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Python >=3.10 for objective Python source checks; Project language toolchain and declared checks; Browser or platform runtime for interface verification; Subagent support for independent review when permitted; Repository and design artifact inspection tools; Browser or platform viewer for rendered evidence when available; Web search and page-reading tools.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Python >=3.10 for objective Python source checks; Project language toolchain and declared checks; Browser or platform runtime for interface verification; Subagent support for independent review when permitted; Python >=3.10 for standalone checks; Browser, app viewer or supplied screen evidence; Repository and design artifact inspection tools; Browser or platform viewer for rendered evidence when available; Web search and page-reading tools.
 
 ## check-colour-contrast
 
@@ -201,6 +201,18 @@ Bundled dependencies: ask-user-question, spawn-evals, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Archive inspection and image decoding for project assets; Python >=3.10 for objective checks.
 
+## create-sitemap
+
+Status: eligible experimental candidate.
+
+Map an existing website, web app or native app in Markdown. Use for page inventories, screen connections, visual structure, interactions and product purpose.
+
+`npx skills add josuamittels/agent-stack --skill ask-user-question create-sitemap spawn-evals think-harder write -a codex`
+
+Bundled dependencies: ask-user-question, spawn-evals, think-harder, write.
+
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Python >=3.10 for standalone checks; Browser, app viewer or supplied screen evidence.
+
 ## create-skill
 
 Status: eligible experimental candidate.
@@ -219,11 +231,11 @@ Status: eligible experimental candidate.
 
 Plan visual UI/UX for a new feature, product, or redesign in its repository and design system. Resolve structure, aesthetics, interactions, content, and states into an implementable handoff before Build changes the interface.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-design audit-ux browse-skills check-colour-contrast create-guidelines create-skill design mind-wandering pre-mortem research-web spawn-evals think-deeper think-harder translate write -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-design audit-ux browse-skills check-colour-contrast create-guidelines create-sitemap create-skill design mind-wandering pre-mortem research-web spawn-evals think-deeper think-harder translate write -a codex`
 
-Bundled dependencies: ask-user-question, audit-accessibility, audit-design, audit-ux, browse-skills, check-colour-contrast, create-guidelines, create-skill, mind-wandering, pre-mortem, research-web, spawn-evals, think-deeper, think-harder, translate, write.
+Bundled dependencies: ask-user-question, audit-accessibility, audit-design, audit-ux, browse-skills, check-colour-contrast, create-guidelines, create-sitemap, create-skill, mind-wandering, pre-mortem, research-web, spawn-evals, think-deeper, think-harder, translate, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Repository and design artifact inspection tools; Browser or platform viewer for rendered evidence when available; Web search and page-reading tools.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Python >=3.10 for standalone checks; Browser, app viewer or supplied screen evidence; Repository and design artifact inspection tools; Browser or platform viewer for rendered evidence when available; Web search and page-reading tools.
 
 ## discover-branding
 
@@ -339,11 +351,11 @@ Status: eligible experimental candidate.
 
 Coordinate an idea through Shape Product and Tech Spec, present an executive decision summary and final implementation plan, obtain explicit user approval, then use Build to implement and verify the approved scope.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-design audit-ux browse-skills build check-colour-contrast create-docs create-guidelines create-skill design mind-wandering pre-mortem productise research-web shape-product ship skill-issue spawn-evals tech-spec think-deeper think-harder translate update-changelog write -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-design audit-ux browse-skills build check-colour-contrast create-docs create-guidelines create-sitemap create-skill design mind-wandering pre-mortem productise research-web shape-product ship skill-issue spawn-evals tech-spec think-deeper think-harder translate update-changelog write -a codex`
 
-Bundled dependencies: ask-user-question, audit-accessibility, audit-design, audit-ux, browse-skills, build, check-colour-contrast, create-docs, create-guidelines, create-skill, design, mind-wandering, pre-mortem, release-agent-stack, research-web, shape-product, ship, skill-issue, spawn-evals, tech-spec, think-deeper, think-harder, translate, update-changelog, update-map, update-router, write.
+Bundled dependencies: ask-user-question, audit-accessibility, audit-design, audit-ux, browse-skills, build, check-colour-contrast, create-docs, create-guidelines, create-sitemap, create-skill, design, mind-wandering, pre-mortem, release-agent-stack, research-web, shape-product, ship, skill-issue, spawn-evals, tech-spec, think-deeper, think-harder, translate, update-changelog, update-map, update-router, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Python >=3.10 for objective Python source checks; Project language toolchain and declared checks; Browser or platform runtime for interface verification; Subagent support for independent review when permitted; Repository and design artifact inspection tools; Browser or platform viewer for rendered evidence when available; Explicit user approval of the concrete final plan before Build; Python >=3.10 for declared coordination checks; Web search and page-reading tools; Read-only access to relevant product evidence when available; Python >=3.10 for structural plan checks; Read-only access to the relevant project and technical sources when available.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Python >=3.10 for objective Python source checks; Project language toolchain and declared checks; Browser or platform runtime for interface verification; Subagent support for independent review when permitted; Python >=3.10 for standalone checks; Browser, app viewer or supplied screen evidence; Repository and design artifact inspection tools; Browser or platform viewer for rendered evidence when available; Explicit user approval of the concrete final plan before Build; Python >=3.10 for declared coordination checks; Web search and page-reading tools; Read-only access to relevant product evidence when available; Python >=3.10 for structural plan checks; Read-only access to the relevant project and technical sources when available.
 
 ## quit-the-yap
 
@@ -363,11 +375,11 @@ Status: eligible experimental candidate.
 
 Audit and refactor codebases and interacting component libraries. Plan code ownership, structure, duplication, legacy removal, and consistent implementation; migrate consumers in themed commits on refactor branches when requested.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-design audit-ux browse-skills build check-colour-contrast create-docs create-guidelines create-skill design mind-wandering pre-mortem refactor research-web ship show-me-your-work skill-issue spawn-evals think-deeper think-harder translate update-changelog write -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-design audit-ux browse-skills build check-colour-contrast create-docs create-guidelines create-sitemap create-skill design mind-wandering pre-mortem refactor research-web ship show-me-your-work skill-issue spawn-evals think-deeper think-harder translate update-changelog write -a codex`
 
-Bundled dependencies: ask-user-question, audit-accessibility, audit-design, audit-ux, browse-skills, build, check-colour-contrast, create-docs, create-guidelines, create-skill, design, mind-wandering, pre-mortem, release-agent-stack, research-web, ship, show-me-your-work, skill-issue, spawn-evals, think-deeper, think-harder, translate, update-changelog, update-map, update-router, write.
+Bundled dependencies: ask-user-question, audit-accessibility, audit-design, audit-ux, browse-skills, build, check-colour-contrast, create-docs, create-guidelines, create-sitemap, create-skill, design, mind-wandering, pre-mortem, release-agent-stack, research-web, ship, show-me-your-work, skill-issue, spawn-evals, think-deeper, think-harder, translate, update-changelog, update-map, update-router, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Python >=3.10 for objective Python source checks; Project language toolchain and declared checks; Browser or platform runtime for interface verification; Subagent support for independent review when permitted; Repository and design artifact inspection tools; Browser or platform viewer for rendered evidence when available; Python >=3.10 for objective migration dependency checks; Web search and page-reading tools.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Python >=3.10 for objective Python source checks; Project language toolchain and declared checks; Browser or platform runtime for interface verification; Subagent support for independent review when permitted; Python >=3.10 for standalone checks; Browser, app viewer or supplied screen evidence; Repository and design artifact inspection tools; Browser or platform viewer for rendered evidence when available; Python >=3.10 for objective migration dependency checks; Web search and page-reading tools.
 
 ## research
 
@@ -447,11 +459,11 @@ Status: eligible experimental candidate.
 
 Turn an idea, feature request, business case, or unclear problem into an evidence-backed product direction and one actionable product brief. Challenge the framing, compare alternatives, and recommend investment, discovery, reframing, deferral, or no build.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-ux check-colour-contrast mind-wandering pre-mortem shape-product spawn-evals think-deeper think-harder write -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-ux check-colour-contrast create-sitemap mind-wandering pre-mortem shape-product spawn-evals think-deeper think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, audit-accessibility, audit-ux, check-colour-contrast, mind-wandering, pre-mortem, spawn-evals, think-deeper, think-harder, write.
+Bundled dependencies: ask-user-question, audit-accessibility, audit-ux, check-colour-contrast, create-sitemap, mind-wandering, pre-mortem, spawn-evals, think-deeper, think-harder, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Read-only access to relevant product evidence when available.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Python >=3.10 for standalone checks; Browser, app viewer or supplied screen evidence; Read-only access to relevant product evidence when available.
 
 ## ship
 
@@ -507,11 +519,11 @@ Status: eligible experimental candidate.
 
 Translate a product pitch and shaped idea into a repository-aware technical specification and dependency-ordered implementation plan, covering behavior, design, architecture, data, operations, verification, and release.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-design audit-ux browse-skills check-colour-contrast create-guidelines create-skill design mind-wandering pre-mortem research-web spawn-evals tech-spec think-deeper think-harder translate write -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question audit-accessibility audit-design audit-ux browse-skills check-colour-contrast create-guidelines create-sitemap create-skill design mind-wandering pre-mortem research-web spawn-evals tech-spec think-deeper think-harder translate write -a codex`
 
-Bundled dependencies: ask-user-question, audit-accessibility, audit-design, audit-ux, browse-skills, check-colour-contrast, create-guidelines, create-skill, design, mind-wandering, pre-mortem, research-web, spawn-evals, think-deeper, think-harder, translate, write.
+Bundled dependencies: ask-user-question, audit-accessibility, audit-design, audit-ux, browse-skills, check-colour-contrast, create-guidelines, create-sitemap, create-skill, design, mind-wandering, pre-mortem, research-web, spawn-evals, think-deeper, think-harder, translate, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Repository and design artifact inspection tools; Browser or platform viewer for rendered evidence when available; Web search and page-reading tools; Python >=3.10 for structural plan checks; Read-only access to the relevant project and technical sources when available.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Artifact inspection tools appropriate to the supplied medium; interactive and assistive-technology evidence when available; Python >=3.10 for standalone checks; Browser, app viewer or supplied screen evidence; Repository and design artifact inspection tools; Browser or platform viewer for rendered evidence when available; Web search and page-reading tools; Python >=3.10 for structural plan checks; Read-only access to the relevant project and technical sources when available.
 
 ## think-deeper
 

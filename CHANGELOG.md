@@ -4,6 +4,10 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ## [Unreleased]
 
+### Added
+
+- Create Sitemap maps existing sites and apps in Markdown. Shape Product and the design, UX and accessibility audits share the page inventory.
+
 ### Changed
 
 - Report, planning and documentation workflows now use Write with style defaults for each deliverable. You can override the defaults.

@@ -1,9 +1,9 @@
 ---
 name: "audit-accessibility"
 description: "Audit a supplied interface, design, infographic, document, or media artifact against applicable accessibility standards. Fill a modular report.md with evidenced criterion outcomes, transparent scores, and prioritized remediation and verification actions."
-version: "0.2.0"
+version: "0.3.0"
 created: "2026-11-12"
-updated: "2026-12-15"
+updated: "2026-12-16"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -48,6 +48,8 @@ Identify the artifact/version, purpose, pages or regions, states, delivery condi
 Set the target before assigning results. Default web reviews to WCAG 2.2 AA plus separately identified stronger product conventions from Accessibility. Retain all 55 A/AA criteria in its coverage index for this baseline, including untestable criteria. For an explicitly focused review or non-web artifact, select a justified inventory from applicable standards and platform/format guidance. Label it a selected-criteria assessment. Consult relevant platform guidance and WCAG2ICT interpretation for non-web software/documents. For physical output, record actual size, environment, and accessible alternatives. Digital contrast alone does not establish print legibility.
 
 Record selected IDs, sources/versions/levels, test conditions, declared scope, and required or advisory basis before evaluation. Explain selection and exclusions. Do not silently drop failing or unknown criteria later. Add access needs beyond WCAG as advisory unless a specified source makes them requirements. Verify normative wording, exceptions, and changing specifications when they affect a decision. Investigate legal applicability only when requested or necessary to settle the target, using current primary sources.
+
+For an existing website, web app or native app, invoke [Create Sitemap](../create-sitemap/SKILL.md.tmpl) with the product evidence, version, roles, scope, permissions and output location. Reuse an up-to-date `SITEMAP.md` from the caller and map only missing coverage. Use its page IDs to track process steps and states. Verify semantics and assistive behavior independently. Cite relevant sections and retain inspection gaps. Skip this step for standalone assets and proposed products.
 
 ### 2. Inspect and preserve evidence
 
