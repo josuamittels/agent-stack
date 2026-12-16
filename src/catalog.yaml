@@ -28,6 +28,7 @@ skills:
       - guidelines/aesthetics/sound.md
       - guidelines/aesthetics/typography.md
       - guidelines/coding/mermaid.md
+      - guidelines/coding/svg.md
     evaluations: [animate-svg]
     hosts: [codex, claude-code, chatgpt-work]
     requirements:
@@ -719,6 +720,7 @@ skills:
       - guidelines/coding/mermaid.md
       - guidelines/coding/python.md
       - guidelines/coding/sql.md
+      - guidelines/coding/svg.md
       - guidelines/coding/typescript.md
       - guidelines/data/visualisation.md
       - guidelines/docs/reference.md

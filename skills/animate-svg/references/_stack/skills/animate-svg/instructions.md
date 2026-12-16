@@ -1,7 +1,7 @@
 ---
 name: animate-svg
 description: "Animate an existing SVG logo, symbol, icon, or illustration in a requested style. Use for seamless loops, one-shot reveals, and motion refinements to supplied SVG artwork."
-version: "0.1.0"
+version: "0.2.0"
 created: "2026-12-16"
 updated: "2026-12-16"
 author:
@@ -22,7 +22,7 @@ Use this workflow for an existing SVG. Original illustration, logo redesign and 
 
 ### Boundaries
 
-Keep the source intact unless the user requests an in-place edit. Inspect markup before rendering. Isolate untrusted content, avoid running embedded scripts or fetching remote assets, and flag dependencies that prevent faithful playback.
+Keep the source intact unless the user requests an in-place edit. Before rendering, read [SVG best practices](../../guidelines/coding/svg.md) and follow “Choose the delivery context” and “Inspect supplied artwork”.
 
 ## Inputs
 
@@ -40,19 +40,17 @@ If any discipline is unavailable, perform it directly and report the fallback. C
 
 Read [Motion Design](../../guidelines/aesthetics/motion.md), especially sections 7–9, 13–15 and 22–23, including “Animate SVG artwork”. Apply its timing, easing, choreography, accessibility and performance guidance throughout.
 
-Render the original at its intended size. Trace groups, existing transforms, shared definitions, masks, clipping, paint order, text and animation. Identify what must stay recognizable, which parts can move independently and where each attaches. Check whether a shared definition would move unrelated instances.
+Use the baseline and dependency inventory from the SVG guide to identify what must stay recognizable, which parts can move independently and where each attaches.
 
 ### 2. Plan and implement the phrase
 
 Translate the mood into a main action, travel, tempo, easing and any supporting response. Pick a characteristic gesture from the drawing. For example, a calm sprig can bend at the stem with the tips following slightly later. Keep the wordmark steady. Sketch the key poses and their times, including the return or final hold.
 
-Apply the SVG techniques in Motion Design to a copy. Preserve the source viewBox attribute exactly, including its absence, unless the request specifies new framing. Preserve proportions, colors, accessible meaning and existing integration hooks. Keep IDs unique and resolve every local href fragment. Provide a complete static pose when motion is disabled.
+Implement the selected gesture using “Prepare motion” in [SVG best practices](../../guidelines/coding/svg.md). Apply its source conventions and the sections for the geometry, references, paint and effects you touch. Use Motion Design for the feel and pacing.
 
 ### 3. Review the exported file
 
-Open the saved SVG in the intended embedding. Compare the static pose with the source. Watch first paint and at least three cycles at normal speed, then inspect frames on both sides of the seam and at reversals. For one-shot motion, check the start, finish, hold and replay instead. Test reduced motion, small and large sizes, and any requested controls.
-
-Check for flashes, drift, pauses, clipping, illegible details and delayed responses. Inspect frame timing under representative load when tools allow. Simplify expensive effects, adjust the movement and replay after fixes. Report unavailable playback or performance checks explicitly.
+Follow “Verify the result” in the SVG guide. Watch at least three cycles at normal speed and inspect the seam and reversals frame by frame. For one-shot motion, check the start, finish, hold and replay instead. Compare the gesture with the requested mood. Adjust the movement or simplify costly effects and replay after fixes. Report unavailable playback and performance checks explicitly.
 
 Use `outputs.main` for the final SVG and `evidence.source_svg` for the original markup. Supply `constraints.viewBox` with the exact expected attribute string or null when absent. Derive it from the original by default or from the requested framing.
 

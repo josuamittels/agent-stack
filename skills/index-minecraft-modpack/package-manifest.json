@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "a2af51a6eb073b9b924b94554e6d37550a04e81f82f154988c1b9df594a74225",
+  "catalog_sha256": "a83aeaa6d309ad6c3959250f7a8137abc862acfd2bda5102c97d8102b9472e45",
   "name": "index-minecraft-modpack",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.92.0",
+  "stack_version": "0.93.0",
   "channel": "release",
   "dependencies": [
     {
@@ -171,7 +171,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "5fba07ca91e778b085dd58d7f0c8692e5ac399e35e976b6be16745aef29c712b",
+      "sha256": "b4319589081487193999fe5641adc22b2ad527b4c429146902671f5289b28461",
       "mode": 420
     }
   }

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "a2af51a6eb073b9b924b94554e6d37550a04e81f82f154988c1b9df594a74225",
+  "catalog_sha256": "a83aeaa6d309ad6c3959250f7a8137abc862acfd2bda5102c97d8102b9472e45",
   "name": "design-minecraft-mod",
   "version": "0.1.0",
   "status": "experimental",
-  "stack_version": "0.92.0",
+  "stack_version": "0.93.0",
   "channel": "release",
   "dependencies": [
     {
@@ -261,7 +261,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "5e8c523c945af4289513a1fd8f4fa177d7e01235d4963ace47bc5de9e21bc8ff",
+      "sha256": "ef3832fcd4dcb03cf7666b23dda11b38ebec99a1d5c08f1aef4a50ee15d0d89c",
       "mode": 420
     }
   }

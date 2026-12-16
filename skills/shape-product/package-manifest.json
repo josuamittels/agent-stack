@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "a2af51a6eb073b9b924b94554e6d37550a04e81f82f154988c1b9df594a74225",
+  "catalog_sha256": "a83aeaa6d309ad6c3959250f7a8137abc862acfd2bda5102c97d8102b9472e45",
   "name": "shape-product",
   "version": "0.2.1",
   "status": "experimental",
-  "stack_version": "0.92.0",
+  "stack_version": "0.93.0",
   "channel": "release",
   "dependencies": [
     {
@@ -396,7 +396,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "88a55f5db7219fc5263ea3524c6677b3dba73b1857237a253d7a8550a840b5d0",
+      "sha256": "ef9c1482ca6776906ee471a9ebbe71e17743f323b295e5c7338a800257fc8fbc",
       "mode": 420
     }
   }

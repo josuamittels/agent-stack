@@ -5,9 +5,9 @@ description: Animate an existing SVG logo, symbol, icon, or illustration in a
   refinements to supplied SVG artwork.
 license: MIT
 metadata:
-  version: 0.1.0
+  version: 0.2.0
   status: experimental
-  stack-version: 0.92.0
+  stack-version: 0.93.0
   distribution: release
 ---
 

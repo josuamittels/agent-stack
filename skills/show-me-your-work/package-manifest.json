@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "a2af51a6eb073b9b924b94554e6d37550a04e81f82f154988c1b9df594a74225",
+  "catalog_sha256": "a83aeaa6d309ad6c3959250f7a8137abc862acfd2bda5102c97d8102b9472e45",
   "name": "show-me-your-work",
   "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.92.0",
+  "stack_version": "0.93.0",
   "channel": "release",
   "dependencies": [
     {
@@ -91,7 +91,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "6260b8409fba60deb5a4a6d5f5aefd2ca8cc6f95ccb30158b27e1d27965f6430",
+      "sha256": "7531a49aafca4a139f550b2ce906260696b4473d80f56f7735a94c218173030e",
       "mode": 420
     }
   }

@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Added
 
+- SVG best practices covers source inspection, drawing, accessible embedding and export checks. Animate SVG uses the guide to preserve the original artwork during animation.
+
 - Design Minecraft Mod grounds a game design in Minecraft progression and modpack balance. Build Minecraft Mod passes the resulting plan straight to Build Game.
 
 - Design Game, Build Game and Build Minecraft Mod take a game from a design document to playable software or a tested Java Edition mod.

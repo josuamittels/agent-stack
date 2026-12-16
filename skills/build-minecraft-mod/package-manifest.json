@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "a2af51a6eb073b9b924b94554e6d37550a04e81f82f154988c1b9df594a74225",
+  "catalog_sha256": "a83aeaa6d309ad6c3959250f7a8137abc862acfd2bda5102c97d8102b9472e45",
   "name": "build-minecraft-mod",
   "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.92.0",
+  "stack_version": "0.93.0",
   "channel": "release",
   "dependencies": [
     {
@@ -205,6 +205,7 @@
     "src/guidelines/coding/mermaid.md": "67fdfb1d306f164230836b4b5063fd30f03be50acc51ff97a107a36b4feb9a06",
     "src/guidelines/coding/python.md": "b09b59fa6e05cc0557352227af9a8e170a1749377845659a1bbd27582e6d3aa0",
     "src/guidelines/coding/sql.md": "7294697707db2135805742497b341837ca49cca24394703a560c47fa9be6fb6e",
+    "src/guidelines/coding/svg.md": "24ff396ecb51cd5c38f2045db2ad115d8c6f37ec8515813e6165805bdf0fa6eb",
     "src/guidelines/coding/typescript.md": "067272889115db56f7eb066d1ef8034e24e250445fbedb8135cd5211761c0c61",
     "src/guidelines/data/visualisation.md": "e2104967191bf8895e5ab5a5c90828523ec8a9e71878d0cfa5e61245a7318cbf",
     "src/guidelines/docs/reference.md": "ea6490707d335770a28f2f5fe9db140096c9e80dfd68e884ee5021fa1fc400f0",
@@ -446,6 +447,10 @@
     },
     "references/_stack/guidelines/coding/sql.md": {
       "sha256": "7294697707db2135805742497b341837ca49cca24394703a560c47fa9be6fb6e",
+      "mode": 420
+    },
+    "references/_stack/guidelines/coding/svg.md": {
+      "sha256": "24ff396ecb51cd5c38f2045db2ad115d8c6f37ec8515813e6165805bdf0fa6eb",
       "mode": 420
     },
     "references/_stack/guidelines/coding/typescript.md": {
@@ -821,7 +826,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "d459c3aec59980c2969ee96c21aee65f237112a3e8eacd0b9364cc76bb68c174",
+      "sha256": "44a095baa8b762285f85cdb610642d5487c46313b13ea9dfe07aba243f78941f",
       "mode": 420
     }
   }

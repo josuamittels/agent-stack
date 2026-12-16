@@ -1,0 +1,24 @@
+---
+title: SVG Best Practices
+---
+
+# SVG Best Practices
+
+> **Reference** · **experimental** · **v0.1.0** · updated 2026-12-16
+
+Use the [SVG source guide](https://github.com/josuamittels/agent-stack/blob/main/src/guidelines/coding/svg.md) when drawing, editing, embedding or reviewing SVG artwork. Start with the destination. An inline icon and a standalone image can handle styles, references and accessible names differently.
+
+## Before editing
+
+Inspect supplied markup before rendering it. Identify scripts, external resources and shared definitions. Keep an editable original and compare a safe baseline at the intended size with the final export.
+
+## Choose a technique
+
+| Task | Check |
+| --- | --- |
+| Resize a symbol | Preserve the coordinate system and inspect strokes at the smallest display size. |
+| Combine illustrations | Check identifiers and references for collisions in the host document. |
+| Animate a group | Locate its pivot and preserve existing transforms. Check the static pose and reduced motion. |
+| Optimize an export | Compare masks, clipping, gradients, text and accessible meaning in the destination renderer. |
+
+For a moving version of supplied artwork, use [Animate SVG](/capabilities/skills/animate-svg). Include the display size, embedding method and desired movement.

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "a2af51a6eb073b9b924b94554e6d37550a04e81f82f154988c1b9df594a74225",
+  "catalog_sha256": "a83aeaa6d309ad6c3959250f7a8137abc862acfd2bda5102c97d8102b9472e45",
   "name": "create-docs",
   "version": "0.6.0",
   "status": "experimental",
-  "stack_version": "0.92.0",
+  "stack_version": "0.93.0",
   "channel": "release",
   "dependencies": [
     {
@@ -93,6 +93,7 @@
     "src/guidelines/coding/mermaid.md": "67fdfb1d306f164230836b4b5063fd30f03be50acc51ff97a107a36b4feb9a06",
     "src/guidelines/coding/python.md": "b09b59fa6e05cc0557352227af9a8e170a1749377845659a1bbd27582e6d3aa0",
     "src/guidelines/coding/sql.md": "7294697707db2135805742497b341837ca49cca24394703a560c47fa9be6fb6e",
+    "src/guidelines/coding/svg.md": "24ff396ecb51cd5c38f2045db2ad115d8c6f37ec8515813e6165805bdf0fa6eb",
     "src/guidelines/coding/typescript.md": "067272889115db56f7eb066d1ef8034e24e250445fbedb8135cd5211761c0c61",
     "src/guidelines/data/visualisation.md": "e2104967191bf8895e5ab5a5c90828523ec8a9e71878d0cfa5e61245a7318cbf",
     "src/guidelines/docs/reference.md": "ea6490707d335770a28f2f5fe9db140096c9e80dfd68e884ee5021fa1fc400f0",
@@ -252,6 +253,10 @@
     },
     "references/_stack/guidelines/coding/sql.md": {
       "sha256": "7294697707db2135805742497b341837ca49cca24394703a560c47fa9be6fb6e",
+      "mode": 420
+    },
+    "references/_stack/guidelines/coding/svg.md": {
+      "sha256": "24ff396ecb51cd5c38f2045db2ad115d8c6f37ec8515813e6165805bdf0fa6eb",
       "mode": 420
     },
     "references/_stack/guidelines/coding/typescript.md": {
@@ -491,7 +496,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "3b851350db5c9ec000c6d3a090eeaf206595071e18b420dc0ef2b8d702bde442",
+      "sha256": "c5b91b49ba69f645032f5ab446646adc11ef84cbd3d7b98f29fcada731c5814b",
       "mode": 420
     }
   }
