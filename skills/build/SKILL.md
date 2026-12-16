@@ -6,9 +6,9 @@ description: Implement, repair, and refactor software, apps, and interfaces with
   changes are the requested outcome.
 license: MIT
 metadata:
-  version: 0.4.0
+  version: 0.5.0
   status: experimental
-  stack-version: 0.94.0
+  stack-version: 0.95.0
   distribution: release
 ---
 

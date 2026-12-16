@@ -4,7 +4,7 @@ title: "Build"
 
 # Build
 
-> **Skill** · **experimental** · **v0.4.0** · updated 2026-12-15
+> **Skill** · **experimental** · **v0.5.0** · updated 2026-12-16
 
 ## Purpose
 
@@ -20,7 +20,7 @@ For example, ask Build to repair a form that loses entered values after a failed
 
 1. **Inspect the project.** Establish expected behavior, affected callers, local standards, existing failures, and planned checks. A read-only subagent investigates a bounded question when delegation is available and permitted.
 2. **Resolve interface design.** For unsettled interface decisions, use [Design](/capabilities/skills/design) to settle layout, exact copy, component choices, responsive behavior, and states. Reuse a current complete handoff. Backend-only changes with settled play rules and structural refactors without new interface or play-system decisions skip planning and use existing contracts as a preservation baseline.
-3. **Apply coding and design guidance.** Read the relevant TypeScript, Python, SQL, or Mermaid guide. For interfaces, inspect the existing system and supplied brief, then use the [aesthetics framework](/guidelines-and-references/guidelines/aesthetics/aesthetics-framework) to select interaction, accessibility, composition, and other relevant guidance.
+3. **Apply coding and design guidance.** Read the relevant [Flutter](/guidelines-and-references/guidelines/coding/flutter-best-practices), TypeScript, Python, SQL, or Mermaid guide. For interfaces, inspect the existing system and supplied brief, then use the [aesthetics framework](/guidelines-and-references/guidelines/aesthetics/aesthetics-framework) to select interaction, accessibility, composition, and other relevant guidance.
 4. **Implement a coherent change.** Extend the project's structure, keep responsibilities and state ownership clear, and remove obsolete code, configuration, tests, and dependencies made unnecessary by the change.
 5. **Test according to risk.** Run applicable project checks. Add meaningful behavior and regression tests where warranted, and verify real integration boundaries when isolated tests would miss the failure. Small presentation changes receive rendered inspection without redundant tests.
 6. **Inspect the working result.** Open changed web interfaces in a real browser, inspect screenshots, and exercise the affected journey and relevant failure states. Compare the working interface with the applicable Design handoff or preservation baseline and resolve material departures. Use a simulator or device for native UI, or the actual command or service boundary for non-UI work.
@@ -50,7 +50,7 @@ For a comprehensive codebase audit, component-library consolidation, or a coordi
 
 ## Version and changes
 
-Version **0.4.0**, status **experimental**. Adds conditional game-design guidance, play-system handoffs, and runtime verification for affected game or gamification systems. See the [stack changelog](https://github.com/josuamittels/agent-stack/blob/main/CHANGELOG.md) for recorded changes.
+Version **0.5.0**, status **experimental**. Adds Flutter guidance for app, plugin and widget package changes. See the [stack changelog](https://github.com/josuamittels/agent-stack/blob/main/CHANGELOG.md) for recorded changes.
 
 ## References
 

@@ -1,0 +1,21 @@
+---
+title: Flutter Best Practices
+---
+
+# Flutter Best Practices
+
+> **Reference** · **experimental** · **v0.1.0** · updated 2026-12-16
+
+[Build](/capabilities/skills/build) reads the [Flutter guide](https://github.com/josuamittels/agent-stack/blob/main/src/guidelines/coding/flutter.md) when working on Flutter apps, plugins and widget packages. Include the supported platforms, SDK constraints and a user flow to test.
+
+## Try a searchable catalog
+
+Ask Build to preserve the current results when a refresh fails and to ignore late responses after the query changes. The guide includes a Dart pagination model and a checklist for testing it.
+
+| Decision | What to check |
+| --- | --- |
+| Component library | Keep screen state outside shared controls. Preview long labels, keyboard focus and right-to-left layouts. |
+| Layout | Size columns from available width and check squircle clipping against borders and ink. |
+| Liquid Glass | Specify whether native controls are required. Test the opaque fallback over busy content. |
+| Infinite scrolling | Load a page too short to scroll, repeat a cursor and retry a failed page. |
+| Delivery | Profile scrolling on a target device and test the release artifact. |

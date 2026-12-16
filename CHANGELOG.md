@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Added
 
+- Build now uses Flutter Best Practices for Flutter projects. The guide covers component libraries, adaptive layout, Liquid Glass, API integration and infinite scrolling.
+
 - Squish audits instructions and plans for redundant wording, unnecessary steps and avoidable context loading. Ask for fixes to apply the recommendations.
 
 - SVG best practices covers source inspection, drawing, accessible embedding and export checks. Animate SVG uses the guide to preserve the original artwork during animation.

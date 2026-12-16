@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "75694e28dc662afe23b2b0187ab926cdce6ff3d3694ad463c9a1c14f733f54ff",
+  "catalog_sha256": "536e889901dad4988db0cc5ad40c6d337e211c9b441991dad67a0677db037c84",
   "name": "research-market",
   "version": "0.4.0",
   "status": "experimental",
-  "stack_version": "0.94.0",
+  "stack_version": "0.95.0",
   "channel": "release",
   "dependencies": [
     {
@@ -286,7 +286,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "ad44ec5014c83943adb88585b31e0cac6d91e0614d12dc8116087befb8b94a13",
+      "sha256": "ce71a32a5f5e1af02882f2521d8d23ebe38513cd7348b1ce2745beb2f84537c0",
       "mode": 420
     }
   }

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "75694e28dc662afe23b2b0187ab926cdce6ff3d3694ad463c9a1c14f733f54ff",
+  "catalog_sha256": "536e889901dad4988db0cc5ad40c6d337e211c9b441991dad67a0677db037c84",
   "name": "record-evidence",
   "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.94.0",
+  "stack_version": "0.95.0",
   "channel": "release",
   "dependencies": [
     {
@@ -131,7 +131,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "1070c50989341752f6053b027dd23dd41926718c1353f9730537e5699502f2a6",
+      "sha256": "a0f94763b0a3b9e63cbf4132e8238951a0278a253cd5a963b2a7bf1e77733ca9",
       "mode": 420
     }
   }

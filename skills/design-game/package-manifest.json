@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "75694e28dc662afe23b2b0187ab926cdce6ff3d3694ad463c9a1c14f733f54ff",
+  "catalog_sha256": "536e889901dad4988db0cc5ad40c6d337e211c9b441991dad67a0677db037c84",
   "name": "design-game",
   "version": "0.1.0",
   "status": "experimental",
-  "stack_version": "0.94.0",
+  "stack_version": "0.95.0",
   "channel": "release",
   "dependencies": [
     {
@@ -241,7 +241,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "4e61a6527336a409633db76cd869e4d6ad5d4f135823b2131b6e73888d0090ce",
+      "sha256": "1f694a1de0eca1c7c3e4e85d675e3d927a3549e790eab9915aac5d4ca36b62b4",
       "mode": 420
     }
   }

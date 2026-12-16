@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "75694e28dc662afe23b2b0187ab926cdce6ff3d3694ad463c9a1c14f733f54ff",
+  "catalog_sha256": "536e889901dad4988db0cc5ad40c6d337e211c9b441991dad67a0677db037c84",
   "name": "mind-wandering",
   "version": "0.3.0",
   "status": "experimental",
-  "stack_version": "0.94.0",
+  "stack_version": "0.95.0",
   "channel": "release",
   "dependencies": [
     {
@@ -136,7 +136,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "e01ac0ac63f4aa0cc82f523dee8340114a9d8c3ad1006268097fa31792a86ca5",
+      "sha256": "8c729adb1a4e782a7de534817b36d988f4caf578ec339c92dc2d02c0fa32552e",
       "mode": 420
     }
   }

@@ -257,6 +257,7 @@ skills:
       - guidelines/aesthetics/references/iconography/construction.svg
       - guidelines/aesthetics/sound.md
       - guidelines/aesthetics/typography.md
+      - guidelines/coding/flutter.md
       - guidelines/coding/mermaid.md
       - guidelines/coding/python.md
       - guidelines/coding/sql.md
@@ -716,6 +717,7 @@ skills:
       - guidelines/apps/minecraft/mod-development.md
       - guidelines/apps/minecraft/resource-packs.md
       - guidelines/changelog/reference.md
+      - guidelines/coding/flutter.md
       - guidelines/coding/java.md
       - guidelines/coding/mermaid.md
       - guidelines/coding/python.md

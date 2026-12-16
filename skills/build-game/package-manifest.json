@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "75694e28dc662afe23b2b0187ab926cdce6ff3d3694ad463c9a1c14f733f54ff",
+  "catalog_sha256": "536e889901dad4988db0cc5ad40c6d337e211c9b441991dad67a0677db037c84",
   "name": "build-game",
   "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.94.0",
+  "stack_version": "0.95.0",
   "channel": "release",
   "dependencies": [
     {
@@ -34,7 +34,7 @@
     },
     {
       "name": "build",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "status": "experimental"
     },
     {
@@ -175,6 +175,7 @@
     "src/guidelines/apps/minecraft/mod-development.md": "514a8ebae736141e5c157b5a42178ba29c14238d1aad96da34f9f6c88ff6415d",
     "src/guidelines/apps/minecraft/resource-packs.md": "d29913a4cd54fe7fd193b2d2d1346ce7db881600ccb99162ffa6284ae0c328e0",
     "src/guidelines/changelog/reference.md": "dbb7c71f040edf6a0cbf8a5b01df31c671b3fee93a37c5d87c02aac6773b7baa",
+    "src/guidelines/coding/flutter.md": "3e6313e598fed5af995d312a71c8d659fcb0426b66117d27c9c056f9a8fab7ca",
     "src/guidelines/coding/java.md": "4effcce1a4ef5a7352f54c39422fff4e76aaecaac54f3ad670cf11ecf27de92c",
     "src/guidelines/coding/mermaid.md": "67fdfb1d306f164230836b4b5063fd30f03be50acc51ff97a107a36b4feb9a06",
     "src/guidelines/coding/python.md": "b09b59fa6e05cc0557352227af9a8e170a1749377845659a1bbd27582e6d3aa0",
@@ -210,7 +211,7 @@
     "src/skills/audit-ux/templates/report.md": "3685034a45ffacf7e8005b03b4d311437c6a638a4b2aed3226b8db3882e32e88",
     "src/skills/browse-skills/SKILL.md.tmpl": "b7b2ae4411ecdd39e28603f8717539b578ac84e1e6d8fedec5fbb14fcb36bbaa",
     "src/skills/build-game/SKILL.md.tmpl": "f0ad5ab169ca41d39e2d273ad58f3e82d42f0067b89f8a4d7dca622f07944754",
-    "src/skills/build/SKILL.md.tmpl": "170f8c4552969caabc9eaae3de3f9a070b898c5c882c713f77c40a27e07fdf13",
+    "src/skills/build/SKILL.md.tmpl": "9c2b5c8b34bd16a1639bc3fd5a0e3b82d13fd54ddae5f0abdef928eb9ce48417",
     "src/skills/build/references/verification.md": "a3a3e5816bba51cca863adca25cf0e1c78beef0c79998902c9cc127398481693",
     "src/skills/check-colour-contrast/SKILL.md.tmpl": "bf56e17ac0689fe6a33f8d0370bb9f953b36221f26bca6c71ffb0cd27b13c168",
     "src/skills/check-colour-contrast/scripts/check-colour-contrast.mjs": "5c6e7a443cd1fa3625bdc2020f1123279a6adec016ccdf68ffa18c26d190fc3c",
@@ -376,6 +377,10 @@
       "sha256": "dbb7c71f040edf6a0cbf8a5b01df31c671b3fee93a37c5d87c02aac6773b7baa",
       "mode": 420
     },
+    "references/_stack/guidelines/coding/flutter.md": {
+      "sha256": "3e6313e598fed5af995d312a71c8d659fcb0426b66117d27c9c056f9a8fab7ca",
+      "mode": 420
+    },
     "references/_stack/guidelines/coding/java.md": {
       "sha256": "4effcce1a4ef5a7352f54c39422fff4e76aaecaac54f3ad670cf11ecf27de92c",
       "mode": 420
@@ -517,7 +522,7 @@
       "mode": 420
     },
     "references/_stack/skills/build/instructions.md": {
-      "sha256": "15ec44a9143973dbbfef88de0f13ba564497d2d350e2e2cc81f03bde9c969f9b",
+      "sha256": "eeee6c450472980b046b1f9613721b1e96ed407859389364e0fd42e9fd1a412a",
       "mode": 420
     },
     "references/_stack/skills/build/references/verification.md": {
@@ -741,7 +746,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "ef88925b1d0da20caba0caec9649cdba3b568d0778253d0f824b656c5e0704dd",
+      "sha256": "c7f74d74491d407ec8f41d80fb02ba1231595e0e631c0909a81ed2aecee57b85",
       "mode": 420
     }
   }

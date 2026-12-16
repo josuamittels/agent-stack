@@ -1,9 +1,9 @@
 ---
 name: build
 description: "Implement, repair, and refactor software, apps, and interfaces with project-aware structure, comment-free code, risk-based tests, rendered UI inspection, and independent subagent review. Use when working software or code changes are the requested outcome."
-version: "0.4.0"
+version: "0.5.0"
 created: "2026-11-13"
-updated: "2026-12-15"
+updated: "2026-12-16"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -59,8 +59,9 @@ Use a subagent for a bounded inspection of the affected subsystem when the host 
 
 Read project coding standards, formatter and linter configuration, supported runtime versions, and established patterns. Then load the stack reference for each affected language when available:
 
-| Changed language | Reference |
+| Language or framework | Reference |
 | --- | --- |
+| Flutter apps, plugins or widget packages | [Flutter](../../guidelines/coding/flutter.md) |
 | TypeScript or TSX | [TypeScript](../../guidelines/coding/typescript.md) |
 | Python | [Python](../../guidelines/coding/python.md) |
 | SQL | [SQL](../../guidelines/coding/sql.md) |

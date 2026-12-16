@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "75694e28dc662afe23b2b0187ab926cdce6ff3d3694ad463c9a1c14f733f54ff",
+  "catalog_sha256": "536e889901dad4988db0cc5ad40c6d337e211c9b441991dad67a0677db037c84",
   "name": "setup-agent-stack",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.94.0",
+  "stack_version": "0.95.0",
   "channel": "release",
   "dependencies": [
     {
@@ -151,7 +151,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "f8b3508675f97ee152bc901da799d0b0b52aff4ecb3fe788dc2f95ef4224a498",
+      "sha256": "bccd8afe2741543100ba6824b9b40080acdff54351999a72401f41159610bcec",
       "mode": 420
     }
   }

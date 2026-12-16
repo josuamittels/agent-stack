@@ -6,7 +6,7 @@ This file records the coordinated version of the Agent Stack and snapshots the v
 
 | Field | Value |
 | --- | --- |
-| Version | `0.94.0` |
+| Version | `0.95.0` |
 | Status | `experimental` |
 | Recorded | `2026-12-16` |
 | Release date | Not released |
@@ -35,6 +35,7 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Reference | `src/guidelines/apps/minecraft/mod-development.md` | `0.2.1` | `experimental` |
 | Reference | `src/guidelines/apps/minecraft/resource-packs.md` | `0.2.0` | `experimental` |
 | Reference | `src/guidelines/changelog/reference.md` | `1.0.0` | `stable` |
+| Reference | `src/guidelines/coding/flutter.md` | `0.1.0` | `experimental` |
 | Reference | `src/guidelines/coding/java.md` | `0.1.0` | `experimental` |
 | Reference | `src/guidelines/coding/mermaid.md` | `0.3.0` | `experimental` |
 | Reference | `src/guidelines/coding/python.md` | `0.1.0` | `experimental` |
@@ -68,7 +69,7 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Discipline | `src/skills/browse-skills/SKILL.md.tmpl` | `1.3.0` | `stable` |
 | Skill | `src/skills/build-game/SKILL.md.tmpl` | `0.2.0` | `experimental` |
 | Skill | `src/skills/build-minecraft-mod/SKILL.md.tmpl` | `0.2.0` | `experimental` |
-| Skill | `src/skills/build/SKILL.md.tmpl` | `0.4.0` | `experimental` |
+| Skill | `src/skills/build/SKILL.md.tmpl` | `0.5.0` | `experimental` |
 | Discipline | `src/skills/check-colour-contrast/SKILL.md.tmpl` | `1.2.0` | `stable` |
 | Skill | `src/skills/compose-career-profile/SKILL.md.tmpl` | `1.1.1` | `stable` |
 | Reference | `src/skills/compose-voice-profile/references/professional-voice-profile.md` | `2.0.0` | `stable` |
