@@ -50,6 +50,7 @@ Choose the smallest sufficient installed capability for the user’s outcome. Ho
 - **ship** (experimental): Ship a reviewed change by following the target repository's release, changelog, test, and Git workflow. Use when asked to ship, release, push, or create or update a pull request.
 - **show-me-your-work** (experimental): Keep an evidence-linked decision log for long-running, multi-phase, or unattended work, then audit it before handoff.
 - **spawn-evals** (stable): Prepare and run deterministic, objective checks for completed skill outputs without qualitative assessment or agent delegation.
+- **squish** (experimental): Simplify skills, guidelines, templates, and plans by removing unnecessary words, process, and context loading. Use for /squish, instruction detox, and de-bureaucratisation while preserving quality and readable English.
 - **tech-spec** (experimental): Translate a product pitch and shaped idea into a repository-aware technical specification and dependency-ordered implementation plan, covering behavior, design, architecture, data, operations, verification, and release.
 - **think-deeper** (stable): Deepen a substantive, well-scoped task with professional methods, primary inputs, suitable tools, and an independent check without enlarging its goal.
 - **think-harder** (stable): Resolve missing information and ambiguity from task context, relevant caller guidelines, evidence, and reasonable defaults.

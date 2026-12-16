@@ -1,0 +1,478 @@
+{
+  "schema_version": 1,
+  "catalog_sha256": "75694e28dc662afe23b2b0187ab926cdce6ff3d3694ad463c9a1c14f733f54ff",
+  "name": "squish",
+  "version": "0.2.1",
+  "status": "experimental",
+  "stack_version": "0.94.0",
+  "channel": "release",
+  "dependencies": [
+    {
+      "name": "ask-user-question",
+      "version": "1.0.0",
+      "status": "stable"
+    },
+    {
+      "name": "browse-skills",
+      "version": "1.3.0",
+      "status": "stable"
+    },
+    {
+      "name": "create-guidelines",
+      "version": "0.7.0",
+      "status": "experimental"
+    },
+    {
+      "name": "create-skill",
+      "version": "0.16.0",
+      "status": "experimental"
+    },
+    {
+      "name": "mind-wandering",
+      "version": "0.3.0",
+      "status": "experimental"
+    },
+    {
+      "name": "pre-mortem",
+      "version": "0.3.0",
+      "status": "experimental"
+    },
+    {
+      "name": "research-web",
+      "version": "0.2.0",
+      "status": "experimental"
+    },
+    {
+      "name": "spawn-evals",
+      "version": "1.1.0",
+      "status": "stable"
+    },
+    {
+      "name": "squish",
+      "version": "0.2.1",
+      "status": "experimental"
+    },
+    {
+      "name": "think-deeper",
+      "version": "1.1.0",
+      "status": "stable"
+    },
+    {
+      "name": "think-harder",
+      "version": "1.1.0",
+      "status": "stable"
+    },
+    {
+      "name": "write",
+      "version": "2.4.0",
+      "status": "stable"
+    }
+  ],
+  "source_sha256": {
+    "src/evals/squish/checks.py": "3eb5f5ace7d61967c14155b2fa09f1f245324793e20c9759f364b4aa7db6e97e",
+    "src/evals/squish/rubric.json": "73181fc29c986ca0b34de04555433f5baa8974953c8e5a13c32cd72746b42d1b",
+    "src/guidelines/aesthetics/accessibility.md": "0f006685f74b05b7042eb1d04bc4a7a5d6e0c65fd6834c857246117148470907",
+    "src/guidelines/aesthetics/colour.md": "e735caa6f46e3950d2a7fc8a2ebe763c31258fc005627f17fea7289c00b6e8a5",
+    "src/guidelines/aesthetics/composition.md": "fdf0b5956ecfbe767354af9d8df6816d04bdb53fcd97fc1656c25d8a4a880e1a",
+    "src/guidelines/aesthetics/haptics.md": "861db392679cdffffac143c20c925d47332c04c8a37b0ee0578d3afbeb5a946d",
+    "src/guidelines/aesthetics/iconography.md": "2f6d0633adf3be868885ab18122179ef9d67864135f018d35a4fd00ace64a7a3",
+    "src/guidelines/aesthetics/infographics.md": "23ccc6bb19d5da6a0c222c77d2bdbea368e923e05ddfb57742fc9836f5c7413e",
+    "src/guidelines/aesthetics/interaction.md": "da10d15d7a45d4adbae6d1d07174998d8f891a39e3d86071c236add01ebc07f9",
+    "src/guidelines/aesthetics/motion.md": "7694384a906c5f51a59d2e5d5d0a1750fc44b412ecdd4c4f57bede3d83707108",
+    "src/guidelines/aesthetics/reference.md": "778dcf7dc1d8a1f881d94c474d3cdc357c77c439d7c7f64446b51656d9dcfa24",
+    "src/guidelines/aesthetics/references/apple-human-interface-guidelines/fundamentals/design-principles.md": "ef3722b2cc7c7e1645c34cb34e704d625682586667c07065b620d3ec93cd4120",
+    "src/guidelines/aesthetics/references/composition/grid-structures.svg": "ede0541f58ff2c1bb5c3f8da7ac03c8a43fe1caedfb6437c40a0b686f5188b62",
+    "src/guidelines/aesthetics/references/composition/space-relationships.svg": "e1d8fe5750167710de7167cb769bce2be4c98d2f2914869c413c914b6d078300",
+    "src/guidelines/aesthetics/references/iconography/construction.svg": "404497ecc4e7c19f0b01babcb7621e91008a75f30470c8d9628fb24465e2d06e",
+    "src/guidelines/aesthetics/sound.md": "46876912b70b2471aac0c6d205004eb0180b2c1d033756c2915de3b8ad908336",
+    "src/guidelines/aesthetics/typography.md": "fa8fef312c52c98ab32ef86df6f573fd9f0a03fa3bfc62e4f5537a23e06a1136",
+    "src/guidelines/apps/minecraft/mod-development.md": "514a8ebae736141e5c157b5a42178ba29c14238d1aad96da34f9f6c88ff6415d",
+    "src/guidelines/apps/minecraft/resource-packs.md": "d29913a4cd54fe7fd193b2d2d1346ce7db881600ccb99162ffa6284ae0c328e0",
+    "src/guidelines/changelog/reference.md": "dbb7c71f040edf6a0cbf8a5b01df31c671b3fee93a37c5d87c02aac6773b7baa",
+    "src/guidelines/coding/java.md": "4effcce1a4ef5a7352f54c39422fff4e76aaecaac54f3ad670cf11ecf27de92c",
+    "src/guidelines/coding/mermaid.md": "67fdfb1d306f164230836b4b5063fd30f03be50acc51ff97a107a36b4feb9a06",
+    "src/guidelines/coding/python.md": "b09b59fa6e05cc0557352227af9a8e170a1749377845659a1bbd27582e6d3aa0",
+    "src/guidelines/coding/sql.md": "7294697707db2135805742497b341837ca49cca24394703a560c47fa9be6fb6e",
+    "src/guidelines/coding/svg.md": "24ff396ecb51cd5c38f2045db2ad115d8c6f37ec8515813e6165805bdf0fa6eb",
+    "src/guidelines/coding/typescript.md": "067272889115db56f7eb066d1ef8034e24e250445fbedb8135cd5211761c0c61",
+    "src/guidelines/data/visualisation.md": "e2104967191bf8895e5ab5a5c90828523ec8a9e71878d0cfa5e61245a7318cbf",
+    "src/guidelines/docs/reference.md": "ea6490707d335770a28f2f5fe9db140096c9e80dfd68e884ee5021fa1fc400f0",
+    "src/guidelines/engineering/tech-spec.md": "b6245b2ae749f388c27cc64221bbc922fab1d482421a203efa9beaff91b7b5d4",
+    "src/guidelines/gamification/reference.md": "9a3c5c1a6eb7462e368522ab40a4d230e8494446ae19fc50668036ee3b3ca130",
+    "src/guidelines/git/reference.md": "21e842c8d30793d0f7d444d73563e572f779fd62d6cb45f27c1660dfbd0d16d5",
+    "src/guidelines/languages/academia.md": "4f18e52d61ddbe1664e566d08cda1208444d0902751b9275c2f2382c369070b3",
+    "src/guidelines/languages/dutch.md": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
+    "src/guidelines/languages/english.md": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
+    "src/guidelines/languages/french.md": "d636c417d3648038d04f73acb01ddef198de7a97db662b05133ccca52bebaeb2",
+    "src/guidelines/languages/german.md": "501388ee48fe3ffc805b23782e1067c8900e657a445aa11bc326f1dfb2fe0ce7",
+    "src/guidelines/product/impact-scoring.md": "ff84a2faddc379654df8f832593fb95d47aa3af4974490219fd59bb0397be4a9",
+    "src/guidelines/product/jobs-to-be-done.md": "f1e76676e1b711af111da69cefe45d123957af4d4c2808e1333a718473e09c94",
+    "src/guidelines/product/pitch.md": "0cdd33d64b83baa25e49de4e2295305b2c3be09e98e9e358ccb50877e1e26216",
+    "src/guidelines/product/stakeholder-management.md": "4f4a473d25d12d65ab40ad6bbf7a60bf995aba325e771c46ca46df1e939f6a96",
+    "src/guidelines/product/user-story.md": "c69eea4723a8a05205811c3ac17d918ef4ebac86174bec45b8cf2eb0e369c556",
+    "src/guidelines/product/vision.md": "619197b50dfb5d78e9fcd897c314abd4d6146f7328b4c3f9becd6effb78eccbf",
+    "src/guidelines/versioning/reference.md": "4e76c4eaa71c379a57ca1598227e2ffba316d06e527315b7dc0d3f8b62a88f67",
+    "src/guidelines/wireframes/reference.md": "5ff02c838abc24a14b7c70731509e6ba1149d4b6984efcecef9d2a7cfdd90b8b",
+    "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
+    "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
+    "src/skills/browse-skills/SKILL.md.tmpl": "b7b2ae4411ecdd39e28603f8717539b578ac84e1e6d8fedec5fbb14fcb36bbaa",
+    "src/skills/create-guidelines/SKILL.md.tmpl": "cc6f85be97cf5be57194c6d307a505ad91c63317e95fa61aa4c57237efcdfb5e",
+    "src/skills/create-guidelines/references/repair-handoffs.md": "f2cf2ead20f71ef18c79a290c40632f2a4700b926a5f92fc8c86d29242e44fd6",
+    "src/skills/create-guidelines/templates/reference.md": "14a6e13ea648fe94a084e9a664cbb769d221b375dbe04de5b44ba3aae154d2ac",
+    "src/skills/create-skill/SKILL.md.tmpl": "b08b8e087e75a767728bfdf1c37daa331823fe0a651cfc5b8ccdbd8210094df6",
+    "src/skills/create-skill/references/authoring.md": "5d1f5029c740f20f583e64fbcdb7853f596b916f78635ed1511c2f5e0479555f",
+    "src/skills/create-skill/templates/SKILL.md.tmpl": "d05822adb21a27579af3c4680c47c8ab9afb597cb94051ce6163b28d34c77216",
+    "src/skills/mind-wandering/SKILL.md.tmpl": "1fa5ac2b2eb8c748e2c518ca4398883bfa6de1a6ec083bdb4d4d1c54a7fc93dd",
+    "src/skills/mind-wandering/references/agent-translation-human-creativity-techniques.md": "2f52476f9a6f0564a88cc01b3917d5248650b70ac0d3f51205dc8d23566203bc",
+    "src/skills/mind-wandering/references/analogies-and-prompts.md": "19abb3a1557268a3a48638813fdc9600f0aab6a198e0ad2398436600230a271f",
+    "src/skills/mind-wandering/references/attention-and-mind-wandering-creativity.md": "1654e222b338d2e5b63e57fe50db7a7322e745fbab784b3ad6b91970d48f8058",
+    "src/skills/mind-wandering/references/changing-representations.md": "5ff23452f5793f62f3d94f06797b3daedb30cae20d5558c5ebb1149f01118884",
+    "src/skills/mind-wandering/references/creative-moves.md": "324d94dbaad047828a9ac34a0e4aff39f1310b0399c7a612d0bc87732f4cd012",
+    "src/skills/mind-wandering/references/generation-and-evaluation-research.md": "b8e7c1dfc831e6333a5a083f1b94813292d36f8952357074c061f33cbbca8a3f",
+    "src/skills/mind-wandering/references/measuring-creativity.md": "16b609160b6eb851194d074fedb6f18e9d9cffc3618cbfe0baed1a0968409074",
+    "src/skills/mind-wandering/references/research-incubation.md": "0173515d567219704de892cc22b3f07b42b2d62fdd733b16d715d53c46d16e18",
+    "src/skills/pre-mortem/SKILL.md.tmpl": "6afb69cfcf149097fa55050240040d795be000e63b42f0c2d56da028cece7731",
+    "src/skills/research-web/SKILL.md.tmpl": "456c3308aad4abfe1d51fec419cb6ebac0213705f3c6dbc4ba0a0d98a97477ad",
+    "src/skills/spawn-evals/SKILL.md.tmpl": "beb26a43391c960fd9137f2ef5e64bce2d2d1dda09466be3a29fac4a2fe8deb0",
+    "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
+    "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
+    "src/skills/spawn-evals/scripts/checklib.py": "2cca20c1b4544d6cbf34ff8ace8d60480883291af139064bc2723a1ebd33f709",
+    "src/skills/spawn-evals/scripts/runner.py": "d9198eb9bf7596851193801f8fa3bb1eacbc65878e63f398b6bc119f35310fb7",
+    "src/skills/squish/SKILL.md.tmpl": "a22f191977ae7ed3598998d7d60dc22e1101f605ad4b1f7db12fe8a3524f2d53",
+    "src/skills/squish/references/audit.md": "62e77908094651705e0b99ac85bc36d150174de218f7a42be1c754dc39df79dd",
+    "src/skills/squish/references/fix.md": "915aa405a6edde5e979820d0f0716d79dad4cc5442e4b48fa87ca11e17949c3c",
+    "src/skills/squish/references/measurement.md": "ee1803988156a499e72b5aaff8ffe70b1a798d1984acd106ca6bdc2bb51be720",
+    "src/skills/squish/references/process.md": "96cc9866f6a77ae48285b09b36fc5dca98af00377f285a299b322d967d61598d",
+    "src/skills/squish/references/verification.md": "3a737bcb4ffc3883de111a91b1aa5e0ecda95b8f714eb5bf38a1ab0758a87f75",
+    "src/skills/squish/scripts/measure.py": "5e9761796dc59bbf2fd4e250ba5eaa1c5196654e5d0cd2755941fc0b73ec12ed",
+    "src/skills/think-deeper/SKILL.md.tmpl": "861f792abca3befe1f5f503656444eea012fde18e7a6378e1583c50de178f538",
+    "src/skills/think-harder/SKILL.md.tmpl": "6a74fa8fa3e2205230405ed6720faf1c852ffeb019214619d48e5749ebbaaf11",
+    "src/skills/write/SKILL.md.tmpl": "94fd2ca7a998066ff27b348c87a3e5336951be008c061e004bf4b7e3eee4cca2"
+  },
+  "files": {
+    "LICENSE": {
+      "sha256": "cefec577d7399313b978e334d814d4bf6b3be3dbee1ea4fcf8ee2100be6b00c1",
+      "mode": 420
+    },
+    "references/_stack/evals/squish/checks.py": {
+      "sha256": "3eb5f5ace7d61967c14155b2fa09f1f245324793e20c9759f364b4aa7db6e97e",
+      "mode": 420
+    },
+    "references/_stack/evals/squish/rubric.json": {
+      "sha256": "73181fc29c986ca0b34de04555433f5baa8974953c8e5a13c32cd72746b42d1b",
+      "mode": 420
+    },
+    "references/_stack/guidelines/aesthetics/accessibility.md": {
+      "sha256": "0f006685f74b05b7042eb1d04bc4a7a5d6e0c65fd6834c857246117148470907",
+      "mode": 420
+    },
+    "references/_stack/guidelines/aesthetics/colour.md": {
+      "sha256": "e735caa6f46e3950d2a7fc8a2ebe763c31258fc005627f17fea7289c00b6e8a5",
+      "mode": 420
+    },
+    "references/_stack/guidelines/aesthetics/composition.md": {
+      "sha256": "fdf0b5956ecfbe767354af9d8df6816d04bdb53fcd97fc1656c25d8a4a880e1a",
+      "mode": 420
+    },
+    "references/_stack/guidelines/aesthetics/haptics.md": {
+      "sha256": "861db392679cdffffac143c20c925d47332c04c8a37b0ee0578d3afbeb5a946d",
+      "mode": 420
+    },
+    "references/_stack/guidelines/aesthetics/iconography.md": {
+      "sha256": "2f6d0633adf3be868885ab18122179ef9d67864135f018d35a4fd00ace64a7a3",
+      "mode": 420
+    },
+    "references/_stack/guidelines/aesthetics/infographics.md": {
+      "sha256": "23ccc6bb19d5da6a0c222c77d2bdbea368e923e05ddfb57742fc9836f5c7413e",
+      "mode": 420
+    },
+    "references/_stack/guidelines/aesthetics/interaction.md": {
+      "sha256": "da10d15d7a45d4adbae6d1d07174998d8f891a39e3d86071c236add01ebc07f9",
+      "mode": 420
+    },
+    "references/_stack/guidelines/aesthetics/motion.md": {
+      "sha256": "7694384a906c5f51a59d2e5d5d0a1750fc44b412ecdd4c4f57bede3d83707108",
+      "mode": 420
+    },
+    "references/_stack/guidelines/aesthetics/reference.md": {
+      "sha256": "778dcf7dc1d8a1f881d94c474d3cdc357c77c439d7c7f64446b51656d9dcfa24",
+      "mode": 420
+    },
+    "references/_stack/guidelines/aesthetics/references/apple-human-interface-guidelines/fundamentals/design-principles.md": {
+      "sha256": "ef3722b2cc7c7e1645c34cb34e704d625682586667c07065b620d3ec93cd4120",
+      "mode": 420
+    },
+    "references/_stack/guidelines/aesthetics/references/composition/grid-structures.svg": {
+      "sha256": "ede0541f58ff2c1bb5c3f8da7ac03c8a43fe1caedfb6437c40a0b686f5188b62",
+      "mode": 420
+    },
+    "references/_stack/guidelines/aesthetics/references/composition/space-relationships.svg": {
+      "sha256": "e1d8fe5750167710de7167cb769bce2be4c98d2f2914869c413c914b6d078300",
+      "mode": 420
+    },
+    "references/_stack/guidelines/aesthetics/references/iconography/construction.svg": {
+      "sha256": "404497ecc4e7c19f0b01babcb7621e91008a75f30470c8d9628fb24465e2d06e",
+      "mode": 420
+    },
+    "references/_stack/guidelines/aesthetics/sound.md": {
+      "sha256": "46876912b70b2471aac0c6d205004eb0180b2c1d033756c2915de3b8ad908336",
+      "mode": 420
+    },
+    "references/_stack/guidelines/aesthetics/typography.md": {
+      "sha256": "fa8fef312c52c98ab32ef86df6f573fd9f0a03fa3bfc62e4f5537a23e06a1136",
+      "mode": 420
+    },
+    "references/_stack/guidelines/apps/minecraft/mod-development.md": {
+      "sha256": "514a8ebae736141e5c157b5a42178ba29c14238d1aad96da34f9f6c88ff6415d",
+      "mode": 420
+    },
+    "references/_stack/guidelines/apps/minecraft/resource-packs.md": {
+      "sha256": "d29913a4cd54fe7fd193b2d2d1346ce7db881600ccb99162ffa6284ae0c328e0",
+      "mode": 420
+    },
+    "references/_stack/guidelines/changelog/reference.md": {
+      "sha256": "dbb7c71f040edf6a0cbf8a5b01df31c671b3fee93a37c5d87c02aac6773b7baa",
+      "mode": 420
+    },
+    "references/_stack/guidelines/coding/java.md": {
+      "sha256": "4effcce1a4ef5a7352f54c39422fff4e76aaecaac54f3ad670cf11ecf27de92c",
+      "mode": 420
+    },
+    "references/_stack/guidelines/coding/mermaid.md": {
+      "sha256": "67fdfb1d306f164230836b4b5063fd30f03be50acc51ff97a107a36b4feb9a06",
+      "mode": 420
+    },
+    "references/_stack/guidelines/coding/python.md": {
+      "sha256": "b09b59fa6e05cc0557352227af9a8e170a1749377845659a1bbd27582e6d3aa0",
+      "mode": 420
+    },
+    "references/_stack/guidelines/coding/sql.md": {
+      "sha256": "7294697707db2135805742497b341837ca49cca24394703a560c47fa9be6fb6e",
+      "mode": 420
+    },
+    "references/_stack/guidelines/coding/svg.md": {
+      "sha256": "24ff396ecb51cd5c38f2045db2ad115d8c6f37ec8515813e6165805bdf0fa6eb",
+      "mode": 420
+    },
+    "references/_stack/guidelines/coding/typescript.md": {
+      "sha256": "067272889115db56f7eb066d1ef8034e24e250445fbedb8135cd5211761c0c61",
+      "mode": 420
+    },
+    "references/_stack/guidelines/data/visualisation.md": {
+      "sha256": "e2104967191bf8895e5ab5a5c90828523ec8a9e71878d0cfa5e61245a7318cbf",
+      "mode": 420
+    },
+    "references/_stack/guidelines/docs/reference.md": {
+      "sha256": "ea6490707d335770a28f2f5fe9db140096c9e80dfd68e884ee5021fa1fc400f0",
+      "mode": 420
+    },
+    "references/_stack/guidelines/engineering/tech-spec.md": {
+      "sha256": "b6245b2ae749f388c27cc64221bbc922fab1d482421a203efa9beaff91b7b5d4",
+      "mode": 420
+    },
+    "references/_stack/guidelines/gamification/reference.md": {
+      "sha256": "9a3c5c1a6eb7462e368522ab40a4d230e8494446ae19fc50668036ee3b3ca130",
+      "mode": 420
+    },
+    "references/_stack/guidelines/git/reference.md": {
+      "sha256": "21e842c8d30793d0f7d444d73563e572f779fd62d6cb45f27c1660dfbd0d16d5",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/academia.md": {
+      "sha256": "4f18e52d61ddbe1664e566d08cda1208444d0902751b9275c2f2382c369070b3",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/dutch.md": {
+      "sha256": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/english.md": {
+      "sha256": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/french.md": {
+      "sha256": "d636c417d3648038d04f73acb01ddef198de7a97db662b05133ccca52bebaeb2",
+      "mode": 420
+    },
+    "references/_stack/guidelines/languages/german.md": {
+      "sha256": "501388ee48fe3ffc805b23782e1067c8900e657a445aa11bc326f1dfb2fe0ce7",
+      "mode": 420
+    },
+    "references/_stack/guidelines/product/impact-scoring.md": {
+      "sha256": "ff84a2faddc379654df8f832593fb95d47aa3af4974490219fd59bb0397be4a9",
+      "mode": 420
+    },
+    "references/_stack/guidelines/product/jobs-to-be-done.md": {
+      "sha256": "f1e76676e1b711af111da69cefe45d123957af4d4c2808e1333a718473e09c94",
+      "mode": 420
+    },
+    "references/_stack/guidelines/product/pitch.md": {
+      "sha256": "0cdd33d64b83baa25e49de4e2295305b2c3be09e98e9e358ccb50877e1e26216",
+      "mode": 420
+    },
+    "references/_stack/guidelines/product/stakeholder-management.md": {
+      "sha256": "4f4a473d25d12d65ab40ad6bbf7a60bf995aba325e771c46ca46df1e939f6a96",
+      "mode": 420
+    },
+    "references/_stack/guidelines/product/user-story.md": {
+      "sha256": "c69eea4723a8a05205811c3ac17d918ef4ebac86174bec45b8cf2eb0e369c556",
+      "mode": 420
+    },
+    "references/_stack/guidelines/product/vision.md": {
+      "sha256": "619197b50dfb5d78e9fcd897c314abd4d6146f7328b4c3f9becd6effb78eccbf",
+      "mode": 420
+    },
+    "references/_stack/guidelines/versioning/reference.md": {
+      "sha256": "4e76c4eaa71c379a57ca1598227e2ffba316d06e527315b7dc0d3f8b62a88f67",
+      "mode": 420
+    },
+    "references/_stack/guidelines/wireframes/reference.md": {
+      "sha256": "5ff02c838abc24a14b7c70731509e6ba1149d4b6984efcecef9d2a7cfdd90b8b",
+      "mode": 420
+    },
+    "references/_stack/runtime/paths.py": {
+      "sha256": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
+      "mode": 420
+    },
+    "references/_stack/skills/ask-user-question/instructions.md": {
+      "sha256": "5fcb8961af7102a6960c92e40aeca5e63161b87e0477c937031524a48fc96b85",
+      "mode": 420
+    },
+    "references/_stack/skills/browse-skills/instructions.md": {
+      "sha256": "6ff133c5514136833f7a0739d34c33627bf96afd5d6d7ebb5ce6cf47837287b1",
+      "mode": 420
+    },
+    "references/_stack/skills/create-guidelines/instructions.md": {
+      "sha256": "22d9abcea68b674c3fee22d5026c289a4a7ea1622c1b6b8d8510577c62efd0d0",
+      "mode": 420
+    },
+    "references/_stack/skills/create-guidelines/references/repair-handoffs.md": {
+      "sha256": "f2cf2ead20f71ef18c79a290c40632f2a4700b926a5f92fc8c86d29242e44fd6",
+      "mode": 420
+    },
+    "references/_stack/skills/create-guidelines/templates/reference.md": {
+      "sha256": "14a6e13ea648fe94a084e9a664cbb769d221b375dbe04de5b44ba3aae154d2ac",
+      "mode": 420
+    },
+    "references/_stack/skills/create-skill/instructions.md": {
+      "sha256": "1842bf7d7ac8c8ef2328b8f7c871799a27ba4df535a207c9937da09bad26693d",
+      "mode": 420
+    },
+    "references/_stack/skills/create-skill/references/authoring.md": {
+      "sha256": "5d1f5029c740f20f583e64fbcdb7853f596b916f78635ed1511c2f5e0479555f",
+      "mode": 420
+    },
+    "references/_stack/skills/create-skill/templates/SKILL.md.tmpl": {
+      "sha256": "d05822adb21a27579af3c4680c47c8ab9afb597cb94051ce6163b28d34c77216",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/instructions.md": {
+      "sha256": "9465587eb741815386a15b54a23f250a03566247143ae14863fdc3b11c4bdaa0",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/agent-translation-human-creativity-techniques.md": {
+      "sha256": "2f52476f9a6f0564a88cc01b3917d5248650b70ac0d3f51205dc8d23566203bc",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/analogies-and-prompts.md": {
+      "sha256": "19abb3a1557268a3a48638813fdc9600f0aab6a198e0ad2398436600230a271f",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/attention-and-mind-wandering-creativity.md": {
+      "sha256": "1654e222b338d2e5b63e57fe50db7a7322e745fbab784b3ad6b91970d48f8058",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/changing-representations.md": {
+      "sha256": "5ff23452f5793f62f3d94f06797b3daedb30cae20d5558c5ebb1149f01118884",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/creative-moves.md": {
+      "sha256": "324d94dbaad047828a9ac34a0e4aff39f1310b0399c7a612d0bc87732f4cd012",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/generation-and-evaluation-research.md": {
+      "sha256": "b8e7c1dfc831e6333a5a083f1b94813292d36f8952357074c061f33cbbca8a3f",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/measuring-creativity.md": {
+      "sha256": "16b609160b6eb851194d074fedb6f18e9d9cffc3618cbfe0baed1a0968409074",
+      "mode": 420
+    },
+    "references/_stack/skills/mind-wandering/references/research-incubation.md": {
+      "sha256": "0173515d567219704de892cc22b3f07b42b2d62fdd733b16d715d53c46d16e18",
+      "mode": 420
+    },
+    "references/_stack/skills/pre-mortem/instructions.md": {
+      "sha256": "3fb120313482360a378ea9133b9349491c579466af58d46679d9a159051d8a52",
+      "mode": 420
+    },
+    "references/_stack/skills/research-web/instructions.md": {
+      "sha256": "180c2a6f5be816e2f36d1919a31b11d331988106d0896aba12ed6af6f03439b8",
+      "mode": 420
+    },
+    "references/_stack/skills/spawn-evals/instructions.md": {
+      "sha256": "208ff83745ce00d076b9e8669e27b448cf176450121c0a64b3cc1882fe932d1b",
+      "mode": 420
+    },
+    "references/_stack/skills/spawn-evals/references/package-setup.md": {
+      "sha256": "d8035003e8e092d712595f0abcb10a2f2c7ac684c3869cb08d8ec93961d65406",
+      "mode": 420
+    },
+    "references/_stack/skills/spawn-evals/references/runner.md": {
+      "sha256": "88f161aa98092aecff43e82cc59356f63bec8b5893a2837df67f1c9fccb8c885",
+      "mode": 420
+    },
+    "references/_stack/skills/spawn-evals/scripts/checklib.py": {
+      "sha256": "2cca20c1b4544d6cbf34ff8ace8d60480883291af139064bc2723a1ebd33f709",
+      "mode": 420
+    },
+    "references/_stack/skills/spawn-evals/scripts/runner.py": {
+      "sha256": "d9198eb9bf7596851193801f8fa3bb1eacbc65878e63f398b6bc119f35310fb7",
+      "mode": 420
+    },
+    "references/_stack/skills/squish/instructions.md": {
+      "sha256": "604c91e0801d976c84b9df0bf7981f17b794408772264c0898eb05b7fc08acf8",
+      "mode": 420
+    },
+    "references/_stack/skills/squish/references/audit.md": {
+      "sha256": "62e77908094651705e0b99ac85bc36d150174de218f7a42be1c754dc39df79dd",
+      "mode": 420
+    },
+    "references/_stack/skills/squish/references/fix.md": {
+      "sha256": "01d065e9317c75b9d8a78d813415c5864d02f44422e07edffa7a3a6bd4c15d84",
+      "mode": 420
+    },
+    "references/_stack/skills/squish/references/measurement.md": {
+      "sha256": "ee1803988156a499e72b5aaff8ffe70b1a798d1984acd106ca6bdc2bb51be720",
+      "mode": 420
+    },
+    "references/_stack/skills/squish/references/process.md": {
+      "sha256": "96cc9866f6a77ae48285b09b36fc5dca98af00377f285a299b322d967d61598d",
+      "mode": 420
+    },
+    "references/_stack/skills/squish/references/verification.md": {
+      "sha256": "3a737bcb4ffc3883de111a91b1aa5e0ecda95b8f714eb5bf38a1ab0758a87f75",
+      "mode": 420
+    },
+    "references/_stack/skills/squish/scripts/measure.py": {
+      "sha256": "5e9761796dc59bbf2fd4e250ba5eaa1c5196654e5d0cd2755941fc0b73ec12ed",
+      "mode": 420
+    },
+    "references/_stack/skills/think-deeper/instructions.md": {
+      "sha256": "0b7f20258b3235ebbf8c4a00bdb1452dea289103db50c51f388ae86aefdd69ac",
+      "mode": 420
+    },
+    "references/_stack/skills/think-harder/instructions.md": {
+      "sha256": "56fa95145c1be14c143a00b58cb7421caad4d6476cc68aa90a284d9efe536095",
+      "mode": 420
+    },
+    "references/_stack/skills/write/instructions.md": {
+      "sha256": "4e65e6d5e5dc5981c1f644f2eb60830f4d6841cd876ccda70e76560f385900fb",
+      "mode": 420
+    },
+    "SKILL.md": {
+      "sha256": "39a812d1edc731c150b490dc1111fbd7e24b75340f5a0fc0a4fac9faeb2760d6",
+      "mode": 420
+    }
+  }
+}

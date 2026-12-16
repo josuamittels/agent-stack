@@ -1,0 +1,21 @@
+---
+title: Squish
+---
+
+# Squish
+
+> **Skill** · **experimental** · **v0.2.1** · updated 2026-12-16
+
+Use Squish when a skill, guideline, template or plan takes more work to follow than its outcome requires. Give it a file or workflow and identify anything that must survive, such as a compatibility rule or exact command.
+
+## Choose a mode
+
+- Ask `/squish onboarding.md` for an audit and proposed edits. The file stays unchanged.
+- Ask `/squish fix onboarding.md` to audit and apply supported changes.
+- If you already have an audit, provide it with the fix request. Squish checks the findings against the current files first.
+
+## What to look for
+
+A checklist might ask for the same project settings in three places. Squish checks who needs those settings before recommending a single source. It also looks for references loaded too early and steps that repeat an earlier decision.
+
+The report explains what changed or could change, which constraints remain and how the comparison was measured. It distinguishes a smaller file from fewer instructions loaded during a task. Behavioral effects that still need testing remain explicit.

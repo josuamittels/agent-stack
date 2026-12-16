@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "a83aeaa6d309ad6c3959250f7a8137abc862acfd2bda5102c97d8102b9472e45",
+  "catalog_sha256": "75694e28dc662afe23b2b0187ab926cdce6ff3d3694ad463c9a1c14f733f54ff",
   "name": "compose-voice-profile",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.93.0",
+  "stack_version": "0.94.0",
   "channel": "release",
   "dependencies": [
     {
@@ -616,7 +616,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "acad5eb4bed67557ca7cc177c6e478bfe5f5ae91a805b6e2f93d7863cb5daa69",
+      "sha256": "8cb4fe9c63885154adf24fa6972219304ab0b16b050c73639262c09976803a16",
       "mode": 420
     }
   }

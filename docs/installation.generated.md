@@ -573,6 +573,18 @@ Bundled dependencies: ask-user-question, think-harder, write.
 
 Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present.
 
+## squish
+
+Status: eligible experimental candidate.
+
+Simplify skills, guidelines, templates, and plans by removing unnecessary words, process, and context loading. Use for /squish, instruction detox, and de-bureaucratisation while preserving quality and readable English.
+
+`npx skills add josuamittels/agent-stack --skill ask-user-question browse-skills create-guidelines create-skill mind-wandering pre-mortem research-web spawn-evals squish think-deeper think-harder write -a codex`
+
+Bundled dependencies: ask-user-question, browse-skills, create-guidelines, create-skill, mind-wandering, pre-mortem, research-web, spawn-evals, think-deeper, think-harder, write.
+
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Web search and page-reading tools; Python >=3.10; optional locally cached tiktoken encoding for text token counts.
+
 ## tech-spec
 
 Status: eligible experimental candidate.

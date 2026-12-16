@@ -1,7 +1,7 @@
 ---
 name: skill-issue
 description: "Route an agent-stack request to an available skill, or a discipline for a small task or capability gap. Use at the start of a new task, when the requested outcome changes, or when deciding which stack capability fits."
-version: "1.14.0"
+version: "1.15.0"
 created: "2026-10-25"
 updated: "2026-12-16"
 author:
@@ -48,6 +48,7 @@ If any discipline is unavailable, perform it directly and report the fallback. C
 | Audit the whole design and deepen aesthetic quality: "audit this design", "make this more coherent", "critique its visual direction". | [audit-design](../audit-design/SKILL.md.tmpl) | Coordinates Audit UX and its accessibility sub-audit, then adds intent, composition, coherence, craft, expression and restraint. Returns a flexible critique and integrated actions; does not implement changes. |
 | Audit usability and user/job fit: "review this user journey", "does this design meet the customer's needs?", "is this flow understandable?". | [audit-ux](../audit-ux/SKILL.md.tmpl) | Resolves consequential customer questions, examines task outcomes, expectations and conventions, and invokes Audit Accessibility. Deep aesthetic critique belongs to Audit Design. |
 | Map an existing website or app, “inventory the screens”, “document how pages connect”. | [record-evidence](../record-evidence/SKILL.md.tmpl) | Produces a Markdown page inventory with visual hierarchy, actions and purpose. Excludes XML indexes and redesigns. |
+| Simplify existing instructions or plans, “squish this skill”, “remove unnecessary steps from this template”. | [squish](../squish/SKILL.md.tmpl) | Audits first and applies fixes when requested. New capabilities use Create Skill. |
 | Create or improve a reusable skill or explicitly requested discipline: "turn this workflow into a skill", "create a skill", "fix this skill's triggers", "author a discipline". | [create-skill](../create-skill/SKILL.md.tmpl) | Carrying out the task itself. User-chosen naming applies; create objective checker packages only for distinct authored target skills with meaningful script-verifiable criteria, never for Create Skill itself. Omit evaluator references when none apply. |
 | Generate or update repository documentation: "document this repo", "create docs", "build a documentation site", "update the configured docs website". | [create-docs](../create-docs/SKILL.md.tmpl) | Creates interlinked Markdown or a Nextra site under `docs/`, with configured publication when the request or project authorizes it. Inspects components, interfaces, workflows, and states. Reusable standards belong to Create Guidelines; small prose edits use Write. |
 | Create or revise reusable standards: "write our accessibility guidelines", "document conventions", "repair the Mermaid reference", "define best practices". | [create-guidelines](../create-guidelines/SKILL.md.tmpl) | Applying existing standards to one artifact. This routes to the authoring skill, never to a guideline file. |

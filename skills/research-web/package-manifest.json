@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "a83aeaa6d309ad6c3959250f7a8137abc862acfd2bda5102c97d8102b9472e45",
+  "catalog_sha256": "75694e28dc662afe23b2b0187ab926cdce6ff3d3694ad463c9a1c14f733f54ff",
   "name": "research-web",
   "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.93.0",
+  "stack_version": "0.94.0",
   "channel": "release",
   "dependencies": [
     {
@@ -146,7 +146,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "e23b46c99472716004c77fb2970bd6f10a7336fb6528ae821f0eab02919ef4fb",
+      "sha256": "46b7a98057d01b36a59c08a268ee5d50ce34495e77425aafe6f71a640c1cd679",
       "mode": 420
     }
   }

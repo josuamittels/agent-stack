@@ -30,6 +30,7 @@ flowchart LR
 
     subgraph skills [SKILLS]
       subgraph admin_skills [ADMIN]
+          squish["Squish"]
           create_skill["Create Skill"]
           create_guidelines["Create Guidelines"]
           skill_template@{ shape: tag-doc, label: "Skill Template" }
@@ -326,6 +327,8 @@ flowchart LR
     create_guidelines -.- java
     create_guidelines -.- svg
     minecraft_mod_development -.- java
+    squish --> create_skill
+    squish --> create_guidelines
     create_guidelines -.- reference_template
     compose_voice_profile -.- voice_profile_template
     compose_career_profile -.- career_profile_template
@@ -469,7 +472,7 @@ flowchart LR
     class skill_issue,missing_information decision
     class has_objective_criteria decision
     class stack entry
-    class index_minecraft_modpack,create_minecraft_textures_spec,generate_minecraft_skin,generate_minecraft_textures,animate_svg,generate_historic_portrait,productise,shape_product,tech_spec_skill,design_game,design_minecraft_mod,build_game,build_minecraft_mod,build,audit_design,audit_ux,audit_accessibility,setup_agent_stack,create_guidelines,research,research_market,interrogate,translate,compose_voice_profile,compose_career_profile,answer_interview,create_cv,draft_cover_letter,setup_career_stack,create_skill,create_docs,ship skill
+    class index_minecraft_modpack,create_minecraft_textures_spec,generate_minecraft_skin,generate_minecraft_textures,animate_svg,generate_historic_portrait,productise,shape_product,tech_spec_skill,design_game,design_minecraft_mod,build_game,build_minecraft_mod,build,audit_design,audit_ux,audit_accessibility,setup_agent_stack,create_guidelines,research,research_market,interrogate,translate,compose_voice_profile,compose_career_profile,answer_interview,create_cv,draft_cover_letter,setup_career_stack,squish,create_skill,create_docs,ship skill
     class write method
     class analyse_ads,analyse_data,business_plan,cleanse_data,create_image_ads,design_shotgun,design_system,investor_deck,launch_ads,polish_video,product_video,prototype,steal,scrape_web,manage_ads,image_tools,video_tools,visualise_data,brainstorm,fresh_eyes planned
     class data_visualisation,accessibility_report,ux_report,global_routing_template,host_targets,academia,english,german,dutch,french,cv_layout,typography,composition,colour,infographics,iconography,accessibility,sound,haptics,wireframes,motion,python,ts,sql,svg,mermaid,changelog,git,versioning,openalex_docs,research_resources,interrogate_resources,literature_qualification,journal_selection,aesthetics,erim_journals,skill_template,reference_template,router_template,agents_template,voice_profile_template,career_profile_template,career_workspace_agents,professional_voice_profile,decision_log_template,interaction document;

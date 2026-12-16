@@ -20,6 +20,7 @@ export default {
 	"create-docs": "Create Docs",
 	"create-guidelines": "Create Guidelines",
 	"record-evidence": "Record Evidence",
+	"squish": "Squish",
 	"create-skill": "Create Skill",
 	"index-minecraft-modpack": "Index Minecraft Modpack",
 	"create-minecraft-textures-spec": "Create Minecraft Textures Spec",

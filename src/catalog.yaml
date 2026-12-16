@@ -1523,6 +1523,7 @@ skills:
       - create-guidelines
       - record-evidence
       - create-skill
+      - squish
       - animate-svg
       - generate-historic-portrait
       - index-minecraft-modpack
@@ -1750,12 +1751,14 @@ skills:
     fallback: Read bundled instructions in the current context when native
       invocation is unavailable; report unavailable required tools.
   squish:
-    visibility: internal
+    visibility: public
     required:
       - ask-user-question
       - think-harder
-    conditional:
       - write
+    conditional:
+      - create-skill
+      - create-guidelines
       - spawn-evals
     optional: []
     routes: []
@@ -1792,3 +1795,4 @@ python_packages:
   - pypdf
   - pypdfium2
   - reportlab
+  - tiktoken

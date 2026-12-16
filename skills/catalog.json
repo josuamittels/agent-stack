@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stack_version": "0.93.0",
+  "stack_version": "0.94.0",
   "channel": "release",
   "skills": [
     "animate-svg",
@@ -50,6 +50,7 @@
     "show-me-your-work",
     "skill-issue",
     "spawn-evals",
+    "squish",
     "tech-spec",
     "think-deeper",
     "think-harder",

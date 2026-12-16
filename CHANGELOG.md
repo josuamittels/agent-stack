@@ -6,6 +6,8 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ### Added
 
+- Squish audits instructions and plans for redundant wording, unnecessary steps and avoidable context loading. Ask for fixes to apply the recommendations.
+
 - SVG best practices covers source inspection, drawing, accessible embedding and export checks. Animate SVG uses the guide to preserve the original artwork during animation.
 
 - Design Minecraft Mod grounds a game design in Minecraft progression and modpack balance. Build Minecraft Mod passes the resulting plan straight to Build Game.
