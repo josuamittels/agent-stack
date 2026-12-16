@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "31b6efebb1b6ef7613f13c3580e649fc1f91d7c8432969e3dbc8296c0a0c5127",
+  "catalog_sha256": "6415271207371fe6faa4b69442526debcfae7685c76e0c83edc90121bb22921d",
   "name": "setup-career-stack",
   "version": "2.1.0",
   "status": "stable",
-  "stack_version": "0.89.0",
+  "stack_version": "0.90.0",
   "channel": "release",
   "dependencies": [
     {
@@ -861,7 +861,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "641eb70171306f5f5d68a04acd42e289c92cc0b5c29bb81bb77f73bfb63d6b1c",
+      "sha256": "e4e10707a7b5242fac4755073986ee947197fcdd2042249bdaee3910b0949b93",
       "mode": 420
     }
   }

@@ -1,7 +1,7 @@
 ---
 name: "audit-ux"
 description: "Audit how well a supplied design, interface, or information artifact serves its users' jobs, needs, expectations, and tasks. Clarify unresolved customer context, include an accessibility sub-audit, and fill a modular UX report with evidence, prioritized improvements, and validation actions."
-version: "0.4.0"
+version: "0.4.1"
 created: "2026-11-12"
 updated: "2026-12-16"
 author:
@@ -62,7 +62,7 @@ Read the applicable review lenses and select the report modules. Explain which p
 
 For requested app-language or localization audits, inspect translation JSONs or other message resources alongside their consuming screens, journeys, roles, and states. Use keys to trace wording and coverage; assess whether the language gives the intended person enough truthful, natural context through the context/localization lens. Source resources alone cannot establish rendered placement, dynamic meaning, or comprehension. Resource organization, duplicate-key integrity, reference migration, and code ownership remain implementation concerns; keep those distinct from the content findings returned by this audit.
 
-For an existing website, web app or native app, invoke [Create Sitemap](../create-sitemap/instructions.md) with the product evidence, version, roles, scope, permissions and output location. Reuse an up-to-date `SITEMAP.md` from the caller and map only missing coverage. Trace tasks and recovery against the page IDs and pass the map to Audit Accessibility. Cite relevant sections and retain inspection gaps. Skip this step for standalone assets and proposed products.
+For an existing website, web app or native app, invoke [Record Evidence](../record-evidence/instructions.md) with the product evidence, version, roles, scope, permissions and output location. Reuse an up-to-date `SITEMAP.md` from the caller and map only missing coverage. Trace tasks and recovery against the page IDs and pass the map to Audit Accessibility. Cite relevant sections and retain inspection gaps. Skip this step for standalone assets and proposed products.
 
 ### 3. Walk the experience and assess usability
 

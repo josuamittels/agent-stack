@@ -1,7 +1,7 @@
 ---
 name: "audit-design"
 description: "Coordinate a design audit through Audit UX and its accessibility sub-audit, then add a deep aesthetic critique of intent, composition, coherence, craft, expression, and restraint. Return linked reports and one prioritized improvement plan for the supplied design."
-version: "0.5.0"
+version: "0.5.1"
 created: "2026-11-12"
 updated: "2026-12-16"
 author:
@@ -59,7 +59,7 @@ Record what the evidence supports. A static image supports visible appearance, n
 
 Choose a fresh parent output directory at the requested destination, otherwise under a writable project path `audits/design/<artifact-slug>/<unique-run>/`. Reserve its `report.md` for the parent critique, with `ux/` for the UX report and `ux/accessibility/` for the nested accessibility outputs. Preserve previous reports. If persistent storage is unavailable, retain separately labeled outputs and state the saving limitation.
 
-For an existing website, web app or native app, invoke [Create Sitemap](../create-sitemap/SKILL.md.tmpl) with the product evidence, version, roles, scope, permissions and output location. Reuse an up-to-date `SITEMAP.md` from the caller and map only missing coverage. Compare the recorded hierarchy with rendered views and pass the map to Audit UX. Cite relevant sections and retain inspection gaps. Skip this step for standalone assets and proposed products.
+For an existing website, web app or native app, invoke [Record Evidence](../record-evidence/SKILL.md.tmpl) with the product evidence, version, roles, scope, permissions and output location. Reuse an up-to-date `SITEMAP.md` from the caller and map only missing coverage. Compare the recorded hierarchy with rendered views and pass the map to Audit UX. Cite relevant sections and retain inspection gaps. Skip this step for standalone assets and proposed products.
 
 ### 2. Invoke Audit UX and receive its accessibility review
 

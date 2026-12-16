@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "31b6efebb1b6ef7613f13c3580e649fc1f91d7c8432969e3dbc8296c0a0c5127",
+  "catalog_sha256": "6415271207371fe6faa4b69442526debcfae7685c76e0c83edc90121bb22921d",
   "name": "create-skill",
   "version": "0.16.0",
   "status": "experimental",
-  "stack_version": "0.89.0",
+  "stack_version": "0.90.0",
   "channel": "release",
   "dependencies": [
     {
@@ -416,7 +416,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "5b8c29084861355d36617761dbd96e4ea99cd2044c083eca66752805dbeb7d7a",
+      "sha256": "2195e03f9a30468436a6b5e2e66566db0633220dc5a98f8f3afc693ea6fafdfa",
       "mode": 420
     }
   }

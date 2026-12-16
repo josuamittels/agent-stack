@@ -40,7 +40,7 @@ skills:
       - think-harder
       - write
     conditional:
-      - create-sitemap
+      - record-evidence
       - check-colour-contrast
       - spawn-evals
     optional: []
@@ -89,7 +89,7 @@ skills:
       - write
       - audit-ux
     conditional:
-      - create-sitemap
+      - record-evidence
       - create-guidelines
     optional: []
     routes: []
@@ -134,7 +134,7 @@ skills:
       - write
       - audit-accessibility
     conditional:
-      - create-sitemap
+      - record-evidence
     optional: []
     routes: []
     files:
@@ -716,7 +716,7 @@ skills:
       - Python >=3.10 for Python helpers when present
     fallback: Read bundled instructions in the current context when native
       invocation is unavailable; report unavailable required tools.
-  create-sitemap:
+  record-evidence:
     visibility: public
     required:
       - ask-user-question
@@ -727,11 +727,11 @@ skills:
     optional: []
     routes: []
     files:
-      - skills/create-sitemap/SKILL.md.tmpl
-      - skills/create-sitemap/templates/SITEMAP.md
+      - skills/record-evidence/SKILL.md.tmpl
+      - skills/record-evidence/templates/SITEMAP.md
     resources: []
     evaluations:
-      - create-sitemap
+      - record-evidence
     hosts:
       - codex
       - claude-code
@@ -1337,7 +1337,7 @@ skills:
     required:
       - write
     conditional:
-      - create-sitemap
+      - record-evidence
       - ask-user-question
       - think-harder
       - think-deeper
@@ -1440,7 +1440,7 @@ skills:
       - convert-colour
       - create-docs
       - create-guidelines
-      - create-sitemap
+      - record-evidence
       - create-skill
       - animate-svg
       - generate-historic-portrait

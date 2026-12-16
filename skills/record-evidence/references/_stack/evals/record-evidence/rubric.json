@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "skill": "record-evidence",
+  "checks": [
+    {
+      "id": "page-coverage",
+      "description": "Each inventory ID has exactly one page section and all Markdown page references resolve to the matching ID.",
+      "handler": "check_pages",
+      "mandatory": true,
+      "required_inputs": [
+        "/outputs/main",
+        "/evidence/page_ids"
+      ]
+    },
+    {
+      "id": "view-evidence",
+      "description": "Each recorded view has a verified screenshot link or an explicit gap and each page includes a functional comparison field.",
+      "handler": "check_views",
+      "mandatory": true,
+      "required_inputs": [
+        "/outputs/main",
+        "/evidence/page_ids",
+        "/evidence/views",
+        "/evidence/files"
+      ]
+    }
+  ]
+}

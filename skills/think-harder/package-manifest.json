@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "31b6efebb1b6ef7613f13c3580e649fc1f91d7c8432969e3dbc8296c0a0c5127",
+  "catalog_sha256": "6415271207371fe6faa4b69442526debcfae7685c76e0c83edc90121bb22921d",
   "name": "think-harder",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.89.0",
+  "stack_version": "0.90.0",
   "channel": "release",
   "dependencies": [
     {
@@ -76,7 +76,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "53e9c3b514999c868e1b3512f0aaeedbfe179000447f72b00571130a95a10ccc",
+      "sha256": "e22ccb80ccd40b0b5a23163d2b0cc387a5ab8ff421c2c872326f00d0ce1951c7",
       "mode": 420
     }
   }

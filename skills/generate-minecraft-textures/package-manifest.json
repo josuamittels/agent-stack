@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "31b6efebb1b6ef7613f13c3580e649fc1f91d7c8432969e3dbc8296c0a0c5127",
+  "catalog_sha256": "6415271207371fe6faa4b69442526debcfae7685c76e0c83edc90121bb22921d",
   "name": "generate-minecraft-textures",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.89.0",
+  "stack_version": "0.90.0",
   "channel": "release",
   "dependencies": [
     {
@@ -176,7 +176,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "dc8a1162c9abecbc14c4c4fd18b0668b7e0c3fe10630769d46f08de842adca4f",
+      "sha256": "f4f219068db77dcd9e8d5a2cec40ab07ce0d387a5a7f65b7341b4b3aa2ea1c21",
       "mode": 420
     }
   }

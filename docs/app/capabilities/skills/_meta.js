@@ -15,7 +15,7 @@ export default {
 	"setup-career-stack": "Setup Career Stack",
 	"create-docs": "Create Docs",
 	"create-guidelines": "Create Guidelines",
-	"create-sitemap": "Create Sitemap",
+	"record-evidence": "Record Evidence",
 	"create-skill": "Create Skill",
 	"index-minecraft-modpack": "Index Minecraft Modpack",
 	"create-minecraft-textures-spec": "Create Minecraft Textures Spec",

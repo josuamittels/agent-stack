@@ -67,7 +67,7 @@ flowchart LR
           productise["Productise"]
           productise_packet@{ shape: tag-doc, label: "Productise Approval Packet" }
           productise_record@{ shape: doc, label: "Productise Workflow Record" }
-          create_sitemap["Create Sitemap"]
+          record_evidence["Record Evidence"]
           sitemap_template@{ shape: tag-doc, label: "Sitemap Template" }
           shape_product["Shape Product"]
           product_brief_template@{ shape: tag-doc, label: "Product Brief Template" }
@@ -305,11 +305,11 @@ flowchart LR
     shape_product --> think_deeper
     shape_product --> mind_wandering
     shape_product --> pre_mortem
-    shape_product --> create_sitemap
-    audit_design --> create_sitemap
-    audit_ux --> create_sitemap
-    audit_accessibility --> create_sitemap
-    create_sitemap -.- sitemap_template
+    shape_product --> record_evidence
+    audit_design --> record_evidence
+    audit_ux --> record_evidence
+    audit_accessibility --> record_evidence
+    record_evidence -.- sitemap_template
     shape_product --> audit_ux
     shape_product -.- product_guides
     shape_product -.- product_brief_template
@@ -395,7 +395,7 @@ flowchart LR
     build -.- gamification
     class gamification document
     create_branding_guide -.- brand_guide
-    class create_sitemap,discover_branding,create_branding_guide skill
+    class record_evidence,discover_branding,create_branding_guide skill
     class brand_guide document
     design -.- design_handoff
     class design skill

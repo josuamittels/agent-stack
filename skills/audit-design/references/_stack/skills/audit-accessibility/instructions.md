@@ -1,7 +1,7 @@
 ---
 name: "audit-accessibility"
 description: "Audit a supplied interface, design, infographic, document, or media artifact against applicable accessibility standards. Fill a modular report.md with evidenced criterion outcomes, transparent scores, and prioritized remediation and verification actions."
-version: "0.3.0"
+version: "0.3.1"
 created: "2026-11-12"
 updated: "2026-12-16"
 author:
@@ -49,7 +49,7 @@ Set the target before assigning results. Default web reviews to WCAG 2.2 AA plus
 
 Record selected IDs, sources/versions/levels, test conditions, declared scope, and required or advisory basis before evaluation. Explain selection and exclusions. Do not silently drop failing or unknown criteria later. Add access needs beyond WCAG as advisory unless a specified source makes them requirements. Verify normative wording, exceptions, and changing specifications when they affect a decision. Investigate legal applicability only when requested or necessary to settle the target, using current primary sources.
 
-For an existing website, web app or native app, invoke [Create Sitemap](../create-sitemap/instructions.md) with the product evidence, version, roles, scope, permissions and output location. Reuse an up-to-date `SITEMAP.md` from the caller and map only missing coverage. Use its page IDs to track process steps and states. Verify semantics and assistive behavior independently. Cite relevant sections and retain inspection gaps. Skip this step for standalone assets and proposed products.
+For an existing website, web app or native app, invoke [Record Evidence](../record-evidence/instructions.md) with the product evidence, version, roles, scope, permissions and output location. Reuse an up-to-date `SITEMAP.md` from the caller and map only missing coverage. Use its page IDs to track process steps and states. Verify semantics and assistive behavior independently. Cite relevant sections and retain inspection gaps. Skip this step for standalone assets and proposed products.
 
 ### 2. Inspect and preserve evidence
 
