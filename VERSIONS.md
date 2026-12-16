@@ -6,7 +6,7 @@ This file records the coordinated version of the Agent Stack and snapshots the v
 
 | Field | Value |
 | --- | --- |
-| Version | `0.91.0` |
+| Version | `0.92.0` |
 | Status | `experimental` |
 | Recorded | `2026-12-16` |
 | Release date | Not released |
@@ -65,8 +65,8 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Skill | `src/skills/audit-design/SKILL.md.tmpl` | `0.5.1` | `experimental` |
 | Skill | `src/skills/audit-ux/SKILL.md.tmpl` | `0.4.1` | `experimental` |
 | Discipline | `src/skills/browse-skills/SKILL.md.tmpl` | `1.3.0` | `stable` |
-| Skill | `src/skills/build-game/SKILL.md.tmpl` | `0.1.0` | `experimental` |
-| Skill | `src/skills/build-minecraft-mod/SKILL.md.tmpl` | `0.1.0` | `experimental` |
+| Skill | `src/skills/build-game/SKILL.md.tmpl` | `0.2.0` | `experimental` |
+| Skill | `src/skills/build-minecraft-mod/SKILL.md.tmpl` | `0.2.0` | `experimental` |
 | Skill | `src/skills/build/SKILL.md.tmpl` | `0.4.0` | `experimental` |
 | Discipline | `src/skills/check-colour-contrast/SKILL.md.tmpl` | `1.2.0` | `stable` |
 | Skill | `src/skills/compose-career-profile/SKILL.md.tmpl` | `1.1.1` | `stable` |
@@ -83,6 +83,7 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Skill | `src/skills/record-evidence/SKILL.md.tmpl` | `0.3.0` | `experimental` |
 | Skill | `src/skills/create-skill/SKILL.md.tmpl` | `0.16.0` | `experimental` |
 | Skill | `src/skills/design-game/SKILL.md.tmpl` | `0.1.0` | `experimental` |
+| Skill | `src/skills/design-minecraft-mod/SKILL.md.tmpl` | `0.1.0` | `experimental` |
 | Skill | `src/skills/design/SKILL.md.tmpl` | `0.4.0` | `experimental` |
 | Skill | `src/skills/discover-branding/SKILL.md.tmpl` | `0.2.0` | `experimental` |
 | Skill | `src/skills/draft-cover-letter/SKILL.md.tmpl` | `2.0.1` | `stable` |
@@ -121,7 +122,7 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Skill | `src/skills/shape-product/SKILL.md.tmpl` | `0.2.1` | `experimental` |
 | Skill | `src/skills/ship/SKILL.md.tmpl` | `0.11.0` | `experimental` |
 | Discipline | `src/skills/show-me-your-work/SKILL.md.tmpl` | `0.3.0` | `experimental` |
-| Router | `src/skills/skill-issue/SKILL.md.tmpl` | `1.13.0` | `stable` |
+| Router | `src/skills/skill-issue/SKILL.md.tmpl` | `1.14.0` | `stable` |
 | Discipline | `src/skills/spawn-evals/SKILL.md.tmpl` | `1.1.0` | `stable` |
 | Skill | `src/skills/squish/SKILL.md.tmpl` | `0.2.0` | `draft` |
 | Skill | `src/skills/tech-spec/SKILL.md.tmpl` | `0.2.0` | `experimental` |

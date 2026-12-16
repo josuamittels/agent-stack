@@ -1,7 +1,7 @@
 ---
 name: build-minecraft-mod
 description: "Build, extend, port or repair a Minecraft Java Edition mod. Coordinate Build Game and Minecraft texture generation, then verify the packaged JAR on the requested Minecraft version, loader and sides."
-version: "0.1.0"
+version: "0.2.0"
 created: "2026-12-16"
 updated: "2026-12-16"
 author:
@@ -43,9 +43,11 @@ Use [Write](../write/SKILL.md.tmpl) in Technical style for build, installation a
 
 Read the [Minecraft mod development guide](../../guidelines/apps/minecraft/mod-development.md) before setup. Follow its support contract, loader, architecture, feature, porting and verification sections as applicable. Inspect the wrapper, build scripts, version catalogs, loader metadata and pack constraints. For each requested combination record exact Minecraft and loader versions, loader family, mappings, JDK, build plugins, required dependencies, mod ID, mod version and installation sides. Resolve ranges to concrete test installations and keep declared support separate. Check version-specific loader documentation when uncertain.
 
-### 2. Call Build Game once
+### 2. Obtain the Minecraft design and call Build Game once
 
-Invoke Build Game with the original context, pinned targets, applicable guide sections, existing project conventions and steps 3–4 as acceptance criteria. Minecraft supplies the game runtime. Use the project's compatible loader toolchain and [Java guide](../../guidelines/coding/java.md). Let Build Game coordinate Design Game, implementation, tests and review. Schedule the texture handoff after resource identities are known and before packaging. Include packaged checks in its runtime review.
+Invoke [Design Minecraft Mod](../design-minecraft-mod/SKILL.md.tmpl) with the original request, pinned targets, supplied design, pack index and overrides, existing progression, art direction and relevant project evidence. For a repair or port, preserve settled play decisions and reconcile only the affected scope. Receive its single Markdown plan and open decisions before implementation.
+
+Invoke Build Game with that completed design handoff, Design Minecraft Mod as its design owner, the original context, pinned targets, applicable guide sections, existing project conventions and steps 3–4 as acceptance criteria. Minecraft supplies the game runtime. Use the project's compatible loader toolchain and [Java guide](../../guidelines/coding/java.md). Use the supplied plan directly in Build Game. Return new gameplay questions to Design Minecraft Mod with the conflicting evidence. Resume implementation with the revised plan. Never start a second Design Game pass through Build Game. Schedule the texture handoff after resource identities are known and before packaging. Include packaged checks in its runtime review.
 
 Trace each feature from registration through data, resources and player interaction. Check lifecycle, client-only classes, server authority, synchronization, persistence and optional integrations where relevant. Keep loader-specific bindings separate when targeting multiple loaders.
 

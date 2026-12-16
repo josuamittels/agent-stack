@@ -5,9 +5,9 @@ description: Build, extend, port or repair a Minecraft Java Edition mod.
   packaged JAR on the requested Minecraft version, loader and sides.
 license: MIT
 metadata:
-  version: 0.1.0
+  version: 0.2.0
   status: experimental
-  stack-version: 0.91.0
+  stack-version: 0.92.0
   distribution: release
 ---
 

@@ -194,7 +194,7 @@ skills:
       invocation is unavailable; report unavailable required tools.
   build-minecraft-mod:
     visibility: public
-    required: [ask-user-question, think-harder, write, build-game]
+    required: [ask-user-question, think-harder, write, design-minecraft-mod, build-game]
     conditional: [generate-minecraft-textures, spawn-evals]
     optional: []
     routes: []
@@ -1123,6 +1123,20 @@ skills:
       - Python >=3.10 for Python helpers when present
     fallback: Read bundled instructions in the current context when native
       invocation is unavailable; report unavailable required tools.
+  design-minecraft-mod:
+    visibility: public
+    required: [ask-user-question, think-harder, write, design-game]
+    conditional: []
+    optional: []
+    routes: []
+    files: [skills/design-minecraft-mod/SKILL.md.tmpl]
+    resources:
+      - guidelines/apps/minecraft/mod-development.md
+      - guidelines/coding/java.md
+    evaluations: []
+    hosts: [codex, claude-code, chatgpt-work]
+    requirements: [Read access to supplied context and a writable Markdown destination]
+    fallback: Mark missing pack evidence and return the plan inline if writing is unavailable.
   design-game:
     visibility: public
     required: [ask-user-question, think-harder, mind-wandering, think-deeper, pre-mortem, write]
@@ -1499,6 +1513,7 @@ skills:
       - build-game
       - build-minecraft-mod
       - design-game
+      - design-minecraft-mod
       - check-colour-contrast
       - compose-voice-profile
       - convert-colour

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stack_version": "0.91.0",
+  "stack_version": "0.92.0",
   "channel": "release",
   "skills": [
     "animate-svg",
@@ -25,6 +25,7 @@
     "create-skill",
     "design",
     "design-game",
+    "design-minecraft-mod",
     "discover-branding",
     "draft-cover-letter",
     "generate-historic-portrait",

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "247f8c3d45a8aa2948a5b626c7b83ef172291e0487e3b0db690ceba0c3ffd9bd",
+  "catalog_sha256": "a2af51a6eb073b9b924b94554e6d37550a04e81f82f154988c1b9df594a74225",
   "name": "animate-svg",
   "version": "0.1.0",
   "status": "experimental",
-  "stack_version": "0.91.0",
+  "stack_version": "0.92.0",
   "channel": "release",
   "dependencies": [
     {
@@ -206,7 +206,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "ac0b03087c361060b60a1003826271e2ecd932208ea8e90150bad6c7a7662e3e",
+      "sha256": "3da7e39d3ed190749624f3f804d93d4a3991ba1350ce4f21f50b9fca41620bc0",
       "mode": 420
     }
   }

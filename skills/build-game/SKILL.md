@@ -5,9 +5,9 @@ description: Build, extend or repair a playable game or mod from a concept,
   engine selection, gameplay tests and runtime verification.
 license: MIT
 metadata:
-  version: 0.1.0
+  version: 0.2.0
   status: experimental
-  stack-version: 0.91.0
+  stack-version: 0.92.0
   distribution: release
 ---
 

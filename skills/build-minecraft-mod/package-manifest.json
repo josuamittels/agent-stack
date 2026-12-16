@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "247f8c3d45a8aa2948a5b626c7b83ef172291e0487e3b0db690ceba0c3ffd9bd",
+  "catalog_sha256": "a2af51a6eb073b9b924b94554e6d37550a04e81f82f154988c1b9df594a74225",
   "name": "build-minecraft-mod",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.91.0",
+  "stack_version": "0.92.0",
   "channel": "release",
   "dependencies": [
     {
@@ -39,12 +39,12 @@
     },
     {
       "name": "build-game",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "status": "experimental"
     },
     {
       "name": "build-minecraft-mod",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "status": "experimental"
     },
     {
@@ -79,6 +79,11 @@
     },
     {
       "name": "design-game",
+      "version": "0.1.0",
+      "status": "experimental"
+    },
+    {
+      "name": "design-minecraft-mod",
       "version": "0.1.0",
       "status": "experimental"
     },
@@ -119,7 +124,7 @@
     },
     {
       "name": "skill-issue",
-      "version": "1.13.0",
+      "version": "1.14.0",
       "status": "stable"
     },
     {
@@ -229,8 +234,8 @@
     "src/skills/audit-ux/references/review-lenses.md": "111c0d3cf11049eb8cba7850d6514f1e8b839516105c3df83f736493d6b910c5",
     "src/skills/audit-ux/templates/report.md": "3685034a45ffacf7e8005b03b4d311437c6a638a4b2aed3226b8db3882e32e88",
     "src/skills/browse-skills/SKILL.md.tmpl": "b7b2ae4411ecdd39e28603f8717539b578ac84e1e6d8fedec5fbb14fcb36bbaa",
-    "src/skills/build-game/SKILL.md.tmpl": "8f38ea622b42e3e106119a7dc0b547a76a6a0e722682da475a40efc910886a4c",
-    "src/skills/build-minecraft-mod/SKILL.md.tmpl": "36198e149ea0eae2f30f203e089e60e638fa9fd003ce12d09981a57a6144adb8",
+    "src/skills/build-game/SKILL.md.tmpl": "f0ad5ab169ca41d39e2d273ad58f3e82d42f0067b89f8a4d7dca622f07944754",
+    "src/skills/build-minecraft-mod/SKILL.md.tmpl": "dfb3ad714564e3794fc515ebdf56aad892e861ea11df80e8d472e40fe7a8677c",
     "src/skills/build/SKILL.md.tmpl": "170f8c4552969caabc9eaae3de3f9a070b898c5c882c713f77c40a27e07fdf13",
     "src/skills/build/references/verification.md": "a3a3e5816bba51cca863adca25cf0e1c78beef0c79998902c9cc127398481693",
     "src/skills/check-colour-contrast/SKILL.md.tmpl": "bf56e17ac0689fe6a33f8d0370bb9f953b36221f26bca6c71ffb0cd27b13c168",
@@ -257,6 +262,7 @@
     "src/skills/create-skill/references/authoring.md": "5d1f5029c740f20f583e64fbcdb7853f596b916f78635ed1511c2f5e0479555f",
     "src/skills/create-skill/templates/SKILL.md.tmpl": "d05822adb21a27579af3c4680c47c8ab9afb597cb94051ce6163b28d34c77216",
     "src/skills/design-game/SKILL.md.tmpl": "402af472cc3d225bf94eeaefea29f6a4d5354c44c70d5fd9b327f95084045dbc",
+    "src/skills/design-minecraft-mod/SKILL.md.tmpl": "e10a8a5da8d14cd53902be95c1766e21bc32bd98c5493d1a355a7c3de65da010",
     "src/skills/design/SKILL.md.tmpl": "59dc305d39067febd6665bafc0e14cac3fefffea5e692c9b928dc8bb5b19b841",
     "src/skills/design/templates/design-handoff.md": "8c403674b2a7aa321c7972d928365b301185e91c4292ad9953be9ec6fda83919",
     "src/skills/generate-minecraft-textures/SKILL.md.tmpl": "8fd5b6b29d213e49b5018b78bd97a36ec48b6ecdda5dd39a4a9ef2c3b57facf8",
@@ -276,7 +282,7 @@
     "src/skills/release-agent-stack/SKILL.md.tmpl": "a5f0ca5d5d92625549f59bc54aa894063ff3d2ed357584a840b801c249ed8009",
     "src/skills/research-web/SKILL.md.tmpl": "456c3308aad4abfe1d51fec419cb6ebac0213705f3c6dbc4ba0a0d98a97477ad",
     "src/skills/ship/SKILL.md.tmpl": "cfbaff776d491a7eb03d7632c498e26b92d35fd65ba7e0c60b3a99ee46dccb1a",
-    "src/skills/skill-issue/SKILL.md.tmpl": "8f619cea68ed993fd0c0d03325af352fc774105ddde3f7f26a92ad6caa92c7d2",
+    "src/skills/skill-issue/SKILL.md.tmpl": "31021a0a55331f5973511d064686adde58bf333eb38381c5338941dbafc397bf",
     "src/skills/spawn-evals/SKILL.md.tmpl": "beb26a43391c960fd9137f2ef5e64bce2d2d1dda09466be3a29fac4a2fe8deb0",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
     "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
@@ -559,11 +565,11 @@
       "mode": 420
     },
     "references/_stack/skills/build-game/instructions.md": {
-      "sha256": "ecffeb6ade3fd104482daaf482ed4c2b559976eba3958dcc3029270422082f93",
+      "sha256": "31b80a169c4200023ea0c6c350b6fd1f433bee7c0b8c5e848e907d77af15b83f",
       "mode": 420
     },
     "references/_stack/skills/build-minecraft-mod/instructions.md": {
-      "sha256": "61d63a76c13ec142b9d297f435de8c2ac255d6e79ef687d63c7592869edbdcf2",
+      "sha256": "2bcf2d77cc3f599459a2291e0063de7a5ee59daf63a7eea3e8f0ca469e232c51",
       "mode": 420
     },
     "references/_stack/skills/build/instructions.md": {
@@ -670,6 +676,10 @@
       "sha256": "f3a6dbfcbc1531b6109c4357d1b5f53732753c028f345df802b695fe242e5bcb",
       "mode": 420
     },
+    "references/_stack/skills/design-minecraft-mod/instructions.md": {
+      "sha256": "674fce54358085933cfe9ec6348f569a4d689e7bdc6daeda203fac3363a0e712",
+      "mode": 420
+    },
     "references/_stack/skills/design/instructions.md": {
       "sha256": "d1d797d8896588fa95ac764b4bb38e8d90962d0d462f1008e080f62e067184a4",
       "mode": 420
@@ -747,7 +757,7 @@
       "mode": 420
     },
     "references/_stack/skills/skill-issue/instructions.md": {
-      "sha256": "28207ba77f2d486066575753f2b139bb3feaf0f12f01693b3b82d5cfc65c27fb",
+      "sha256": "4b573ccbbe7be776f4582d4405a70f11dcb910968a79afd59e4a2a38e56375c6",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/instructions.md": {
@@ -811,7 +821,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "9a89fc45c738c728c05689e445d002d05d6b2a2ccb4695ddb43e09b09fdc8a9f",
+      "sha256": "d459c3aec59980c2969ee96c21aee65f237112a3e8eacd0b9364cc76bb68c174",
       "mode": 420
     }
   }

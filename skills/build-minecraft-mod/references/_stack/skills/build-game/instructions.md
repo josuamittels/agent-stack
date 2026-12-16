@@ -1,7 +1,7 @@
 ---
 name: build-game
 description: "Build, extend or repair a playable game or mod from a concept, design document, assets or existing project. Use for game implementation, engine selection, gameplay tests and runtime verification."
-version: "0.1.0"
+version: "0.2.0"
 created: "2026-12-16"
 updated: "2026-12-16"
 author:
@@ -41,11 +41,15 @@ If any discipline is unavailable, perform it directly and report the fallback. C
 
 Use [Write](../write/instructions.md) in Technical style for engineering plans and run instructions. Apply Build’s engineering workflow once across the steps below. Keep its inspection, coding, testing, runtime and independent review requirements. Build Game coordinates the work and supplies the game-specific decisions. Pass completed findings forward.
 
-### 1. Inspect the project and call Design Game
+### 1. Inspect the project and establish the design
 
 Follow Build step 1 before editing. Inspect project instructions, manifests, scene and asset pipelines, existing controls, save formats and launch targets. Run the existing game when possible. For a defect, capture the failing sequence and expected outcome.
 
-Invoke [Design Game](../design-game/instructions.md) with the original request, supplied design, established behavior, technical constraints and open decisions. For a concept, obtain the player journey, rules, feedback, content, progression, failure and recovery paths and playable milestones. For an existing design or narrow repair, ask it to reconcile only the affected decisions and preserve settled ones. Reuse its Markdown plan across iterations. Return contradictions with concrete evidence to Design Game. Use Build’s interface design handoff only for remaining presentation or interaction decisions.
+When a coordinating skill supplies a completed design handoff and identifies its design owner, use that plan directly. Check it against the inspected project and send only gaps or contradictions back through the caller to that owner. Do not invoke Design Game separately or generate a second plan.
+
+Otherwise invoke [Design Game](../design-game/instructions.md) with the original request, supplied design, established behavior, technical constraints and open decisions. For a concept, obtain the player journey, rules, feedback, content, progression, failure and recovery paths and playable milestones. For an existing design or narrow repair, ask it to reconcile only the affected decisions and preserve settled ones. Reuse its Markdown plan across iterations. Return contradictions with concrete evidence to Design Game.
+
+For either path, use Build’s interface design handoff only for remaining presentation or interaction decisions.
 
 Trace a normal playthrough and an alternate choice or setback. Map each requested outcome to observable behavior and a planned check. Identify the smallest playable slice that tests the riskiest assumption and list what remains after it.
 

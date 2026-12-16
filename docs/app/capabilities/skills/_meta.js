@@ -3,6 +3,7 @@ export default {
 	"audit-design": "Audit Design",
 	"audit-ux": "Audit UX",
 	"build": "Build",
+	"design-minecraft-mod": "Design Minecraft Mod",
 	"design-game": "Design Game",
 	"build-game": "Build Game",
 	"build-minecraft-mod": "Build Minecraft Mod",
