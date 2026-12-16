@@ -4,7 +4,7 @@
   "name": "research-market",
   "version": "0.4.0",
   "status": "experimental",
-  "stack_version": "0.95.0",
+  "stack_version": "0.96.0",
   "channel": "release",
   "dependencies": [
     {
@@ -286,7 +286,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "ce71a32a5f5e1af02882f2521d8d23ebe38513cd7348b1ce2745beb2f84537c0",
+      "sha256": "130dcea7e947be6c2589768fdad4d6c2a2224ec0ca457fbaf5e4154f2be9eec6",
       "mode": 420
     }
   }

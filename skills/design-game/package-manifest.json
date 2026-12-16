@@ -4,7 +4,7 @@
   "name": "design-game",
   "version": "0.1.0",
   "status": "experimental",
-  "stack_version": "0.95.0",
+  "stack_version": "0.96.0",
   "channel": "release",
   "dependencies": [
     {
@@ -241,7 +241,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "1f694a1de0eca1c7c3e4e85d675e3d927a3549e790eab9915aac5d4ca36b62b4",
+      "sha256": "028bed040819c1c928b4aa28063f26503b829d24b5f8f31ba563ed2467643ea2",
       "mode": 420
     }
   }

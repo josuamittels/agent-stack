@@ -4,7 +4,7 @@
   "name": "generate-historic-portrait",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.95.0",
+  "stack_version": "0.96.0",
   "channel": "release",
   "dependencies": [
     {
@@ -126,7 +126,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "13f57aad61e8ea04f8d80b1f92406e236c978b1944ad9afe04d337c900c02186",
+      "sha256": "88e260eaa133e731d302a91ee49b435d1f29f41f146963af5b1a51f9b4572b93",
       "mode": 420
     }
   }

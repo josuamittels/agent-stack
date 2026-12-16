@@ -4,7 +4,7 @@
   "name": "build-minecraft-mod",
   "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.95.0",
+  "stack_version": "0.96.0",
   "channel": "release",
   "dependencies": [
     {
@@ -104,7 +104,7 @@
     },
     {
       "name": "record-evidence",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "status": "experimental"
     },
     {
@@ -181,8 +181,8 @@
     "src/evals/create-minecraft-textures-spec/rubric.json": "69bd8b6afc5c6deadb833aed2e15447f28228e9bcf0d0498538b0b9f414ddd3d",
     "src/evals/generate-minecraft-textures/checks.py": "84448d98271ae1cdbc0e51c27135516406991ff056108e986086e482c8dd6255",
     "src/evals/generate-minecraft-textures/rubric.json": "b47b479bc0fcae631224ae54cb45f65970bb63f2f3bb67d15bd613a958d56ce0",
-    "src/evals/record-evidence/checks.py": "32f469df9ea051ad262e0767911658a142b52da8f1defce18b10a612c16eb5ba",
-    "src/evals/record-evidence/rubric.json": "5e5b62e3a41309b365a28133cfe3b0aa889da7b9db6cf629a4ac8cb2afd6d470",
+    "src/evals/record-evidence/checks.py": "d9d559232018f90ce156c6f600406920680076f276fa4d7dfbd31b567bf9e33c",
+    "src/evals/record-evidence/rubric.json": "eaadcc81d7775853055d70f06ca5173a6fd731111485a9f0ec132c2e0a0879d4",
     "src/guidelines/aesthetics/accessibility.md": "0f006685f74b05b7042eb1d04bc4a7a5d6e0c65fd6834c857246117148470907",
     "src/guidelines/aesthetics/colour.md": "e735caa6f46e3950d2a7fc8a2ebe763c31258fc005627f17fea7289c00b6e8a5",
     "src/guidelines/aesthetics/composition.md": "fdf0b5956ecfbe767354af9d8df6816d04bdb53fcd97fc1656c25d8a4a880e1a",
@@ -279,8 +279,8 @@
     "src/skills/mind-wandering/references/measuring-creativity.md": "16b609160b6eb851194d074fedb6f18e9d9cffc3618cbfe0baed1a0968409074",
     "src/skills/mind-wandering/references/research-incubation.md": "0173515d567219704de892cc22b3f07b42b2d62fdd733b16d715d53c46d16e18",
     "src/skills/pre-mortem/SKILL.md.tmpl": "6afb69cfcf149097fa55050240040d795be000e63b42f0c2d56da028cece7731",
-    "src/skills/record-evidence/SKILL.md.tmpl": "c0ea7f68ad9e47da0a43da13d597470fd3b500f15b5a0e76497d5f9d31634a0a",
-    "src/skills/record-evidence/templates/SITEMAP.md": "b27afbdf1ea8eeb178e0ca56629027d979db94e3e634414501b58f72a5aa7c44",
+    "src/skills/record-evidence/SKILL.md.tmpl": "0202695a0c4475831691315f2e6818f6f767129f480647a81b32d42878b8bd56",
+    "src/skills/record-evidence/templates/SITEMAP.md": "42f668959182898eeb9e36918d916e46e1782b3db716fbbed6fbb560a9b416c1",
     "src/skills/release-agent-stack/SKILL.md.tmpl": "a5f0ca5d5d92625549f59bc54aa894063ff3d2ed357584a840b801c249ed8009",
     "src/skills/research-web/SKILL.md.tmpl": "456c3308aad4abfe1d51fec419cb6ebac0213705f3c6dbc4ba0a0d98a97477ad",
     "src/skills/ship/SKILL.md.tmpl": "cfbaff776d491a7eb03d7632c498e26b92d35fd65ba7e0c60b3a99ee46dccb1a",
@@ -355,11 +355,11 @@
       "mode": 420
     },
     "references/_stack/evals/record-evidence/checks.py": {
-      "sha256": "32f469df9ea051ad262e0767911658a142b52da8f1defce18b10a612c16eb5ba",
+      "sha256": "d9d559232018f90ce156c6f600406920680076f276fa4d7dfbd31b567bf9e33c",
       "mode": 420
     },
     "references/_stack/evals/record-evidence/rubric.json": {
-      "sha256": "5e5b62e3a41309b365a28133cfe3b0aa889da7b9db6cf629a4ac8cb2afd6d470",
+      "sha256": "eaadcc81d7775853055d70f06ca5173a6fd731111485a9f0ec132c2e0a0879d4",
       "mode": 420
     },
     "references/_stack/guidelines/aesthetics/accessibility.md": {
@@ -747,11 +747,11 @@
       "mode": 420
     },
     "references/_stack/skills/record-evidence/instructions.md": {
-      "sha256": "cfe3c497de366b3738384ec0e76701c03309c265be386460678a626f80ee12dd",
+      "sha256": "d93b19558ef3d0674d286ea401c31fa1324267c707a6186a95f7cb3799560dab",
       "mode": 420
     },
     "references/_stack/skills/record-evidence/templates/SITEMAP.md": {
-      "sha256": "b27afbdf1ea8eeb178e0ca56629027d979db94e3e634414501b58f72a5aa7c44",
+      "sha256": "42f668959182898eeb9e36918d916e46e1782b3db716fbbed6fbb560a9b416c1",
       "mode": 420
     },
     "references/_stack/skills/release-agent-stack/instructions.md": {
@@ -831,7 +831,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "01e06862ca4d0ae51b956259b608c13af87ed0f97b21faeb1a12264e30a5229d",
+      "sha256": "5d101027f522dbfd65c0033f1916291f0f6ef3706100a2658a520f1897be556a",
       "mode": 420
     }
   }

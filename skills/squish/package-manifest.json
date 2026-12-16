@@ -4,7 +4,7 @@
   "name": "squish",
   "version": "0.2.1",
   "status": "experimental",
-  "stack_version": "0.95.0",
+  "stack_version": "0.96.0",
   "channel": "release",
   "dependencies": [
     {
@@ -476,7 +476,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "d1bf53569dcf71913285515d48f2c88f7c665e78c2c69735f9bdfb62da52cab8",
+      "sha256": "ae429acf7e5259eacac74bd4bcb77b7e005613a10c7b12ca86d585f71d8ea5a6",
       "mode": 420
     }
   }

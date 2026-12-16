@@ -8,7 +8,7 @@
 
 [Who comes here, what triggers a visit, what they work with, how those objects change, and what counts as success. Separate stated goals from hypotheses and cite evidence.]
 
-| User and goal | Entry and conditions | Ordered page links and actions | Completion signal | Detour, failure or recovery |
+| User and goal | Entry and conditions | Flow ID, ordered step IDs, page links and actions | Completion signal | Detour, failure or recovery |
 | --- | --- | --- | --- | --- |
 | … | … | … | … | … |
 
@@ -36,6 +36,16 @@
 
 ![P001 desktop — page name and state](sources/P001-desktop.png)
 
+[Repeat below for every flow step on this page. Include every view even if the URL and layout stay the same. For a gap write “F01-S02 mobile — Unavailable — [reason]”.]
+
+**F01-S02** — [Action, condition and visible result]
+
+![F01-S02 mobile — state](sources/P001-F01-S02-mobile.png)
+
+![F01-S02 tablet — state](sources/P001-F01-S02-tablet.png)
+
+![F01-S02 desktop — state](sources/P001-F01-S02-desktop.png)
+
 **Functional differences** — [Compare the same tasks across views. Name affected views, actions, steps and results. Cite evidence. State when no differences were observed or comparison was incomplete.]
 
 **Design notes** — [Optional visual differences in layout, hierarchy or styling.]
@@ -58,4 +68,4 @@
 
 ## Coverage and open questions
 
-[Reconcile indexed pages with routes, menus and other discovery sources. List blocked paths, unknown targets, untested actions, conflicting evidence, external boundaries and the specific access or observation needed next.]
+[Complete or partial. Give verified/expected screenshot counts by view for pages and flow steps. List missing IDs, views, reasons and retries. Reconcile indexed pages with routes, menus and other discovery sources. List blocked paths, unknown targets, untested actions, conflicting evidence, external boundaries and the specific access or observation needed next.]

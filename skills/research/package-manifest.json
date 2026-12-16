@@ -4,7 +4,7 @@
   "name": "research",
   "version": "4.3.0",
   "status": "stable",
-  "stack_version": "0.95.0",
+  "stack_version": "0.96.0",
   "channel": "release",
   "dependencies": [
     {
@@ -586,7 +586,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "f4d939cdc1f82a4a374f3278943af9369f66eec7d1f1f10c549ae8b25bfe6446",
+      "sha256": "d918ca305b0cd8c096e18b9b85d7ec3f2bc1302b78a2a9c4f9649d80958bf0de",
       "mode": 420
     }
   }

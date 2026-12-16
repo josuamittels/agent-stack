@@ -4,7 +4,7 @@
   "name": "design-minecraft-mod",
   "version": "0.1.0",
   "status": "experimental",
-  "stack_version": "0.95.0",
+  "stack_version": "0.96.0",
   "channel": "release",
   "dependencies": [
     {
@@ -261,7 +261,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "671df2e221801bd7546ae67fc3c34d13ef094c545e534534401b849e7cfd3690",
+      "sha256": "9234349fab7c813759a30273ffa7631826cc50e8c44b687dadc60972588d741e",
       "mode": 420
     }
   }

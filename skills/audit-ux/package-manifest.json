@@ -4,7 +4,7 @@
   "name": "audit-ux",
   "version": "0.4.1",
   "status": "experimental",
-  "stack_version": "0.95.0",
+  "stack_version": "0.96.0",
   "channel": "release",
   "dependencies": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "record-evidence",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "status": "experimental"
     },
     {
@@ -51,8 +51,8 @@
   "source_sha256": {
     "src/evals/audit-accessibility/checks.py": "955165889cc3f4e2e8b2a203194d933d062045b96f175cec0c29146ee4676c89",
     "src/evals/audit-accessibility/rubric.json": "9d1d2ec0d9383add5b6b29e63bb50302e0bfd3e3a566f504baef9fcdb081b8ba",
-    "src/evals/record-evidence/checks.py": "32f469df9ea051ad262e0767911658a142b52da8f1defce18b10a612c16eb5ba",
-    "src/evals/record-evidence/rubric.json": "5e5b62e3a41309b365a28133cfe3b0aa889da7b9db6cf629a4ac8cb2afd6d470",
+    "src/evals/record-evidence/checks.py": "d9d559232018f90ce156c6f600406920680076f276fa4d7dfbd31b567bf9e33c",
+    "src/evals/record-evidence/rubric.json": "eaadcc81d7775853055d70f06ca5173a6fd731111485a9f0ec132c2e0a0879d4",
     "src/guidelines/aesthetics/accessibility.md": "0f006685f74b05b7042eb1d04bc4a7a5d6e0c65fd6834c857246117148470907",
     "src/guidelines/aesthetics/colour.md": "e735caa6f46e3950d2a7fc8a2ebe763c31258fc005627f17fea7289c00b6e8a5",
     "src/guidelines/aesthetics/composition.md": "fdf0b5956ecfbe767354af9d8df6816d04bdb53fcd97fc1656c25d8a4a880e1a",
@@ -84,8 +84,8 @@
     "src/skills/audit-ux/templates/report.md": "3685034a45ffacf7e8005b03b4d311437c6a638a4b2aed3226b8db3882e32e88",
     "src/skills/check-colour-contrast/SKILL.md.tmpl": "bf56e17ac0689fe6a33f8d0370bb9f953b36221f26bca6c71ffb0cd27b13c168",
     "src/skills/check-colour-contrast/scripts/check-colour-contrast.mjs": "5c6e7a443cd1fa3625bdc2020f1123279a6adec016ccdf68ffa18c26d190fc3c",
-    "src/skills/record-evidence/SKILL.md.tmpl": "c0ea7f68ad9e47da0a43da13d597470fd3b500f15b5a0e76497d5f9d31634a0a",
-    "src/skills/record-evidence/templates/SITEMAP.md": "b27afbdf1ea8eeb178e0ca56629027d979db94e3e634414501b58f72a5aa7c44",
+    "src/skills/record-evidence/SKILL.md.tmpl": "0202695a0c4475831691315f2e6818f6f767129f480647a81b32d42878b8bd56",
+    "src/skills/record-evidence/templates/SITEMAP.md": "42f668959182898eeb9e36918d916e46e1782b3db716fbbed6fbb560a9b416c1",
     "src/skills/spawn-evals/SKILL.md.tmpl": "beb26a43391c960fd9137f2ef5e64bce2d2d1dda09466be3a29fac4a2fe8deb0",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
     "src/skills/spawn-evals/references/runner.md": "94eaa165469045bff7ec465d2712ae5046ac86c47335e28d0d9babdae5022763",
@@ -108,11 +108,11 @@
       "mode": 420
     },
     "references/_stack/evals/record-evidence/checks.py": {
-      "sha256": "32f469df9ea051ad262e0767911658a142b52da8f1defce18b10a612c16eb5ba",
+      "sha256": "d9d559232018f90ce156c6f600406920680076f276fa4d7dfbd31b567bf9e33c",
       "mode": 420
     },
     "references/_stack/evals/record-evidence/rubric.json": {
-      "sha256": "5e5b62e3a41309b365a28133cfe3b0aa889da7b9db6cf629a4ac8cb2afd6d470",
+      "sha256": "eaadcc81d7775853055d70f06ca5173a6fd731111485a9f0ec132c2e0a0879d4",
       "mode": 420
     },
     "references/_stack/guidelines/aesthetics/accessibility.md": {
@@ -240,11 +240,11 @@
       "mode": 420
     },
     "references/_stack/skills/record-evidence/instructions.md": {
-      "sha256": "cfe3c497de366b3738384ec0e76701c03309c265be386460678a626f80ee12dd",
+      "sha256": "d93b19558ef3d0674d286ea401c31fa1324267c707a6186a95f7cb3799560dab",
       "mode": 420
     },
     "references/_stack/skills/record-evidence/templates/SITEMAP.md": {
-      "sha256": "b27afbdf1ea8eeb178e0ca56629027d979db94e3e634414501b58f72a5aa7c44",
+      "sha256": "42f668959182898eeb9e36918d916e46e1782b3db716fbbed6fbb560a9b416c1",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/instructions.md": {
@@ -276,7 +276,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "086c919206a3c6f5ae285827b17403d32b8e2e9d73141db0d000dde041a57c22",
+      "sha256": "d4b684b8c3978321dd636d9880a2edb4b7d4a446b284e36629cd88eb7dc4b866",
       "mode": 420
     }
   }

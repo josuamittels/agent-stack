@@ -4,6 +4,10 @@ Notable changes to Agent Stack are recorded here. Versions follow the coordinate
 
 ## [Unreleased]
 
+### Fixed
+
+- Record Evidence tracks screenshots for every screen and flow step at desktop, mobile and tablet sizes. Incomplete captures now leave coverage partial. Standalone checks require the new platforms and flows inventory fields.
+
 ### Added
 
 - Build now uses Flutter Best Practices for Flutter projects. The guide covers component libraries, adaptive layout, Liquid Glass, API integration and infinite scrolling.

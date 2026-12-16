@@ -14,12 +14,14 @@
     },
     {
       "id": "view-evidence",
-      "description": "Each recorded view has a verified screenshot link or an explicit gap and each page includes a functional comparison field.",
+      "description": "Every page and flow step has a distinct verified screenshot path per required view and each page includes a functional comparison field.",
       "handler": "check_views",
       "mandatory": true,
       "required_inputs": [
         "/outputs/main",
         "/evidence/page_ids",
+        "/evidence/platforms",
+        "/evidence/flows",
         "/evidence/views",
         "/evidence/files"
       ]

@@ -4,7 +4,7 @@
   "name": "refactor",
   "version": "0.5.0",
   "status": "experimental",
-  "stack_version": "0.95.0",
+  "stack_version": "0.96.0",
   "channel": "release",
   "dependencies": [
     {
@@ -74,7 +74,7 @@
     },
     {
       "name": "record-evidence",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "status": "experimental"
     },
     {
@@ -155,8 +155,8 @@
     "src/evals/build/rubric.json": "b012f2ad83283c56539e0ce519ed90b539810da9486087ecfb0c41ca8b40f1cb",
     "src/evals/create-docs/checks.py": "8c9e51b583a1430d504f642ebd1541d8ce73999c85376f77cd0c6078339660c3",
     "src/evals/create-docs/rubric.json": "226da47f0db0f452d3a7ac24a780a2dbb751c21e4f7b26e97c56f19893e384c2",
-    "src/evals/record-evidence/checks.py": "32f469df9ea051ad262e0767911658a142b52da8f1defce18b10a612c16eb5ba",
-    "src/evals/record-evidence/rubric.json": "5e5b62e3a41309b365a28133cfe3b0aa889da7b9db6cf629a4ac8cb2afd6d470",
+    "src/evals/record-evidence/checks.py": "d9d559232018f90ce156c6f600406920680076f276fa4d7dfbd31b567bf9e33c",
+    "src/evals/record-evidence/rubric.json": "eaadcc81d7775853055d70f06ca5173a6fd731111485a9f0ec132c2e0a0879d4",
     "src/evals/refactor/checks.py": "cf119ea54ac7c6ab596fab93658db7c23378dda483c5eb87dce7dae684f37811",
     "src/evals/refactor/rubric.json": "f8e417fbecefbc8a5faa9e1b9134d53e72eb452271fc34eb52d86cb36784958f",
     "src/guidelines/aesthetics/accessibility.md": "0f006685f74b05b7042eb1d04bc4a7a5d6e0c65fd6834c857246117148470907",
@@ -246,8 +246,8 @@
     "src/skills/mind-wandering/references/measuring-creativity.md": "16b609160b6eb851194d074fedb6f18e9d9cffc3618cbfe0baed1a0968409074",
     "src/skills/mind-wandering/references/research-incubation.md": "0173515d567219704de892cc22b3f07b42b2d62fdd733b16d715d53c46d16e18",
     "src/skills/pre-mortem/SKILL.md.tmpl": "6afb69cfcf149097fa55050240040d795be000e63b42f0c2d56da028cece7731",
-    "src/skills/record-evidence/SKILL.md.tmpl": "c0ea7f68ad9e47da0a43da13d597470fd3b500f15b5a0e76497d5f9d31634a0a",
-    "src/skills/record-evidence/templates/SITEMAP.md": "b27afbdf1ea8eeb178e0ca56629027d979db94e3e634414501b58f72a5aa7c44",
+    "src/skills/record-evidence/SKILL.md.tmpl": "0202695a0c4475831691315f2e6818f6f767129f480647a81b32d42878b8bd56",
+    "src/skills/record-evidence/templates/SITEMAP.md": "42f668959182898eeb9e36918d916e46e1782b3db716fbbed6fbb560a9b416c1",
     "src/skills/refactor/SKILL.md.tmpl": "d38c33cab2c6722660c89042842da6b267be7e849cf39997cdab06643bb71e59",
     "src/skills/refactor/references/component-decisions.md": "d3975eab8a397c17784c44435f84c67fa213cf660faa32058376da7a5c80b784",
     "src/skills/refactor/references/verification.md": "dfe1e25679f8b40efe139406878dcffb31b353f2e56f1933f21c2aaa6b7ab5ee",
@@ -304,11 +304,11 @@
       "mode": 420
     },
     "references/_stack/evals/record-evidence/checks.py": {
-      "sha256": "32f469df9ea051ad262e0767911658a142b52da8f1defce18b10a612c16eb5ba",
+      "sha256": "d9d559232018f90ce156c6f600406920680076f276fa4d7dfbd31b567bf9e33c",
       "mode": 420
     },
     "references/_stack/evals/record-evidence/rubric.json": {
-      "sha256": "5e5b62e3a41309b365a28133cfe3b0aa889da7b9db6cf629a4ac8cb2afd6d470",
+      "sha256": "eaadcc81d7775853055d70f06ca5173a6fd731111485a9f0ec132c2e0a0879d4",
       "mode": 420
     },
     "references/_stack/evals/refactor/checks.py": {
@@ -668,11 +668,11 @@
       "mode": 420
     },
     "references/_stack/skills/record-evidence/instructions.md": {
-      "sha256": "cfe3c497de366b3738384ec0e76701c03309c265be386460678a626f80ee12dd",
+      "sha256": "d93b19558ef3d0674d286ea401c31fa1324267c707a6186a95f7cb3799560dab",
       "mode": 420
     },
     "references/_stack/skills/record-evidence/templates/SITEMAP.md": {
-      "sha256": "b27afbdf1ea8eeb178e0ca56629027d979db94e3e634414501b58f72a5aa7c44",
+      "sha256": "42f668959182898eeb9e36918d916e46e1782b3db716fbbed6fbb560a9b416c1",
       "mode": 420
     },
     "references/_stack/skills/refactor/instructions.md": {
@@ -776,7 +776,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "d4777ed910e8f4126cd32a5260813540cd10c5afd9b229e771a2590359a9ec25",
+      "sha256": "8e0fcf883e7d01d079e9699807a2cccda14ed438c7ed7e6067c564c00671cf44",
       "mode": 420
     }
   }
