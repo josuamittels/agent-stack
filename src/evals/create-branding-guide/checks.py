@@ -21,7 +21,7 @@ def check_guide(record):
     guide = record.get("outputs", {}).get("main")
     result = dict(step="Brand handoff", aspect="Section order and token integrity",
                   expected="Ordered guide with registered sources and typed, resolving tokens",
-                  evidence=["/outputs/main"])
+                  evidence=["/outputs/main", "/outputs/voice"])
     if not isinstance(guide, str):
         return dict(result, status="unverified", observed="Missing guide")
     parts = re.split(r"^## (.+?)\s*$", guide, flags=re.M)
@@ -29,6 +29,11 @@ def check_guide(record):
     errors = []
     if parts[1::2] != SECTIONS:
         errors.append({"headings": parts[1::2]})
+    voice = record["outputs"].get("voice")
+    if not isinstance(voice, str) or not voice.strip():
+        errors.append("Missing voice profile")
+    if not re.search(r"(?<!!)\[[^\]\n]+\]\((?:\./)?voice-profile\.md\)", sections.get("Voice and tone", "")):
+        errors.append("Missing voice profile link under Voice and tone")
     sources = set()
     for row in rows(sections.get("Sources", "")):
         if row[0] == "ID":

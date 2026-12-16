@@ -4,11 +4,12 @@
   "checks": [
     {
       "id": "guide-contract",
-      "description": "All brand sections occur in template order and token rows resolve to registered sources and same-type, acyclic values.",
+      "description": "The guide links to a nonempty voice profile, all brand sections occur in template order and token rows resolve to registered sources and same-type, acyclic values.",
       "handler": "check_guide",
       "mandatory": true,
       "required_inputs": [
-        "/outputs/main"
+        "/outputs/main",
+        "/outputs/voice"
       ]
     },
     {

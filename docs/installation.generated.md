@@ -181,13 +181,13 @@ Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10
 
 Status: eligible experimental candidate.
 
-Extract a brand's visual identity, voice and behavior from a website or existing guidelines into a reusable Markdown brand guide for Design, Build and design systems.
+Extract a brand's visual identity, voice and behavior from a website or existing guidelines into a Markdown brand guide and a linked voice profile for Design, Build and design systems.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question create-branding-guide spawn-evals think-harder write -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question compose-voice-profile create-branding-guide interrogate mind-wandering research research-literature research-web spawn-evals think-deeper think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, spawn-evals, think-harder, write.
+Bundled dependencies: ask-user-question, compose-voice-profile, interrogate, mind-wandering, research, research-literature, research-web, spawn-evals, think-deeper, think-harder, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Access to brand materials or a website; Python >=3.10 for objective checks.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Access to brand materials or a website; Python >=3.10 for objective checks; Python >=3.10; source material access through available host tools; Host subagent tools for isolated librarian and sherlock workers; documented inline fallback when unavailable; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF font and geometry verification; EB Garamond fonts available to the PDF converter; web/API access for retrieval; optional OPENALEX_API_KEY; Web search and page-reading tools.
 
 ## create-cv
 
@@ -291,11 +291,11 @@ Status: eligible experimental candidate.
 
 Co-create a new brand from scratch through founder dialogue, market research and contrasting visual and verbal directions. Choose a direction together and turn it into BRAND.md.
 
-`npx skills add josuamittels/agent-stack --skill ask-user-question create-branding-guide discover-branding interrogate mind-wandering pre-mortem research-market research-web spawn-evals think-deeper think-harder write -a codex`
+`npx skills add josuamittels/agent-stack --skill ask-user-question compose-voice-profile create-branding-guide discover-branding interrogate mind-wandering pre-mortem research research-literature research-market research-web spawn-evals think-deeper think-harder write -a codex`
 
-Bundled dependencies: ask-user-question, create-branding-guide, interrogate, mind-wandering, pre-mortem, research-market, research-web, spawn-evals, think-deeper, think-harder, write.
+Bundled dependencies: ask-user-question, compose-voice-profile, create-branding-guide, interrogate, mind-wandering, pre-mortem, research, research-literature, research-market, research-web, spawn-evals, think-deeper, think-harder, write.
 
-Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Access to brand materials or a website; Python >=3.10 for objective checks; User input or delegated decisions; Web access for new market research; Python >=3.10; source material access through available host tools; Web search and access to original sources; Python >=3.10 for coverage checks; Web search and page-reading tools.
+Requirements: Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present; Access to brand materials or a website; Python >=3.10 for objective checks; User input or delegated decisions; Web access for new market research; Python >=3.10; source material access through available host tools; Host subagent tools for isolated librarian and sherlock workers; documented inline fallback when unavailable; Pandoc for file exports; host-bundled LibreOffice for PDF; pypdf for PDF font and geometry verification; EB Garamond fonts available to the PDF converter; web/API access for retrieval; optional OPENALEX_API_KEY; Web search and access to original sources; Python >=3.10 for coverage checks; Web search and page-reading tools.
 
 ## draft-cover-letter
 

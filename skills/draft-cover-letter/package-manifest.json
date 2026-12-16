@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "536e889901dad4988db0cc5ad40c6d337e211c9b441991dad67a0677db037c84",
+  "catalog_sha256": "a9e32d1931c8de8d082fb2a037af4e7f620269177b690a4831ced349f0ea14a8",
   "name": "draft-cover-letter",
   "version": "2.0.1",
   "status": "stable",
-  "stack_version": "0.96.0",
+  "stack_version": "0.97.0",
   "channel": "release",
   "dependencies": [
     {
@@ -701,7 +701,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "51df392c78e919e748c67366da5e6970b63856260f370dc3dd0425dfe2051c67",
+      "sha256": "d31a5569e4706834775ed12800686d544dcd1fe33c12704cf45b615df6767a32",
       "mode": 420
     }
   }

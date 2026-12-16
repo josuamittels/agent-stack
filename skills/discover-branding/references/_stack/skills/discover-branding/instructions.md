@@ -1,9 +1,9 @@
 ---
 name: discover-branding
 description: "Co-create a new brand from scratch through founder dialogue, market research and contrasting visual and verbal directions. Choose a direction together and turn it into BRAND.md."
-version: "0.2.0"
+version: "0.3.0"
 created: "2026-12-15"
-updated: "2026-12-15"
+updated: "2026-12-17"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -82,9 +82,9 @@ Read back the proposed decision in the user's language. Include the direction na
 
 Write DISCOVERY.md using the shareable brief in the workshop template. Include only material suitable for the guide. Keep private notes and identifiable survey responses out. Record whether the direction is user-selected, delegated or provisional. Preserve the final direction name and positioning sentence as separate, plain-text lines.
 
-Invoke [Create Branding Guide](../create-branding-guide/instructions.md) as a helper with DISCOVERY.md as the established identity source, the intended applications, supporting evidence, authorized assets, constraints and destination. Request BRAND.md alongside the brief. Ask it to cite the brief in Sources, carry the direction name into Design brief and reproduce the positioning sentence in Positioning and audiences, each on its own plain-text line. Preserve decision status. New specifications remain proposals unless adopted. Missing logos stay identified as missing.
+Invoke [Create Branding Guide](../create-branding-guide/instructions.md) as a helper with DISCOVERY.md as the established identity source, the intended applications, supporting evidence, authorized assets, constraints and destination. Request BRAND.md and voice-profile.md alongside the brief. Ask it to cite the brief in Sources, carry the direction name into Design brief and reproduce the positioning sentence in Positioning and audiences, each on its own plain-text line. Preserve decision status. New specifications remain proposals unless adopted. Missing logos stay identified as missing.
 
-Review the returned guide against the decision and the examples. Resolve transcription errors and broken asset links. Return consequential creative changes to the user. If the helper is unavailable, preserve the brief and report the unfinished handoff.
+Review the returned guide and voice profile against the decision and the examples. Resolve transcription errors and broken asset links. Return consequential creative changes to the user. If the helper is unavailable, preserve the brief and report the unfinished handoff.
 
 For completed handoffs, supply output_files.brief and output_files.main for DISCOVERY.md and BRAND.md. Set evidence.direction and evidence.positioning to the two exact lines from the settled decision before writing the files.
 
@@ -94,4 +94,4 @@ When invoked as a helper, return to the owning workflow without separate evaluat
 
 ## Output
 
-Link DISCOVERY.md, BRAND.md, any accompanying sources/ folder and any market report produced. Summarize the choice, why it fits, what remains untested and the next observation that could change it. Make clear which decisions came from the user and which were delegated.
+Link directly to DISCOVERY.md, BRAND.md, voice-profile.md, any accompanying sources/ folder and any market report produced. Summarize the choice, why it fits, what remains untested and the next observation that could change it. Make clear which decisions came from the user and which were delegated.

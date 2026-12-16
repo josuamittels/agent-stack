@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "status": "pending",
+  "main_question": null,
+  "realm_of_interest": null,
+  "breadth_review": {
+    "moves": [],
+    "selection_rationale": null
+  },
+  "questions": []
+}

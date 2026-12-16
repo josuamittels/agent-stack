@@ -26,6 +26,8 @@ Describe the relationship to the reader, point of view, register, rhythm, senten
 
 Cover acquisition, first use, routine actions, success, failure and sensitive support. Mark written examples separately from quotations.
 
+For more detail, see the [full voice and tone profile](voice-profile.md).
+
 ## Marks and partnerships
 
 Identify the master artwork, wordmark, symbol, lockups, small-size variants, favicon and app icon. Give selection rules, proportions, exclusion zone with reference unit, minimum sizes by medium, placement, background treatments, reversals, partner order, attribution and prohibited alterations. Cite each available variant by asset ID and link its master in the asset register. Identify missing artwork.

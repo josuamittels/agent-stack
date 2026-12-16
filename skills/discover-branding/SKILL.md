@@ -5,9 +5,9 @@ description: Co-create a new brand from scratch through founder dialogue, market
   together and turn it into BRAND.md.
 license: MIT
 metadata:
-  version: 0.2.0
+  version: 0.3.0
   status: experimental
-  stack-version: 0.96.0
+  stack-version: 0.97.0
   distribution: release
 ---
 

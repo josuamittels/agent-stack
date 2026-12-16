@@ -352,6 +352,7 @@ skills:
   create-branding-guide:
     visibility: public
     required:
+      - compose-voice-profile
       - write
       - ask-user-question
       - think-harder

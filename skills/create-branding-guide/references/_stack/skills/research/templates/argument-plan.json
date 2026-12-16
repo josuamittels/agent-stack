@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "status": "pending",
+  "reader_knowledge": null,
+  "necessary_context": [],
+  "main_question": null,
+  "provisional_contribution": null,
+  "steps": [],
+  "gaps": []
+}

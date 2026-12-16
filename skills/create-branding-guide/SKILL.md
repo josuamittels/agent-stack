@@ -1,13 +1,13 @@
 ---
 name: create-branding-guide
 description: Extract a brand's visual identity, voice and behavior from a
-  website or existing guidelines into a reusable Markdown brand guide for
-  Design, Build and design systems.
+  website or existing guidelines into a Markdown brand guide and a linked voice
+  profile for Design, Build and design systems.
 license: MIT
 metadata:
-  version: 0.3.0
+  version: 0.4.0
   status: experimental
-  stack-version: 0.96.0
+  stack-version: 0.97.0
   distribution: release
 ---
 

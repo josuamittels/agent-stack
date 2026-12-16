@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "536e889901dad4988db0cc5ad40c6d337e211c9b441991dad67a0677db037c84",
+  "catalog_sha256": "a9e32d1931c8de8d082fb2a037af4e7f620269177b690a4831ced349f0ea14a8",
   "name": "productise",
   "version": "0.1.0",
   "status": "experimental",
-  "stack_version": "0.96.0",
+  "stack_version": "0.97.0",
   "channel": "release",
   "dependencies": [
     {
@@ -729,7 +729,7 @@
       "mode": 420
     },
     "references/_stack/skills/skill-issue/instructions.md": {
-      "sha256": "cf9356c9ed458a364a09400360a0490005a1c1bc3a8f96f7e9d2fe27cc656c5c",
+      "sha256": "e432d768ec8cb9f738ff0fe5d812f489ec4771fb80dfeb5ec3950a61a74ca205",
       "mode": 420
     },
     "references/_stack/skills/spawn-evals/instructions.md": {
@@ -801,7 +801,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "4084ed6aed70917818fcfe0210294e02c1b58d32890e2fc2110fa75bab9703f7",
+      "sha256": "a3f9f83ee16ae3c774d05942c73a880d5cb1b11bf5aa4bb8a7f0ffe712e41968",
       "mode": 420
     }
   }
