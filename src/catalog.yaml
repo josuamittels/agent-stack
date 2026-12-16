@@ -3,6 +3,36 @@ repository: josuamittels/agent-stack
 runtime:
   - runtime/paths.py
 skills:
+  animate-svg:
+    visibility: public
+    required: [write, ask-user-question, think-harder]
+    conditional: [spawn-evals]
+    optional: []
+    routes: []
+    files:
+      - skills/animate-svg/SKILL.md.tmpl
+    resources:
+      - guidelines/aesthetics/accessibility.md
+      - guidelines/aesthetics/colour.md
+      - guidelines/aesthetics/composition.md
+      - guidelines/aesthetics/haptics.md
+      - guidelines/aesthetics/iconography.md
+      - guidelines/aesthetics/infographics.md
+      - guidelines/aesthetics/interaction.md
+      - guidelines/aesthetics/motion.md
+      - guidelines/aesthetics/reference.md
+      - guidelines/aesthetics/references/apple-human-interface-guidelines/fundamentals/design-principles.md
+      - guidelines/aesthetics/references/composition/grid-structures.svg
+      - guidelines/aesthetics/references/composition/space-relationships.svg
+      - guidelines/aesthetics/references/iconography/construction.svg
+      - guidelines/aesthetics/sound.md
+      - guidelines/aesthetics/typography.md
+      - guidelines/coding/mermaid.md
+    evaluations: [animate-svg]
+    hosts: [codex, claude-code, chatgpt-work]
+    requirements:
+      - SVG renderer for playback review and Python >=3.10 for structural checks
+    fallback: Return complete SVG markup and identify any unverified playback behavior.
   audit-accessibility:
     visibility: public
     required:
@@ -1412,6 +1442,7 @@ skills:
       - create-guidelines
       - create-sitemap
       - create-skill
+      - animate-svg
       - generate-historic-portrait
       - index-minecraft-modpack
       - create-minecraft-textures-spec

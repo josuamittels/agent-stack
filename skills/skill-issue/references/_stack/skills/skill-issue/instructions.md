@@ -4,6 +4,7 @@ Choose the smallest sufficient installed capability for the user’s outcome. Ho
 
 ## Catalog
 
+- **animate-svg** (experimental): Animate an existing SVG logo, symbol, icon, or illustration in a requested style. Use for seamless loops, one-shot reveals, and motion refinements to supplied SVG artwork.
 - **answer-interview** (stable): Draft concise, evidence-backed answers to job application and interview questions from career context and a target job description, respecting exact word or character limits.
 - **ask-user-question** (stable): Prepare, deliver, and interpret any task question for the user, including direct permission gates. Use Think Harder first only when context, evidence, or a reasonable default might resolve the gap.
 - **audit-accessibility** (experimental): Audit a supplied interface, design, infographic, document, or media artifact against applicable accessibility standards. Fill a modular report.md with evidenced criterion outcomes, transparent scores, and prioritized remediation and verification actions.

@@ -21,6 +21,7 @@ export default {
 	"create-minecraft-textures-spec": "Create Minecraft Textures Spec",
 	"generate-minecraft-skin": "Generate Minecraft Skin",
 	"generate-minecraft-textures": "Generate Minecraft Textures",
+	"animate-svg": "Animate SVG",
 	"generate-historic-portrait": "Generate Historic Portrait",
 	"research": "Research",
 	"research-market": "Research Market",

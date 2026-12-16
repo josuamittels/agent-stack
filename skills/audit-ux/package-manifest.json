@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "18f5acb12ce251642bbfad711da34a162b8b7fad389873a854d3fea67585a758",
+  "catalog_sha256": "31b6efebb1b6ef7613f13c3580e649fc1f91d7c8432969e3dbc8296c0a0c5127",
   "name": "audit-ux",
   "version": "0.4.0",
   "status": "experimental",
-  "stack_version": "0.87.0",
+  "stack_version": "0.88.0",
   "channel": "release",
   "dependencies": [
     {
@@ -60,7 +60,7 @@
     "src/guidelines/aesthetics/iconography.md": "2f6d0633adf3be868885ab18122179ef9d67864135f018d35a4fd00ace64a7a3",
     "src/guidelines/aesthetics/infographics.md": "23ccc6bb19d5da6a0c222c77d2bdbea368e923e05ddfb57742fc9836f5c7413e",
     "src/guidelines/aesthetics/interaction.md": "da10d15d7a45d4adbae6d1d07174998d8f891a39e3d86071c236add01ebc07f9",
-    "src/guidelines/aesthetics/motion.md": "664a9b5cc661d8206a6c8fb65e0b789f737c7cebdeb3c69637acc59b08b98e5b",
+    "src/guidelines/aesthetics/motion.md": "7694384a906c5f51a59d2e5d5d0a1750fc44b412ecdd4c4f57bede3d83707108",
     "src/guidelines/aesthetics/reference.md": "778dcf7dc1d8a1f881d94c474d3cdc357c77c439d7c7f64446b51656d9dcfa24",
     "src/guidelines/aesthetics/references/apple-human-interface-guidelines/fundamentals/design-principles.md": "ef3722b2cc7c7e1645c34cb34e704d625682586667c07065b620d3ec93cd4120",
     "src/guidelines/aesthetics/references/composition/grid-structures.svg": "ede0541f58ff2c1bb5c3f8da7ac03c8a43fe1caedfb6437c40a0b686f5188b62",
@@ -144,7 +144,7 @@
       "mode": 420
     },
     "references/_stack/guidelines/aesthetics/motion.md": {
-      "sha256": "664a9b5cc661d8206a6c8fb65e0b789f737c7cebdeb3c69637acc59b08b98e5b",
+      "sha256": "7694384a906c5f51a59d2e5d5d0a1750fc44b412ecdd4c4f57bede3d83707108",
       "mode": 420
     },
     "references/_stack/guidelines/aesthetics/reference.md": {
@@ -276,7 +276,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "2a8d2f1d4637aade6220d468e115d975291f7effe2a73a4526f5b4794a950639",
+      "sha256": "1527e814591f9b1cf22b08ee39b1fa6583e6302993a34938138ba6b7b7d9eb73",
       "mode": 420
     }
   }

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "skill": "animate-svg",
+  "checks": [
+    {
+      "id": "svg-framing",
+      "description": "The SVG retains the original viewBox or uses the requested framing.",
+      "handler": "framing",
+      "mandatory": true,
+      "required_inputs": ["/outputs/main", "/evidence/source_svg", "/constraints/viewBox"]
+    },
+    {
+      "id": "svg-fragments",
+      "description": "IDs are unique and local href fragments resolve in the SVG.",
+      "handler": "fragments",
+      "mandatory": true,
+      "required_inputs": ["/outputs/main"]
+    }
+  ]
+}

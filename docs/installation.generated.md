@@ -9,6 +9,18 @@ npx skills add josuamittels/agent-stack --skill '*' -a claude-code
 
 Use `-g` for a user-wide installation. Project scope is the default.
 
+## animate-svg
+
+Status: eligible experimental candidate.
+
+Animate an existing SVG logo, symbol, icon, or illustration in a requested style. Use for seamless loops, one-shot reveals, and motion refinements to supplied SVG artwork.
+
+`npx skills add josuamittels/agent-stack --skill animate-svg ask-user-question spawn-evals think-harder write -a codex`
+
+Bundled dependencies: ask-user-question, spawn-evals, think-harder, write.
+
+Requirements: SVG renderer for playback review and Python >=3.10 for structural checks; Node.js >=22.20 for JavaScript helpers when present; Python >=3.10 for Python helpers when present.
+
 ## answer-interview
 
 Status: eligible stable candidate.

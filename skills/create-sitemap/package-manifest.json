@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "18f5acb12ce251642bbfad711da34a162b8b7fad389873a854d3fea67585a758",
+  "catalog_sha256": "31b6efebb1b6ef7613f13c3580e649fc1f91d7c8432969e3dbc8296c0a0c5127",
   "name": "create-sitemap",
   "version": "0.1.0",
   "status": "experimental",
-  "stack_version": "0.87.0",
+  "stack_version": "0.88.0",
   "channel": "release",
   "dependencies": [
     {
@@ -131,7 +131,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "91b71c1d9effd34fcbf931c4dd8d014bf15f150ebcaa9d04b59069b2f28fc9c5",
+      "sha256": "980367fb3f00c191bf51161707aed4ba22daf3556ab3dbcffff85710f4e73a48",
       "mode": 420
     }
   }

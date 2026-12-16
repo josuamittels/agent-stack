@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "18f5acb12ce251642bbfad711da34a162b8b7fad389873a854d3fea67585a758",
+  "catalog_sha256": "31b6efebb1b6ef7613f13c3580e649fc1f91d7c8432969e3dbc8296c0a0c5127",
   "name": "generate-historic-portrait",
   "version": "1.1.0",
   "status": "stable",
-  "stack_version": "0.87.0",
+  "stack_version": "0.88.0",
   "channel": "release",
   "dependencies": [
     {
@@ -126,7 +126,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "b32e0befc682bd9a6fceadbb15150615e849e795ced87bf07d83ff3b9c9f0cb3",
+      "sha256": "45527d5d14c0920e6cdf0072696ff6a5e8d2a46e50f229609002c89eb114d6be",
       "mode": 420
     }
   }

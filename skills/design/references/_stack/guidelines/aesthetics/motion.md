@@ -1,9 +1,9 @@
 ---
 name: motion-design
 description: "Comprehensive motion and animation reference for perception, timing, spacing, easing, springs, gesture physics, choreography, expressive identity, transitions, patterns, accessibility, motion systems, implementation, and evaluation."
-version: "0.3.0"
+version: "0.4.0"
 created: "2026-10-24"
-updated: "2026-11-11"
+updated: "2026-12-16"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -837,6 +837,17 @@ A pixel coordinate captured before scrolling is not automatically valid after sc
 Choose the smallest mechanism that supports the needed behavior. A library is justified by orchestration or interaction complexity, not by the existence of a fade. Do not use CSS-versus-JavaScript ideology as a performance test: properties, scheduling, and rendering work determine cost.
 
 Name the properties to transition instead of using `transition: all`. An unrelated layout, color, or visibility change should not acquire motion accidentally. Keep transform composition explicit: translation followed by rotation can produce a different trajectory from rotation followed by translation. Separate layers when one effect must not overwrite another effect's transform.
+
+### Animate SVG artwork
+
+Start with a complete static drawing. For an SVG loaded through an image element, keep styles and resources inside the file. Scripts and external resources can be unavailable. Scope selectors, IDs and keyframe names when embedding inline. Preserve the accessible name of meaningful artwork and keep decorative motion out of the reading order.
+
+- **Choose a pivot.** Put moving parts in a wrapper group so the artwork retains its original transform. Separate travel from rotation on nested groups. For CSS rotation around the object's center, set `transform-box: fill-box` and `transform-origin: center`. For a hinge, locate the joint in local coordinates. Check the extremes against the viewport, clip paths and filter regions.
+- **Trace a stroke.** Measure its length with `getTotalLength()` during authoring or normalize a dedicated reveal path with `pathLength="1"`. For the latter, use `stroke-dasharray: 1 1` and animate the unitless dash offset from 1 to 0. Check path direction, round caps and separate subpaths. Reveal a filled mark with a mask that follows its construction. Preserve the original paint and dash pattern.
+- **Morph a contour.** Match command types, order, winding and corresponding points. Inspect intermediate silhouettes for folds. If features cannot correspond cleanly, move intact parts or reveal them through a mask.
+- **Time the entire cycle.** Give related tracks a common period or exact subdivisions. Offset their phases within that period. A positive start delay alone will not insert a rest on each repeat. Put rests inside the timeline. For continuous rotation use a linear full turn. For a sway, ease to zero speed at each extreme and reverse smoothly. At the seam compare direction and speed as well as position, opacity, paint and dash phase. Avoid a one-frame reset on a visible stroke.
+- **Control playback.** Prefer CSS keyframes for simple transforms, opacity and strokes. Enable them inside `prefers-reduced-motion: no-preference` over the finished static pose. Use backwards fill during a delayed entrance to prevent a flash. For native SVG animation (SMIL), align `keyTimes` and values and supply one `keySplines` curve per interval in spline mode. Use `fill="freeze"` for a held finish. CSS animation rules do not stop SMIL. Select a static asset or disable the animated layer through the host when needed. Provide pause controls where required.
+- **Measure rendering cost.** Start with transforms and opacity. Check frame times in the target renderer before assuming compositing. If frames drop, reduce animated filter areas, path complexity or simultaneous repaints. Avoid applying `will-change` to every part.
 
 ### Animate layout without distorting meaning
 
