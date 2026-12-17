@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "a9e32d1931c8de8d082fb2a037af4e7f620269177b690a4831ced349f0ea14a8",
+  "catalog_sha256": "79ee4759ac90868e4e4c2c182fb2f22cb764399f73259fdd561de8c1e9a97127",
   "name": "generate-minecraft-skin",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "status": "experimental",
-  "stack_version": "0.97.0",
+  "stack_version": "0.98.0",
   "channel": "release",
   "dependencies": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "name": "generate-minecraft-skin",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "status": "experimental"
     },
     {
@@ -36,6 +36,7 @@
   "source_sha256": {
     "src/evals/generate-minecraft-skin/checks.py": "63c743ed60b6caf211d1c06a883386d92696fb4b7590b17af25760ce4637730f",
     "src/evals/generate-minecraft-skin/rubric.json": "d2b0d43b1facc85f09a7320b27727878e92c334f6f645fbcd4c6bcc249c15768",
+    "src/guidelines/aesthetics/pixel-art.md": "32a6d8007af4fb6e6d2a285b1875a95d3dba32b31a2d9b1a448b6167c95ed51c",
     "src/guidelines/languages/academia.md": "4f18e52d61ddbe1664e566d08cda1208444d0902751b9275c2f2382c369070b3",
     "src/guidelines/languages/dutch.md": "ce6b6233c053cd9d4ab32aee7140c358a08406dc26791b8d4dfa8ac1445f518a",
     "src/guidelines/languages/english.md": "056b41eafaf3c24334661e7f9a5fd507c95659b68683a08e7c4e70beb3ac627a",
@@ -43,7 +44,7 @@
     "src/guidelines/languages/german.md": "501388ee48fe3ffc805b23782e1067c8900e657a445aa11bc326f1dfb2fe0ce7",
     "src/runtime/paths.py": "8be0a2f6625aea6ec55df92b8b41ca3bc4881bb461f2e83a734125edfb237d27",
     "src/skills/ask-user-question/SKILL.md.tmpl": "e224156a4a0758b91409e0928c4a14c2493e2dca050fbbc11ff213289270f7d2",
-    "src/skills/generate-minecraft-skin/SKILL.md.tmpl": "4a9c201c5f49b5eab18c6e988a95f99b6eb0f929220d5536e5bad5fd2dc9933c",
+    "src/skills/generate-minecraft-skin/SKILL.md.tmpl": "8aba969386e45fbe29972568626658611589df633101b962e10f023b782db298",
     "src/skills/generate-minecraft-skin/scripts/render_preview.py": "d4fd6e8ab391a9d04afd8c7fc9017f0e15a22242473a3ec7006b3d6ea6a150d4",
     "src/skills/spawn-evals/SKILL.md.tmpl": "beb26a43391c960fd9137f2ef5e64bce2d2d1dda09466be3a29fac4a2fe8deb0",
     "src/skills/spawn-evals/references/package-setup.md": "ba3a4e17fc7756b77711630bc057de93804f15592f3676aa8d7bbbd64b42ccdf",
@@ -64,6 +65,10 @@
     },
     "references/_stack/evals/generate-minecraft-skin/rubric.json": {
       "sha256": "d2b0d43b1facc85f09a7320b27727878e92c334f6f645fbcd4c6bcc249c15768",
+      "mode": 420
+    },
+    "references/_stack/guidelines/aesthetics/pixel-art.md": {
+      "sha256": "32a6d8007af4fb6e6d2a285b1875a95d3dba32b31a2d9b1a448b6167c95ed51c",
       "mode": 420
     },
     "references/_stack/guidelines/languages/academia.md": {
@@ -95,7 +100,7 @@
       "mode": 420
     },
     "references/_stack/skills/generate-minecraft-skin/instructions.md": {
-      "sha256": "561a1c0f36a802adb73dbc9df6e1d82bd101d2174df46655963c0c4df2faeda1",
+      "sha256": "3b7c039f52a19fe693cd46fbc2d5d82d1dcf36fbb3072b7cf0ba3a2bab05a539",
       "mode": 420
     },
     "references/_stack/skills/generate-minecraft-skin/scripts/render_preview.py": {
@@ -131,7 +136,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "71d350976d623c8fe17f53af5e9c4eca5fe7bab6867467919f7193a0e1844288",
+      "sha256": "575ef64214f6b4f67d8a1564ee061940cada61571625dec9729319d02ed709b5",
       "mode": 420
     }
   }

@@ -264,6 +264,8 @@ flowchart LR
           aesthetics --- sound
           aesthetics --- haptics
           aesthetics --- interaction
+          pixel_art@{ shape: doc, label: "Pixel Art" }
+          aesthetics --- pixel_art
           aesthetics --- motion
       end
 
@@ -321,6 +323,7 @@ flowchart LR
     shape_product -.- product_guides
     shape_product -.- product_brief_template
     create_skill -.- skill_template
+    create_guidelines -.- pixel_art
     create_guidelines -.- product_guides
     create_guidelines -.- data_visualisation
     create_guidelines -.- minecraft_mod_development
@@ -373,6 +376,10 @@ flowchart LR
     index_minecraft_modpack -.- docs
     index_minecraft_modpack -.- english
     create_minecraft_textures_spec -.- minecraft_resource_packs
+    generate_minecraft_skin -.- pixel_art
+    generate_minecraft_textures -.- pixel_art
+    generate_minecraft_textures --> design
+    generate_minecraft_textures --> mind_wandering
     generate_minecraft_textures -.- minecraft_resource_packs
     generate_minecraft_textures --> create_minecraft_textures_spec
     audit_accessibility -.- accessibility_report
@@ -478,7 +485,7 @@ flowchart LR
     class index_minecraft_modpack,create_minecraft_textures_spec,generate_minecraft_skin,generate_minecraft_textures,animate_svg,generate_historic_portrait,productise,shape_product,tech_spec_skill,design_game,design_minecraft_mod,build_game,build_minecraft_mod,build,audit_design,audit_ux,audit_accessibility,setup_agent_stack,create_guidelines,research,research_market,interrogate,translate,compose_voice_profile,compose_career_profile,answer_interview,create_cv,draft_cover_letter,setup_career_stack,squish,create_skill,create_docs,ship skill
     class write method
     class analyse_ads,analyse_data,business_plan,cleanse_data,create_image_ads,design_shotgun,design_system,investor_deck,launch_ads,polish_video,product_video,prototype,steal,scrape_web,manage_ads,image_tools,video_tools,visualise_data,brainstorm,fresh_eyes planned
-    class data_visualisation,accessibility_report,ux_report,global_routing_template,host_targets,academia,english,german,dutch,french,cv_layout,typography,composition,colour,infographics,iconography,accessibility,sound,haptics,wireframes,motion,flutter,python,ts,sql,svg,mermaid,changelog,git,versioning,openalex_docs,research_resources,interrogate_resources,literature_qualification,journal_selection,aesthetics,erim_journals,skill_template,reference_template,router_template,agents_template,voice_profile_template,career_profile_template,career_workspace_agents,professional_voice_profile,decision_log_template,interaction document;
+    class data_visualisation,accessibility_report,ux_report,global_routing_template,host_targets,academia,english,german,dutch,french,cv_layout,typography,composition,colour,infographics,iconography,accessibility,sound,haptics,wireframes,motion,pixel_art,flutter,python,ts,sql,svg,mermaid,changelog,git,versioning,openalex_docs,research_resources,interrogate_resources,literature_qualification,journal_selection,aesthetics,erim_journals,skill_template,reference_template,router_template,agents_template,voice_profile_template,career_profile_template,career_workspace_agents,professional_voice_profile,decision_log_template,interaction document;
     class design_system_guide planned
     class java,minecraft_mod_development,minecraft_resource_packs document
     class tech_spec,tech_spec_template document

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "a9e32d1931c8de8d082fb2a037af4e7f620269177b690a4831ced349f0ea14a8",
+  "catalog_sha256": "79ee4759ac90868e4e4c2c182fb2f22cb764399f73259fdd561de8c1e9a97127",
   "name": "build-minecraft-mod",
   "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.97.0",
+  "stack_version": "0.98.0",
   "channel": "release",
   "dependencies": [
     {
@@ -89,7 +89,7 @@
     },
     {
       "name": "generate-minecraft-textures",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "status": "stable"
     },
     {
@@ -179,8 +179,8 @@
     "src/evals/create-docs/rubric.json": "226da47f0db0f452d3a7ac24a780a2dbb751c21e4f7b26e97c56f19893e384c2",
     "src/evals/create-minecraft-textures-spec/checks.py": "5906f4ad32db5913c214380c6254ba8a019e4c65c04bf7578dc3707db0a3483d",
     "src/evals/create-minecraft-textures-spec/rubric.json": "69bd8b6afc5c6deadb833aed2e15447f28228e9bcf0d0498538b0b9f414ddd3d",
-    "src/evals/generate-minecraft-textures/checks.py": "84448d98271ae1cdbc0e51c27135516406991ff056108e986086e482c8dd6255",
-    "src/evals/generate-minecraft-textures/rubric.json": "b47b479bc0fcae631224ae54cb45f65970bb63f2f3bb67d15bd613a958d56ce0",
+    "src/evals/generate-minecraft-textures/checks.py": "0b7b87c17daa9d03f08d5bc7ceba25cd454f1de1e74797d7b006823099bdb75c",
+    "src/evals/generate-minecraft-textures/rubric.json": "88cbca5ed30b4b2afe8139f90781a08133aa569ee2d34b255cdb17dadd893e44",
     "src/evals/record-evidence/checks.py": "d9d559232018f90ce156c6f600406920680076f276fa4d7dfbd31b567bf9e33c",
     "src/evals/record-evidence/rubric.json": "eaadcc81d7775853055d70f06ca5173a6fd731111485a9f0ec132c2e0a0879d4",
     "src/guidelines/aesthetics/accessibility.md": "0f006685f74b05b7042eb1d04bc4a7a5d6e0c65fd6834c857246117148470907",
@@ -191,6 +191,7 @@
     "src/guidelines/aesthetics/infographics.md": "23ccc6bb19d5da6a0c222c77d2bdbea368e923e05ddfb57742fc9836f5c7413e",
     "src/guidelines/aesthetics/interaction.md": "da10d15d7a45d4adbae6d1d07174998d8f891a39e3d86071c236add01ebc07f9",
     "src/guidelines/aesthetics/motion.md": "7694384a906c5f51a59d2e5d5d0a1750fc44b412ecdd4c4f57bede3d83707108",
+    "src/guidelines/aesthetics/pixel-art.md": "32a6d8007af4fb6e6d2a285b1875a95d3dba32b31a2d9b1a448b6167c95ed51c",
     "src/guidelines/aesthetics/reference.md": "778dcf7dc1d8a1f881d94c474d3cdc357c77c439d7c7f64446b51656d9dcfa24",
     "src/guidelines/aesthetics/references/apple-human-interface-guidelines/fundamentals/design-principles.md": "ef3722b2cc7c7e1645c34cb34e704d625682586667c07065b620d3ec93cd4120",
     "src/guidelines/aesthetics/references/composition/grid-structures.svg": "ede0541f58ff2c1bb5c3f8da7ac03c8a43fe1caedfb6437c40a0b686f5188b62",
@@ -267,7 +268,12 @@
     "src/skills/design-minecraft-mod/SKILL.md.tmpl": "e10a8a5da8d14cd53902be95c1766e21bc32bd98c5493d1a355a7c3de65da010",
     "src/skills/design/SKILL.md.tmpl": "59dc305d39067febd6665bafc0e14cac3fefffea5e692c9b928dc8bb5b19b841",
     "src/skills/design/templates/design-handoff.md": "8c403674b2a7aa321c7972d928365b301185e91c4292ad9953be9ec6fda83919",
-    "src/skills/generate-minecraft-textures/SKILL.md.tmpl": "8fd5b6b29d213e49b5018b78bd97a36ec48b6ecdda5dd39a4a9ef2c3b57facf8",
+    "src/skills/generate-minecraft-textures/SKILL.md.tmpl": "26db0c99ca41cdf74b74ecc88b51ffab7020ccbe6a5bc7d0e6ed8f307a8d6f7c",
+    "src/skills/generate-minecraft-textures/references/gui.md": "3d66791f34826a7228cd0d5e4d1beda34e6e44c69ba4e460134b8a598d996320",
+    "src/skills/generate-minecraft-textures/references/production.md": "709144865ba9292532e118f0075a0c39088b19324e0245387d4595a2a0c06f4f",
+    "src/skills/generate-minecraft-textures/scripts/build_gallery.py": "dead8fb4d1b27f1670cf7ceaad2fae7c21f68a72b8ffea3fff7cd54e90e01daa",
+    "src/skills/generate-minecraft-textures/scripts/check_archive.py": "cc3c55ca9ff057f132a7b81f4554d5ebd0c9acbec4e34dd829b8f7c3dbdcbec9",
+    "src/skills/generate-minecraft-textures/scripts/check_gui.py": "9e92b1e6f7dd5f22d4ef3907b6e914753f2c46391874c7a1986d53d7c7a68229",
     "src/skills/generate-minecraft-textures/scripts/check_surfaces.py": "f6eaf9695ce0bf497d31c970ca98bd70275f4bf3b0872d5cd24e416acde184af",
     "src/skills/mind-wandering/SKILL.md.tmpl": "1fa5ac2b2eb8c748e2c518ca4398883bfa6de1a6ec083bdb4d4d1c54a7fc93dd",
     "src/skills/mind-wandering/references/agent-translation-human-creativity-techniques.md": "2f52476f9a6f0564a88cc01b3917d5248650b70ac0d3f51205dc8d23566203bc",
@@ -347,11 +353,11 @@
       "mode": 420
     },
     "references/_stack/evals/generate-minecraft-textures/checks.py": {
-      "sha256": "84448d98271ae1cdbc0e51c27135516406991ff056108e986086e482c8dd6255",
+      "sha256": "0b7b87c17daa9d03f08d5bc7ceba25cd454f1de1e74797d7b006823099bdb75c",
       "mode": 420
     },
     "references/_stack/evals/generate-minecraft-textures/rubric.json": {
-      "sha256": "b47b479bc0fcae631224ae54cb45f65970bb63f2f3bb67d15bd613a958d56ce0",
+      "sha256": "88cbca5ed30b4b2afe8139f90781a08133aa569ee2d34b255cdb17dadd893e44",
       "mode": 420
     },
     "references/_stack/evals/record-evidence/checks.py": {
@@ -392,6 +398,10 @@
     },
     "references/_stack/guidelines/aesthetics/motion.md": {
       "sha256": "7694384a906c5f51a59d2e5d5d0a1750fc44b412ecdd4c4f57bede3d83707108",
+      "mode": 420
+    },
+    "references/_stack/guidelines/aesthetics/pixel-art.md": {
+      "sha256": "32a6d8007af4fb6e6d2a285b1875a95d3dba32b31a2d9b1a448b6167c95ed51c",
       "mode": 420
     },
     "references/_stack/guidelines/aesthetics/reference.md": {
@@ -699,7 +709,27 @@
       "mode": 420
     },
     "references/_stack/skills/generate-minecraft-textures/instructions.md": {
-      "sha256": "ff3c6540dad8d12f6540e3eab8c25553ae2842ccee171da941a35d1f1e5464fe",
+      "sha256": "95a9599d0b51b11082d2e6afaa27f0ac9876b65ae047a01a15afccff1a6d5f6b",
+      "mode": 420
+    },
+    "references/_stack/skills/generate-minecraft-textures/references/gui.md": {
+      "sha256": "3d66791f34826a7228cd0d5e4d1beda34e6e44c69ba4e460134b8a598d996320",
+      "mode": 420
+    },
+    "references/_stack/skills/generate-minecraft-textures/references/production.md": {
+      "sha256": "709144865ba9292532e118f0075a0c39088b19324e0245387d4595a2a0c06f4f",
+      "mode": 420
+    },
+    "references/_stack/skills/generate-minecraft-textures/scripts/build_gallery.py": {
+      "sha256": "dead8fb4d1b27f1670cf7ceaad2fae7c21f68a72b8ffea3fff7cd54e90e01daa",
+      "mode": 420
+    },
+    "references/_stack/skills/generate-minecraft-textures/scripts/check_archive.py": {
+      "sha256": "cc3c55ca9ff057f132a7b81f4554d5ebd0c9acbec4e34dd829b8f7c3dbdcbec9",
+      "mode": 420
+    },
+    "references/_stack/skills/generate-minecraft-textures/scripts/check_gui.py": {
+      "sha256": "9e92b1e6f7dd5f22d4ef3907b6e914753f2c46391874c7a1986d53d7c7a68229",
       "mode": 420
     },
     "references/_stack/skills/generate-minecraft-textures/scripts/check_surfaces.py": {
@@ -831,7 +861,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "bb15030f1f92a6deed95b443b6b67691751f8bc6252330973abd2414fe940d4c",
+      "sha256": "be0f9399aaa7fdf3c7a2e7dc75423b1e2d5c99c97672059cba6d328002a180eb",
       "mode": 420
     }
   }

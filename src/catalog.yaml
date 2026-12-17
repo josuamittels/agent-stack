@@ -708,6 +708,7 @@ skills:
       - guidelines/aesthetics/infographics.md
       - guidelines/aesthetics/interaction.md
       - guidelines/aesthetics/motion.md
+      - guidelines/aesthetics/pixel-art.md
       - guidelines/aesthetics/reference.md
       - guidelines/aesthetics/references/apple-human-interface-guidelines/fundamentals/design-principles.md
       - guidelines/aesthetics/references/composition/grid-structures.svg
@@ -901,7 +902,8 @@ skills:
     files:
       - skills/generate-minecraft-skin/SKILL.md.tmpl
       - skills/generate-minecraft-skin/scripts/render_preview.py
-    resources: []
+    resources:
+      - guidelines/aesthetics/pixel-art.md
     evaluations:
       - generate-minecraft-skin
     hosts:
@@ -920,13 +922,21 @@ skills:
       - think-harder
     conditional:
       - create-minecraft-textures-spec
+      - design
+      - mind-wandering
       - spawn-evals
     optional: []
     routes: []
     files:
       - skills/generate-minecraft-textures/SKILL.md.tmpl
       - skills/generate-minecraft-textures/scripts/check_surfaces.py
+      - skills/generate-minecraft-textures/references/production.md
+      - skills/generate-minecraft-textures/references/gui.md
+      - skills/generate-minecraft-textures/scripts/check_gui.py
+      - skills/generate-minecraft-textures/scripts/check_archive.py
+      - skills/generate-minecraft-textures/scripts/build_gallery.py
     resources:
+      - guidelines/aesthetics/pixel-art.md
       - guidelines/apps/minecraft/mod-development.md
       - guidelines/apps/minecraft/resource-packs.md
       - guidelines/coding/java.md
@@ -938,7 +948,7 @@ skills:
       - chatgpt-work
     requirements:
       - Image inspection and raster editing or generation
-      - Pillow for decorated surface checks and previews
+      - Pillow >=10.1 for GUI and decorated surface checks and previews
       - Python >=3.10 for objective checks
     fallback: Report missing tools or evidence and return only verified work.
   interrogate:

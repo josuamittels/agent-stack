@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stack_version": "0.97.0",
+  "stack_version": "0.98.0",
   "channel": "release",
   "skills": [
     "animate-svg",

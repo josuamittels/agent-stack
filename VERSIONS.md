@@ -6,7 +6,7 @@ This file records the coordinated version of the Agent Stack and snapshots the v
 
 | Field | Value |
 | --- | --- |
-| Version | `0.97.0` |
+| Version | `0.98.0` |
 | Status | `experimental` |
 | Recorded | `2026-12-17` |
 | Release date | Not released |
@@ -29,6 +29,7 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Reference | `src/guidelines/aesthetics/infographics.md` | `0.1.0` | `experimental` |
 | Reference | `src/guidelines/aesthetics/interaction.md` | `0.3.0` | `experimental` |
 | Reference | `src/guidelines/aesthetics/motion.md` | `0.4.0` | `experimental` |
+| Reference | `src/guidelines/aesthetics/pixel-art.md` | `0.1.0` | `experimental` |
 | Reference | `src/guidelines/aesthetics/reference.md` | `0.2.0` | `experimental` |
 | Reference | `src/guidelines/aesthetics/sound.md` | `0.2.0` | `experimental` |
 | Reference | `src/guidelines/aesthetics/typography.md` | `0.3.0` | `experimental` |
@@ -90,8 +91,8 @@ Component versions and statuses below are snapshots of each artifact's frontmatt
 | Skill | `src/skills/discover-branding/SKILL.md.tmpl` | `0.3.0` | `experimental` |
 | Skill | `src/skills/draft-cover-letter/SKILL.md.tmpl` | `2.0.1` | `stable` |
 | Skill | `src/skills/generate-historic-portrait/SKILL.md.tmpl` | `1.1.0` | `stable` |
-| Skill | `src/skills/generate-minecraft-skin/SKILL.md.tmpl` | `0.3.0` | `experimental` |
-| Skill | `src/skills/generate-minecraft-textures/SKILL.md.tmpl` | `1.1.0` | `stable` |
+| Skill | `src/skills/generate-minecraft-skin/SKILL.md.tmpl` | `0.4.0` | `experimental` |
+| Skill | `src/skills/generate-minecraft-textures/SKILL.md.tmpl` | `1.2.0` | `stable` |
 | Reference | `src/skills/interrogate/references/dossier.md` | `0.1.0` | `experimental` |
 | Skill | `src/skills/interrogate/SKILL.md.tmpl` | `0.1.1` | `experimental` |
 | Discipline | `src/skills/mind-wandering/SKILL.md.tmpl` | `0.3.0` | `experimental` |

@@ -21,6 +21,16 @@
         "/evidence/surface_targets",
         "/evidence/surface_results"
       ]
+    },
+    {
+      "id": "gui-bindings",
+      "description": "Each planned GUI binding has successful sheet checks and the required rendered state set.",
+      "handler": "check_gui_coverage",
+      "mandatory": true,
+      "required_inputs": [
+        "/evidence/gui_targets",
+        "/evidence/gui_results"
+      ]
     }
   ]
 }

@@ -1,9 +1,9 @@
 ---
 name: generate-minecraft-textures
 description: "Create a Minecraft resource pack from an art brief, extend or modify an existing pack in its own style, or generate a single game-ready texture for a user or calling skill."
-version: "1.1.0"
+version: "1.2.0"
 created: "2026-12-14"
-updated: "2026-12-15"
+updated: "2026-12-17"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -45,11 +45,21 @@ Send older plans through the spec skill to add version 2 composition records. Re
 
 **Single texture.** Use the supplied purpose, style and layout. Return only the requested image and required companions.
 
+### Direct the artwork
+
+For collections, significant extensions or iterative designs, follow [production and review](references/production.md). Record the visual rules, accepted examples, exclusions and individual design intent before scaling. For an original direction use [Design](../design/SKILL.md.tmpl) to explore distinct compositions. If the results converge on generic recolors, use [Mind Wandering](../mind-wandering/SKILL.md.tmpl) to explore tools, materials and mechanisms, then test the ideas on the actual grid. Preserve the accepted design for a technical fix. Keep a simple one-off's decisions inline.
+
+### Compose interfaces and shared GUI components
+
+For GUI jobs only, follow [GUI composition](references/gui.md) before drawing. Resolve each consumer's geometry and required states with the spec workflow. Freeze a separate review contract, assemble canonical components first and protect functional regions. Block only unresolved bindings. Rebuild and recheck all affected derivatives when their inputs change.
+
 ### 2. Make the textures
+
+For pixel art jobs, read [Pixel Art](../../guidelines/aesthetics/pixel-art.md) before drawing. Match cluster size, contrast and material cues to the approved set. Use the relevant tile, item or animation checks during preview. Preserve the specification and resource-pack rules for masks, hosts and layout.
 
 Process jobs in order, respecting dependencies, output paths, formats, dimensions, alpha, layout and companion instructions. Use the job's style references and the shared art direction. Skip inherited and excluded targets. Report blocked targets and send contradictions back for spec correction before drawing affected assets.
 
-Use an available raster editor, image-generation tool or pixel drawing workflow appropriate to the brief. Work on the target grid for pixel art. For a painted pack, preserve brush scale and edge treatment across adjacent surfaces. Export each finished texture at the contracted dimensions with the required transparency, tint masks, UV islands or animation frames. Inspect the exported image at native scale beside its reference. Tile repeating surfaces in both axes, preview mapped faces on their geometry, and compare state variants or animation loops as applicable. Correct seams, halos, orientation errors and lost silhouettes before continuing.
+Use an available raster editor, image-generation tool or pixel drawing workflow appropriate to the brief. For a painted pack, preserve brush scale and edge treatment across adjacent surfaces. Export each finished texture at the contracted dimensions with the required transparency, tint masks, UV islands or animation frames. Inspect the exported image at native scale beside its reference. Tile repeating surfaces in both axes, preview mapped faces on their geometry, and compare state variants or animation loops as applicable. Correct seams, halos, orientation errors and lost silhouettes before continuing.
 
 ### Compose deposits and coatings
 
@@ -59,9 +69,13 @@ Draw compatible foregrounds once per family on transparency at the target grid. 
 
 ### 3. Integrate and verify
 
-For a new pack, build the target edition's folder or archive with its version-appropriate metadata at the root. For an add-on, deliver a higher-priority overlay containing the new or changed files and required declarations. Leave inherited resources in their source packs. For a requested direct edit, apply the scoped changes to the supplied working pack and preserve unrelated files. Follow the guide's distribution guidance before including third-party assets. For a loose asset, use the caller's destination and return its integration details directly.
+For existing ZIPs, use the [archive procedure](references/production.md#preserve-archive-entries) before any replacement. For a new pack, build the target edition's folder or archive with its version-appropriate metadata at the root. For an add-on, deliver a higher-priority overlay containing the new or changed files and required declarations. Leave inherited resources in their source packs. For a requested direct edit, apply the scoped changes to the supplied working pack and preserve unrelated files. Follow the guide's distribution guidance before including third-party assets. For a loose asset, use the caller's destination and return its integration details directly.
 
 Reopen the delivered files or archive. Decode the images, measure their actual dimensions and check exact path case. Parse changed metadata and verify each changed reference resolves in the declared stack. Where a matching client is available, activate the pack in order, reload, inspect affected objects or states, and check the resource log. Report the client version and observed results, or the specific runtime check still open.
+
+For GUI jobs, run the [GUI checker](scripts/check_gui.py) as described in the GUI guide on the reopened delivery. Correct failures and repeat the applicable state previews. Supply independent planned binding IDs mapped to sorted required state names as `evidence.gui_targets` and the checker JSON as `evidence.gui_results`. Use two empty maps only for a scope without GUIs. Omit unavailable evidence and report the gap. Return these results on helper calls too.
+
+Review every distinct composition against its source and closest accepted peer at native and representative display scales. Rework the weakest pieces before delivery. For substantial collections build the [offline gallery](scripts/build_gallery.py) following the production guide. Record actual review coverage by composition and state separately from file counts.
 
 For decorated jobs, run [the surface checker](scripts/check_surfaces.py) with Python 3.10+ and Pillow, passing the spec file, reopened delivery root and separate review directory in that order. Extract archives to a clean root first. Place the independent masks and exact host snapshots at their planned review paths. Recheck their provenance against the effective pack or final host export. The checker compares decoded pixels and PNG metadata and writes native-grid previews. Correct failures and rerun. Missing evidence leaves the affected job unverified.
 
@@ -77,4 +91,4 @@ When invoked as a helper, return to the owning workflow without separate evaluat
 
 ## Output
 
-Return the installable pack, edited pack, overlay or individual texture. Include the paths or resource IDs, intended use, applicable versions and load order, scope covered, and remaining gaps. For a helper call, return the actual image, dimensions, required companion files and verification evidence to the owning skill. Keep working previews outside the runtime pack.
+Return the installable pack, edited pack, overlay or individual texture. Include the paths or resource IDs, intended use, applicable versions and load order, scope covered, and remaining gaps. For a helper call, return the actual image, dimensions, required companion files and verification evidence to the owning skill. Keep working previews outside the runtime pack. Report technical export, archive integrity, layout and shared pixels, visual and artistic review, explicit user approvals and actual client testing separately. Identify unreviewed states and affected assets. A simulation cannot establish runtime compatibility.

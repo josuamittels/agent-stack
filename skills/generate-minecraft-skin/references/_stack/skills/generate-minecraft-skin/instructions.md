@@ -1,9 +1,9 @@
 ---
 name: generate-minecraft-skin
 description: "Turn an idea, character description, picture or existing skin into an importable Minecraft player skin PNG for a specific edition, model and layer choice."
-version: "0.3.0"
+version: "0.4.0"
 created: "2026-12-15"
-updated: "2026-12-15"
+updated: "2026-12-17"
 author:
   - "Josua Mittelstaedt"
 references:
@@ -52,6 +52,8 @@ Default to current Java, classic arms, 64×64, layered, without a cape. Keep an 
 Check [skin history](https://minecraft.wiki/w/Skin) and [import instructions](https://www.minecraft.net/en-us/article/what-is-minecraft-skin) for unusual versions or platforms. Verify snapshots, historical Bedrock, console restrictions and custom loaders individually. Report unsupported or unverified targets explicitly. Offer a compatible fallback and get agreement if it changes a requirement.
 
 ### 2. Translate the concept
+
+Read [Pixel Art](../../guidelines/aesthetics/pixel-art.md) before drawing. Apply its cluster and color guidance to the reference, then use its Minecraft skin section to check the face, sleeve width and raised details on the chosen model.
 
 Identify the defining silhouette, palette and recognizable details. Assign each to a face before drawing. For example, wrap a scarf around the torso sides and continue its tails down the back. Infer unseen surfaces from adjacent materials. Preserve intentional asymmetry from the wearer's perspective. Keep essential features visible with overlays disabled. Reserve raised pixels for details such as bangs, cuffs and hems.
 

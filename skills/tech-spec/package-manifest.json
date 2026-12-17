@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "a9e32d1931c8de8d082fb2a037af4e7f620269177b690a4831ced349f0ea14a8",
+  "catalog_sha256": "79ee4759ac90868e4e4c2c182fb2f22cb764399f73259fdd561de8c1e9a97127",
   "name": "tech-spec",
   "version": "0.2.0",
   "status": "experimental",
-  "stack_version": "0.97.0",
+  "stack_version": "0.98.0",
   "channel": "release",
   "dependencies": [
     {
@@ -118,6 +118,7 @@
     "src/guidelines/aesthetics/infographics.md": "23ccc6bb19d5da6a0c222c77d2bdbea368e923e05ddfb57742fc9836f5c7413e",
     "src/guidelines/aesthetics/interaction.md": "da10d15d7a45d4adbae6d1d07174998d8f891a39e3d86071c236add01ebc07f9",
     "src/guidelines/aesthetics/motion.md": "7694384a906c5f51a59d2e5d5d0a1750fc44b412ecdd4c4f57bede3d83707108",
+    "src/guidelines/aesthetics/pixel-art.md": "32a6d8007af4fb6e6d2a285b1875a95d3dba32b31a2d9b1a448b6167c95ed51c",
     "src/guidelines/aesthetics/reference.md": "778dcf7dc1d8a1f881d94c474d3cdc357c77c439d7c7f64446b51656d9dcfa24",
     "src/guidelines/aesthetics/references/apple-human-interface-guidelines/fundamentals/design-principles.md": "ef3722b2cc7c7e1645c34cb34e704d625682586667c07065b620d3ec93cd4120",
     "src/guidelines/aesthetics/references/composition/grid-structures.svg": "ede0541f58ff2c1bb5c3f8da7ac03c8a43fe1caedfb6437c40a0b686f5188b62",
@@ -257,6 +258,10 @@
     },
     "references/_stack/guidelines/aesthetics/motion.md": {
       "sha256": "7694384a906c5f51a59d2e5d5d0a1750fc44b412ecdd4c4f57bede3d83707108",
+      "mode": 420
+    },
+    "references/_stack/guidelines/aesthetics/pixel-art.md": {
+      "sha256": "32a6d8007af4fb6e6d2a285b1875a95d3dba32b31a2d9b1a448b6167c95ed51c",
       "mode": 420
     },
     "references/_stack/guidelines/aesthetics/reference.md": {
@@ -576,7 +581,7 @@
       "mode": 420
     },
     "SKILL.md": {
-      "sha256": "f0717ef6d8fb3f6c4214f5f84cc80fb5516afe98a368f95d51f3e374916bcb9f",
+      "sha256": "2b03a47a62b6183473942b65d5ce154b77702743b8d4b6fed056ec82f7c8d3ad",
       "mode": 420
     }
   }

@@ -8,6 +8,7 @@ export default {
 	"infographics": "Infographics",
 	"interaction-design": "Interaction Design",
 	"motion-design": "Motion Design",
+	"pixel-art": "Pixel Art",
 	"sound-design": "Sound Design",
 	"typography": "Typography"
 }

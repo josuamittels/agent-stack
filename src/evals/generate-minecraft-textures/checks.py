@@ -46,3 +46,26 @@ def check_surface_coverage(record):
         "observed": results,
         "evidence": ["/evidence/surface_targets", "/evidence/surface_results"],
     }
+
+
+def check_gui_coverage(record):
+    targets = record["evidence"]["gui_targets"]
+    results = record["evidence"]["gui_results"]
+    status = "unverified"
+    if isinstance(targets, dict) and isinstance(results, dict):
+        if not targets and not results:
+            status = "not_applicable"
+        elif targets and all(
+            isinstance(key, str) and key and isinstance(states, list) and states
+            and all(isinstance(state, str) and state for state in states)
+            and states == sorted(set(states)) for key, states in targets.items()
+        ):
+            status = "pass" if results == targets else "fail"
+    return {
+        "status": status,
+        "step": "Compare GUI checker output with planned bindings and required states",
+        "aspect": "GUI sheet checks and preview coverage",
+        "expected": targets,
+        "observed": results,
+        "evidence": ["/evidence/gui_targets", "/evidence/gui_results"],
+    }

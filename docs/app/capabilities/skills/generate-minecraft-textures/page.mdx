@@ -3,7 +3,7 @@ title: "Generate Minecraft Textures"
 ---
 # Generate Minecraft Textures
 
-> **Skill** · **stable** · **v1.1.0** · updated 2026-12-15
+> **Skill** · **stable** · **v1.2.0** · updated 2026-12-17
 
 Use `$generate-minecraft-textures` with a concept, a base pack or a single asset brief. For example, ask “Match this pack’s weathered copper style for the missing machine faces in my mod.”
 
@@ -13,6 +13,14 @@ Use `$generate-minecraft-textures` with a concept, a base pack or a single asset
 
 If you omit `textures-spec.json`, the generator calls [Create Minecraft Textures Spec](/capabilities/skills/create-minecraft-textures-spec) automatically, including for a single image. It uses a valid supplied plan directly and returns incomplete plans for correction.
 
+## Review a collection
+
+For a set of interfaces, share an approved example and say which parts must stay identical. The skill uses [Pixel Art](/guidelines-and-references/guidelines/aesthetics/pixel-art) to design each workstation around its purpose. It keeps the inventory grid aligned with the game and extends the surrounding material to the actual panel edges.
+
+The GUI checker uses a separate review file with measured regions, expected shared pixels and required states. It compares exported sheets and builds previews. Missing renderer details leave the affected layout unverified. Substantial collections include a searchable offline gallery for comparing revisions. A simulated preview cannot confirm how the client renders a screen.
+
+For direct ZIP edits, the skill compares entry hashes before replacement to protect unrelated work.
+
 ## Workflow
 
 1. Resolve a version-2 texture specification. Older plans return to the spec skill for migration while preserving unrelated jobs.
@@ -20,11 +28,11 @@ If you omit `textures-spec.json`, the generator calls [Create Minecraft Textures
 3. Reopen the delivery and run the Pillow-based surface checker. It checks every physical frame and host binding, compares PNG sidecars, and writes native-grid neighbor and repeated-tile previews. Review those previews with the actual model, UV orientation and tint. Changed hosts invalidate previous derivative checks.
 4. Return the pack or image files, load order, reviewed bindings and frames, objective results, and any open visual or runtime checks. A numerical PNG pass does not establish in-game correctness.
 
-Drawing requires a raster editing or image generation tool. Decorated-surface checks require Python 3.10+ and Pillow. In-game verification requires a matching client.
+Drawing requires a raster editing or image generation tool. GUI and decorated-surface checks require Python 3.10+ and Pillow 10.1 or later. In-game verification requires a matching client.
 
 ## Version and changes
 
-Version **1.1.0** is stable. Adds host-preserving composition and per-frame/binding checks. Version-1 plans must be migrated through Create Minecraft Textures Spec. See the [stack changelog](https://github.com/josuamittels/agent-stack/blob/main/CHANGELOG.md).
+Version **1.2.0** is stable. It adds shared GUI components, state previews and collection review. Version-1 plans must be migrated through Create Minecraft Textures Spec. See the [stack changelog](https://github.com/josuamittels/agent-stack/blob/main/CHANGELOG.md).
 
 ## References
 
